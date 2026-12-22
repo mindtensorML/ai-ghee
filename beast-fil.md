@@ -1,94 +1,115 @@
 ---
 output: beast-fil.html
-skip_text: Dumiretso sa nilalaman
-lang_label: Wika
+layout: v3
+title: Mga piyesa at wiring · Ghee ng AI
+description: Kung saan gawa ang Beast 1, Beast 2 at Beast 1.5, paano ikinabit ang una, at ano ang kayang maramdaman ng bawat isa.
+og_type: website
+og_title: Mga piyesa at wiring
+og_description: Isang drill sa sangkalan, isang makinang hanggang papel lang, at isang stand mixer na may kamera. Ang mga piyesa, ang wiring at ang mga hinto.
+schema_image: images/beast.jpg
+og_image: images/card-fil.jpg
+og_image_alt: Ang unang makina ng ghee, isang drill na nakaipit sa kahoy na tabla sa tabi ng kahon ng electronics
+og_url: https://mindtensorml.github.io/ai-ghee/beast-fil.html
+skip_text: Dumiretso sa mga piyesa
 lang: fil
 stem: beast
 locale: fil_PH
-title: Ang Halimaw · Ghee na Gawa ng AI
-description: Isang cordless drill, isang sangkalan, isang hotplate at isang Raspberry Pi. Kung ano ang ginagawa ng bawat parte ng makina ng ghee.
-og_title: Ang Halimaw
-og_description: Isang cordless drill, isang sangkalan at isang Raspberry Pi. Kung ano ang ginagawa ng bawat parte ng makina ng ghee.
-schema_image: images/beast.jpg
-og_image_alt: Ang makinang gumagawa ng ghee, may nakasulat na Gumagawa ng Ghee ang AI
-og_image: images/card-fil.jpg
-og_url: https://mindtensorml.github.io/ai-ghee/beast-fil.html
-mark: Ang makina
+lang_label: Wika
+mark: Ghee ng AI
 nav_text: Ang kuwento
 nav_href: index-fil.html
-nav_side: left
-kicker: Ang pagbuo
-headline: Ang Halimaw
-standfirst: Lahat ng nasa makinang ito ay galing sa hardware o sa drawer ng kusina. Ito ang talagang ginagawa ng bawat parte.
-next_text: Pabalik sa kuwento
-next_href: index-fil.html
-next_blurb: Yogurt, ang pambati, ang paghiwalay, at isang oras ng pagtitig sa kulay.
-credit: Lahat ng larawan ay mula sa isang takbo noong Agosto 2026. Ang pambati, ang mga punong garapon at ang ikalawang batch ay kinunan nang mas huli.
+main_id: parts
+credit: Ang wiring diagram ay iginuhit ng sariling schematic script ng site mula sa mga piyesang talagang ginamit, at inalis dito ang mga larawan ng mga piyesa.
 contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
 ---
 
-## Kung saan ito gawa
+::: div.opening
+::: div.intro
+# Mga piyesa at wiring
 
-Isang cordless drill ang gumagawa ng pagpaikot. Nakaupo ito sa clamp na nabolt sa isang sangkalan, at ang sangkalan ang nagpapanatiling nakahanay ang lahat sa ibabaw ng kaldero. Ang ulo ng pambati ay matigas na kahoy sa bakal na shaft, tinurnilyo at hindi pinandikit, at iyon ang dahilan kung bakit ako gumawa kaysa bumili.
+Lahat ng narito ay galing sa hardware o sa drawer ng kusina. Nasa ibaba kung saan gawa ang bawat makina, paano ikinabit ang una, at ano ang kayang maramdaman ng bawat isa.
+:::
+:::
 
-Nakatira ang electronics sa malinaw na plastik na lalagyan ng pagkain, pangunahin nang para makita ko kung may nagliyab na. Ang Raspberry Pi ang nag-aasikaso sa pagtatala. Ang malaking dilaw na pindutan ang pumapatay sa kuryente ng motor, at walang software na makapagpapawalang-bisa rito.
+::: section.sec aria-labelledby=h-senses
+::: div.text
+## Ang kayang maramdaman ng bawat isa {#h-senses}
+:::
+::: div.wide-table
+::: table.senses
+| Pandama | Beast 1 {nabuo Ago} | Beast 2 {iginuhit Okt} | Beast 1.5 {Okt hanggang Nob} |
+| Gaano kalakas humila ang motor | kuryente ng motor, sa 12 V | {.drawn} power meter sa saksakan | power meter sa saksakan |
+| Temperatura ng kaldero | isang probe, habang nagluluto | {.drawn} isang probe | thermocouple at isang probe |
+| Temperatura ng ibabaw | {.no} wala | {.no} wala | infrared spot sensor |
+| Paningin | {.no} wala | {.drawn} kamera | kamera sa maliit na tripod |
+| Pandinig | {.no} wala | {.drawn} mikropono | mikropono |
+:::
 
-![Drill, sangkalan, kahon, pindutan](images/beast-wide.jpg "Ang makina sa counter ng kusina, kita ang drill sa clamp nito, ang kahoy na sangkalan, ang malinaw na kahon ng electronics at isang Raspberry Pi sa ilalim.")
+{.small} Ang naka-italic ay iginuhit at na-order pero hindi kailanman ikinabit.
+:::
+:::
 
-| Motor | Cordless drill, nakaipit, umaandar nang mas mabagal pa sa buong bilis |
-| Pambati | Matigas na kahoy at stainless, ginawa hindi binili |
-| Init | Hotplate, sinisindi at pinapatay ng AC regulator |
-| Balangkas | Isang sangkalan at isang plastik na lalagyan ng pagkain |
-| Kuryente | 12 V switch mode supply, mula sa saksakan |
-| Utak | Raspberry Pi, nagtatala sa isang CSV |
-| Pandama | Kuryente at boltahe habang nagbabati, isang probe sa kaldero habang nagluluto |
-| Hinto | Isang malaking pindutan, nakakabit nang tuwiran |
+::: section.sec#beast-1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, Agosto 2026
 
-## Kung paano ito nakakabit
+## Drill, sangkalan, kahon, pindutan {#h-b1}
 
-Apat na signal wire at isang matabang loop. Ang Pi ang nag-iisip kung gaano kalakas at kung saang direksyon, ang H bridge ang talagang nagtutulak ng kuryente, at hindi sila nagtatagpo kahit kailan. Wala sa hinihipo ng Pi ang may dalang higit sa ilang milliamp.
+![Ang buong Beast 1.](images/beast-wide.jpg "Ang Beast 1 sa counter ng kusina, ang drill sa clamp nito sa kahoy na tabla, ang malinaw na kahon ng electronics at isang Raspberry Pi sa ilalim"){.fig-r}
 
-Ang pindutan ang parteng sulit tingnan. Wala talaga itong kable papunta sa Pi. Nakaupo ito sa loop ng motor at pinapatid ito, kaya walang depekto sa software ang makakakumbinsi ritong huwag tumigil. Ang kaya ng Pi ay makaalam. Kung humihingi ito ng tatlumpung porsiyento at ang isinasagot ng sensor ay mas mababa pa sa dalawang daang milliamp, nalalaman nito na bukas ang loop at tumitigil na sa paghingi.
+Isang cordless drill ang nagpapaikot. Hawak ito ng clamp na nakabolt sa isang sangkalan, at ang sangkalan ang nagpapanatiling nakahanay ang lahat sa ibabaw ng kaldero. Nasa malinaw na plastik na lalagyan ng pagkain ang electronics.
 
-Nasa parehong loop ang sensor pero ang logic side nito ay kumukuha ng kuryente sa Pi, at iyon ang dahilan kung bakit sumasagot pa rin ito kapag patay ang supply. Iyon ang buong diskarte sa likod ng pagsusuri sa pindutan.
+::: dl.parts
+Motor | Cordless drill, nakaipit, pinaaandar nang mas mabagal sa buong bilis
+Driver | BTS7960 H bridge sa apat na pin ng Pi
+Sensor | INA260 current sensor, binabasa sa I2C
+Pambati | Mga brasong matigas na kahoy at singsing na stainless sa bakal na shaft, pinagturnilyo
+Kuryente | 12 V switch mode supply at 15 A na fuse
+Utak | Raspberry Pi, nagtatala sa isang CSV file
+Init | Hotplate sa sarili nitong setting na 250 °F (121 °C)
+Probe | Probe ng temperatura sa kaldero habang nagluluto
+Hinto | Isang malaking dilaw na pindutan, nakakabit nang tuwiran
+:::
 
-![Diagram ng sirkito](images/schematic-fil.svg "Isang eskematiko ng makina ng ghee. Isang Raspberry Pi ang nagpapaandar sa BTS7960 H bridge sa apat na signal wire at nagbabasa ng INA260 current sensor sa I2C. Ang labindalawang bolt na supply, ang labinlimang amp na fuse, ang emergency stop button at ang sensor ay nakasunod-sunod sa loop ng motor, na hindi hinihipo ng Pi kahit kailan.")
+Hindi nakakabit sa Pi ang pindutan. Nasa loop ito ng motor at pinapatid ito, kaya walang depekto sa software ang makakakumbinsi ritong huwag tumigil. Ang kaya lang ng Pi ay makapansin. Kapag humihingi ito ng tatlumpung porsiyento at mas mababa sa dalawang daang milliamp ang iniuulat ng sensor, nalalaman nitong bukas ang loop at tumitigil na ito sa paghingi.
+:::
+![Ang makapal na linya ang loop ng motor. Magsimula sa supply at umikot sa fuse, sa dilaw na pindutan at sa current sensor, pagkatapos ay sa H bridge at sa drill. Ang H bridge at ang sensor lang ang kinakausap ng Pi, kaya gumagana ang pindutan kahit nag-crash ang Pi.](images/schematic-plain.svg "Wiring ng Beast 1. Isang Raspberry Pi ang nagpapaandar sa BTS7960 H bridge sa apat na signal wire at nagbabasa ng INA260 current sensor sa I2C. Ang 12 volt na supply, ang 15 amp na fuse, ang stop button at ang sensor ay magkakasunod sa loop ng motor, na hindi kailanman hinihipo ng Pi"){.wiring}
+:::
 
-## Kung saan ito nakalagay
+::: section.sec#beast-2 aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, Oktubre 2026
 
-Sa ibabaw ng lababo. Ang kaldero ay inilalagay sa loob ng lababo, may patag na takip sa itaas na may butas para sa shaft, at kung may tumalsik man ay babagsak ito sa lugar na hindi mahalaga.
+## Sa papel lang {#h-b2}
 
-Ito ang parteng walang naglalagay sa render. Kalahati ng paggawa ng kahit ano sa kusina ay ang pagpapasya kung saan puwedeng mapunta ang kalat.
+Sa plano ay wala na ang drill, at isang 690 W na KitchenAid ang nakakabit sa relay sa saksakan na kayang sindihan at patayin ng Pi. Ang kuryente ng motor sa 12 V na loop ang tanging naramdaman ng Beast 1, kaya isang power meter sa saksakan ang papalit dito. Bumabalik mula rito ang parehong kurba, kasama ang boltahe at power factor sa tabi nito.
 
-![Nakapuwesto, kalahati ng takbo](images/rig-sink.jpg "Ang makina na nakaipit sa puwesto sa ibabaw ng lababo ng kusina, at may laptop sa ilalim nito na nagpapakita ng mga live na plot.")
+Walang pulang pindutan sa plano. Nananatiling patay ang mga saksakan ng relay hanggang hingin ng Pi, at ang sariling lever ng mixer ang hintong hindi maaabot ng anumang software. May petsang 22 Oktubre ang plano ng pagbuo, at hindi kailanman nabuo ang Beast 2.
+:::
+:::
 
-## Ang binabantayan nito
+::: section.sec#beast-1-5 aria-labelledby=h-b15
+::: div.text
+{.dateline} Beast 1.5, Oktubre hanggang Nobyembre 2026
 
-Habang nagbabati, ang kuryente at boltahe sa linya ng motor, kinukuha nang mga isang beses kada segundo at diretsong isinusulat sa isang file. Habang nagluluto, isang probe sa kaldero ang pumapalit, at ang regulator ang sumisindi at pumapatay sa hotplate para mahawakan ang numero.
+## Ang mixer, dinagdagan nang isa-isa {#h-b15}
 
-Walang mikropono at walang kamera, at iyon ang susunod kong gustong ayusin. Ang pusta hanggang ngayon ay kung sapat na ang load mag-isa para makita ang paghiwalay, makakahintay ang iba.
+Sa halip na buuin ang Beast 2 nang minsanan, ikinabit ko ang mga piyesa nito sa mixer na nasa counter na, isang device sa bawat pagkakataon.
 
-![Ang live na trace sa gitna ng takbo](images/laptop.jpg "Isang screen ng laptop na nagpapakita ng dalawang live na plot ng mga reading ng motor sa ibabaw ng gumugulong na terminal log.")
+::: dl.parts
+Pambati | Ang parehong KitchenAid, sa relay
+Init | 1100 W na coil plate, sa relay
+Pandama | Power meter sa saksakan, thermocouple at probe sa kaldero, infrared spot sensor, kamera, mikropono
+Utak | Raspberry Pi 3
+Panghalo | Clip-on na panghalo mula sa tindahan ng gamit sa kusina
+:::
 
-## Ang ipinapasya nito
+Ang watchdog ang unang ikinabit bago ang lahat. Kapag nakatodo ang sariling knob ng plate, puwedeng maiwang nakasindi ang init ng isang program na nag-crash. Kaya pinananatiling sariwa ng burner program ang isang heartbeat file, at may ikalawang program sa parehong Pi na pumapatay sa relay at nagpapatigil sa burner kapag hindi na-update ang heartbeat na iyon nang 10 segundo. Sa mga pagsubok ay naputol nito ang relay sa loob ng labing-isang segundo sa bawat pagkakataon. Kapag nag-restart ang Pi mismo, may isang linya sa boot settings nito na nagpapanatiling low ang pin ng relay mula sa pinakaunang sandali. Kaya patay ang plate hanggang may humingi nito.
 
-Dalawang bagay. Kung umakyat na ba at pagkatapos ay bumagsak nang sapat ang load para ideklara ang paghiwalay, at kung dapat bang sindihan o patayin ang plate para manatili sa 250 F.
+Gumagana sa watt ang hinto ng pambati. Hinihintay nitong umakyat ang lakas at pumatag, saka nito pinapatigil ang mixer. Inihambing ko ito pagkatapos sa apat na batch na pinatigil ko sa pakikinig. Tumama ito sa pagitan ng 2 at 11 segundo mula sa paghinto ko, at 4.8 segundo ang layo nito sa karaniwan.
 
-Hindi nito alam kung ano ang yogurt. Hindi nito alam kung ano ang mantekilya. Alam nito na may numerong umakyat nang ilang sandali at pagkatapos ay bumagsak, at ang hugis na iyon ay nangangahulugang tapos na ang trabaho.
+Nagbibilang nang tuloy-tuloy ang hinto ng ghee ng pagkakayumanggi, mula sa oras at temperatura nang magkasama, at pinapatay nito ang plate sa 7.5. Minuto sa 248 °F (120 °C) ang yunit ng bilang, kaya mas maliit ang halaga ng mas malamig na minuto, at sa 7.5 natapos ang mga pinakamagaling kong batch. Noong 22 Nobyembre ay ginawa nito iyon nang mag-isa nang 11:48:28.
 
-![Para saan ang hugis](images/batch-big.jpg "Dalawang matatangkad na garapon ng maputla at namuong ghee na may pinipihit na takip at malinaw na etiketa, nakatayo sa barandilya, at may mas maliliit na de-klip na garapong malabo sa likod nila.")
-
-
-## Ang susunod
-
-Apat na pandama sa halip na isa.
-
-Aalis ang drill at isang KitchenAid ang papalit. Umaandar ito sa kuryente mula sa saksakan at dumadaan sa isang relay na kayang sindihan ng Pi sa dalawang manipis na kable. Lilipat ang probe ng temperatura mula sa hotplate papunta sa Pi, at iyon ang parteng mahalaga, dahil ang probe na nagtatala ay probe na kayang i-plot. Isang kamera para bantayan ang paghupa ng bula. Isang mikropono, dahil kakaiba ang tunog ng kalderong tumigil na sa pagsalpok.
-
-Ang power meter ang nagpapanatiling buhay sa dating kuwento. Ang kuryente sa labindalawang bolt na loop ang tanging nadama ng makinang ito kahit kailan. Ilipat ang motor sa kuryente mula sa saksakan at wala nang mababasa ang sensor na iyon, kaya isang metro sa linya ng kuryente ang papalit at bumabalik ang parehong kurba, kasama ang boltahe at power factor sa tabi nito.
-
-Walang pulang pindutan sa diagram. Nananatiling patay ang mga saksakan ng relay hanggang hindi hinihingi ng Pi, at ang sariling lever ng mixer ang magiging hintong hindi maaabot ng kahit anong software.
-
-Wala pa ritong naitayo. Na-order ang mga parte noong Oktubre.
-
-![Ang hitsura ng susunod](images/beast2-fil.svg "Isang paunang diagram ng sirkito ng balak na ikalawang makina ng ghee, na hindi pa naitayo. Isang Raspberry Pi ang nagbabasa ng OV5647 camera, ng USB microphone at ng DS18B20 temperature probe. Dalawang manipis na kable mula sa Pi ang nagsisindi sa IoT relay sa linya ng kuryente, at ang PZEM-004T power meter ay nag-uulat pabalik sa pamamagitan ng USB. Ang relay ang nagbibigay ng kuryente sa metro at ang metro naman sa 690 watt na KitchenAid mixer.")
+Lahat ng iyon ay tumatakbo sa Pi sa kusina at patuloy na tumatakbo kahit mawala ang Wi-Fi. Iba si Claude. Tumatakbo ito sa mga server ng Anthropic, kaya noong 22 Nobyembre ay kinailangan ng internet ang bahaging sumulat at nagsimula ito ng mga program. Hindi na kailangan ng internet ang mga program na iniwan nito sa Pi, at ganoon din ang pagdama, ang mga hinto at ang watchdog.
+:::
+:::
