@@ -84,8 +84,14 @@ DEVANAGARI = str.maketrans("0123456789", "०१२३४५६७८९")
 # Set per page, because on a left to right page this must do nothing at all.
 LTR_RUNS = False
 
+# The letter class takes accented Latin too (Latin-1 letters, Latin Extended A
+# and B, and Latin Extended Additional), so a source word like ghṛta is one run
+# and not two halves around the ṛ. The run may carry an @ after its first
+# character, so aighee@proton.me stays whole. Split, it drew as proton.me@aighee
+# on the Arabic page.
+_L = "A-Za-z0-9\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u024f\u1e00-\u1eff"
 TECH_RUN = re.compile(
-    r"[A-Za-z0-9][A-Za-z0-9.+\-/_]*(?:[ \u00a0][A-Za-z0-9][A-Za-z0-9.+\-/_]*)*")
+    rf"[{_L}][{_L}.+\-/_@]*(?:[ \u00a0][{_L}][{_L}.+\-/_@]*)*")
 
 # A tag and a character entity are both atomic. Splitting on them keeps the
 # substitution out of href values, out of aria-label text and out of the

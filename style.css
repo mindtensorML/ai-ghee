@@ -257,3 +257,177 @@ li .k { font-weight: 600; } li { margin-bottom: 0.5rem; }
 /* Bigger tap boxes for the masthead link and the source numbers, padding
    only, so nothing moves. */
 .top .links a, sup.s a { padding: 0.45rem 0.25rem; }
+
+/* Languages, 22 Dec 2026. The per script rules from style-classic.css, carried
+   over for the v3 pages. The reasons for each stack are written out at length
+   in style-classic.css and still hold. The Latin faces stay in front so the
+   digits and part numbers keep their shapes, and a face for the script sits
+   behind them. No font is loaded. */
+:root:lang(zh) {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman",
+           "Songti SC", SimSun, "Noto Serif CJK SC", "Noto Serif SC", serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC",
+          "Noto Sans SC", sans-serif;
+}
+:root:lang(ja) {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman",
+           "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP",
+           "Noto Serif JP", serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "Hiragino Sans",
+          "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo,
+          "Noto Sans CJK JP", "Noto Sans JP", sans-serif;
+}
+:root:lang(yue) {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman",
+           "Noto Serif CJK HK", "Noto Serif CJK TC", "Noto Serif TC",
+           PMingLiU, serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "PingFang HK",
+          "Hiragino Sans CNS", "Microsoft JhengHei", "Noto Sans CJK HK",
+          "Noto Sans CJK TC", "Noto Sans HK", sans-serif;
+}
+:root:lang(ko) {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman",
+           AppleMyungjo, "Nanum Myeongjo", Batang, "Noto Serif CJK KR",
+           "Noto Serif KR", serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "Apple SD Gothic Neo",
+          "Malgun Gothic", "Nanum Gothic", "Noto Sans CJK KR",
+          "Noto Sans KR", sans-serif;
+}
+/* Han and Hangul set denser than Latin and want more leading. Negative
+   tracking on a heading pinches the square characters together. */
+body:is(:lang(zh), :lang(ja), :lang(yue), :lang(ko)) { line-height: 1.78; }
+:is(:lang(zh), :lang(ja), :lang(yue), :lang(ko)) :is(h1, h2) { letter-spacing: 0; }
+:is(:lang(zh), :lang(ja), :lang(yue), :lang(ko)) .opening h1 { line-height: 1.25; }
+/* Korean breaks only between words. Japanese forbids a line opening on a
+   small kana or the long vowel mark (kinsoku). linebreak.py checks both. */
+body:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+body:lang(ja) { line-break: strict; }
+
+/* Cyrillic. Georgia carries it, Iowan Old Style does not, so Georgia goes in
+   front and the page sets in one face. It has the Ukrainian letters too. */
+:root:is(:lang(ru), :lang(uk)) {
+  --serif: Georgia, "Palatino Linotype", "Times New Roman", "PT Serif", serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "PT Sans", sans-serif;
+}
+
+/* Devanagari and Bangla. The matras sit above and below the line, so the
+   leading opens up and the tracking comes off. */
+html:is([lang="ne"],[lang="hi"],[lang="new"]) {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman",
+           "Kohinoor Devanagari", "Devanagari Sangam MN", "Nirmala UI",
+           "Noto Serif Devanagari", "Noto Sans Devanagari", Mangal, serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "Kohinoor Devanagari",
+          "Devanagari Sangam MN", "Nirmala UI", "Noto Sans Devanagari",
+          Mangal, sans-serif;
+}
+html[lang="bn"] {
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman",
+           "Kohinoor Bangla", "Bangla Sangam MN", "Nirmala UI",
+           "Noto Serif Bengali", "Noto Sans Bengali", Vrinda, serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "Kohinoor Bangla",
+          "Bangla Sangam MN", "Nirmala UI", "Noto Sans Bengali",
+          Vrinda, sans-serif;
+}
+html:is([lang="ne"],[lang="hi"],[lang="new"],[lang="bn"]) body { line-height: 1.8; }
+html:is([lang="ne"],[lang="hi"],[lang="new"],[lang="bn"]) :is(h1, h2) { letter-spacing: 0; }
+html:is([lang="ne"],[lang="hi"],[lang="new"],[lang="bn"]) .opening h1 { line-height: 1.28; }
+html:is([lang="ne"],[lang="hi"],[lang="new"],[lang="bn"]) h2 { line-height: 1.38; }
+html:is([lang="ne"],[lang="hi"],[lang="new"],[lang="bn"]) :is(figcaption, .jarnote, .log, .sources, .senses, .parts, footer) { line-height: 1.6; }
+
+/* Arabic. Its joins break under tracking and its marks need room, the same
+   as in style-classic.css. Geeza Pro covers Apple, Segoe UI Arabic covers
+   Windows, Noto covers the rest. */
+html[lang="ar"] {
+  --serif: "Iowan Old Style", "Palatino Linotype", "Times New Roman",
+           "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", serif;
+  --sans: "Avenir Next", "Segoe UI", system-ui, "Geeza Pro",
+          "Segoe UI Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+}
+html[lang="ar"] body { line-height: 1.9; }
+html[lang="ar"] :is(h1, h2) { letter-spacing: 0; }
+html[lang="ar"] .opening h1 { line-height: 1.35; }
+html[lang="ar"] h2 { line-height: 1.45; }
+html[lang="ar"] :is(figcaption, .jarnote, .log, .sources, .senses, .parts, footer) { line-height: 1.7; }
+
+/* Longer words, 22 Dec 2026. Translated labels are often single words longer
+   than the English ones, Перемешивание and Amasannyalaze among them. The parts
+   key column grows to fit its longest word instead of letting it spill, grid
+   children may shrink below their longest word, and a word or address that
+   still cannot fit breaks rather than pushing the page sideways at 200 per
+   cent text. The masthead wraps when the mark and the link no longer fit on
+   one line. None of this moves anything on the English pages at 100 per cent. */
+.top { flex-wrap: wrap; row-gap: 0.4rem; }
+.parts { grid-template-columns: minmax(7rem, max-content) minmax(0, 1fr); }
+body, .parts dd, figcaption, .opening h1, .jarnote h2, h2 { overflow-wrap: break-word; }
+.sources { overflow-wrap: anywhere; }
+.opening > *, .beast1 .sink > *, .frames > *, .strip > *, .churn-made .pair > *,
+.oct28 > *, .nov22 .lead > * { min-width: 0; }
+@media (max-width: 640px) {
+  .parts { grid-template-columns: fit-content(50%) minmax(0, 1fr); }
+  .parts dt { min-width: 5.5rem; overflow-wrap: anywhere; hyphens: auto; }
+}
+
+/* Right to left. The v3 layout was drawn with physical left and right, so on
+   an Arabic page the reading column hugged the wrong edge, the full bleed
+   photographs and the margin notes ran off the right of the screen, and the
+   parked skip link made the page scroll sideways. Each rule below mirrors one
+   rule above, so the Arabic page is the English layout seen in a mirror. */
+[dir="rtl"] .skip { left: auto; right: -999px; }
+[dir="rtl"] .skip:focus { right: 1rem; left: auto; }
+[dir="rtl"] .text { margin-left: 0; margin-right: var(--in); }
+[dir="rtl"] .text.flush { margin-right: 0; }
+[dir="rtl"] .text.far { margin-left: 0; margin-right: 18rem; }
+[dir="rtl"] .note { float: left; clear: left; margin: 0.25rem 0 1rem -16.5rem; }
+[dir="rtl"] .note.left { float: right; clear: right; margin: 0.25rem -16rem 1rem 0; text-align: left; }
+[dir="rtl"] .full { margin-left: 0; margin-right: calc(50% - 50vw); }
+[dir="rtl"] .full figcaption { margin-left: 0; margin-right: max(1.5rem, calc(50vw - 38rem + 1.5rem + var(--in))); }
+[dir="rtl"] .fig-r { float: left; margin: 0.3rem 1.5rem 1.4rem -20rem; }
+[dir="rtl"] .fig-l { float: right; margin: 0.4rem -18rem 1rem 1.6rem; }
+[dir="rtl"] .fig-l figcaption { text-align: left; }
+[dir="rtl"] .jarnote img { float: right; margin: 0.2rem 0 0.4rem 1rem; }
+[dir="rtl"] .tradition .note { margin-right: 0; margin-left: -16rem; }
+[dir="rtl"] .sources .k { margin-right: 0; margin-left: 0.35rem; }
+[dir="rtl"] sup.s { margin-left: 0; margin-right: 0.08em; }
+[dir="rtl"] .churn-made .pair { margin: 1.6rem var(--in) 0 0; }
+[dir="rtl"] .beast1 .chart { margin: 2.2rem var(--in) 2.6rem 0; }
+[dir="rtl"] .beast1 .sink { margin: 0 2rem 0 0; }
+[dir="rtl"] .strip { margin: 1.6rem var(--in) 2rem 0; }
+[dir="rtl"] .frames { margin: 1.8rem var(--in) 1.6rem 0; }
+[dir="rtl"] .nov22 .chart { margin: 1.8rem var(--in) 2.2rem 0; }
+[dir="rtl"] .log { border-left: 0; padding-left: 0; border-right: 2px solid var(--gold); padding-right: 1rem; }
+[dir="rtl"] .senses th, [dir="rtl"] .senses td { text-align: right; padding: 0.5rem 0 0.5rem 0.9rem; }
+[dir="rtl"] .wide-table { margin-left: 0; margin-right: var(--in); }
+[dir="rtl"] .wiring { margin: 2rem var(--in) 2.5rem 0; }
+[dir="rtl"] footer > * { margin-left: 0; margin-right: var(--in); }
+[dir="rtl"] footer.wrap > * { margin-right: 0; }
+[dir="rtl"] .oct28 { margin: 1.8rem var(--in) 2.6rem 0; }
+@media (max-width: 1180px) {
+  [dir="rtl"] .note, [dir="rtl"] .note.left { float: none; margin: 0.2rem 1.4rem 1.1rem 0; text-align: right; }
+  [dir="rtl"] .fig-r { margin-right: 0; margin-left: -12rem; }
+  [dir="rtl"] .fig-l { margin-right: 0; float: none; }
+  [dir="rtl"] .fig-l figcaption { text-align: right; }
+  [dir="rtl"] .tradition .note { margin-left: 0; }
+  [dir="rtl"] .text.far { margin-right: 10rem; }
+}
+@media (max-width: 900px) {
+  [dir="rtl"] .fig-r { float: none; margin: 0.4rem auto 1.4rem 0; }
+  [dir="rtl"] .text.far { margin-right: 0; }
+  [dir="rtl"] .beast1 .sink { margin-right: 0; }
+}
+@media (max-width: 640px) {
+  [dir="rtl"] .fig-l { margin-right: 0; }
+  [dir="rtl"] .tradition .tall-photo { margin-left: 0; margin-right: -1.1rem; }
+  [dir="rtl"] .beast1 .chart, [dir="rtl"] .nov22 .chart, [dir="rtl"] .wiring { margin-left: -1.1rem; margin-right: -1.1rem; }
+  [dir="rtl"] .senses th, [dir="rtl"] .senses td { padding-left: 0.5rem; }
+}
+
+/* At 200 per cent text on a phone a two column key and value list leaves the
+   value a few letters wide. The query is in rem, so it fires only when the
+   text has been made large for the space, never at ordinary sizes, and the
+   list then sets as one column with each key above its value. */
+.sec { container-type: inline-size; }
+@container (max-width: 14rem) {
+  .parts { grid-template-columns: minmax(0, 1fr); }
+  .parts dt { min-width: 0; margin-top: 0.5rem; }
+}
