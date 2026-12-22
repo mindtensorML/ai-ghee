@@ -20,6 +20,8 @@ headline: Privacy
 standfirst: What this site and the program behind it do with data. It stays short because very little happens. Last updated 20 October 2026.
 credit:
 contact_text: Questions about any of this, or a request to see or delete something.
+review_text:
+review_href:
 ---
 
 ## Who runs this

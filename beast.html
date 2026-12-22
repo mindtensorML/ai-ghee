@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Beast · AI Ghee Making</title>
-<meta name="description" content="A cordless drill, a chopping board, a hotplate and a Raspberry Pi. What each part of the ghee rig does.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="The Beast">
-<meta property="og:description" content="A cordless drill, a chopping board and a Raspberry Pi. What each part of the ghee rig does.">
+<title>Parts and wiring · AI Ghee</title>
+<meta name="description" content="What Beast 1, Beast 2 and Beast 1.5 were made of, how the first one was wired, and what each could sense.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Parts and wiring">
+<meta property="og:description" content="A drill on a chopping board, a machine that stayed on paper, and a stand mixer with a camera. The parts, the wiring and the stops.">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-en.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The ghee machine, captioned AI makes Ghee">
+<meta property="og:image:alt" content="The first ghee machine, a drill clamped to a wooden board beside a box of electronics">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
 <meta property="og:locale:alternate" content="fr_FR">
@@ -63,150 +63,112 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "The Beast",
-  "description": "A cordless drill, a chopping board and a Raspberry Pi. What each part of the ghee rig does.",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "en",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+
 </head>
 <body>
 
-<a class="skip" href="#story">Skip to the content</a>
+<a class="skip" href="#parts">Skip to the parts</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index.html">&lsaquo; The story</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="Language, English"><span class="here">English</span></summary><ul lang="" role="list"><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-rw.html" lang="rw" hreflang="rw"><bdi dir="ltr">Ikinyarwanda</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-ru.html" lang="ru" hreflang="ru"><bdi dir="ltr">Русский</bdi></a></li><li><a class="lang" href="beast-es.html" lang="es" hreflang="es"><bdi dir="ltr">Español</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-eu.html" lang="eu" hreflang="eu"><bdi dir="ltr">Euskara</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-ja.html" lang="ja" hreflang="ja"><bdi dir="ltr">日本語</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li><li><a class="lang" href="beast-ko.html" lang="ko" hreflang="ko"><bdi dir="ltr">한국어</bdi></a></li></ul></details></nav>
-  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">The machine</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">AI Ghee</a>
+  <nav class="links"><a href="index.html">The story</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">The build</p>
-  <h1>The Beast</h1>
-  <p class="standfirst">Everything on this rig came from a hardware shop or a kitchen drawer. Here is what each part actually does.</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>Parts and wiring</h1>
+<p>Everything here came from a hardware shop or a kitchen drawer. Below is what each machine was built from, how the first one was wired and what each one could sense.</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>What it is made of</h2>
-    <p class="lead">A cordless drill does the turning. It sits in a clamp bolted to a chopping board, and the board is what keeps everything lined up over the pot. The churn head is hardwood on a steel shaft, screwed together rather than glued, which is the reason I made it instead of buying one.</p>
-    <p>The electronics live in a clear plastic food box, mostly so I can see whether anything has caught fire. A Raspberry Pi runs the logging. The large yellow button cuts power to the motor and nothing in software gets to override it.</p>
-    <p>If you are holding a jar this thing made, <a href="review.html">tell me how it came out</a>. It measures the churn and nothing at all about the taste, so that half of it only gets better if somebody says.</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="The rig on a kitchen counter, showing the drill in its clamp, the wooden board, the clear box of electronics and a Raspberry Pi at the base." loading="lazy" decoding="async">
-      <figcaption>Drill, board, box, button</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">Motor</span><span class="v">Cordless drill, clamped, running well below full speed</span></li>
-      <li><span class="k">Churn</span><span class="v">Hardwood and stainless steel, made not bought</span></li>
-      <li><span class="k">Heat</span><span class="v">Hotplate, switched on and off by an AC regulator</span></li>
-      <li><span class="k">Frame</span><span class="v">A chopping board and a plastic food box</span></li>
-      <li><span class="k">Power</span><span class="v">12 V switch mode supply, off the wall</span></li>
-      <li><span class="k">Brain</span><span class="v">Raspberry Pi, logging to a CSV</span></li>
-      <li><span class="k">Sense</span><span class="v">Current and voltage while churning, a probe in the pot while cooking</span></li>
-      <li><span class="k">Stop</span><span class="v">One large button, hard wired</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">What each one could sense</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">Sense</th><th scope="col">Beast 1<span>built Aug</span></th><th scope="col">Beast 2<span>drawn Oct</span></th><th scope="col">Beast 1.5<span>Oct to Nov</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">How hard the motor pulls</th><td>motor current, 12 V side</td><td class="drawn">mains power meter</td><td>mains power meter</td></tr>
+<tr><th scope="row">Pot temperature</th><td>a probe, while cooking</td><td class="drawn">a probe</td><td>thermocouple and a probe</td></tr>
+<tr><th scope="row">Surface temperature</th><td class="no">no</td><td class="no">no</td><td>infrared spot sensor</td></tr>
+<tr><th scope="row">Sight</th><td class="no">no</td><td class="drawn">camera</td><td>camera on a small tripod</td></tr>
+<tr><th scope="row">Hearing</th><td class="no">no</td><td class="drawn">microphone</td><td>microphone</td></tr>
+</tbody>
+</table>
+<p class="small">Italic means drawn and ordered, never wired up.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>How it is wired</h2>
-    <p>Four signal wires and one fat loop. The Pi works out how hard and which way, the H bridge is what actually pushes the current, and the two never meet. Nothing the Pi touches carries more than a few milliamps.</p>
-    <p>The button is the part worth looking at. It is not wired to the Pi at all. It sits in the motor loop and breaks it, so no software fault can talk it out of stopping. What the Pi can do is notice. If it is asking for thirty per cent and the sensor comes back with less than two hundred milliamps, it works out that the loop is open and stops asking.</p>
-    <p>The sensor is on the same loop but its logic side runs off the Pi, which is why it still answers when the supply is off. That is the whole trick behind the button check.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-narrow.svg" width="460" height="900">
-          <img src="images/schematic.svg" width="1120" height="740" alt="A schematic of the ghee rig. A Raspberry Pi drives a BTS7960 H bridge over four signal wires and reads an INA260 current sensor over I2C. A twelve volt supply, a fifteen amp fuse, the emergency stop button and the sensor sit in series in the motor loop, which the Pi never touches." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Circuit diagram</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Beast 1, August 2026</p>
+<h2 id="h-b1">Drill, board, box, button</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="Beast 1 on a kitchen counter, the drill in its clamp on the wooden board, the clear box of electronics and a Raspberry Pi at the base" width="1200" height="1600" loading="lazy">
+    <figcaption>The whole of Beast 1.</figcaption>
+  </figure>
+<p>A cordless drill does the turning, held in a clamp bolted to a chopping board that keeps everything lined up over the pot. The electronics sit in a clear food box.</p>
+<dl class="parts">
+<dt>Motor</dt><dd>Cordless drill, clamped, run well below full speed</dd>
+<dt>Driver</dt><dd>BTS7960 H bridge on four of the Pi's pins</dd>
+<dt>Sensor</dt><dd>INA260 current sensor, read over I2C</dd>
+<dt>Churn</dt><dd>Hardwood arms and a stainless band on a steel shaft, screwed together</dd>
+<dt>Power</dt><dd>12 V switch mode supply and a 15 A fuse</dd>
+<dt>Brain</dt><dd>Raspberry Pi, logging to a CSV file</dd>
+<dt>Heat</dt><dd>A hotplate on its own 250 °F setting</dd>
+<dt>Probe</dt><dd>A temperature probe in the pot while cooking</dd>
+<dt>Stop</dt><dd>One large yellow button, hard wired</dd>
+</dl>
+<p>The button isn't wired to the Pi at all. It sits in the motor loop and breaks it, so no software fault can talk it out of stopping. The Pi can only notice. If it asks for thirty percent and the sensor reports under two hundred milliamps, it works out that the loop is open and stops asking.</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Wiring of Beast 1. A Raspberry Pi drives a BTS7960 H bridge over four signal wires and reads an INA260 current sensor over I2C. A 12 volt supply, a 15 amp fuse, the stop button and the sensor sit in series in the motor loop, which the Pi never touches" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>The thick line is the motor loop. Start at the supply and go round through the fuse, the yellow button and the current sensor, then the H bridge and the drill. The Pi only talks to the H bridge and the sensor, which is why pressing the button works even if the Pi has crashed.</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>Where it sits</h2>
-    <p>Over the sink. The pot goes in the basin, a flat cover sits on top with a hole cut for the shaft, and anything that escapes lands somewhere that does not matter.</p>
-    <p>This is the part nobody puts in the render. Half of building something in a kitchen is deciding where the mess is allowed to go.</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="The rig clamped in position above the kitchen sink with a laptop below it showing live plots." loading="lazy" decoding="async">
-      <figcaption>In position, mid run</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Beast 2, October 2026</p>
+<h2 id="h-b2">On paper only</h2>
+<p>In the plan the drill is gone and a 690 W KitchenAid sits on a mains relay the Pi can switch. Motor current on a 12 V loop had been the only thing Beast 1 could feel, so a power meter on the mains takes its place. The same curve comes back from it, with voltage and power factor alongside.</p>
+<p>There was no red button in the plan. The relay's outlets stay dead until the Pi asks for them, and the mixer's own lever is a stop that no software can reach. The build plan is dated 22 October, and Beast 2 was never built.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>What it watches</h2>
-    <p>While it is churning, current and voltage on the motor line, sampled about once a second and written straight to a file. While it is cooking, a probe in the pot instead, and the regulator cuts the hotplate in and out to hold the number.</p>
-    <p>No microphone and no camera, which is the next thing I want to fix. The bet up to now was that if the load on its own is enough to find the break, the rest can wait.</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="A laptop screen showing two live plots of the motor readings above a scrolling terminal log." loading="lazy" decoding="async">
-      <figcaption>The live trace during a run</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Beast 1.5, October to November 2026</p>
+<h2 id="h-b15">The mixer, one part at a time</h2>
+<p>Instead of building Beast 2 in one go, I added its parts to the mixer already on the counter, one device at a time.</p>
+<dl class="parts">
+<dt>Churn</dt><dd>The same KitchenAid, on the relay</dd>
+<dt>Heat</dt><dd>An 1100 W coil plate, on the relay</dd>
+<dt>Senses</dt><dd>Mains power meter, a thermocouple and a probe in the pot, an infrared spot sensor, a camera, a microphone</dd>
+<dt>Brain</dt><dd>Raspberry Pi 3</dd>
+<dt>Stirring</dt><dd>A clip-on stirrer from a kitchen shop</dd>
+</dl>
+<p>The watchdog went in before anything else. With the plate's own knob at full, a program that crashed could leave the heat on. So the burner program keeps a heartbeat file fresh, and a second program on the same Pi forces the relay off and stops the burner if that heartbeat goes stale for 10 seconds. In testing it cut the relay within eleven seconds every time. If the Pi itself restarts, a line in its boot settings holds the relay pin low from the first instant, so the plate stays off until something asks for it.</p>
+<p>The churn stop works from watts. It waits for the power to climb and level off, then stops the mixer. Checked afterwards against four batches I had stopped by ear, it landed between 2 and 11 seconds from my stop, 4.8 seconds out on average.</p>
+<p>The ghee stop keeps a running count of browning, worked out from time and temperature together, and switches the plate off at 7.5. The count is in minutes at 248 °F, so a cooler minute counts for less, and 7.5 is where my best batches ended. On 22 November it did that by itself at 11:48:28.</p>
+<p>All of that runs on the Pi in the kitchen and keeps running when the Wi-Fi drops. Claude is different. It runs on Anthropic's servers, so on 22 November the part where it wrote and started programs needed the internet. The programs it left behind on the Pi don't, and neither do the sensing, the stops or the watchdog.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>What it decides</h2>
-    <p>Two things. Whether the load has climbed and then fallen far enough to call the break, and whether the plate should be on or off to sit at 250 F.</p>
-    <p>It does not know what yogurt is. It does not know what butter is. It knows that a number went up for a while and then dropped away, and that this shape means the job is finished.</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="Two tall jars of pale set ghee with screw lids and clear labels standing on a deck rail, smaller clip top jars blurred behind them." loading="lazy" decoding="async">
-      <figcaption>What the shape is for</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>What comes next</h2>
-    <p>Four senses instead of one.</p>
-    <p>The drill goes and a KitchenAid takes its place, running on mains through a relay the Pi can switch with two thin wires. The temperature probe moves off the hotplate and onto the Pi, which is the part that matters, because a probe that logs is a probe you can plot. A camera to watch the foam break. A microphone, because a pot that has stopped spitting sounds different.</p>
-    <p>The power meter is the one that keeps the old story alive. Current on a twelve volt loop was the only thing this machine ever sensed. Move the motor to mains and that sensor has nothing left to read, so a meter on the mains takes its place and the same curve comes back, with voltage and power factor beside it.</p>
-    <p>There is no red button on the drawing. The relay's outlets stay dead until the Pi asks for them, and the mixer's own lever will be the break no software can reach.</p>
-    <p>None of it is built. The parts were ordered in October.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-narrow.svg" width="460" height="1020">
-          <img src="images/beast2.svg" width="1120" height="740" alt="A preview circuit diagram of the planned second ghee machine, which has not been built. A Raspberry Pi reads an OV5647 camera, a USB microphone and a DS18B20 temperature probe. Two thin wires from the Pi switch an IoT relay on the mains run, and a PZEM-004T power meter reports back over USB. The relay feeds the meter and the meter feeds a 690 watt KitchenAid mixer." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>What the next one looks like</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index.html">&lsaquo; Back to the story</a>
-    <p>Yogurt, the churn, the break, and an hour of watching colour.</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>Photographs are from a single run in August 2026. The churn, the finished jars and the second batch were photographed later.</p>
-  <p class="contact">Questions, corrections, or you have built one of these yourself. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
-  <p class="legal"><a lang="en" hreflang="en" href="review.html">Review a jar</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
+<footer>
+  <p>The wiring drawing was made by the site's own schematic script from the parts actually used, with the pictures of the parts taken out.</p>
+  <p class="contact">Questions, corrections, or you've built one of these yourself. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
+  <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
 
 </body>

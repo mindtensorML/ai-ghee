@@ -20,6 +20,8 @@ headline: Terms of service
 standfirst: The conditions for using this site and the small program that publishes its videos. Last updated 16 September 2026.
 credit:
 contact_text: Questions about any of this, or a permission you want to ask for.
+review_text:
+review_href:
 ---
 
 ## What this covers

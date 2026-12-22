@@ -682,6 +682,191 @@ def render_schema(meta):
     return f'<script type="application/ld+json">\n{body}\n</script>'
 
 
+# ------------------------------------------------------------------ v3 layout
+
+# REDESIGN 2026. A page whose front matter says `layout: v3` is the memorial
+# design approved by the ED on 22 Dec 2026. Every section of it is laid out for
+# its own material, so the numbered `##` grammar above cannot describe it. It
+# uses a small block grammar instead, still plain markdown, so translators only
+# ever touch prose.
+#
+#   ::: section.tradition#id aria-labelledby=h-old    opens an element
+#   :::                                               closes the last one
+#   # Title / ## Heading {#id} / ### Sub heading {#id}  (### is h2.sub-h)
+#   {.dateline} A paragraph with a class
+#   ![caption](images/x.jpg "alt"){.full crop-pan}    a figure. `eager` drops
+#                                                     lazy loading, `bare` is
+#                                                     an img with no figure
+#   [^2]                                              superscript to source 2
+#   inside ::: ol   - [1] text  (a source)   - {10:31} text  (a timed line)
+#   inside ::: dl   Key | Value
+#   inside ::: table   | a | b |, first row is the head, {.drawn} cell class,
+#                      trailing {note} becomes a <span>
+#   a caption or list item that starts with {10:58} gets a <time>
+#
+# Pages without the key build exactly as before. Old translations keep the
+# classic stylesheet until each one is replaced by a v3 translation.
+
+TEMPLATE_V3 = os.path.join(HERE, "template-v3.tpl")
+V3_IMAGE = re.compile(r'^!\[(?P<cap>.*)\]\((?P<src>\S+?)(?:\s+"(?P<alt>[^"]*)")?\)'
+                      r'(?:\{(?P<cls>[^}]*)\})?\s*$')
+
+
+def v3_inline(text, timed=False):
+    out = inline(text)
+    out = re.sub(r"\[\^(\d+)\]", r'<sup class="s"><a href="#src\1">\1</a></sup>', out)
+    if timed:
+        out = re.sub(r"^\{([^}.][^}]*)\}\s*", r"<time>\1</time> ", out)
+    return out
+
+
+def v3_open(spec):
+    # Split by hand rather than with shlex, so an apostrophe inside a
+    # translated aria-label (French l'heure) is only a letter. A value with
+    # spaces is written "aria-label=..." or aria-label="...".
+    toks = [a or b or c for a, b, c in
+            re.findall(r'"([^"]*)"|(\S+="[^"]*")|(\S+)', spec)]
+    toks = [t.replace('="', "=", 1)[:-1] if re.match(r'^\S+="', t) else t for t in toks]
+    m = re.match(r"^([a-z][a-z0-9]*)?((?:[.#][\w-]+)*)$", toks[0])
+    tag = m.group(1) or "div"
+    ids = re.findall(r"#([\w-]+)", m.group(2))
+    classes = re.findall(r"\.([\w-]+)", m.group(2))
+    attrs = ""
+    if classes:
+        attrs += f' class="{" ".join(classes)}"'
+    if ids:
+        attrs += f' id="{ids[0]}"'
+    for t in toks[1:]:
+        k, _, v = t.partition("=")
+        attrs += f' {k}="{html.escape(v, quote=True)}"'
+    return tag, attrs
+
+
+def v3_figure(m):
+    src, cap, alt = m.group("src"), m.group("cap"), m.group("alt") or m.group("cap")
+    cls = (m.group("cls") or "").replace(".", " ").split()
+    eager = "eager" in cls or "bare" in cls
+    bare = "bare" in cls
+    cls = [c for c in cls if c not in ("eager", "bare")]
+    size = image_size(src)
+    dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
+    lazy = "" if eager else ' loading="lazy"'
+    img = f'<img src="{src}" alt="{html.escape(alt, quote=True)}"{dims}{lazy}>'
+    if bare:
+        return img
+    narrow = responsive_variant(src)
+    if narrow:
+        nsize = image_size(narrow)
+        ndims = f' width="{nsize[0]}" height="{nsize[1]}"' if nsize else ""
+        img = ("<picture>\n"
+               f'      <source media="(max-width: 700px)" srcset="{narrow}"{ndims}>\n'
+               f"      {img}\n    </picture>")
+    c = f' class="{" ".join(cls)}"' if cls else ""
+    fc = f"\n    <figcaption>{v3_inline(cap, timed=True)}</figcaption>" if cap else ""
+    return f"<figure{c}>\n    {img}{fc}\n  </figure>"
+
+
+def v3_cell(text, tag, scope=None):
+    cls = ""
+    m = re.match(r"^\{\.([\w-]+)\}\s*", text)
+    if m:
+        cls, text = f' class="{m.group(1)}"', text[m.end():]
+    span = ""
+    m = re.search(r"\s*\{([^}.][^}]*)\}$", text)
+    if m:
+        span, text = f"<span>{inline(m.group(1))}</span>", text[:m.start()]
+    sc = f' scope="{scope}"' if scope else ""
+    return f"<{tag}{sc}{cls}>{v3_inline(text)}{span}</{tag}>"
+
+
+def render_v3(body):
+    out, para, stack = [], [], []
+    rows = {"n": 0}
+
+    def flush():
+        if para:
+            text = " ".join(para)
+            para.clear()
+            m = re.match(r"^\{\.([\w-]+)\}\s*", text)
+            cls = ""
+            if m:
+                cls, text = f' class="{m.group(1)}"', text[m.end():]
+            out.append(f"<p{cls}>{v3_inline(text)}</p>")
+
+    for raw in body.split("\n"):
+        line = raw.strip()
+        top = stack[-1] if stack else None
+        if not line:
+            flush()
+            continue
+        if line == ":::":
+            flush()
+            tag = stack.pop()
+            if tag == "table":
+                out.append("</tbody>")
+            out.append(f"</{tag}>\n" if tag == "section" else f"</{tag}>")
+            continue
+        if line.startswith(":::"):
+            flush()
+            tag, attrs = v3_open(line[3:].strip())
+            stack.append(tag)
+            rows["n"] = 0
+            out.append(f"<{tag}{attrs}>")
+            continue
+        m = re.match(r"^(#{1,3})\s+(.*?)(?:\s+\{#([\w-]+)\})?$", line)
+        if m:
+            flush()
+            level, text, hid = len(m.group(1)), m.group(2), m.group(3)
+            tag = "h1" if level == 1 else "h2"
+            attrs = (f' id="{hid}"' if hid else "") + (' class="sub-h"' if level == 3 else "")
+            out.append(f"<{tag}{attrs}>{v3_inline(text)}</{tag}>")
+            continue
+        m = V3_IMAGE.match(line)
+        if m:
+            flush()
+            out.append(v3_figure(m))
+            continue
+        if top == "ol" and line.startswith("- "):
+            item = line[2:].strip()
+            s = re.match(r"^\[(\d+)\]\s*", item)
+            if s:
+                n = s.group(1)
+                out.append(f'<li id="src{n}"><span class="k">{n}</span>'
+                           f"{v3_inline(item[s.end():])}</li>")
+            else:
+                out.append(f"<li>{v3_inline(item, timed=True)}</li>")
+            continue
+        if top == "dl" and "|" in line:
+            k, _, v = line.partition("|")
+            out.append(f"<dt>{v3_inline(k.strip())}</dt><dd>{v3_inline(v.strip())}</dd>")
+            continue
+        if top == "table" and line.startswith("|"):
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if rows["n"] == 0:
+                out.append("<thead>\n<tr>" + "".join(v3_cell(c, "th", "col") for c in cells)
+                           + "</tr>\n</thead>\n<tbody>")
+            else:
+                out.append("<tr>" + v3_cell(cells[0], "th", "row")
+                           + "".join(v3_cell(c, "td") for c in cells[1:]) + "</tr>")
+            rows["n"] += 1
+            continue
+        para.append(line)
+    flush()
+    if stack:
+        raise SystemExit(f"v3 page left open: {stack}")
+    return "\n".join(out)
+
+
+def render_nav_v3(meta):
+    mark = html.escape(meta.get("mark", "AI Ghee"))
+    link = ""
+    if meta.get("nav_text"):
+        link = (f'\n  <nav class="links"><a href="{html.escape(meta.get("nav_href", ""), quote=True)}">'
+                f'{html.escape(meta["nav_text"])}</a></nav>')
+    return (f'  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">'
+            f"{mark}</a>{link}")
+
+
 def build(md_path, template, site=None):
     meta, body = split_front_matter(open(md_path, encoding="utf-8").read())
     if meta is None or "output" not in meta:
@@ -692,9 +877,15 @@ def build(md_path, template, site=None):
     globals()["NOTE_LABEL"] = meta.get("note_label", "See note about this chart")
     globals()["LTR_RUNS"] = meta["dir"] == "rtl"
 
-    sections = render_sections(body, meta.get("numerals", "latin"))
-    # The onward link belongs inside the final section, not adrift after it.
-    tail = render_next(meta)
+    v3 = meta.get("layout") == "v3"
+    if v3:
+        template = open(TEMPLATE_V3, encoding="utf-8").read()
+        sections = render_v3(body)
+        tail = ""
+    else:
+        sections = render_sections(body, meta.get("numerals", "latin"))
+        # The onward link belongs inside the final section, not adrift after it.
+        tail = render_next(meta)
     if tail:
         sections = sections.rsplit("</section>", 1)
         sections = sections[0] + tail + "\n</section>" + sections[1]
@@ -733,7 +924,15 @@ def build(md_path, template, site=None):
     page = page.replace("{{schema}}", render_schema(meta))
     page = page.replace("{{og_image_absolute}}", absolute(meta))
     page = page.replace("{{head_links}}", render_head_links(meta))
-    page = page.replace("{{nav}}", render_nav(meta))
+    page = page.replace("{{nav}}", render_nav_v3(meta) if v3 else render_nav(meta))
+    page = page.replace("{{main_id}}", meta.get("main_id", "story"))
+    # REDESIGN 2026. English and every v3 page use the new style.css. A
+    # translation still in the old design keeps the classic stylesheet it was
+    # laid out against, until its v3 translation replaces it.
+    sheet = "style.css"
+    if not v3 and meta["lang"] != "en":
+        sheet = meta.get("classic_stylesheet", "style-classic.css")
+    page = page.replace("{{stylesheet}}", sheet)
     page = page.replace("{{video}}", render_video(meta))
     page = page.replace("{{sections}}", sections)
     page = page.replace("{{footer}}", render_footer(meta))

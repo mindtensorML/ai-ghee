@@ -7,7 +7,7 @@ author: JD
 credit: Photographs are from a single run in August 2026. The churn, the finished jars and the second batch were photographed later.
 contact_text: Questions, corrections, or you have built one of these yourself.
 contact_email: aighee@proton.me
-footer_links: [Review a jar](review.html) · [Privacy](privacy.html) · [Terms](terms.html)
+footer_links: [Holding a jar? Tell me how it was](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacy](privacy.html) · [Terms](terms.html)
 review_text: Review a jar
 review_href: review.html
 ---

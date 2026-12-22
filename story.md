@@ -1,201 +1,194 @@
 ---
 output: index.html
-title: AI Ghee Making
-description: I had this ghee every day growing up and never once made it. So I asked AI how, and then I asked it to do the whole thing for me.
+layout: v3
+title: The machine that knew when to stop · AI Ghee
+description: I grew up on village ghee and had never made it. In 2026 I learned how by asking an AI, and built machines that took on more of the cooking each time. Beast 1, Beast 2 and Beast 1.5, August to November 2026.
+og_type: website
 og_title: The machine that knew when to stop
-og_description: I had this ghee every day growing up and never once made it. So I built a machine that could feel the moment butter breaks.
+og_description: A drill churn on a chopping board, a machine that stayed on paper, and the rig that ran the stove on 22 November 2026.
 schema_image: images/ghee.jpg
-og_image_alt: The ghee machine, captioned AI makes Ghee
 og_image: images/card-en.jpg
+og_image_alt: A pot of finished ghee, deep clear amber with a little foam at one edge
 og_url: https://mindtensorml.github.io/ai-ghee/
 skip_text: Skip to the story
 lang: en
 stem: index
 locale: en_GB
-mark: AI Ghee Making
-nav_text: The machine
+mark: AI Ghee
+nav_text: Parts and wiring
 nav_href: beast.html
-nav_side: right
-kicker: JD's AI GHEE
-headline: The machine that knew when to stop
-standfirst: I had this ghee everyday growing up and never once made it. So I asked AI how. Then I asked it to do the whole thing for me.
-video: UG-S1qJc5ig
-video_caption: The whole thing, in 30s
-next_text: A closer look at the machine
-next_href: beast.html
-next_blurb: What it is made of, where the sensing happens, and what the rig actually watches.
-footnote: The solid line is plotted from the sensor log of the run in these photographs, as a moving median with the middle half of the readings shaded behind it, because every raw sample drawn at once is a solid block of ink. The dashed line is the idealised shape of a churn, drawn by hand to show what the signal is looking for. The log and the script are in the repository.
+main_id: story
+credit: Photographs are from the kitchen where all of this happened, August to November 2026. The pot camera frames and the second chart are from 22 November. Both charts are drawn from the logs as recorded.
+contact_text: Questions, corrections, or you've built one of these yourself.
 ---
 
-## I had only ever eaten it
+::: div.opening
+::: div.intro
+# The machine that knew when to stop
 
-The ghee I know came from villages. Upcycled jars, from people who have made it the same way for so long that nobody there thinks of it as a technique.
+I grew up on village ghee and had never made a batch of it. In 2026 I started asking an AI how. How long do you leave the milk to set, and what does the pot sound like near the end? Every answer led to three more questions, until I asked the one I'd meant all along, which was whether it could do the cooking for me.
+
+This is what came of that between August and November. Two machines got built and one stayed on paper.
+:::
+::: aside.jarnote aria-labelledby=jar
+![](images/batch-jar.jpg "A clip top jar of pale set ghee with a QR code and the word घ्यू on its label"){.bare}
+## If you're holding one of my jars {#jar}
 
-It does not taste like the tin from the shop.
+It's ghee and nothing else. Butter, cooked slowly until the water has gone and the milk solids have browned. The word on the label is घ्यू, Nepali for ghee.
 
-And I had never made a single batch. I did not know how long to leave the milk, or how cold the yogurt should be, or what the pot is supposed to sound like when it is ready.
+If you have a question about it, write to me at [aighee@proton.me](mailto:aighee@proton.me).
+:::
+:::
 
-If you got here by scanning a jar, there is a page for telling me how it turned out. [It takes four taps](review.html). Nothing on the rig can taste anything, so that is the only way I find out whether the cook was right.
+![The first batch in August, nearly done. There's a [30 second film](https://www.youtube.com/watch?v=UG-S1qJc5ig) of it on YouTube.](images/ghee.jpg "A steel pot of finished ghee, deep clear amber, with a little foam left at one edge"){.full.crop-pan.eager}
 
-## It starts with yogurt, not straight cream
+::: section.tradition aria-labelledby=h-old
+![The churn goes into the curd. Nothing has happened yet, and for about half an hour not much will.](images/bilona.jpg "A four armed wooden churn head resting in a pot of white set curd"){.tall-photo}
+::: div.text
+## It starts with curd, not straight cream {#h-old}
 
-Most industrial ghee begins with cream. The traditional way begins a day (or two) earlier, with cream (really boiled down whole milk) cultured into yogurt and left to sour overnight.
+The ghee I know came from villages, in reused jars, made by people who have done it the same way for so long that nobody there calls it a technique. It doesn't taste like the tin from the shop.
 
-That souring is critical because you get clarified butter when you skip it. It is lovely, but it is not ghee.
+Most factory ghee begins with cream. The village way begins a day or two earlier. Milk is boiled, cooled and set with a spoonful of the last batch of curd (yogurt, if you didn't grow up with the word). I let mine sit out for two days. Then the whole pot of curd is churned with a wooden beater until the butter lets go of the buttermilk, and that churning is what I mean by bilona. In a lot of homes the butter is saved up over several days and only then melted down.[^1]
 
-![Yesterday's milk/cream, thickened overnight](images/yogurt.jpg "A wide steel bowl of thick set yogurt, held over a pot in a kitchen sink.")
+That souring is the step I care about most. Skip it and you get clarified butter, which is lovely, but it isn't the ghee I grew up on. India's National Dairy Development Board sets the two side by side and calls ghee from curd stronger and a little sour, with a nutty smell.[^1] The smell is most of the reason I bother.
 
-## Two days on the counter
+### What Ayurveda says about it {#h-ayur}
 
-Warm milk, a spoonful of yesterday's yogurt stirred through, and then you leave it alone all night and let the bacteria get on with it. I let mine sit out for two days.
-
-That is fermentation, and it is the step the commercial version skips. Live cultures, mostly Lactobacillus, work their way through the lactose and turn it into lactic acid. The milk thickens. It sours. By morning it is something else.
-
-This is where everything good comes from. Lactose broken down so it sits easier. Fats and proteins made more bioavailable. Butyric acid, the short chain fatty acid your gut lining actually runs on, and more of it in ghee made this way than in ghee whipped up from sweet cream.
-
-Ayurveda has prescribed this exact version for a very long time.
-
-What I can tell you is that the culture is what makes the smell. That smell is most of the reason to bother with any of it.
-
-![Set overnight, ready to churn](images/set-yogurt.jpg "A pot of thick set yogurt sitting in a kitchen sink, ready to be churned.")
-
-## The method has a name
-
-Bilona. Yogurt into a pot, a wooden churn dropped in, then you work it back and forth until the butter gives up and rises.
-
-I made the churn myself. The ones I could find online were glued, and none of them would tell me what the glue was. That thing sits in your food for half an hour, so I was not going to guess. Hardwood, stainless steel screws, bolted onto a stirrer shaft I already had in a drawer.
-
-Four arms and a steel band to hold them square. It is all screws, so it comes apart again.
-
-![Screwed together, not glued](images/churn-front.jpg "The wooden churn head standing on a rail outdoors, four hardwood arms screwed to a steel shaft and held by a metal band.")
-![Four arms, held square](images/churn-top.jpg "The churn head seen straight down its shaft, the four arms forming a cross with a stainless band clamped round the middle.")
-
-It takes about half an hour and nothing interesting happens for most of it. Which makes it exactly the sort of job you daydream about handing to something else.
-
-![The churn goes in. Nothing has happened yet.](images/bilona.jpg "A four armed wooden churn head resting in a pot of white yogurt.")
-
-## So I asked
-
-The people who actually know how to do this do not work from recipes, and none of them were in my kitchen. So the questions went into a chat window instead.
-
-How long to culture. How cold to keep the yogurt. How fast you can spin it before friction warms the pot and ruins the butter. Every answer opened three more.
-
-Then I asked the one I actually meant. Could you just do it?
-
-> The question stopped being how do I make ghee. It became could you make it for me.
-
-## The Beast
-
-A cordless drill. The churn from a drawer and a hardware shop. A plastic food box for the electronics, a chopping board for a spine, and a large yellow stop button, because anything with a motor should have one.
-
-It cost almost nothing and it looks like it. And that is sort of the point.
-
-![The Beast](images/beast.jpg "The rig standing on a kitchen counter. A drill clamped to a wooden board, a clear plastic box of electronics, and a yellow emergency stop button.")
-
-| Motor | Cordless drill, held in a clamp |
-| Churn | Hardwood and stainless steel, made not bought |
-| Brain | Raspberry Pi, logging once a second |
-| Sense | Motor current for the churn, a temperature probe for the cook |
-| Stop | One large button, wired to cut power |
-
-## Spinning is the easy part
-
-Anyone can spin yogurt. The hard part is knowing when to stop.
-
-Stop early and you have thick froth. Go too long and you beat the butter back into the buttermilk and lose it. The window moves around depending on the fat, the temperature, and how the day is going.
-
-Nobody times this. You listen for it. The sloshing goes from a smooth swirl to an uneven slap, and that is when you reach in.
-
-![Twenty five minutes over the kitchen sink](images/churning.jpg "The drill running above a covered pot inside a stainless steel kitchen sink, with the electronics box alongside.")
-
-## One sense, and only one
-
-So I gave it one sense. It watches how hard the motor is pulling.
-
-For twenty minutes, nothing. The load sits around 2700 mA and wanders about. Then the fat starts gathering and the drill has to push through something thicker. It climbs to 4700 and holds there for a moment, and then the butter lets go of the liquid and the load drops.
-
-No camera, no model, nothing clever. A number that goes up and then drops.
-
-![Motor current across the churn, from the log [*]](images/signal.svg "A chart of motor current across one churn. The load sits near 2700 milliamps for twenty minutes, climbs as the fat gathers, peaks near 4700, then falls away.")
-
-## It stopped on its own
-
-It ran. I went and did something else, and when I came back it had switched itself off.
-
-Pale yellow curds sitting in cloudy buttermilk. Nobody told it the time. It worked that out from the only thing it could feel.
-
-![The break](images/break.jpg "A pot of broken butter, pale yellow curds floating in cloudy buttermilk.")
-
-## Then it is hands again
-
-Gather the curds and press them into a ball. Rinse in cold water, over and over, until the water stops running cloudy.
-
-Every drop of buttermilk you leave behind will burn in the next step. This part I did not automate, and I did not want to.
-
-![Pressing it together](images/press.jpg "Two hands pressing loose butter curds together into a ball over a colander.")
-![What is left behind](images/buttermilk.jpg "A pot of thin white buttermilk left in the sink after the butter has been lifted out.")
-
-## The second sense
-
-Motor load told the rig when to stop. The cook is a different problem, because now you are not looking for a moment, you are trying to hold one.
-
-So the pot goes on a hotplate with a temperature probe in it, and an AC regulator that switches the plate on and off to keep the number where you put it. I set it to 250 F and it sat there for about an hour.
-
-A person watching a pot for an hour will drift. The regulator does not get bored.
-
-![Held at 250 for the whole cook](images/hotplate.jpg "The hotplate control panel with a red digital readout showing 250, and the rim of the ghee pot above it.")
-
-## An hour of watching colour
-
-Butter into the pot, and then it mostly just goes.
-
-It melts. It foams white and loud. The water cooks off and the noise dies away. The milk solids sink and turn brown, and the smell shifts from butter to something toasted. When the pot goes quiet and the liquid runs clear, it is finished.
-
-I watched most of it anyway, because it is a nice thing to watch. But nothing I did changed how it came out.
-
-![Butter in](images/clar-1.jpg "A mound of pale washed butter sitting in a steel pot before any heat.")
-![Foaming](images/clar-2.jpg "The pot full of loud white foam as the water boils out of the butter.")
-![Clearing](images/clar-3.jpg "The liquid turning golden and translucent with small solids suspended in it.")
-![Golden](images/clar-4.jpg "Deep golden fat bubbling with darkening milk solids across the surface.")
-![Solids down](images/clar-5.jpg "Browned milk solids gathered at the bottom of the pot under a thin foam.")
-
-## Ghee
-
-Clear, amber, and it smells like the jars I grew up eating from. That was the only test I had, and it passed.
-
-![Strained and still warm](images/ghee.jpg "A pot of finished ghee, deep clear amber with a little foam at one edge.")
-
-It went into jars warm and clear. By the next day it had set pale and grainy.
-
-I put a label on them. The word on it is Nepali for ghee, and the code beside it brings you back to this page.
-
-![Two jars, set and labelled](images/jars.jpg "Two jars of pale set ghee on a wooden rail outdoors, each with a paper label carrying the Nepali word for ghee, the name JD's AI Ghee and a QR code.")
-
-First batch I have ever made. I did not really make it.
-
-## Nine jars the second time
-
-The first run made two jars and that was all of it. This one filled the rail.
-
-Nine jars. Two tall screw tops nearest the camera, six clip tops through the middle, and a small one right down at the far post.
-
-![The second batch, same rail](images/batch.jpg "Nine jars of pale set ghee along a wooden deck rail outdoors, two tall screw top jars nearest the camera and clip top jars running away behind them.")
-
-The label is different now. The first two jars wore a pink paper one with OUR STORY printed across the top. These are clear film, so the ghee shows through from behind the type, and the code beside it still lands you back on this page.
-
-![The label, second version](images/batch-jar.jpg "A clip top jar of pale set ghee standing on the deck rail, with a clear label carrying a QR code, the Nepali word for ghee and the name JD's AI Ghee.")
-![Set, and slightly grainy](images/batch-set.jpg "A close view of two clip top jars side by side, the set ghee inside pale yellow and finely grainy through the glass.")
-
-It set the same pale yellow the first lot did, which I was not sure it would.
-
-## What I want next
-
-Right now the machine knows two things. When to stop churning, and what temperature to hold.
-
-Next I want to give it eyes and ears. A camera, so it can watch the foam break and the solids go brown and pick the heat itself instead of holding a number I handed it. And a microphone, because a lot of what tells you ghee is ready is the pot going quiet.
-
-The drill could probably take a second shift too. Once the butter is in the pot it wants stirring, and there is already a motor sitting right there doing nothing.
-
-Then the loop. Change the culture time, change the speed, taste what comes out, keep what worked, go again. Thirty runs and it would land somewhere I would not have thought to look.
-
-I never really knew where to look anyway.
+Ayurveda's word for ghee is ghrita. The Charaka Samhita, one of its classical texts, lists four fats (ghee, oil, animal fat and marrow) and puts ghee first, on the grounds that it takes on whatever is cooked into it and keeps its own character.[^2] Its physicians made use of that by boiling herbs slowly into ghee, and Ayurvedic pharmacies in India still make medicated ghees the same way.[^3]
+
+The texts prefer cow's ghee. They also treat ghee that has been kept for years as its own ingredient, with its own name, purana ghrita.[^4]
+
+It has a place in worship too. In the Vedic rites it was poured into the sacred fire, and the old texts call the fire god Agni “butter faced”.[^5] Part of the reason it mattered so much was practical. Boiling drives off nearly all the water, so in the heat, with no fridge, ghee kept far longer than butter.[^6]
+
+### Why it has to be slow {#h-slow}
+
+Once the water has boiled off, the milk solids sink and start to brown. That happens at roughly 110 to 120 °C, or 230 to 248 °F, and it's where the flavour of ghee comes from.[^6] Too much heat early on and the foam climbs over the rim, which nearly happened on 22 November. The browning is also what Beast 1.5 was told to count, further down this page.
+:::
+::: ol.sources aria-label=Sources
+- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. The village method and the comparison of flavours.
+- [2] Charaka Samhita, Sutrasthana 13.13, at [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [3] Savrikar and Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
+- [4] Kataria and Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, and Charaka Samhita, Chikitsasthana 10.25, at [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Cited for the texts' preference and naming only.
+- [5] Macdonell and Keith, Vedic Index, quoted at [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), and the Monier-Williams Sanskrit dictionary, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Keeping quality and the browning temperature.
+:::
+:::
+
+::: section.churn-made aria-labelledby=h-churn
+::: div.text
+## A churn I screwed together {#h-churn}
+
+The churns I could buy were glued with something nobody would name, and that glue would sit in the curd for half an hour. So I made one. Four hardwood arms, a stainless band round the middle to hold them square, and a steel shaft I already had in a drawer.
+:::
+::: div.pair
+![](images/churn-front.jpg "The wooden churn head standing on a rail outdoors, four hardwood arms screwed to a steel shaft and held by a metal band")
+![Side on, and from above.](images/churn-top.jpg "The churn head seen down its shaft, the four arms in a cross held by a stainless band")
+:::
+:::
+
+::: section.beast1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, 16 August 2026
+
+## A cordless drill that could feel the butter break {#h-b1}
+
+![Beast 1 on the counter in August, before it went over the sink.](images/beast.jpg "Beast 1 on a kitchen counter. A drill clamped to an upright wooden board, a red and clear plastic box of electronics, and a yellow emergency stop button"){.fig-r}
+
+Beast 1 was a cordless drill in a clamp, bolted to a chopping board that keeps everything in line over the pot. The electronics live in a clear food box, mostly so I can see whether anything has caught fire, and there's a big yellow stop button because anything with a motor should have one.
+
+A cook stops the churn by ear. The slosh in the pot changes from a swirl to a slap, and if you keep going past that you beat the butter back into the buttermilk. Beast 1 had no ear and no camera. While it churned, all it could feel was how hard the motor was pulling, in milliamps, read by a Raspberry Pi.
+
+I started it at 09:27. For the first twenty minutes the current wandered between about 2,300 and 3,000 mA. Around 09:47 the fat started to gather and the drill had to push through something thicker. At 09:52 it went past 4,600 mA and then fell away as the butter broke, and the Pi switched the motor off.
+:::
+![Motor current on 16 August. The dark line is a one minute running median and the gold band holds the middle half of the readings. The [raw log](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) is on GitHub.](images/churn.svg "Chart of motor current through the churn on 16 August, flat for twenty minutes, rising from about 09:47 to a peak at 09:52, then dropping to zero"){.chart}
+::: div.sink
+![Mid run. The pot sits in the sink under a cover with a hole for the shaft, so anything that escapes lands somewhere it doesn't matter.](images/rig-sink.jpg "The rig clamped above the kitchen sink with a laptop below it showing live plots")
+![The break. Pale butter in cloudy buttermilk.](images/break.jpg "A pot of broken butter, pale yellow curds floating in cloudy buttermilk")
+:::
+:::
+
+::: section.wash aria-labelledby=h-wash
+::: div.text.far
+## Washing it, and an hour at the stove {#h-wash}
+
+After the break it's hands again. I press the butter into a ball and rinse them under cold water until it runs clear, because any buttermilk left in the butter will burn later. I never automated that part, and I didn't want to.
+
+The butter goes into a steel pot on a hotplate set to 250 °F. It melts, then foams up white and loud while the water boils off, and for a while that noise is all you hear. Then it dies down. The solids sink and brown and the smell turns from butter to something closer to toast. When the pot goes quiet and the fat runs clear, it's done, about an hour after it went on.
+:::
+::: div.strip
+![Pressing out the buttermilk](images/press.jpg "A hand pressing washed butter into a ball over a bowl of water")
+![Cold pot](images/clar-1.jpg "Washed butter in a steel pot before any heat")
+![Boiling the water off](images/clar-3.jpg "Melted butter boiling, yellow and cloudy with small solids")
+![Solids starting to colour](images/clar-4.jpg "Golden fat still foaming with darkening solids across the surface")
+![Later, gone brown](images/clar-5.jpg "Late in the cook, dark browned solids gathered on a pale foam")
+:::
+::: div.text
+It smelled like the jars I grew up eating from, which was the only test I had. The first batch filled two jars. The second filled nine, and every label got the Nepali word for ghee and a code that leads back to this page.
+:::
+![The second batch on the deck rail.](images/batch.jpg "Nine jars of pale set ghee along a wooden deck rail, two tall screw top jars nearest and clip top jars behind"){.full.crop-rail}
+:::
+
+::: section.paper aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, October 2026
+
+## The one that stayed on paper {#h-b2}
+
+By October the drill had done what I needed, and I wanted a machine that could sense more than one thing. Beast 2 was the plan. A 690 W KitchenAid stand mixer on a relay the Pi could switch, a power meter on the mains in place of the motor current, a temperature probe in the pot, a camera to watch the foam and a microphone to hear it.
+
+I drew it and ordered the parts, and the build plan is dated 22 October. Beast 2 was never built. Rewiring everything at once was more than the kitchen needed, so the parts went one at a time onto the mixer that was already on the counter. The list is on the [parts page](beast.html#beast-2).
+:::
+:::
+
+::: section.nov22 aria-labelledby=h-b15
+::: div.text.long
+{.dateline} Beast 1.5, 22 November 2026
+
+## The morning it ran the stove {#h-b15}
+
+That mixer, with Beast 2's parts added one by one, is Beast 1.5. By late November it had a power meter, a relay, a thermocouple and a probe in the pot, an infrared spot sensor, a camera, a microphone and a clip-on stirrer from a kitchen shop.
+:::
+::: div.oct28
+![](images/beast15-oct28.jpg "A steel pot of darkly browned ghee on a black hotplate on a chopping board, a red and white clip-on stirrer across the rim")
+![{28 Oct} The first day it ran as Beast 1.5, with the electronics stuffed into a clear jar beside the plate. That day's batch came out slightly burnt.](images/beast15-oct28-jar.jpg "A clear plastic jar stuffed with red and white wires and small circuit boards, cables running out across a dark counter")
+:::
+::: div.lead
+![{10:58} On 22 November, by my phone. By then the electronics had moved into a clear box marked relay and bypass, and the camera and the infrared sensor sat on a small tripod looking into the pot.](images/beast15-nov22.jpg "A steel pot of melted butter on a black hotplate on a chopping board beside the range, a red clip-on stirrer across the rim. In front, a clear plastic box of wiring labelled in red marker, and a small tripod holding a camera and a sensor over the pot")
+::: ol.log "aria-label=The cook by the clock"
+- {10:31} foam program starts, heat at 30 percent
+- {10:46} plate on full
+- {11:05} a last puff of foam
+- {11:10} water gone, browning count starts
+- {11:48:28} plate off, probe at 229.6 °F
+:::
+:::
+::: div.text
+On 22 November I handed it the stove. Claude, an AI model made by Anthropic, ran the cook by starting and changing programs on the Pi, and I sat on a stool and watched. About twenty minutes in the foam climbed toward the rim and I turned the knob off myself.
+
+While the pot sat, Claude wrote a short program. Every 30 seconds it took a frame from the pot camera, measured how much of the surface was white foam and how much was clear butter, and set the heat from that. It started at 30 percent and held there. As the foam fell back it stepped the power up five points at a time, and by 10:46 the plate was on full. Nothing went over the side. At 11:05 a last puff of foam covered 13 percent of the pot and the program left the power where it was.
+:::
+::: div.frames
+![{10:31} Foam over 74 percent of the pot. Heat 30 percent.](images/foam-1.jpg "The pot camera's view, the surface almost all pale foam, a clip-on stirrer across the rim")
+![{10:40} Foam down to a quarter. Heat 60.](images/foam-3.jpg "The same view with clear yellow butter showing across much of the surface")
+![{10:50} Boiling clear on full power.](images/foam-5.jpg "The same view, the whole surface clear golden butter at a rolling boil")
+:::
+![All 75 frames the program took, 10:31 to 11:08. Pale is foam, the gold line is clear butter, the dark steps are the heat.](images/foam.svg "Chart of the 22 November cook from 10:31 to 11:08. Foam falls from 74 percent of the surface to under 5 percent by 10:48 while the heat steps up from 30 percent to full at 10:46"){.chart}
+::: div.text
+Claude wrote that program, and the program ran by itself on the Raspberry Pi next to the stove. It made no calls to the internet.
+
+Once the water was gone, at 11:10, a second program took over and kept a running count of browning. It counts in minutes at 248 °F, so a minute spent cooler than that counts for less. It was told to stop at 7.5, and it switched the plate off by itself at 11:48:28, with the probe in the ghee reading 229.6 °F.
+
+My wife loved it. So did a friend who really knows ghee and isn't easy to please. I still think it could have been better than it was.
+:::
+:::
+
+::: section.after aria-labelledby=h-look
+::: div.text
+## Who did what {#h-look}
+
+Nothing in this kitchen has tasted the ghee except people, and the butter is still washed by hand. Families pass the rest down by watching. I learned it by asking the AI about culture times and churn speeds and why the foam climbs. Beast 1 found the break with one rule on one number and knew nothing about butter. Beast 1.5 could see the pot, and on 22 November it ran the heat from 10:31 to 11:48 with a program written halfway through the cook.
+
+The rig became Beast 3, which lives at the same stove and is learning the whole kitchen, not only ghee. It doesn't have a page yet. This one stays as the record of how it started, and the code on the jars will keep pointing here.
+:::
+:::

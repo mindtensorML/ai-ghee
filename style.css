@@ -1,0 +1,259 @@
+/* AI Ghee, preview v3, 21 Dec 2026.
+   Colours are sampled from the site's own photographs.
+   paper   steel sink and set curd, lightened      #f2f0eb
+   ink     hob glass                               #221a13
+   brown   browned milk solids (ghee.jpg)          #7a4523
+   gold    clarified butter mid boil (clar-3.jpg)  #d2b03a
+   No web fonts, no scripts.
+
+   v3 drops the v2 notebook grid (a date column on every section and a dark
+   band for the climax). Each section is laid out for its own material. The
+   text column moves, changes width and sometimes gives way to a photograph
+   that runs edge to edge. Margin notes are real asides, used a few times. */
+
+:root {
+  --paper: #f2f0eb;
+  --ink: #221a13;
+  --muted: #5c544a;
+  --brown: #7a4523;
+  --gold: #d2b03a;
+  --gold-pale: #ecdca0;
+  --steel: #8e877c;
+  --rule: #d8d3c8;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --in: 9rem;          /* where the reading column usually starts */
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 400 1.1875rem/1.62 var(--serif);
+  font-kerning: normal; hanging-punctuation: first;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 0.18em; text-underline-offset: 0.16em; }
+a:hover { background: var(--gold-pale); }
+:focus-visible { outline: 2px solid var(--brown); outline-offset: 2px; }
+p { margin: 0 0 1em; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: 0.4rem 0.7rem; z-index: 9; }
+figure { margin: 0; }
+figcaption { font: 400 0.875rem/1.45 var(--sans); color: var(--muted); margin-top: 0.55rem; max-width: 34rem; }
+time, .t { font-variant-numeric: tabular-nums; }
+figcaption time { color: var(--brown); }
+
+/* header, shared with privacy and terms */
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  max-width: 76rem; margin: 0 auto; padding: 1.1rem 1.5rem;
+  font: 500 0.9375rem/1.2 var(--sans);
+}
+.top .mark { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+.top .links a { text-decoration: none; color: var(--muted); }
+.top .links a:hover { color: var(--ink); background: none; text-decoration: underline; text-decoration-color: var(--gold); }
+
+.page { max-width: 76rem; margin: 0 auto; padding: 0 1.5rem; }
+.page::after { content: ""; display: block; clear: both; }
+
+/* reading column. It starts at --in by default and moves per section */
+.text { max-width: 34rem; margin-left: var(--in); position: relative; }
+.text::after { content: ""; display: block; clear: both; }
+.text.flush { margin-left: 0; }
+.text.far { margin-left: 18rem; max-width: 32rem; }
+.text.long { max-width: 40rem; }
+.text.short { max-width: 29rem; }
+h1, h2 { font-family: var(--serif); font-weight: 600; }
+h2 { font-size: 1.625rem; line-height: 1.2; margin: 0 0 0.9rem; letter-spacing: -0.005em; }
+.dateline { font: 400 0.9375rem/1.4 var(--sans); color: var(--brown); margin: 0 0 0.35rem; }
+
+/* margin notes. Asides in Jay's voice, set beside the text on a wide screen */
+.note {
+  float: right; clear: right; width: 13.5rem; margin: 0.25rem -16.5rem 1rem 0;
+  font: italic 400 1rem/1.45 var(--serif); color: var(--brown);
+}
+.note.left { float: left; clear: left; margin: 0.25rem 0 1rem -16rem; width: 13rem; text-align: right; }
+
+/* photographs, each sized for what is in it */
+.full { width: 100vw; margin-left: calc(50% - 50vw); }
+.full img { width: 100%; object-fit: cover; }
+.full figcaption { margin-left: max(1.5rem, calc(50vw - 38rem + 1.5rem + var(--in))); }
+.crop-pan img { aspect-ratio: 21 / 8; object-position: 50% 58%; }
+.crop-rail img { aspect-ratio: 3 / 1; object-position: 50% 62%; }
+.fig-r { float: right; width: 17rem; margin: 0.3rem -20rem 1.4rem 1.5rem; }
+.fig-l { float: left; width: 16rem; margin: 0.4rem 1.6rem 1rem -18rem; }
+.fig-l figcaption, .note.left { text-align: right; }
+
+/* the two column opening, text left, jar note right */
+.opening { display: grid; grid-template-columns: minmax(0, 40rem) minmax(0, 21rem); justify-content: space-between; gap: 3rem; padding: 3.5rem 0 2.5rem; align-items: end; }
+.opening h1 { font-size: clamp(2.1rem, 1.2rem + 2.8vw, 3.4rem); line-height: 1.06; letter-spacing: -0.018em; margin: 0 0 1.4rem; max-width: 13em; }
+.opening .intro p { font-size: 1.3125rem; line-height: 1.55; }
+.jarnote { font: 400 0.9375rem/1.5 var(--sans); border-top: 3px solid var(--gold); padding-top: 0.9rem; }
+.jarnote img { width: 7rem; float: left; margin: 0.2rem 1rem 0.4rem 0; border-radius: 2px; }
+.jarnote h2 { font: 600 1.0625rem/1.3 var(--sans); margin: 0 0 0.35rem; }
+.jarnote p { margin: 0 0 0.6rem; }
+
+/* the tradition. A tall photo of the churn stands beside a narrow column */
+.tradition { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 31rem) 1fr; column-gap: 3.5rem; margin-top: 4.5rem; align-items: start; }
+.tradition .tall-photo { grid-row: 1 / span 3; margin-top: 0.4rem; }
+.tradition .tall-photo img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%; width: 100%; }
+.tradition .text { margin: 0; grid-column: 2; }
+.tradition .note { margin-right: -16rem; }
+.sources { grid-column: 2 / 4; font: 400 0.8125rem/1.5 var(--sans); color: var(--muted); margin: 1.6rem 0 0; padding: 0; list-style: none; max-width: 46rem; border-top: 1px solid var(--rule); padding-top: 0.8rem; }
+.sources li { margin: 0 0 0.35rem; }
+.sources .k { color: var(--brown); margin-right: 0.35rem; }
+sup.s { font: 600 0.68em/0 var(--sans); color: var(--brown); margin-left: 0.08em; }
+sup.s a { text-decoration: none; }
+
+.churn-made { margin-top: 4rem; }
+.churn-made .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; max-width: 38rem; margin: 1.6rem 0 0 var(--in); }
+
+/* Beast 1 */
+.beast1 { margin-top: 6rem; }
+.beast1 .chart { margin: 2.2rem 0 2.6rem var(--in); max-width: 58rem; }
+.beast1 .sink { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 17rem); gap: 1.2rem; align-items: end; margin: 0 0 0 2rem; }
+.beast1 .sink figure:last-child { margin-bottom: 4rem; }
+
+/* washing and the hour at the stove */
+.wash { margin-top: 5rem; }
+.strip { display: flex; flex-wrap: wrap; gap: 0.9rem; row-gap: 1.2rem; align-items: flex-end; margin: 1.6rem 0 2rem var(--in); }
+.strip figure:nth-child(1) { width: 12rem; }
+.strip figure:nth-child(2) { width: 10rem; }
+.strip figure:nth-child(3) { width: 15rem; }
+.strip figure:nth-child(4) { width: 12rem; }
+.strip figure:nth-child(5) { width: 9.5rem; }
+.strip figcaption { font-size: 0.8125rem; }
+
+.paper { margin-top: 5rem; }
+
+/* 22 November. Paper like the rest, but the photograph runs to the edges
+   and the times are kept as a plain log */
+.nov22 { margin-top: 6rem; }
+.nov22 .lead { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 2.5rem; align-items: end; margin: 2rem 0 2.4rem; }
+.nov22 .lead figcaption { max-width: 28rem; }
+.frames { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 0.8rem; align-items: start; margin: 1.8rem 0 1.6rem var(--in); max-width: 52rem; }
+.frames figure:nth-child(2) { margin-top: 2.2rem; }
+.frames figure:nth-child(3) { margin-top: 0.8rem; }
+.nov22 .chart { margin: 1.8rem 0 2.2rem var(--in); max-width: 58rem; }
+.log { font: 400 0.9375rem/1.5 var(--sans); margin: 0.2rem 0 1.4rem; padding: 0; list-style: none; border-left: 2px solid var(--gold); padding-left: 1rem; }
+.log time { color: var(--brown); display: inline-block; min-width: 4.6rem; }
+
+.after { margin-top: 5rem; padding-bottom: 1rem; }
+
+/* parts page */
+.senses { border-collapse: collapse; width: 100%; font: 400 0.9375rem/1.4 var(--sans); margin: 0.5rem 0 1rem; }
+.senses th, .senses td { text-align: left; padding: 0.5rem 0.9rem 0.5rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.senses thead th { font-weight: 600; border-bottom: 2px solid var(--ink); }
+.senses thead th span { display: block; font-weight: 400; color: var(--muted); font-size: 0.8125rem; }
+.senses td.no { color: var(--steel); }
+.senses td.drawn { color: var(--brown); font-style: italic; }
+.parts { display: grid; grid-template-columns: 7rem 1fr; column-gap: 1.2rem; row-gap: 0.35rem; margin: 0.4rem 0 1.4rem; font: 400 0.9375rem/1.45 var(--sans); }
+.parts dt { color: var(--brown); }
+.parts dd { margin: 0; }
+.wide-table { max-width: 52rem; margin-left: var(--in); }
+.wiring { margin: 2rem 0 2.5rem var(--in); max-width: 54rem; }
+.sec { margin-top: 4.5rem; }
+.sec:first-of-type { margin-top: 1rem; }
+.small { font: 400 0.8125rem/1.4 var(--sans); color: var(--muted); }
+
+/* footer */
+footer {
+  max-width: 76rem; margin: 4rem auto 0; padding: 2rem 1.5rem 3rem;
+  border-top: 1px solid var(--rule);
+  font: 400 0.875rem/1.55 var(--sans); color: var(--muted);
+}
+footer > * { max-width: 36rem; margin-left: var(--in); }
+footer .legal { margin-top: 1rem; color: var(--ink); }
+
+/* privacy and terms keep their old markup */
+.hero.wrap, section.wrap { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem; }
+.hero.wrap { padding-top: 3rem; }
+.hero h1 { font: 600 2.2rem/1.15 var(--serif); margin: 0 0 1rem; }
+.kicker, .num { font: 400 0.875rem/1.4 var(--sans); color: var(--brown); margin: 2rem 0 0.2rem; }
+.standfirst { color: var(--muted); font-size: 1.25rem; }
+section.wrap h2 { font: 600 1.4rem/1.25 var(--serif); margin: 0 0 0.6rem; }
+footer.wrap { max-width: 40rem; }
+footer.wrap > * { margin-left: 0; }
+li .k { font-weight: 600; } li { margin-bottom: 0.5rem; }
+
+/* below about 1180px the right margin is too narrow for notes */
+@media (max-width: 1180px) {
+  :root { --in: 4rem; }
+  .note, .note.left { float: none; width: auto; margin: 0.2rem 0 1.1rem 1.4rem; text-align: left; }
+  .fig-r { margin-right: -12rem; width: 14rem; }
+  .fig-l { margin-left: 0; float: none; width: 18rem; }
+  .fig-l figcaption { text-align: left; }
+  .tradition { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); column-gap: 2.5rem; }
+  .tradition .note { margin-right: 0; }
+  .sources { grid-column: 1 / 3; }
+  .text.far { margin-left: 10rem; }
+}
+
+@media (max-width: 900px) {
+  :root { --in: 0rem; }
+  .fig-r { float: none; width: 18rem; margin: 0.4rem 0 1.4rem auto; }
+  .opening { grid-template-columns: 1fr; gap: 1.5rem; align-items: start; }
+  .tradition { display: block; }
+  .tradition .tall-photo { position: static; max-width: 24rem; margin: 0 0 1.6rem; }
+  .text.far { margin-left: 0; }
+  .nov22 .lead { grid-template-columns: 1fr; gap: 1rem; }
+  .beast1 .sink { margin-left: 0; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 1.125rem; }
+  .top { padding: 0.9rem 1.1rem; }
+  .page { padding: 0 1.1rem; }
+  h2 { font-size: 1.5rem; }
+  .opening { padding-top: 1.6rem; }
+  .opening .intro p { font-size: 1.1875rem; }
+  .jarnote img { width: 5rem; }
+  .full figcaption { margin-left: 1.1rem; margin-right: 1.1rem; }
+  .crop-pan img { aspect-ratio: 4 / 3; }
+  .crop-rail img { aspect-ratio: 16 / 9; }
+  .fig-r, .fig-l { width: 72%; }
+  .fig-l { margin-left: 0; }
+  .tradition { margin-top: 3rem; }
+  .tradition .tall-photo { margin-left: -1.1rem; max-width: none; width: calc(100% + 2.2rem); }
+  .tradition .tall-photo figcaption { padding: 0 1.1rem; }
+  .tradition .tall-photo img { aspect-ratio: 1 / 1; }
+  .beast1 .sink { grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+  .beast1 .sink figure:last-child { margin-bottom: 1rem; }
+  .beast1 .chart, .nov22 .chart, .wiring { margin-left: -1.1rem; margin-right: -1.1rem; }
+  .beast1 .chart figcaption, .nov22 .chart figcaption, .wiring figcaption { padding: 0 1.1rem; }
+  .strip { display: grid; grid-template-columns: 1fr 1fr; }
+  .strip figure { width: auto !important; }
+  .strip figure:first-child { grid-column: 1 / 3; width: 70% !important; }
+  .frames { grid-template-columns: 1fr 1fr; }
+  .frames figure:first-child { grid-column: 1 / 3; }
+  .frames figure:nth-child(2), .frames figure:nth-child(3) { margin-top: 0; }
+  .nov22 .lead figure { margin: 0 -1.1rem; }
+  .nov22 .lead figcaption { padding: 0 1.1rem; }
+  .parts { grid-template-columns: 5.5rem 1fr; }
+  .senses { font-size: 0.875rem; }
+  .senses th, .senses td { padding-right: 0.5rem; }
+  .beast1, .wash, .paper, .nov22, .after, .churn-made { margin-top: 3.5rem; }
+}
+.sub-h { font-size: 1.3rem; margin-top: 2.2rem; }
+.oct28 { display: grid; grid-template-columns: minmax(0, 0.72fr) minmax(0, 1fr); gap: 0.9rem; align-items: end; max-width: 44rem; margin: 1.8rem 0 2.6rem var(--in); }
+.oct28 figcaption { grid-column: 1 / 3; }
+@media (max-width: 640px) { .oct28 { gap: 0.6rem; } }
+.oct28 img { width: 100%; height: 24rem; object-fit: cover; }
+.nov22 .lead img { max-height: 44rem; width: 100%; object-fit: cover; object-position: 50% 40%; }
+@media (max-width: 640px) { .oct28 img { height: 15rem; } .nov22 .lead img { max-height: none; } }
+
+/* Launch fixes, 22 Dec 2026 (site-audit). "no" cells were 3.1 to 1 against
+   the paper, now the muted ink. The senses table scrolls inside its own box
+   on a phone or at 200 per cent text instead of pushing the page sideways.
+   Source links get a taller tap box without moving the text. */
+.senses td.no { color: var(--muted); }
+.wide-table { overflow-x: auto; }
+.sources a { padding-block: 0.3rem; }
+@media (max-width: 620px) {
+  .senses { font-size: 0.8125rem; }
+  .senses th, .senses td { padding-right: 0.5rem; overflow-wrap: anywhere; }
+}
+/* Bigger tap boxes for the masthead link and the source numbers, padding
+   only, so nothing moves. */
+.top .links a, sup.s a { padding: 0.45rem 0.25rem; }
