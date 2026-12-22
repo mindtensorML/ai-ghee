@@ -1,203 +1,195 @@
 ---
 output: index-fr.html
-title: Du ghee fait par une IA
-description: J'ai grandi en mangeant ce ghee tous les jours, sans jamais en faire moi-même. Alors j'ai demandé à une IA comment on s'y prend, et ensuite je lui ai demandé de tout faire à ma place.
+layout: v3
+title: La machine qui savait quand s'arrêter · Ghee IA
+description: J'ai grandi avec le ghee des villages sans jamais en avoir fait. En 2026, j'ai appris en posant mes questions à une IA, puis j'ai construit des machines qui prenaient chaque fois un peu plus la cuisine en main. Beast 1, Beast 2 et Beast 1.5, d'août à novembre 2026.
+og_type: website
 og_title: La machine qui savait quand s'arrêter
-og_description: J'ai grandi en mangeant ce ghee tous les jours, sans jamais en faire moi-même. Alors j'ai construit une machine capable de sentir le moment où le beurre lâche.
+og_description: Une baratte à perceuse sur une planche à découper, une machine restée sur le papier, et le montage qui a tenu les fourneaux le 22 novembre 2026.
 schema_image: images/ghee.jpg
-og_image_alt: La machine à ghee, avec les mots Fait par l'IA Ghee
 og_image: images/card-fr.jpg
+og_image_alt: La première machine à ghee, une perceuse serrée sur une planche en bois à côté d'une boîte d'électronique, avec les mots Fait par l'IA Ghee
 og_url: https://mindtensorml.github.io/ai-ghee/index-fr.html
-skip_text: Aller au contenu
-lang_label: Langue
+skip_text: Aller au récit
 lang: fr
 stem: index
 locale: fr_FR
+lang_label: Langue
 mark: Ghee IA
-nav_text: La machine
+nav_text: Pièces et câblage
 nav_href: beast-fr.html
-nav_side: right
-kicker: LE GHEE IA DE JD
-headline: La machine qui savait quand s'arrêter
-standfirst: J'ai grandi en mangeant ce ghee tous les jours, sans jamais en faire moi-même. Alors j'ai demandé à une IA comment on s'y prend. Ensuite je lui ai demandé de tout faire à ma place.
-video: cHTi6nzLn_g
-video_caption: Tout ça, en 30 secondes
-next_text: La machine de plus près
-next_href: beast-fr.html
-next_blurb: De quoi elle est faite, où se passe la mesure, et ce que l'engin surveille vraiment.
-credit: Les photos viennent toutes d'une même session, en août 2026. La baratte, les pots finis et la deuxième fournée ont été photographiés plus tard.
+main_id: story
+credit: Les photos ont été prises dans la cuisine où tout s'est passé, d'août à novembre 2026. Les images de la caméra au-dessus de la casserole et le deuxième graphique datent du 22 novembre. Les deux graphiques sont tracés à partir des logs, tels qu'ils ont été enregistrés.
 contact_text: Des questions, des corrections, ou vous en avez construit un vous aussi.
-note_label: Voir la note sur ce graphique
-footnote: La courbe pleine vient du log du capteur, celui de la session photographiée ici. C'est une médiane glissante, et la zone ombrée derrière elle contient la moitié centrale des relevés. Tout tracer brut d'un coup ne donne qu'un bloc d'encre, d'où ce choix. La courbe en pointillés est la forme idéale d'un barattage, tracée à la main pour montrer ce que le signal cherche. Le log et le script sont tous les deux dans le dépôt.
 ---
 
-## Je n'avais jamais fait que le manger
+::: div.opening
+::: div.intro
+# La machine qui savait quand s'arrêter
 
-Le ghee que je connais venait des villages. Dans des bocaux récupérés, fait par des gens qui le font de la même façon depuis si longtemps que personne là-bas n'y voit une technique.
+J'ai grandi avec le ghee des villages et je n'en avais jamais fait une seule fournée. En 2026, j'ai commencé à demander à une IA comment on s'y prend. Combien de temps faut-il laisser prendre le lait, et quel bruit fait la casserole vers la fin ? Chaque réponse amenait trois nouvelles questions. Puis j'ai posé celle que j'avais en tête depuis le début. Est-ce qu'elle pouvait faire la cuisine à ma place ?
+
+Voici ce qui en est sorti entre août et novembre. Deux machines ont été construites, et une troisième est restée sur le papier.
+:::
+::: aside.jarnote aria-labelledby=jar
+![](images/batch-jar.jpg "Un bocal à fermeture à clip rempli de ghee figé et pâle, avec un QR code et le mot घ्यू sur l'étiquette"){.bare}
+## Si vous tenez un de mes bocaux {#jar}
 
-Ça n'a pas le goût de celui qu'on achète en boîte.
+C'est du ghee, et rien d'autre. Du beurre cuit lentement jusqu'à ce que l'eau soit partie et que les particules de lait aient bruni. Le mot sur l'étiquette, घ्यू, veut dire ghee en népalais.
 
-Et je n'en avais jamais fait une seule fournée. Je ne savais pas combien de temps laisser le lait, ni à quel point le yaourt doit être froid, ni le bruit que la casserole est censée faire quand c'est prêt.
+Si vous avez une question à son sujet, écrivez-moi à [aighee@proton.me](mailto:aighee@proton.me).
+:::
+:::
 
-## Ça commence par du yaourt, pas par de la crème
+![La première fournée, en août, presque terminée. Il y en a un [film de 30 secondes](https://www.youtube.com/watch?v=cHTi6nzLn_g) sur YouTube.](images/ghee.jpg "Une casserole en inox pleine de ghee terminé, d'un ambre profond et limpide, avec un reste de mousse sur un bord"){.full.crop-pan.eager}
 
-Le ghee industriel part presque toujours de la crème. La méthode traditionnelle commence un jour plus tôt, ou deux, avec de la crème (en réalité du lait entier réduit) transformée en yaourt et laissée à s'acidifier toute la nuit.
+::: section.tradition aria-labelledby=h-old
+![La baratte entre dans le yaourt. Il ne s'est encore rien passé, et pendant une demi-heure environ il ne se passera pas grand-chose.](images/bilona.jpg "Une tête de baratte en bois à quatre bras posée dans une casserole de yaourt blanc et ferme"){.tall-photo}
+::: div.text
+## Ça commence par du yaourt, pas directement par de la crème {#h-old}
 
-Cette acidification est le point clé. Si on la saute, on obtient du beurre clarifié, très bon par ailleurs, mais pas du ghee.
+Le ghee que je connais venait des villages, dans des bocaux récupérés. Il était fait par des gens qui procèdent de la même façon depuis si longtemps que personne là-bas n'appelle ça une technique. Il n'a pas le goût de celui qu'on achète en boîte.
 
-![Le lait de la veille, épaissi pendant la nuit](images/yogurt.jpg "Un large bol en inox rempli de yaourt ferme et épais, tenu au-dessus d'une casserole dans un évier de cuisine.")
+Le ghee industriel part le plus souvent de la crème. La méthode des villages commence un jour ou deux plus tôt. On fait bouillir le lait, on le laisse refroidir, puis on l'ensemence avec une cuillerée du yaourt de la fois précédente. En Inde, ce yaourt s'appelle dahi. Le mien, je l'ai laissé reposer deux jours sur le plan de travail. Ensuite on baratte toute la casserole de yaourt avec un batteur en bois jusqu'à ce que le beurre se sépare du babeurre, et c'est ce barattage que j'appelle bilona. Dans beaucoup de foyers, on met le beurre de côté pendant plusieurs jours avant de le faire fondre.[^1]
 
-## Deux jours sur le plan de travail
+Cette acidification est l'étape à laquelle je tiens le plus. Si on la saute, on obtient du beurre clarifié, qui est très bon, mais ce n'est pas le ghee avec lequel j'ai grandi. L'office laitier national de l'Inde, le National Dairy Development Board, compare les deux. Il décrit le ghee de yaourt comme plus corsé et légèrement acidulé, avec une odeur de noisette.[^1] C'est surtout pour cette odeur que je me donne tout ce mal.
 
-Du lait tiède, une cuillerée du yaourt de la veille délayée dedans, et ensuite on le laisse tranquille toute la nuit pendant que les bactéries font leur travail. Le mien, je l'ai laissé dehors deux jours.
+### Ce qu'en dit l'ayurveda {#h-ayur}
 
-C'est la fermentation, et c'est l'étape que la version industrielle saute. Les cultures vivantes, surtout des lactobacilles, digèrent le lactose et le transforment en acide lactique. Le lait épaissit. Il s'acidifie. Au matin, c'est devenu autre chose.
-
-Tout ce qu'il y a de bon là-dedans vient de là. Le lactose est découpé, donc ça passe mieux. Les graisses et les protéines deviennent plus assimilables. Et il y a l'acide butyrique, cet acide gras à chaîne courte dont la paroi de l'intestin se nourrit vraiment, en plus grande quantité dans un ghee fait comme ça que dans un ghee monté à la crème douce.
-
-L'ayurveda prescrit exactement cette version depuis très longtemps.
-
-Ce que je peux dire, moi, c'est que l'odeur vient du ferment, et que cette odeur est à peu près la seule raison valable de se donner tout ce mal.
-
-![Pris pendant la nuit, prêt à baratter](images/set-yogurt.jpg "Une casserole de yaourt ferme et épais posée dans un évier de cuisine, prête pour le barattage.")
-
-## La méthode a un nom
-
-Bilona. Le yaourt dans une casserole, une baratte en bois dedans, et on la fait aller et venir jusqu'à ce que le beurre lâche et remonte.
-
-La baratte, je l'ai faite moi-même. Celles que je trouvais en ligne étaient collées, et personne ne voulait dire avec quelle colle. Ce truc passe une demi-heure dans votre nourriture, donc je n'allais pas deviner. Du bois dur, des vis en inox, boulonné sur un axe d'agitateur que j'avais déjà dans un tiroir.
-
-Quatre bras, et un collier en acier pour les tenir d'aplomb. Tout est vissé, donc ça se démonte.
-
-![Vissé, pas collé](images/churn-front.jpg "La tête de baratte en bois posée sur une rambarde dehors, quatre bras en bois dur vissés sur un axe en acier et serrés par un collier métallique.")
-![Quatre bras, tenus d'aplomb](images/churn-top.jpg "La tête de baratte vue dans l'axe du manche, les quatre bras formant une croix avec un collier inox serré au milieu.")
-
-Ça prend environ une demi-heure, et la plupart du temps il ne se passe rien d'intéressant. Exactement le genre de corvée qu'on se met à rêver de refiler à autre chose.
-
-![La baratte entre dans la casserole. Il ne s'est encore rien passé.](images/bilona.jpg "Une tête de baratte en bois à quatre bras posée dans une casserole de yaourt blanc.")
-
-## Alors j'ai demandé
-
-Les gens qui savent vraiment faire ça ne suivent pas de recette, et aucun d'eux n'était dans ma cuisine. Les questions sont donc parties dans une fenêtre de chat.
-
-Combien de temps laisser fermenter. À quel point garder le yaourt froid. À quelle vitesse on peut tourner avant que le frottement ne réchauffe la casserole et n'abîme le beurre. Chaque réponse en ouvrait trois autres.
-
-Puis j'ai posé la question que j'avais vraiment en tête. Tu ne pourrais pas le faire, toi ?
-
-> La question n'était plus « comment est-ce que je fais du ghee ». C'était devenu « est-ce que tu peux le faire à ma place ».
-
-## La Bête
-
-Une perceuse sans fil. La baratte, sortie d'un tiroir et d'un magasin de bricolage. Une boîte alimentaire en plastique pour l'électronique, une planche à découper en guise de colonne vertébrale, et un gros bouton d'arrêt jaune, parce que tout ce qui a un moteur devrait en avoir un.
-
-Ça n'a presque rien coûté et ça se voit, ce qui est à peu près l'idée.
-
-![La Bête](images/beast.jpg "Le montage posé sur un plan de travail de cuisine. Une perceuse serrée sur une planche en bois, une boîte en plastique transparent remplie d'électronique, et un bouton d'arrêt d'urgence jaune.")
-
-| Moteur | Perceuse sans fil, serrée dans un serre-joint |
-| Baratte | Bois dur et inox, faite et non achetée |
-| Cerveau | Raspberry Pi, un relevé par seconde |
-| Sens | Le courant du moteur pour le barattage, une sonde de température pour la cuisson |
-| Arrêt | Un gros bouton, câblé pour couper le courant |
-
-## Tourner, c'est la partie facile
-
-N'importe qui peut faire tourner du yaourt. Le difficile, c'est de savoir quand s'arrêter.
-
-Si on arrête trop tôt, on a de la mousse épaisse. Si on continue trop longtemps, on refouette le beurre dans le babeurre et il disparaît. Le bon moment se déplace selon la matière grasse, selon la température, et selon l'humeur de la journée.
-
-Personne ne chronomètre ça. On l'écoute. Le bruit passe d'un remous régulier à un claquement irrégulier, et c'est là qu'on met la main dedans.
-
-![Vingt-cinq minutes au-dessus de l'évier](images/churning.jpg "La perceuse en marche au-dessus d'une casserole couverte, posée dans un évier en inox, avec la boîte d'électronique à côté.")
-
-## Un seul sens, et rien d'autre
-
-Je lui ai donc donné un seul sens. Elle surveille la force que le moteur doit fournir.
-
-Pendant vingt minutes, rien. La charge reste autour de 2700 mA et vagabonde un peu. Puis la matière grasse commence à se rassembler et la perceuse doit pousser dans quelque chose de plus épais. Ça monte jusqu'à 4700, ça tient un instant là-haut, et puis le beurre lâche le liquide et la charge retombe.
-
-Pas de caméra, pas de modèle, rien d'astucieux. Un nombre qui monte, puis qui redescend.
-
-![Le courant du moteur sur tout le barattage, d'après le log [*]](images/signal-fr.svg "Un graphique du courant du moteur sur un barattage. La charge reste près de 2700 milliampères pendant vingt minutes, monte à mesure que la matière grasse se rassemble, culmine près de 4700, puis retombe.")
-
-## Elle s'est arrêtée toute seule
-
-Ça a tourné. Je suis allé faire autre chose, et quand je suis revenu elle s'était éteinte.
-
-Des grains jaune pâle posés dans du babeurre trouble. Personne ne lui avait donné l'heure. Elle l'a trouvée avec la seule chose qu'elle sait sentir.
-
-![La cassure](images/break.jpg "Une casserole de beurre séparé, des grains jaune pâle flottant dans du babeurre trouble.")
-
-## Ensuite ça redevient manuel
-
-Ramasser les grains et les presser en boule. Rincer à l'eau froide, encore et encore, jusqu'à ce que l'eau ressorte claire.
-
-Chaque goutte de babeurre qui reste va brûler à l'étape suivante. Cette partie, je ne l'ai pas automatisée, et je n'en avais pas envie.
-
-![On presse pour rassembler](images/press.jpg "Deux mains pressant des grains de beurre épars en une boule au-dessus d'une passoire.")
-![Ce qui reste](images/buttermilk.jpg "Une casserole de babeurre blanc et liquide restée dans l'évier après qu'on a retiré le beurre.")
-
-## Le deuxième sens
-
-La charge du moteur a dit à la Bête quand s'arrêter. La cuisson est un autre problème, parce qu'on ne cherche plus un instant, on essaie d'en tenir un.
-
-La casserole va donc sur une plaque chauffante, avec une sonde de température dedans et un régulateur secteur qui allume et coupe la plaque pour garder le nombre là où on l'a mis. J'ai réglé sur 250 F et c'est resté là pendant à peu près une heure.
-
-Un humain qui surveille une casserole pendant une heure finit par décrocher. Le régulateur ne s'ennuie pas.
-
-![Tenu à 250 pendant toute la cuisson](images/hotplate.jpg "Le panneau de commande de la plaque chauffante, avec un afficheur numérique rouge indiquant 250, et le bord de la casserole de ghee au-dessus.")
-
-## Une heure à regarder la couleur
-
-Le beurre dans la casserole, et ensuite ça se fait à peu près tout seul.
-
-Il fond. Il mousse, blanc et bruyant. L'eau s'évapore et le bruit s'éteint. Les particules de lait tombent au fond et brunissent, et l'odeur passe du beurre à quelque chose de grillé. Quand la casserole devient silencieuse et que le liquide est limpide, c'est fini.
-
-J'ai quand même regardé presque tout, parce que c'est beau à voir. Mais rien de ce que j'ai fait n'a changé le résultat.
-
-![Le beurre entre](images/clar-1.jpg "Un monticule de beurre lavé et pâle posé dans une casserole en inox avant toute chaleur.")
-![La mousse](images/clar-2.jpg "La casserole pleine d'une mousse blanche et bruyante pendant que l'eau du beurre s'évapore.")
-![Ça s'éclaircit](images/clar-3.jpg "Le liquide qui devient doré et translucide, avec de petites particules en suspension dedans.")
-![Doré](images/clar-4.jpg "De la matière grasse d'un doré profond qui bouillonne, avec des particules de lait qui foncent sur toute la surface.")
-![Les particules au fond](images/clar-5.jpg "Des particules de lait brunies rassemblées au fond de la casserole sous une fine mousse.")
-
-## Le ghee
-
-Limpide, ambré, et l'odeur est celle des bocaux dans lesquels j'ai mangé en grandissant. C'était le seul test dont je disposais, et il l'a réussi.
-
-![Filtré, encore chaud](images/ghee.jpg "Une casserole de ghee fini, d'un ambre profond et limpide, avec un peu de mousse sur un bord.")
-
-Il est parti en bocaux chaud et limpide. Le lendemain il avait figé, pâle et granuleux.
-
-Je leur ai mis une étiquette. Le mot dessus, c'est ghee en népalais, et le code à côté vous ramène sur cette page.
-
-![Deux bocaux, figés et étiquetés](images/jars.jpg "Deux bocaux de ghee figé et pâle sur une rambarde en bois dehors, chacun avec une étiquette en papier portant le mot népalais pour ghee, le nom JD's AI Ghee et un QR code.")
-
-Première fournée de ma vie. Et je ne l'ai pas vraiment faite.
-
-## Neuf bocaux la deuxième fois
-
-La première fournée a donné deux bocaux, et c'était tout. Celle-ci a rempli la rambarde.
-
-Neuf bocaux. Deux grands à couvercle vissé juste devant l'objectif, six à fermeture à clip au milieu, et un petit tout au fond près du poteau.
-
-![La deuxième fournée, la même rambarde](images/batch.jpg "Neuf bocaux de ghee figé et pâle alignés sur une rambarde en bois dehors, deux grands bocaux à couvercle vissé au premier plan et des bocaux à clip qui s'éloignent derrière.")
-
-L'étiquette a changé. Les deux premiers bocaux en portaient une en papier rose, avec OUR STORY imprimé en haut. Celles-ci sont en film transparent, donc le ghee se voit derrière les lettres, et le code à côté vous ramène toujours sur cette page.
-
-![L'étiquette, deuxième version](images/batch-jar.jpg "Un bocal à fermeture à clip rempli de ghee figé et pâle, posé sur la rambarde, avec une étiquette transparente portant un QR code, le mot népalais pour ghee et le nom JD's AI Ghee.")
-![Figé, et un peu granuleux](images/batch-set.jpg "Vue rapprochée de deux bocaux à clip côte à côte, le ghee figé à l'intérieur jaune pâle et finement granuleux à travers le verre.")
-
-Ça a figé du même jaune pâle que la première fois, ce dont je n'étais pas sûr du tout.
-
-## Ce que je veux ensuite
-
-Pour l'instant la machine sait deux choses. Quand arrêter de baratter, et quelle température tenir.
-
-Ensuite j'aimerais lui donner des yeux et des oreilles. Une caméra, pour qu'elle voie la mousse retomber et les particules brunir, et qu'elle choisisse elle-même la chaleur au lieu de tenir un nombre que je lui ai donné. Et un micro, parce que ce qui vous dit que le ghee est prêt, c'est en bonne partie la casserole qui se tait.
-
-La perceuse pourrait sans doute prendre un deuxième service. Une fois le beurre dans la casserole il faut remuer, et il y a déjà un moteur juste là qui ne fait rien.
-
-Et puis la boucle. Changer le temps de fermentation, changer la vitesse, goûter ce qui sort, garder ce qui a marché, recommencer. Trente fournées et ça atterrirait quelque part où je n'aurais pas pensé à chercher.
-
-De toute façon je n'ai jamais vraiment su où chercher.
+En ayurveda, le ghee s'appelle ghrita. La Charaka Samhita, l'un de ses textes classiques, cite quatre graisses (le ghee, l'huile, la graisse animale et la moelle) et place le ghee en tête. La raison donnée, c'est qu'il prend en lui tout ce qu'on y fait cuire sans perdre son propre caractère.[^2] Ses médecins en tiraient parti en faisant cuire lentement des plantes dans le ghee, et les pharmacies ayurvédiques en Inde préparent encore des ghees médicinaux de la même façon.[^3]
+
+Les textes préfèrent le ghee de vache. Ils traitent aussi le ghee conservé pendant des années comme un ingrédient à part, qui porte son propre nom, purana ghrita.[^4]
+
+Il a aussi sa place dans le culte. Pendant les rites védiques, on le versait dans le feu sacré, et les textes anciens appellent le dieu du feu, Agni, « au visage de beurre ».[^5] S'il comptait autant, c'était en partie pour une raison pratique. L'ébullition chasse presque toute l'eau, si bien que dans la chaleur, sans réfrigérateur, le ghee se gardait bien plus longtemps que le beurre.[^6]
+
+### Pourquoi il faut aller lentement {#h-slow}
+
+Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 110 à 120 °C, soit 230 à 248 °F, et c'est de là que vient le goût du ghee.[^6] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 1.5 avait pour consigne de compter, plus bas sur cette page.
+:::
+::: ol.sources aria-label=Sources
+- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. La méthode des villages et la comparaison des saveurs.
+- [2] Charaka Samhita, Sutrasthana 13.13, sur [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [3] Savrikar et Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
+- [4] Kataria et Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, et Charaka Samhita, Chikitsasthana 10.25, sur [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Cité uniquement pour la préférence des textes et pour le nom.
+- [5] Macdonell et Keith, Vedic Index, cité sur [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), et le dictionnaire sanskrit de Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). La conservation et la température de brunissement.
+:::
+:::
+
+::: section.churn-made aria-labelledby=h-churn
+::: div.text
+## Une baratte que j'ai vissée moi-même {#h-churn}
+
+Les barattes que je trouvais à acheter étaient collées avec quelque chose que personne ne voulait nommer, et cette colle allait passer une demi-heure dans le yaourt. Alors j'en ai fait une. Quatre bras en bois dur, un collier en inox au milieu pour les tenir d'équerre, et un axe en acier que j'avais déjà dans un tiroir.
+:::
+::: div.pair
+![](images/churn-front.jpg "La tête de baratte en bois posée sur une rambarde dehors, quatre bras en bois dur vissés sur un axe en acier et serrés par un collier métallique")
+![De profil, et vue d'en haut.](images/churn-top.jpg "La tête de baratte vue dans l'axe du manche, les quatre bras en croix tenus par un collier en inox")
+:::
+:::
+
+::: section.beast1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, 16 août 2026
+
+## Une perceuse sans fil qui sentait le beurre lâcher {#h-b1}
+
+![Beast 1 sur le plan de travail en août, avant de passer au-dessus de l'évier.](images/beast.jpg "Beast 1 sur un plan de travail de cuisine. Une perceuse serrée contre une planche en bois verticale, une boîte en plastique rouge et transparent remplie d'électronique, et un bouton d'arrêt d'urgence jaune"){.fig-r}
+
+Beast 1, c'était une perceuse sans fil dans un serre-joint, boulonnée sur une planche à découper qui garde tout aligné au-dessus de la casserole. L'électronique habite dans une boîte alimentaire transparente, surtout pour que je puisse voir si quelque chose a pris feu. Il y a aussi un gros bouton d'arrêt jaune, parce que tout ce qui a un moteur devrait en avoir un.
+
+Un cuisinier arrête le barattage à l'oreille. Le bruit dans la casserole passe d'un remous à un claquement, et si on continue au-delà, on refouette le beurre dans le babeurre. Beast 1 n'avait ni oreille ni caméra. Pendant qu'elle barattait, la seule chose qu'elle pouvait sentir, c'était l'effort du moteur, en milliampères, mesuré par un Raspberry Pi.
+
+Je l'ai lancée à 9 h 27. Pendant les vingt premières minutes, le courant a oscillé entre 2300 et 3000 mA environ. Vers 9 h 47, la matière grasse a commencé à se rassembler et la perceuse a dû pousser dans quelque chose de plus épais. À 9 h 52, le courant a dépassé 4600 mA, puis il est retombé au moment où le beurre lâchait, et le Pi a coupé le moteur.
+:::
+![Le courant du moteur le 16 août. La ligne sombre est une médiane glissante sur une minute, et la bande dorée contient la moitié centrale des relevés. Le [log brut](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) est sur GitHub.](images/churn.svg "Graphique du courant du moteur pendant le barattage du 16 août. Il reste plat pendant vingt minutes, monte à partir de 9 h 47 environ jusqu'à un pic à 9 h 52, puis retombe à zéro"){.chart}
+::: div.sink
+![En pleine fournée. La casserole est dans l'évier sous un couvercle percé pour l'axe, donc tout ce qui s'échappe tombe là où ça n'a pas d'importance.](images/rig-sink.jpg "Le montage serré au-dessus de l'évier de cuisine, avec un ordinateur portable en dessous qui affiche des courbes en direct")
+![La cassure. Du beurre pâle dans du babeurre trouble.](images/break.jpg "Une casserole de beurre séparé, des grains jaune pâle qui flottent dans du babeurre trouble")
+:::
+:::
+
+::: section.wash aria-labelledby=h-wash
+::: div.text.far
+## Le laver, puis une heure au fourneau {#h-wash}
+
+Après la cassure, on repasse aux mains. Je presse le beurre en boule et je le rince à l'eau froide jusqu'à ce qu'elle ressorte claire, parce que tout le babeurre qui reste dans le beurre va brûler plus tard. Cette partie, je ne l'ai jamais automatisée, et je n'en avais pas envie.
+
+Le beurre va dans une casserole en inox, sur une plaque chauffante réglée sur 250 °F, soit 121 °C. Il fond, puis il mousse, blanc et bruyant, pendant que l'eau s'évapore, et pendant un moment on n'entend plus que ça. Puis le bruit retombe. Les particules tombent au fond et brunissent, et l'odeur passe du beurre à quelque chose de plus proche du pain grillé. Quand la casserole devient silencieuse et que la matière grasse est limpide, c'est prêt, environ une heure après le début.
+:::
+::: div.strip
+![On presse pour chasser le babeurre](images/press.jpg "Une main qui presse du beurre lavé en boule au-dessus d'un bol d'eau")
+![Casserole froide](images/clar-1.jpg "Du beurre lavé dans une casserole en inox, avant toute chaleur")
+![L'eau s'évapore](images/clar-3.jpg "Du beurre fondu qui bout, jaune et trouble, avec de petites particules")
+![Les particules se colorent](images/clar-4.jpg "De la matière grasse dorée qui mousse encore, avec des particules qui foncent sur toute la surface")
+![Plus tard, elles ont bruni](images/clar-5.jpg "En fin de cuisson, des particules bien brunies rassemblées sur une mousse pâle")
+:::
+::: div.text
+Ça sentait comme les bocaux dans lesquels j'ai mangé en grandissant, et c'était le seul test dont je disposais. La première fournée a rempli deux bocaux. La deuxième en a rempli neuf, et chaque étiquette a reçu le mot népalais pour ghee et un code qui ramène à cette page.
+:::
+![La deuxième fournée sur la rambarde de la terrasse.](images/batch.jpg "Neuf bocaux de ghee figé et pâle alignés sur une rambarde en bois, deux grands bocaux à couvercle vissé au premier plan et des bocaux à clip derrière"){.full.crop-rail}
+:::
+
+::: section.paper aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, octobre 2026
+
+## Celle qui est restée sur le papier {#h-b2}
+
+En octobre, la perceuse avait fait ce que j'attendais d'elle, et je voulais une machine capable de sentir plus d'une chose. Ce devait être Beast 2. Un robot pâtissier KitchenAid de 690 W branché sur un relais que le Pi pouvait commander, un wattmètre sur le secteur à la place du courant du moteur, une sonde de température dans la casserole, une caméra pour regarder la mousse et un micro pour l'entendre.
+
+Je l'ai dessinée et j'ai commandé les pièces, et le plan de montage est daté du 22 octobre. Beast 2 n'a jamais été construite. Tout recâbler d'un coup, c'était plus que ce dont la cuisine avait besoin. Les pièces sont donc allées une par une sur le robot qui était déjà sur le plan de travail. La liste est sur la [page des pièces](beast-fr.html#beast-2).
+:::
+:::
+
+::: section.nov22 aria-labelledby=h-b15
+::: div.text.long
+{.dateline} Beast 1.5, 22 novembre 2026
+
+## Le matin où elle a tenu les fourneaux {#h-b15}
+
+Ce robot, avec les pièces de Beast 2 ajoutées une à une, c'est Beast 1.5. Fin novembre, elle avait un wattmètre, un relais, un thermocouple et une sonde dans la casserole, un capteur infrarouge sans contact, une caméra, un micro et un agitateur à clipser acheté dans un magasin d'articles de cuisine.
+:::
+::: div.oct28
+![](images/beast15-oct28.jpg "Une casserole en inox de ghee bien bruni sur une plaque chauffante noire posée sur une planche à découper, avec un agitateur à clipser rouge et blanc en travers du bord")
+![{28 oct.} Le premier jour où elle a tourné en tant que Beast 1.5, avec l'électronique entassée dans un bocal transparent à côté de la plaque. La fournée de ce jour-là est sortie un peu brûlée.](images/beast15-oct28-jar.jpg "Un bocal en plastique transparent bourré de fils rouges et blancs et de petites cartes électroniques, avec des câbles qui sortent sur un plan de travail sombre")
+:::
+::: div.lead
+![{10:58} Le 22 novembre, pris avec mon téléphone. L'électronique avait alors déménagé dans une boîte transparente marquée relay et bypass, et la caméra et le capteur infrarouge étaient sur un petit trépied, tournés vers la casserole.](images/beast15-nov22.jpg "Une casserole en inox de beurre fondu sur une plaque chauffante noire, sur une planche à découper à côté de la cuisinière, avec un agitateur à clipser rouge en travers du bord. Devant, une boîte en plastique transparent pleine de câblage, annotée au feutre rouge, et un petit trépied qui tient une caméra et un capteur au-dessus de la casserole")
+::: ol.log "aria-label=Le déroulé de la cuisson"
+- {10:31} le programme de mousse démarre, chaleur à 30 pour cent
+- {10:46} plaque à fond
+- {11:05} une dernière bouffée de mousse
+- {11:10} plus d'eau, le compte de brunissement démarre
+- {11:48:28} plaque coupée, sonde à 229,6 °F (109,8 °C)
+:::
+:::
+::: div.text
+Le 22 novembre, je lui ai laissé le fourneau. Claude, un modèle d'IA conçu par Anthropic, a mené la cuisson en lançant et en modifiant des programmes sur le Pi, et moi je me suis assis sur un tabouret pour regarder. Au bout d'une vingtaine de minutes, la mousse est montée vers le bord et j'ai coupé le bouton moi-même.
+
+Pendant que la casserole reposait, Claude a écrit un petit programme. Toutes les 30 secondes, il prenait une image de la caméra au-dessus de la casserole. Il mesurait quelle part de la surface était de la mousse blanche et quelle part du beurre limpide, puis il réglait la chaleur en fonction. Il a commencé à 30 pour cent et il y est resté. À mesure que la mousse retombait, il a monté la puissance de cinq points à la fois, et à 10 h 46 la plaque était à fond. Rien n'a débordé. À 11 h 05, une dernière bouffée de mousse a couvert 13 pour cent de la casserole, et le programme a laissé la puissance là où elle était.
+:::
+::: div.frames
+![{10:31} De la mousse sur 74 pour cent de la casserole. Chaleur à 30 pour cent.](images/foam-1.jpg "Ce que voit la caméra de la casserole, la surface presque entièrement couverte de mousse pâle, un agitateur à clipser en travers du bord")
+![{10:40} La mousse ne couvre plus qu'un quart. Chaleur à 60.](images/foam-3.jpg "La même vue, avec du beurre jaune et limpide sur une bonne partie de la surface")
+![{10:50} Ébullition limpide, à pleine puissance.](images/foam-5.jpg "La même vue, toute la surface en beurre doré et limpide, à gros bouillons")
+:::
+![Les 75 images prises par le programme, de 10 h 31 à 11 h 08. Le pâle, c'est la mousse. La ligne dorée est le beurre limpide, et les marches sombres sont la chaleur.](images/foam.svg "Graphique de la cuisson du 22 novembre, de 10 h 31 à 11 h 08. La mousse passe de 74 pour cent de la surface à moins de 5 pour cent vers 10 h 48, pendant que la chaleur monte par paliers, de 30 pour cent jusqu'à pleine puissance à 10 h 46"){.chart}
+::: div.text
+C'est Claude qui a écrit ce programme, et le programme a tourné tout seul sur le Raspberry Pi à côté du fourneau. Il n'a fait aucun appel à internet.
+
+Une fois l'eau partie, à 11 h 10, un second programme a pris le relais et a tenu un compte continu du brunissement. Il compte en minutes à 248 °F (120 °C), si bien qu'une minute passée plus froid compte pour moins. Il avait pour consigne de s'arrêter à 7,5, et il a coupé la plaque tout seul à 11 h 48 min 28 s. La sonde plongée dans le ghee indiquait alors 229,6 °F, soit environ 110 °C.
+
+Ma femme l'a adoré. Un ami qui s'y connaît vraiment en ghee, et qui n'est pas facile à contenter, aussi. Je pense quand même qu'il aurait pu être meilleur.
+:::
+:::
+
+::: section.after aria-labelledby=h-look
+::: div.text
+## Qui a fait quoi {#h-look}
+
+Dans cette cuisine, seuls des humains ont goûté le ghee, et le beurre est toujours lavé à la main. Le reste, les familles le transmettent en regardant faire. Moi, je l'ai appris en interrogeant l'IA sur les temps de fermentation, les vitesses de barattage et les raisons pour lesquelles la mousse monte. Beast 1 a trouvé la cassure avec une seule règle appliquée à un seul nombre, sans rien savoir du beurre. Beast 1.5 pouvait voir la casserole, et le 22 novembre elle a mené la chaleur de 10 h 31 à 11 h 48 avec un programme écrit en pleine cuisson.
+
+Le montage est devenu Beast 3, qui vit au même fourneau et apprend toute la cuisine, pas seulement le ghee. Elle n'a pas encore de page. Celle-ci reste la trace de la façon dont tout a commencé, et le code sur les bocaux continuera de mener ici.
+:::
+:::
