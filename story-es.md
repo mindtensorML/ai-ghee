@@ -1,203 +1,195 @@
 ---
 output: index-es.html
-title: Ghee hecho por una IA
-description: Comí este ghee todos los días de mi infancia y nunca hice un solo bote. Así que le pregunté a una IA cómo se hace, y después le pedí que lo hiciera todo por mí.
+layout: v3
+title: La máquina que sabía cuándo parar · Ghee IA
+description: Crecí comiendo ghee de pueblo y nunca lo había hecho. En 2026 aprendí preguntándole a una IA, y construí máquinas que cada vez se encargaban de una parte mayor de la cocina. Beast 1, Beast 2 y Beast 1.5, de agosto a noviembre de 2026.
+og_type: website
 og_title: La máquina que sabía cuándo parar
-og_description: Comí este ghee todos los días de mi infancia y nunca hice un solo bote. Así que construí una máquina capaz de notar el momento en que la mantequilla se corta.
+og_description: Un taladro batiendo sobre una tabla de cortar, una máquina que se quedó en el papel y el montaje que llevó el fuego el 22 de noviembre de 2026.
 schema_image: images/ghee.jpg
-og_image_alt: La máquina del ghee, con las palabras La IA hace Ghee
 og_image: images/card-es.jpg
+og_image_alt: Una olla de ghee terminado, de un ámbar intenso y limpio, con un poco de espuma en un borde
 og_url: https://mindtensorml.github.io/ai-ghee/index-es.html
-skip_text: Ir al contenido
+skip_text: Ir a la historia
 lang_label: Idioma
 lang: es
 stem: index
 locale: es_ES
 mark: Ghee IA
-nav_text: La máquina
+nav_text: Piezas y cableado
 nav_href: beast-es.html
-nav_side: right
-kicker: EL GHEE IA DE JD
-headline: La máquina que sabía cuándo parar
-standfirst: Comí este ghee todos los días de mi infancia y nunca hice un solo bote. Así que le pregunté a una IA cómo se hace. Después le pedí que lo hiciera todo por mí.
-video: UG-S1qJc5ig
-video_caption: Todo entero, en 30 segundos
-next_text: La máquina de cerca
-next_href: beast-es.html
-next_blurb: De qué está hecha, dónde se mide y qué vigila realmente el montaje.
-credit: Las fotos son todas de una misma tanda, en agosto de 2026. El batidor, los botes terminados y la segunda tanda se fotografiaron más tarde.
-contact_text: Preguntas, correcciones, o has construido uno tú mismo.
-note_label: Ver la nota sobre este gráfico
-footnote: La línea continua sale del registro del sensor de la tanda que aparece en estas fotos. Es una mediana móvil, y la zona sombreada que hay detrás contiene la mitad central de las lecturas. Dibujar todas las muestras en bruto de golpe solo da un bloque de tinta, de ahí esta elección. La línea discontinua es la forma ideal de un batido, trazada a mano para enseñar qué busca la señal. El registro y el script están los dos en el repositorio.
+main_id: story
+credit: Las fotos son de la cocina donde pasó todo esto, de agosto a noviembre de 2026. Los fotogramas de la cámara de la olla y el segundo gráfico son del 22 de noviembre. Los dos gráficos están dibujados a partir de los registros tal como se grabaron.
+contact_text: Preguntas, correcciones, o si tú también has construido uno.
 ---
 
-## Solo lo había comido
+::: div.opening
+::: div.intro
+# La máquina que sabía cuándo parar
 
-El ghee que yo conozco venía de los pueblos. En botes reaprovechados, de gente que lleva tanto tiempo haciéndolo igual que allí nadie lo considera una técnica.
+Crecí comiendo ghee de pueblo y nunca había hecho una tanda. En 2026 empecé a preguntarle a una IA cómo se hacía. ¿Cuánto tiempo se deja cuajar la leche? ¿Cómo suena la olla cuando le falta poco? Cada respuesta traía tres preguntas más, hasta que hice la que en el fondo quería hacer desde el principio. ¿Podía cocinarlo ella por mí?
+
+Esto es lo que salió de ahí entre agosto y noviembre. Se construyeron dos máquinas, y otra se quedó en el papel.
+:::
+::: aside.jarnote aria-labelledby=jar
+![](images/batch-jar.jpg "Un bote de cierre de clip con ghee cuajado y pálido, con un código QR y la palabra घ्यू en la etiqueta"){.bare}
+## Si tienes en la mano uno de mis botes {#jar}
 
-No sabe como la lata del supermercado.
+Es ghee y nada más. Mantequilla cocinada despacio hasta que se va el agua y los sólidos de la leche se tuestan. La palabra de la etiqueta es घ्यू, que en nepalí quiere decir ghee.
 
-Y yo no había hecho ni una sola tanda. No sabía cuánto hay que dejar la leche, ni lo frío que debe estar el yogur, ni qué sonido tiene que hacer la olla cuando está listo.
+Si tienes alguna pregunta sobre él, escríbeme a [aighee@proton.me](mailto:aighee@proton.me).
+:::
+:::
 
-## Empieza con yogur, no con nata
+![La primera tanda, en agosto, casi lista. Hay un [vídeo de 30 segundos](https://www.youtube.com/watch?v=UG-S1qJc5ig) en YouTube.](images/ghee.jpg "Una olla de acero con ghee terminado, de un ámbar intenso y limpio, con un poco de espuma en un borde"){.full.crop-pan.eager}
 
-Casi todo el ghee industrial empieza con nata. La forma tradicional empieza un día antes, a veces dos, con nata, en realidad leche entera reducida, fermentada hasta volverse yogur y dejada agriar toda la noche.
+::: section.tradition aria-labelledby=h-old
+![El batidor entra en el yogur. Todavía no ha pasado nada, y durante una media hora tampoco va a pasar gran cosa.](images/bilona.jpg "Un cabezal de batidor de madera con cuatro brazos apoyado en una olla de yogur blanco y cuajado"){.tall-photo}
+::: div.text
+## Empieza con yogur, no con nata {#h-old}
 
-Ese agriado es lo decisivo, porque si te lo saltas lo que sale es mantequilla clarificada. Está muy buena, pero no es ghee.
+El ghee que yo conozco venía de los pueblos, en botes reaprovechados, hecho por gente que lleva tanto tiempo haciéndolo igual que allí nadie lo llama técnica. No sabe como la lata del supermercado.
 
-![La leche y la nata de ayer, espesadas durante la noche](images/yogurt.jpg "Un cuenco ancho de acero con yogur cuajado y espeso, sostenido sobre una olla en el fregadero de la cocina.")
+Casi todo el ghee industrial empieza con nata. La forma de los pueblos empieza uno o dos días antes. Se hierve la leche, se deja templar y se cuaja con una cucharada del yogur de la tanda anterior. El mío lo dejé fuera dos días. Después toda la olla de yogur se bate con un batidor de madera hasta que la mantequilla se separa del suero, y ese batido es lo que yo llamo bilona. En muchas casas la mantequilla se va guardando durante varios días y solo entonces se funde.[^1]
 
-## Dos días en la encimera
+Ese agriado es el paso que más me importa. Si te lo saltas, lo que sale es mantequilla clarificada. Está muy buena, pero no es el ghee con el que crecí. El National Dairy Development Board de la India compara los dos y dice que el ghee de yogur tiene un sabor más intenso y algo ácido, con olor a fruto seco.[^1] Ese olor es casi toda la razón por la que me tomo la molestia.
 
-Leche templada, una cucharada del yogur de ayer bien removida, y después lo dejas en paz toda la noche y que las bacterias hagan lo suyo. El mío estuvo fuera dos días.
+### Lo que dice el Ayurveda {#h-ayur}
 
-Eso es fermentación, y es el paso que la versión comercial se salta. Los cultivos vivos, sobre todo lactobacilos, van atravesando la lactosa y la convierten en ácido láctico. La leche espesa. Se agria. Por la mañana ya es otra cosa.
-
-De aquí viene todo lo bueno. Lactosa ya rota, que sienta mejor. Grasas y proteínas más disponibles. Ácido butírico, el ácido graso de cadena corta del que vive de verdad la pared intestinal, y hay más en el ghee hecho así que en el ghee montado deprisa con nata dulce.
-
-El Ayurveda lleva muchísimo tiempo recetando justo esta versión.
-
-Lo que sí puedo decir es que el olor lo da el cultivo. Ese olor es casi toda la razón para meterse en todo esto.
-
-![Cuajado durante la noche, listo para batir](images/set-yogurt.jpg "Una olla de yogur cuajado y espeso en el fregadero de la cocina, lista para batir.")
-
-## El método tiene nombre
-
-Bilona. Yogur en una olla, dentro un batidor de madera, y luego lo trabajas adelante y atrás hasta que la mantequilla se rinde y sube.
-
-El batidor lo hice yo. Los que encontraba por internet iban encolados, y ninguno me decía qué cola era. Esa cosa pasa media hora dentro de tu comida, así que no pensaba jugar a adivinar. Madera dura, tornillos de acero inoxidable, atornillado a un eje de agitador que ya tenía en un cajón.
-
-Cuatro brazos y una abrazadera de acero que los mantiene a escuadra. Es todo tornillos, así que se vuelve a desmontar.
-
-![Atornillado, no encolado](images/churn-front.jpg "El cabezal de madera del batidor sobre una barandilla al aire libre, cuatro brazos de madera dura atornillados a un eje de acero y sujetos por una abrazadera metálica.")
-![Cuatro brazos, a escuadra](images/churn-top.jpg "El cabezal del batidor visto a plomo por su eje, los cuatro brazos formando una cruz con una abrazadera inoxidable apretada en el centro.")
-
-Lleva más o menos media hora y durante casi todo ese rato no pasa nada interesante. Que es exactamente el tipo de tarea que sueñas con endosarle a otra cosa.
-
-![El batidor entra. Todavía no ha pasado nada.](images/bilona.jpg "Un cabezal de batidor de madera con cuatro brazos metido en una olla de yogur blanco.")
-
-## Así que pregunté
-
-La gente que de verdad sabe hacer esto no trabaja con recetas, y ninguno de ellos estaba en mi cocina. Así que las preguntas se fueron a una ventana de chat.
-
-Cuánto fermentar. Lo frío que hay que mantener el yogur. A qué velocidad puedes girarlo antes de que el rozamiento caliente la olla y estropee la mantequilla. Cada respuesta abría otras tres.
-
-Y entonces hice la que de verdad quería hacer. ¿Podrías hacerlo tú?
-
-> La pregunta dejó de ser cómo hago ghee. Pasó a ser podrías hacerlo tú por mí.
-
-## La Bestia
-
-Un taladro a batería. El batidor, de un cajón y de una ferretería. Una fiambrera de plástico para la electrónica, una tabla de cortar como espinazo, y un botón de parada grande y amarillo, porque cualquier cosa con motor debería tener uno.
-
-No costó casi nada y se le nota. Y en cierto modo de eso se trata.
-
-![La Bestia](images/beast.jpg "El montaje sobre una encimera de cocina. Un taladro sujeto con una mordaza a una tabla de madera, una caja de plástico transparente con electrónica, y un botón amarillo de parada de emergencia.")
-
-| Motor | Taladro a batería, sujeto con una mordaza |
-| Batidor | Madera dura y acero inoxidable, hecho y no comprado |
-| Cerebro | Raspberry Pi, registrando una vez por segundo |
-| Sentido | Corriente del motor para el batido, una sonda de temperatura para la cocción |
-| Parada | Un botón grande, cableado para cortar la corriente |
-
-## Girar es la parte fácil
-
-Girar yogur lo hace cualquiera. Lo difícil es saber cuándo parar.
-
-Si paras pronto tienes espuma espesa. Si te pasas, devuelves la mantequilla al suero y la pierdes. La ventana se mueve según la grasa, la temperatura y cómo vaya el día.
-
-Nadie cronometra esto. Se escucha. El chapoteo pasa de un remolino uniforme a un golpeo desigual, y ahí es cuando metes la mano.
-
-![Veinticinco minutos sobre el fregadero](images/churning.jpg "El taladro girando sobre una olla tapada dentro de un fregadero de acero inoxidable, con la caja de electrónica al lado.")
-
-## Un sentido, y solo uno
-
-Así que le di un sentido. Vigila con cuánta fuerza tira el motor.
-
-Veinte minutos, nada. La carga se queda por los 2700 mA y va dando bandazos. Entonces la grasa empieza a juntarse y el taladro tiene que empujar algo más espeso. Sube hasta 4700 y aguanta ahí un momento, y entonces la mantequilla suelta el líquido y la carga cae.
-
-Sin cámara, sin modelo, sin nada ingenioso. Un número que sube y luego baja.
-
-![Corriente del motor durante todo el batido, del registro [*]](images/signal-es.svg "Un gráfico de la corriente del motor durante un batido. La carga se mantiene cerca de 2700 miliamperios durante veinte minutos, sube a medida que la grasa se junta, llega a su pico cerca de 4700 y después cae.")
-
-## Paró ella sola
-
-Estuvo girando. Me fui a hacer otra cosa, y cuando volví ya se había apagado sola.
-
-Granos de mantequilla de un amarillo pálido en suero turbio. Nadie le dijo la hora. Lo dedujo de lo único que podía notar.
-
-![El corte](images/break.jpg "Una olla de mantequilla cortada, granos de un amarillo pálido flotando en suero turbio.")
-
-## Después vuelven las manos
-
-Juntar los granos y apretarlos hasta formar una bola. Enjuagar en agua fría, una y otra vez, hasta que el agua deje de salir turbia.
-
-Cada gota de suero que te dejes se quemará en el paso siguiente. Esta parte no la automaticé, y tampoco quería.
-
-![Apretándolo todo junto](images/press.jpg "Dos manos apretando granos sueltos de mantequilla hasta formar una bola sobre un colador.")
-![Lo que queda](images/buttermilk.jpg "Una olla de suero blanco y claro que queda en el fregadero después de sacar la mantequilla.")
-
-## El segundo sentido
-
-La carga del motor le decía al montaje cuándo parar. La cocción plantea otro problema, porque ahora no buscas un momento, intentas sostener uno.
-
-Así que la olla va a una placa con una sonda de temperatura dentro, y un regulador que enciende y apaga la placa para mantener el número donde lo has puesto. Lo puse en 250 F, unos 121 °C, y ahí se quedó alrededor de una hora.
-
-Una persona que vigila una olla durante una hora se despista. Al regulador no le entra el aburrimiento.
-
-![Sostenido en 250 toda la cocción](images/hotplate.jpg "El panel de control de la placa con una pantalla digital roja marcando 250, y el borde de la olla del ghee por encima.")
-
-## Una hora mirando el color
-
-Mantequilla a la olla, y a partir de ahí va prácticamente sola.
-
-Se funde. Hace espuma blanca y ruidosa. El agua se evapora y el ruido se apaga. Los sólidos lácteos se van al fondo y se ponen marrones, y el olor pasa de mantequilla a algo tostado. Cuando la olla se queda en silencio y el líquido sale transparente, está terminado.
-
-Aun así lo miré casi todo, porque da gusto mirarlo. Pero nada de lo que hice cambió cómo salió.
-
-![Entra la mantequilla](images/clar-1.jpg "Un montón de mantequilla lavada y pálida dentro de una olla de acero antes de darle calor.")
-![Espumando](images/clar-2.jpg "La olla llena de espuma blanca y ruidosa mientras el agua hierve y sale de la mantequilla.")
-![Aclarándose](images/clar-3.jpg "El líquido volviéndose dorado y translúcido con pequeños sólidos en suspensión.")
-![Dorado](images/clar-4.jpg "Grasa de un dorado intenso burbujeando con sólidos lácteos que se oscurecen por toda la superficie.")
-![Sólidos al fondo](images/clar-5.jpg "Sólidos lácteos tostados reunidos en el fondo de la olla bajo una capa fina de espuma.")
-
-## Ghee
-
-Transparente, ámbar, y huele como los botes de los que comía de pequeño. Era la única prueba que tenía, y la pasó.
-
-![Colado y todavía caliente](images/ghee.jpg "Una olla de ghee terminado, de un ámbar intenso y limpio con algo de espuma en un borde.")
-
-Entró en los botes caliente y transparente. Al día siguiente había cuajado pálido y granuloso.
-
-Les puse una etiqueta. La palabra que lleva es ghee en nepalí, y el código de al lado te devuelve a esta página.
-
-![Dos botes, cuajados y etiquetados](images/jars.jpg "Dos botes de ghee cuajado y pálido sobre una barandilla de madera al aire libre, cada uno con una etiqueta de papel que lleva la palabra nepalí para ghee, el nombre JD's AI Ghee y un código QR.")
-
-La primera tanda que he hecho en mi vida. En realidad no la hice yo.
-
-## Nueve botes la segunda vez
-
-La primera tanda dio dos botes y eso fue todo. Esta llenó la barandilla.
-
-Nueve botes. Dos altos de tapa de rosca cerca de la cámara, seis de cierre de clip por el medio, y uno pequeño justo al fondo, junto al último poste.
-
-![La segunda tanda, la misma barandilla](images/batch.jpg "Nueve botes de ghee cuajado y pálido a lo largo de la barandilla de madera de una terraza al aire libre, dos botes altos de tapa de rosca cerca de la cámara y botes de cierre de clip alejándose por detrás.")
-
-La etiqueta ahora es otra. Los dos primeros botes llevaban una de papel rosa con OUR STORY impreso arriba. Estas son de película transparente, así que el ghee se ve por detrás de las letras, y el código de al lado te sigue devolviendo a esta página.
-
-![La etiqueta, segunda versión](images/batch-jar.jpg "Un bote de cierre de clip con ghee cuajado y pálido sobre la barandilla de la terraza, con una etiqueta transparente que lleva un código QR, la palabra nepalí para ghee y el nombre JD's AI Ghee.")
-![Cuajado, y algo granuloso](images/batch-set.jpg "Vista cercana de dos botes de cierre de clip uno al lado del otro, el ghee cuajado del interior amarillo pálido y finamente granuloso a través del cristal.")
-
-Cuajó del mismo amarillo pálido que el primer lote, cosa de la que no estaba seguro.
-
-## Qué quiero hacer después
-
-Ahora mismo la máquina sabe dos cosas. Cuándo dejar de batir y qué temperatura mantener.
-
-Lo siguiente que quiero es darle ojos y oídos. Una cámara, para que vea romperse la espuma y ponerse marrones los sólidos y elija ella el calor en vez de sostener un número que le he dado yo. Y un micrófono, porque buena parte de lo que te dice que el ghee está listo es que la olla se queda en silencio.
-
-El taladro probablemente podría hacer un segundo turno. En cuanto la mantequilla está en la olla hay que removerla, y ya hay un motor ahí mismo sin hacer nada.
-
-Y luego el bucle. Cambiar el tiempo de fermentación, cambiar la velocidad, probar lo que sale, quedarse con lo que funcionó, y otra vez. Treinta tandas y acabaría en algún sitio donde a mí no se me habría ocurrido mirar.
-
-Yo nunca supe muy bien dónde mirar, de todos modos.
+En el Ayurveda el ghee se llama ghrita. El Charaka Samhita, uno de sus textos clásicos, enumera cuatro grasas (ghee, aceite, grasa animal y tuétano) y pone el ghee en primer lugar, porque toma las propiedades de lo que se cocina en él sin perder su propio carácter.[^2] Sus médicos lo aprovechaban cociendo hierbas a fuego lento en ghee, y las farmacias ayurvédicas de la India todavía preparan ghees medicinales de la misma manera.[^3]
+
+Los textos prefieren el ghee de vaca. También tratan el ghee guardado durante años como un ingrediente aparte, con nombre propio, purana ghrita.[^4]
+
+También tiene su sitio en el culto. En los ritos védicos se vertía en el fuego sagrado, y los textos antiguos llaman a Agni, el dios del fuego, «el de rostro de mantequilla».[^5] Que importara tanto tenía en parte una razón práctica. Al hervirlo se va casi toda el agua, así que con calor y sin nevera el ghee aguantaba mucho más que la mantequilla.[^6]
+
+### Por qué tiene que ir despacio {#h-slow}
+
+Cuando el agua se ha evaporado, los sólidos de la leche se van al fondo y empiezan a tostarse. Eso pasa más o menos entre 110 y 120 °C, que son de 230 a 248 °F, y de ahí sale el sabor del ghee.[^6] Con demasiado calor al principio la espuma sube y se sale por el borde, y eso casi pasó el 22 de noviembre. Ese tostado es también lo que Beast 1.5 tenía orden de contar, como se cuenta más abajo en esta página.
+:::
+::: ol.sources aria-label=Fuentes
+- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. El método de los pueblos y la comparación de sabores.
+- [2] Charaka Samhita, Sutrasthana 13.13, en [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [3] Savrikar y Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
+- [4] Kataria y Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, y Charaka Samhita, Chikitsasthana 10.25, en [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Citado solo por la preferencia y el nombre que dan los textos.
+- [5] Macdonell y Keith, Vedic Index, citado en [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), y el diccionario de sánscrito de Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). La conservación y la temperatura del tostado.
+:::
+:::
+
+::: section.churn-made aria-labelledby=h-churn
+::: div.text
+## Un batidor atornillado {#h-churn}
+
+Los batidores que podía comprar iban encolados con algo cuyo nombre nadie quería decirme, y esa cola iba a pasar media hora metida en el yogur. Así que hice uno. Cuatro brazos de madera dura, una abrazadera de acero inoxidable en el centro que los mantiene a escuadra, y un eje de acero que ya tenía en un cajón.
+:::
+::: div.pair
+![](images/churn-front.jpg "El cabezal de madera del batidor sobre una barandilla al aire libre, cuatro brazos de madera dura atornillados a un eje de acero y sujetos por una abrazadera metálica")
+![De lado, y desde arriba.](images/churn-top.jpg "El cabezal del batidor visto a plomo por su eje, los cuatro brazos en cruz sujetos por una abrazadera inoxidable")
+:::
+:::
+
+::: section.beast1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, 16 de agosto de 2026
+
+## Un taladro a batería que notaba cuándo se cortaba la mantequilla {#h-b1}
+
+![Beast 1 en la encimera en agosto, antes de pasar a estar encima del fregadero.](images/beast.jpg "Beast 1 sobre una encimera de cocina. Un taladro sujeto a una tabla de madera vertical, una caja de plástico roja y transparente con electrónica, y un botón amarillo de parada de emergencia"){.fig-r}
+
+Beast 1 era un taladro a batería sujeto con una mordaza a una tabla de cortar, que es la que mantiene todo alineado sobre la olla. La electrónica vive en una fiambrera transparente, sobre todo para poder ver si se ha prendido fuego algo, y hay un botón de parada amarillo y grande porque cualquier cosa con motor debería tener uno.
+
+Quien cocina sabe cuándo dejar de batir por el oído. El chapoteo de la olla pasa de un remolino a un golpeteo, y si sigues después de eso vuelves a meter la mantequilla en el suero. Beast 1 no tenía oído ni cámara. Mientras batía, lo único que notaba era la fuerza con la que tiraba el motor, en miliamperios, leída por una Raspberry Pi.
+
+Lo arranqué a las 09:27. Durante los primeros veinte minutos la corriente anduvo entre unos 2300 y 3000 mA. Hacia las 09:47 la grasa empezó a juntarse y el taladro tuvo que empujar algo más espeso. A las 09:52 pasó de 4600 mA y luego cayó cuando se cortó la mantequilla, y la Pi apagó el motor.
+:::
+![La corriente del motor el 16 de agosto. La línea oscura es una mediana móvil de un minuto y la banda dorada contiene la mitad central de las lecturas. El [registro en bruto](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) está en GitHub.](images/churn.svg "Gráfico de la corriente del motor durante el batido del 16 de agosto. Plana durante veinte minutos, sube desde las 09:47 más o menos hasta un pico a las 09:52 y después cae a cero"){.chart}
+::: div.sink
+![A mitad de tanda. La olla va en el fregadero bajo una tapa con un agujero para el eje, así que lo que se escape cae en un sitio donde da igual.](images/rig-sink.jpg "El montaje sujeto encima del fregadero de la cocina con un portátil debajo mostrando gráficas en directo")
+![El corte. Mantequilla pálida en suero turbio.](images/break.jpg "Una olla de mantequilla cortada, granos de un amarillo pálido flotando en suero turbio")
+:::
+:::
+
+::: section.wash aria-labelledby=h-wash
+::: div.text.far
+## Lavarla, y una hora junto al fuego {#h-wash}
+
+Después del corte vuelven las manos. Aprieto la mantequilla hasta formar una bola y la enjuago en agua fría hasta que el agua sale limpia, porque cualquier resto de suero que quede dentro se quemará después. Esa parte no la automaticé nunca, y tampoco quería.
+
+La mantequilla va a una olla de acero sobre una placa puesta a 250 °F, unos 121 °C. Se funde, y luego sube una espuma blanca y ruidosa mientras el agua se evapora. Durante un rato no se oye otra cosa. Después se calma. Los sólidos se van al fondo y se tuestan, y el olor pasa de mantequilla a algo más parecido al pan tostado. Cuando la olla se queda en silencio y la grasa sale transparente, está hecho, más o menos una hora después de ponerla al fuego.
+:::
+::: div.strip
+![Apretando para sacar el suero](images/press.jpg "Una mano apretando mantequilla lavada hasta formar una bola sobre un cuenco con agua")
+![La olla en frío](images/clar-1.jpg "Mantequilla lavada en una olla de acero antes de darle calor")
+![Evaporando el agua](images/clar-3.jpg "Mantequilla fundida hirviendo, amarilla y turbia, con pequeños sólidos")
+![Los sólidos empiezan a tomar color](images/clar-4.jpg "Grasa dorada que todavía hace espuma, con sólidos que se oscurecen por toda la superficie")
+![Más tarde, ya tostados](images/clar-5.jpg "Al final de la cocción, sólidos oscuros y tostados reunidos sobre una espuma pálida")
+:::
+::: div.text
+Olía como los botes de los que comía de pequeño, y esa era la única prueba que tenía. La primera tanda llenó dos botes. La segunda llenó nueve, y todas las etiquetas llevaban la palabra nepalí para ghee y un código que trae de vuelta a esta página.
+:::
+![La segunda tanda en la barandilla de la terraza.](images/batch.jpg "Nueve botes de ghee cuajado y pálido a lo largo de la barandilla de madera de una terraza, dos botes altos de tapa de rosca en primer plano y botes de cierre de clip por detrás"){.full.crop-rail}
+:::
+
+::: section.paper aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, octubre de 2026
+
+## La que se quedó en el papel {#h-b2}
+
+En octubre el taladro ya había hecho lo que yo necesitaba, y quería una máquina capaz de percibir más de una cosa. Beast 2 era el plan. Una batidora amasadora KitchenAid de 690 W enchufada a un relé que la Pi pudiera conmutar, un medidor de potencia en la red en lugar de la corriente del motor, una sonda de temperatura en la olla, una cámara para vigilar la espuma y un micrófono para oírla.
+
+La dibujé y pedí las piezas, y el plan de montaje tiene fecha del 22 de octubre. Beast 2 nunca se construyó. Recablearlo todo de una vez era más de lo que la cocina necesitaba, así que las piezas fueron entrando de una en una en la batidora que ya estaba en la encimera. La lista está en la [página de las piezas](beast-es.html#beast-2).
+:::
+:::
+
+::: section.nov22 aria-labelledby=h-b15
+::: div.text.long
+{.dateline} Beast 1.5, 22 de noviembre de 2026
+
+## La mañana en que se encargó del fuego {#h-b15}
+
+Esa batidora, con las piezas de Beast 2 añadidas una a una, es Beast 1.5. A finales de noviembre tenía un medidor de potencia, un relé, un termopar y una sonda en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono y un removedor de pinza comprado en una tienda de cocina.
+:::
+::: div.oct28
+![](images/beast15-oct28.jpg "Una olla de acero con ghee muy tostado sobre una placa negra encima de una tabla de cortar, con un removedor de pinza rojo y blanco cruzado sobre el borde")
+![{28 oct} El primer día que funcionó como Beast 1.5, con la electrónica metida a presión en un bote transparente junto a la placa. La tanda de ese día salió un poco quemada.](images/beast15-oct28-jar.jpg "Un bote de plástico transparente lleno de cables rojos y blancos y pequeñas placas de circuito, con cables que salen por una encimera oscura")
+:::
+::: div.lead
+![{10:58} El 22 de noviembre, con mi móvil. Para entonces la electrónica había pasado a una caja transparente rotulada con las palabras relay y bypass, y la cámara y el sensor de infrarrojos estaban en un trípode pequeño mirando dentro de la olla.](images/beast15-nov22.jpg "Una olla de acero con mantequilla fundida sobre una placa negra, encima de una tabla de cortar junto a la cocina, con un removedor de pinza rojo cruzado sobre el borde. Delante, una caja de plástico transparente con cableado rotulado en rojo, y un trípode pequeño que sostiene una cámara y un sensor sobre la olla")
+::: ol.log "aria-label=La cocción, hora a hora"
+- {10:31} arranca el programa de la espuma, calor al 30 por ciento
+- {10:46} placa al máximo
+- {11:05} un último golpe de espuma
+- {11:10} se ha ido el agua, empieza la cuenta del tostado
+- {11:48:28} placa apagada, la sonda marca 229,6 °F, unos 110 °C
+:::
+:::
+::: div.text
+El 22 de noviembre le dejé el fuego. Claude, un modelo de IA de Anthropic, llevó la cocción arrancando y cambiando programas en la Pi, y yo me senté en un taburete a mirar. A los veinte minutos más o menos la espuma subió hacia el borde y apagué el mando yo mismo.
+
+Mientras la olla reposaba, Claude escribió un programa corto. Cada 30 segundos cogía un fotograma de la cámara de la olla, medía cuánta superficie era espuma blanca y cuánta mantequilla transparente, y ajustaba el calor según eso. Empezó al 30 por ciento y ahí se quedó. A medida que la espuma bajaba, subía la potencia de cinco en cinco puntos, y a las 10:46 la placa estaba al máximo. No se salió nada. A las 11:05 un último golpe de espuma cubrió el 13 por ciento de la olla y el programa dejó la potencia donde estaba.
+:::
+::: div.frames
+![{10:31} Espuma en el 74 por ciento de la olla. Calor al 30 por ciento.](images/foam-1.jpg "Lo que ve la cámara de la olla, la superficie casi toda de espuma pálida, con un removedor de pinza cruzado sobre el borde")
+![{10:40} La espuma ha bajado a una cuarta parte. Calor al 60.](images/foam-3.jpg "La misma vista, con mantequilla amarilla y transparente asomando por gran parte de la superficie")
+![{10:50} Hirviendo ya transparente, a toda potencia.](images/foam-5.jpg "La misma vista, toda la superficie de mantequilla dorada y transparente en plena ebullición")
+:::
+![Los 75 fotogramas que tomó el programa, de 10:31 a 11:08. Lo claro es espuma, la línea dorada es mantequilla transparente y los escalones oscuros son el calor.](images/foam.svg "Gráfico de la cocción del 22 de noviembre de 10:31 a 11:08. La espuma baja del 74 por ciento de la superficie a menos del 5 por ciento hacia las 10:48, mientras el calor sube a escalones del 30 por ciento al máximo a las 10:46"){.chart}
+::: div.text
+Claude escribió ese programa, y el programa funcionó solo en la Raspberry Pi que había junto a la placa. No se conectó a internet en ningún momento.
+
+Cuando ya no quedaba agua, a las 11:10, un segundo programa tomó el relevo y fue llevando la cuenta del tostado. Cuenta en minutos a 248 °F, que son 120 °C, así que un minuto pasado por debajo de esa temperatura cuenta menos. Tenía orden de parar en 7,5, y apagó la placa por sí solo a las 11:48:28, con la sonda metida en el ghee marcando 229,6 °F, unos 110 °C.
+
+A mi mujer le encantó. A un amigo que sabe de verdad de ghee y no es fácil de contentar, también. Yo sigo pensando que podría haber salido mejor.
+:::
+:::
+
+::: section.after aria-labelledby=h-look
+::: div.text
+## Quién hizo qué {#h-look}
+
+En esta cocina el ghee solo lo ha probado gente, y la mantequilla se sigue lavando a mano. Lo demás, las familias lo transmiten mirando. Yo lo aprendí preguntándole a la IA por tiempos de fermentación, velocidades de batido y por qué sube la espuma. Beast 1 encontraba el corte con una sola regla sobre un solo número y no sabía nada de mantequilla. Beast 1.5 podía ver la olla, y el 22 de noviembre llevó el calor de 10:31 a 11:48 con un programa escrito a mitad de la cocción.
+
+El montaje se convirtió en Beast 3, que vive junto a la misma placa y está aprendiendo toda la cocina, no solo el ghee. Todavía no tiene página. Esta se queda como registro de cómo empezó todo, y el código de los botes seguirá trayendo hasta aquí.
+:::
+:::

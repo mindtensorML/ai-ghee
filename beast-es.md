@@ -1,94 +1,115 @@
 ---
 output: beast-es.html
-title: La Bestia · Ghee hecho por una IA
-description: Un taladro a batería, una tabla de cortar, una placa y una Raspberry Pi. Qué hace cada pieza del montaje del ghee.
-og_title: La Bestia
-og_description: Un taladro a batería, una tabla de cortar y una Raspberry Pi. Qué hace cada pieza del montaje del ghee.
+layout: v3
+title: Piezas y cableado · Ghee IA
+description: Con qué se hicieron Beast 1, Beast 2 y Beast 1.5, cómo se cableó la primera y qué podía percibir cada una.
+og_type: website
+og_title: Piezas y cableado
+og_description: Un taladro sobre una tabla de cortar, una máquina que se quedó en el papel y una batidora amasadora con cámara. Las piezas, el cableado y las paradas.
 schema_image: images/beast.jpg
-og_image_alt: La máquina del ghee, con las palabras La IA hace Ghee
 og_image: images/card-es.jpg
+og_image_alt: La primera máquina del ghee, un taladro sujeto a una tabla de madera junto a una caja de electrónica
 og_url: https://mindtensorml.github.io/ai-ghee/beast-es.html
-skip_text: Ir al contenido
+skip_text: Ir a las piezas
 lang_label: Idioma
 lang: es
 stem: beast
 locale: es_ES
-mark: La máquina
+mark: Ghee IA
 nav_text: La historia
 nav_href: index-es.html
-nav_side: left
-kicker: El montaje
-headline: La Bestia
-standfirst: Todo lo que hay en este montaje salió de una ferretería o de un cajón de la cocina. Esto es lo que hace de verdad cada pieza.
-next_text: Volver a la historia
-next_href: index-es.html
-next_blurb: Yogur, el batidor, el corte, y una hora mirando el color.
-credit: Las fotos son todas de una misma tanda, en agosto de 2026. El batidor, los botes terminados y la segunda tanda se fotografiaron más tarde.
-contact_text: Preguntas, correcciones, o has construido uno tú mismo.
+main_id: parts
+credit: El esquema eléctrico lo dibujó el propio script de esquemas del sitio a partir de las piezas que se usaron de verdad, quitando las fotos de las piezas.
+contact_text: Preguntas, correcciones, o si tú también has construido uno.
 ---
 
-## De qué está hecha
+::: div.opening
+::: div.intro
+# Piezas y cableado
 
-Lo que gira es un taladro a batería. Va sujeto con una mordaza atornillada a una tabla de cortar, y es la tabla la que mantiene todo alineado sobre la olla. El cabezal del batidor es madera dura sobre un eje de acero, montado con tornillos en vez de encolado, que es justo la razón por la que lo hice en lugar de comprarlo.
+Todo lo que hay aquí salió de una ferretería o de un cajón de la cocina. Abajo está con qué se construyó cada máquina, cómo se cableó la primera y qué podía percibir cada una.
+:::
+:::
 
-La electrónica vive en una fiambrera de plástico transparente, sobre todo para poder ver si se ha prendido fuego algo. Del registro se encarga una Raspberry Pi. El botón amarillo grande corta la corriente del motor y nada del software puede pasar por encima de él.
+::: section.sec aria-labelledby=h-senses
+::: div.text
+## Qué podía percibir cada una {#h-senses}
+:::
+::: div.wide-table
+::: table.senses
+| Sentido | Beast 1 {construida en agosto} | Beast 2 {dibujada en octubre} | Beast 1.5 {de octubre a noviembre} |
+| Cuánta fuerza hace el motor | corriente del motor, lado de 12 V | {.drawn} medidor de potencia en la red | medidor de potencia en la red |
+| Temperatura de la olla | una sonda, durante la cocción | {.drawn} una sonda | termopar y una sonda |
+| Temperatura de la superficie | {.no} no | {.no} no | sensor de infrarrojos puntual |
+| Vista | {.no} no | {.drawn} cámara | cámara en un trípode pequeño |
+| Oído | {.no} no | {.drawn} micrófono | micrófono |
+:::
 
-![Taladro, tabla, caja, botón](images/beast-wide.jpg "El montaje sobre una encimera de cocina, con el taladro en su mordaza, la tabla de madera, la caja transparente de electrónica y una Raspberry Pi en la base.")
+{.small} La cursiva indica que se dibujó y se pidió, pero nunca se llegó a cablear.
+:::
+:::
 
-| Motor | Taladro a batería, sujeto, girando muy por debajo de su velocidad máxima |
-| Batidor | Madera dura y acero inoxidable, hecho y no comprado |
-| Calor | Placa, encendida y apagada por un regulador |
-| Estructura | Una tabla de cortar y una fiambrera de plástico |
-| Alimentación | Fuente conmutada de 12 V, de la pared |
-| Cerebro | Raspberry Pi, registrando en un CSV |
-| Sentido | Corriente y tensión mientras bate, una sonda en la olla mientras cuece |
-| Parada | Un botón grande, cableado directo |
+::: section.sec#beast-1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, agosto de 2026
 
-## Cómo está cableada
+## Taladro, tabla, caja, botón {#h-b1}
 
-Cuatro cables de señal y un bucle gordo. La Pi calcula con cuánta fuerza y en qué sentido, el puente en H es lo que de verdad empuja la corriente, y los dos nunca se tocan. Por nada que toque la Pi pasan más de unos pocos miliamperios.
+![Beast 1 entera.](images/beast-wide.jpg "Beast 1 sobre una encimera de cocina, el taladro en su mordaza sobre la tabla de madera, la caja transparente de electrónica y una Raspberry Pi en la base"){.fig-r}
 
-El botón es la pieza que merece la pena mirar. No está cableado a la Pi en absoluto. Está puesto dentro del circuito del motor y lo corta, así que ningún fallo de software puede convencerlo de no parar. Lo que la Pi sí puede hacer es darse cuenta. Si está pidiendo un treinta por ciento y el sensor le devuelve menos de doscientos miliamperios, deduce que el circuito está abierto y deja de pedir.
+Lo que gira es un taladro a batería, sujeto con una mordaza atornillada a una tabla de cortar que mantiene todo alineado sobre la olla. La electrónica va en una fiambrera transparente.
 
-El sensor está en ese mismo circuito, pero su parte lógica se alimenta de la Pi, y por eso sigue contestando cuando la alimentación está cortada. En eso consiste todo el truco de la comprobación del botón.
+::: dl.parts
+Motor | Taladro a batería, sujeto, girando muy por debajo de su velocidad máxima
+Controlador | Puente en H BTS7960 en cuatro pines de la Pi
+Sensor | Sensor de corriente INA260, leído por I2C
+Batidor | Brazos de madera dura y una abrazadera inoxidable sobre un eje de acero, todo atornillado
+Alimentación | Fuente conmutada de 12 V y un fusible de 15 A
+Cerebro | Raspberry Pi, registrando en un fichero CSV
+Calor | Una placa con su propio ajuste de 250 °F, unos 121 °C
+Sonda | Una sonda de temperatura en la olla durante la cocción
+Parada | Un botón amarillo grande, cableado directo
+:::
 
-![Esquema eléctrico](images/schematic-es.svg "Esquema eléctrico de la máquina de ghee. Una Raspberry Pi controla un puente en H BTS7960 por cuatro cables de señal y lee un sensor de corriente INA260 por I2C. Una fuente de 12 V, un fusible de 15 A, el botón de parada de emergencia y el sensor están en serie en el circuito del motor, que la Pi nunca toca.")
+El botón no está cableado a la Pi en absoluto. Está dentro del circuito del motor y lo corta, así que ningún fallo de software puede convencerlo de no parar. La Pi solo puede darse cuenta. Si pide un treinta por ciento y el sensor le devuelve menos de doscientos miliamperios, deduce que el circuito está abierto y deja de pedir.
+:::
+![La línea gruesa es el circuito del motor. Empieza en la fuente y da la vuelta pasando por el fusible, el botón amarillo y el sensor de corriente, y luego por el puente en H y el taladro. La Pi solo habla con el puente en H y con el sensor, y por eso el botón funciona aunque la Pi se haya colgado.](images/schematic-plain.svg "Cableado de Beast 1. Una Raspberry Pi controla un puente en H BTS7960 por cuatro cables de señal y lee un sensor de corriente INA260 por I2C. Una fuente de 12 voltios, un fusible de 15 amperios, el botón de parada y el sensor están en serie en el circuito del motor, que la Pi nunca toca"){.wiring}
+:::
 
-## Dónde se pone
+::: section.sec#beast-2 aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, octubre de 2026
 
-Encima del fregadero. La olla va dentro de la cubeta, encima se apoya una tapa plana con un agujero recortado para el eje, y todo lo que se escapa cae en un sitio donde da igual.
+## Solo en papel {#h-b2}
 
-Esta es la parte que nadie mete en el render. La mitad de construir algo en una cocina consiste en decidir adónde se le permite ir al estropicio.
+En el plan el taladro desaparece y una KitchenAid de 690 W va enchufada a un relé de red que la Pi puede conmutar. La corriente del motor en un circuito de 12 V había sido lo único que Beast 1 podía notar, así que su sitio lo ocupa un medidor de potencia en la red. De él sale la misma curva, con la tensión y el factor de potencia al lado.
 
-![Colocada, en plena tanda](images/rig-sink.jpg "El montaje sujeto en posición por encima del fregadero de la cocina con un portátil debajo mostrando gráficas en directo.")
+En el plan no había botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y la propia palanca de la batidora es una parada a la que ningún software llega. El plan de montaje tiene fecha del 22 de octubre, y Beast 2 nunca se construyó.
+:::
+:::
 
-## Qué vigila
+::: section.sec#beast-1-5 aria-labelledby=h-b15
+::: div.text
+{.dateline} Beast 1.5, de octubre a noviembre de 2026
 
-Mientras bate, corriente y tensión en la línea del motor, muestreadas más o menos una vez por segundo y escritas directamente a un fichero. Mientras cuece, en su lugar una sonda dentro de la olla, y el regulador va metiendo y quitando la placa para sostener el número.
+## La batidora, pieza a pieza {#h-b15}
 
-Ni micrófono ni cámara, que es lo siguiente que quiero arreglar. La apuesta hasta ahora era que si la carga por sí sola basta para encontrar el corte, lo demás puede esperar.
+En lugar de construir Beast 2 de una vez, fui añadiendo sus piezas a la batidora que ya estaba en la encimera, un aparato cada vez.
 
-![La traza en directo durante una tanda](images/laptop.jpg "La pantalla de un portátil mostrando dos gráficas en directo de las lecturas del motor sobre un registro de terminal que va pasando.")
+::: dl.parts
+Batido | La misma KitchenAid, en el relé
+Calor | Una placa de resistencia de 1100 W, en el relé
+Sentidos | Medidor de potencia en la red, un termopar y una sonda en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono
+Cerebro | Raspberry Pi 3
+Removido | Un removedor de pinza de una tienda de cocina
+:::
 
-## Qué decide
+Lo primero que se montó fue el watchdog. Con el mando de la placa al máximo, un programa que se colgara podía dejar el calor encendido. Así que el programa del fuego mantiene al día un fichero de latido, y un segundo programa en la misma Pi fuerza el relé a apagado y detiene el programa del fuego si ese latido pasa 10 segundos sin renovarse. En las pruebas cortó el relé en once segundos o menos todas las veces. Si la propia Pi se reinicia, una línea de su configuración de arranque mantiene el pin del relé a nivel bajo desde el primer instante, así que la placa sigue apagada hasta que algo la pida.
 
-Dos cosas. Si la carga ha subido y después ha bajado lo suficiente como para cantar el corte, y si la placa debe estar encendida o apagada para quedarse en 250 F.
+La parada del batido funciona con los vatios. Espera a que la potencia suba y se estabilice, y entonces para la batidora. Comparada después con cuatro tandas que yo había parado de oído, cayó entre 2 y 11 segundos de mi parada, con un desfase medio de 4,8 segundos.
 
-No sabe lo que es el yogur. No sabe lo que es la mantequilla. Sabe que un número subió durante un rato y después se fue cayendo, y que esa forma significa que el trabajo está terminado.
+La parada del ghee lleva una cuenta continua del tostado, calculada a partir del tiempo y la temperatura juntos, y apaga la placa al llegar a 7,5. La cuenta va en minutos a 248 °F, que son 120 °C, así que un minuto más frío cuenta menos, y 7,5 es donde terminaron mis mejores tandas. El 22 de noviembre lo hizo por sí sola a las 11:48:28.
 
-![Para qué sirve esa forma](images/batch-big.jpg "Dos botes altos de ghee cuajado y pálido con tapa de rosca y etiquetas transparentes sobre la barandilla de una terraza, con botes más pequeños de cierre de clip desenfocados por detrás.")
-
-
-## Qué viene después
-
-Cuatro sentidos en vez de uno.
-
-El taladro se va y su sitio lo ocupa una KitchenAid, enchufada a la red a través de un relé que la Pi puede conmutar con dos cables finos. La sonda de temperatura pasa de la placa a la Pi, que es lo que de verdad importa, porque una sonda que registra es una sonda que puedes poner en una gráfica. Una cámara para ver romperse la espuma. Un micrófono, porque una olla que ha dejado de chisporrotear suena distinto.
-
-El medidor de potencia es el que mantiene viva la historia de antes. La corriente en un circuito de doce voltios es lo único que esta máquina ha medido en su vida. Pasa el motor a la red y a ese sensor no le queda nada que leer, así que su sitio lo ocupa un medidor en la red y vuelve la misma curva, con la tensión y el factor de potencia al lado.
-
-En el dibujo no hay ningún botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y lo que corta la corriente será la palanca de la propia batidora, donde ningún software llega.
-
-Nada de esto está construido. Las piezas se pidieron en octubre.
-
-![Qué aspecto tiene la siguiente](images/beast2-es.svg "Esquema eléctrico preliminar de la segunda máquina de ghee, que está planeada pero no construida. Una Raspberry Pi lee una cámara OV5647, un micrófono USB y una sonda de temperatura DS18B20. Dos cables finos de la Pi conmutan un relé IoT en la línea de la red, y un medidor de potencia PZEM-004T devuelve las lecturas por USB. El relé alimenta al medidor y el medidor alimenta una batidora KitchenAid de 690 W.")
+Todo eso funciona en la Pi de la cocina y sigue funcionando cuando se cae la wifi. Claude es otra cosa. Funciona en los servidores de Anthropic, así que el 22 de noviembre la parte en la que escribía y arrancaba programas necesitaba internet. Los programas que dejó en la Pi no la necesitan, y tampoco la detección, las paradas ni el watchdog.
+:::
+:::

@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>La Bestia · Ghee hecho por una IA</title>
-<meta name="description" content="Un taladro a batería, una tabla de cortar, una placa y una Raspberry Pi. Qué hace cada pieza del montaje del ghee.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="La Bestia">
-<meta property="og:description" content="Un taladro a batería, una tabla de cortar y una Raspberry Pi. Qué hace cada pieza del montaje del ghee.">
+<title>Piezas y cableado · Ghee IA</title>
+<meta name="description" content="Con qué se hicieron Beast 1, Beast 2 y Beast 1.5, cómo se cableó la primera y qué podía percibir cada una.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Piezas y cableado">
+<meta property="og:description" content="Un taladro sobre una tabla de cortar, una máquina que se quedó en el papel y una batidora amasadora con cámara. Las piezas, el cableado y las paradas.">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-es.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast-es.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="La máquina del ghee, con las palabras La IA hace Ghee">
+<meta property="og:image:alt" content="La primera máquina del ghee, un taladro sujeto a una tabla de madera junto a una caja de electrónica">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
@@ -62,149 +62,112 @@
 <link rel="alternate" hreflang="x-default" href="https://mindtensorml.github.io/ai-ghee/beast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-classic.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "La Bestia",
-  "description": "Un taladro a batería, una tabla de cortar y una Raspberry Pi. Qué hace cada pieza del montaje del ghee.",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "es",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast-es.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
-<a class="skip" href="#story">Ir al contenido</a>
+<a class="skip" href="#parts">Ir a las piezas</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index-es.html">&lsaquo; La historia</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="Idioma, Español"><span class="here">Español</span></summary><ul lang="" role="list"><li><a class="lang" href="beast.html" lang="en" hreflang="en"><bdi dir="ltr">English</bdi></a></li><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-rw.html" lang="rw" hreflang="rw"><bdi dir="ltr">Ikinyarwanda</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-ru.html" lang="ru" hreflang="ru"><bdi dir="ltr">Русский</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-eu.html" lang="eu" hreflang="eu"><bdi dir="ltr">Euskara</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-ja.html" lang="ja" hreflang="ja"><bdi dir="ltr">日本語</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li><li><a class="lang" href="beast-ko.html" lang="ko" hreflang="ko"><bdi dir="ltr">한국어</bdi></a></li></ul></details></nav>
-  <a class="mark" href="index-es.html"><img src="logo.svg" alt="" width="24" height="24">La máquina</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">Ghee IA</a>
+  <nav class="links"><a href="index-es.html">La historia</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">El montaje</p>
-  <h1>La Bestia</h1>
-  <p class="standfirst">Todo lo que hay en este montaje salió de una ferretería o de un cajón de la cocina. Esto es lo que hace de verdad cada pieza.</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>Piezas y cableado</h1>
+<p>Todo lo que hay aquí salió de una ferretería o de un cajón de la cocina. Abajo está con qué se construyó cada máquina, cómo se cableó la primera y qué podía percibir cada una.</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>De qué está hecha</h2>
-    <p class="lead">Lo que gira es un taladro a batería. Va sujeto con una mordaza atornillada a una tabla de cortar, y es la tabla la que mantiene todo alineado sobre la olla. El cabezal del batidor es madera dura sobre un eje de acero, montado con tornillos en vez de encolado, que es justo la razón por la que lo hice en lugar de comprarlo.</p>
-    <p>La electrónica vive en una fiambrera de plástico transparente, sobre todo para poder ver si se ha prendido fuego algo. Del registro se encarga una Raspberry Pi. El botón amarillo grande corta la corriente del motor y nada del software puede pasar por encima de él.</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="El montaje sobre una encimera de cocina, con el taladro en su mordaza, la tabla de madera, la caja transparente de electrónica y una Raspberry Pi en la base." loading="lazy" decoding="async">
-      <figcaption>Taladro, tabla, caja, botón</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">Motor</span><span class="v">Taladro a batería, sujeto, girando muy por debajo de su velocidad máxima</span></li>
-      <li><span class="k">Batidor</span><span class="v">Madera dura y acero inoxidable, hecho y no comprado</span></li>
-      <li><span class="k">Calor</span><span class="v">Placa, encendida y apagada por un regulador</span></li>
-      <li><span class="k">Estructura</span><span class="v">Una tabla de cortar y una fiambrera de plástico</span></li>
-      <li><span class="k">Alimentación</span><span class="v">Fuente conmutada de 12 V, de la pared</span></li>
-      <li><span class="k">Cerebro</span><span class="v">Raspberry Pi, registrando en un CSV</span></li>
-      <li><span class="k">Sentido</span><span class="v">Corriente y tensión mientras bate, una sonda en la olla mientras cuece</span></li>
-      <li><span class="k">Parada</span><span class="v">Un botón grande, cableado directo</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">Qué podía percibir cada una</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">Sentido</th><th scope="col">Beast 1<span>construida en agosto</span></th><th scope="col">Beast 2<span>dibujada en octubre</span></th><th scope="col">Beast 1.5<span>de octubre a noviembre</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Cuánta fuerza hace el motor</th><td>corriente del motor, lado de 12 V</td><td class="drawn">medidor de potencia en la red</td><td>medidor de potencia en la red</td></tr>
+<tr><th scope="row">Temperatura de la olla</th><td>una sonda, durante la cocción</td><td class="drawn">una sonda</td><td>termopar y una sonda</td></tr>
+<tr><th scope="row">Temperatura de la superficie</th><td class="no">no</td><td class="no">no</td><td>sensor de infrarrojos puntual</td></tr>
+<tr><th scope="row">Vista</th><td class="no">no</td><td class="drawn">cámara</td><td>cámara en un trípode pequeño</td></tr>
+<tr><th scope="row">Oído</th><td class="no">no</td><td class="drawn">micrófono</td><td>micrófono</td></tr>
+</tbody>
+</table>
+<p class="small">La cursiva indica que se dibujó y se pidió, pero nunca se llegó a cablear.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>Cómo está cableada</h2>
-    <p>Cuatro cables de señal y un bucle gordo. La Pi calcula con cuánta fuerza y en qué sentido, el puente en H es lo que de verdad empuja la corriente, y los dos nunca se tocan. Por nada que toque la Pi pasan más de unos pocos miliamperios.</p>
-    <p>El botón es la pieza que merece la pena mirar. No está cableado a la Pi en absoluto. Está puesto dentro del circuito del motor y lo corta, así que ningún fallo de software puede convencerlo de no parar. Lo que la Pi sí puede hacer es darse cuenta. Si está pidiendo un treinta por ciento y el sensor le devuelve menos de doscientos miliamperios, deduce que el circuito está abierto y deja de pedir.</p>
-    <p>El sensor está en ese mismo circuito, pero su parte lógica se alimenta de la Pi, y por eso sigue contestando cuando la alimentación está cortada. En eso consiste todo el truco de la comprobación del botón.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-es-narrow.svg" width="460" height="900">
-          <img src="images/schematic-es.svg" width="1120" height="740" alt="Esquema eléctrico de la máquina de ghee. Una Raspberry Pi controla un puente en H BTS7960 por cuatro cables de señal y lee un sensor de corriente INA260 por I2C. Una fuente de 12 V, un fusible de 15 A, el botón de parada de emergencia y el sensor están en serie en el circuito del motor, que la Pi nunca toca." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Esquema eléctrico</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Beast 1, agosto de 2026</p>
+<h2 id="h-b1">Taladro, tabla, caja, botón</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="Beast 1 sobre una encimera de cocina, el taladro en su mordaza sobre la tabla de madera, la caja transparente de electrónica y una Raspberry Pi en la base" width="1200" height="1600" loading="lazy">
+    <figcaption>Beast 1 entera.</figcaption>
+  </figure>
+<p>Lo que gira es un taladro a batería, sujeto con una mordaza atornillada a una tabla de cortar que mantiene todo alineado sobre la olla. La electrónica va en una fiambrera transparente.</p>
+<dl class="parts">
+<dt>Motor</dt><dd>Taladro a batería, sujeto, girando muy por debajo de su velocidad máxima</dd>
+<dt>Controlador</dt><dd>Puente en H BTS7960 en cuatro pines de la Pi</dd>
+<dt>Sensor</dt><dd>Sensor de corriente INA260, leído por I2C</dd>
+<dt>Batidor</dt><dd>Brazos de madera dura y una abrazadera inoxidable sobre un eje de acero, todo atornillado</dd>
+<dt>Alimentación</dt><dd>Fuente conmutada de 12 V y un fusible de 15 A</dd>
+<dt>Cerebro</dt><dd>Raspberry Pi, registrando en un fichero CSV</dd>
+<dt>Calor</dt><dd>Una placa con su propio ajuste de 250 °F, unos 121 °C</dd>
+<dt>Sonda</dt><dd>Una sonda de temperatura en la olla durante la cocción</dd>
+<dt>Parada</dt><dd>Un botón amarillo grande, cableado directo</dd>
+</dl>
+<p>El botón no está cableado a la Pi en absoluto. Está dentro del circuito del motor y lo corta, así que ningún fallo de software puede convencerlo de no parar. La Pi solo puede darse cuenta. Si pide un treinta por ciento y el sensor le devuelve menos de doscientos miliamperios, deduce que el circuito está abierto y deja de pedir.</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Cableado de Beast 1. Una Raspberry Pi controla un puente en H BTS7960 por cuatro cables de señal y lee un sensor de corriente INA260 por I2C. Una fuente de 12 voltios, un fusible de 15 amperios, el botón de parada y el sensor están en serie en el circuito del motor, que la Pi nunca toca" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>La línea gruesa es el circuito del motor. Empieza en la fuente y da la vuelta pasando por el fusible, el botón amarillo y el sensor de corriente, y luego por el puente en H y el taladro. La Pi solo habla con el puente en H y con el sensor, y por eso el botón funciona aunque la Pi se haya colgado.</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>Dónde se pone</h2>
-    <p>Encima del fregadero. La olla va dentro de la cubeta, encima se apoya una tapa plana con un agujero recortado para el eje, y todo lo que se escapa cae en un sitio donde da igual.</p>
-    <p>Esta es la parte que nadie mete en el render. La mitad de construir algo en una cocina consiste en decidir adónde se le permite ir al estropicio.</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="El montaje sujeto en posición por encima del fregadero de la cocina con un portátil debajo mostrando gráficas en directo." loading="lazy" decoding="async">
-      <figcaption>Colocada, en plena tanda</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Beast 2, octubre de 2026</p>
+<h2 id="h-b2">Solo en papel</h2>
+<p>En el plan el taladro desaparece y una KitchenAid de 690 W va enchufada a un relé de red que la Pi puede conmutar. La corriente del motor en un circuito de 12 V había sido lo único que Beast 1 podía notar, así que su sitio lo ocupa un medidor de potencia en la red. De él sale la misma curva, con la tensión y el factor de potencia al lado.</p>
+<p>En el plan no había botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y la propia palanca de la batidora es una parada a la que ningún software llega. El plan de montaje tiene fecha del 22 de octubre, y Beast 2 nunca se construyó.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>Qué vigila</h2>
-    <p>Mientras bate, corriente y tensión en la línea del motor, muestreadas más o menos una vez por segundo y escritas directamente a un fichero. Mientras cuece, en su lugar una sonda dentro de la olla, y el regulador va metiendo y quitando la placa para sostener el número.</p>
-    <p>Ni micrófono ni cámara, que es lo siguiente que quiero arreglar. La apuesta hasta ahora era que si la carga por sí sola basta para encontrar el corte, lo demás puede esperar.</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="La pantalla de un portátil mostrando dos gráficas en directo de las lecturas del motor sobre un registro de terminal que va pasando." loading="lazy" decoding="async">
-      <figcaption>La traza en directo durante una tanda</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Beast 1.5, de octubre a noviembre de 2026</p>
+<h2 id="h-b15">La batidora, pieza a pieza</h2>
+<p>En lugar de construir Beast 2 de una vez, fui añadiendo sus piezas a la batidora que ya estaba en la encimera, un aparato cada vez.</p>
+<dl class="parts">
+<dt>Batido</dt><dd>La misma KitchenAid, en el relé</dd>
+<dt>Calor</dt><dd>Una placa de resistencia de 1100 W, en el relé</dd>
+<dt>Sentidos</dt><dd>Medidor de potencia en la red, un termopar y una sonda en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono</dd>
+<dt>Cerebro</dt><dd>Raspberry Pi 3</dd>
+<dt>Removido</dt><dd>Un removedor de pinza de una tienda de cocina</dd>
+</dl>
+<p>Lo primero que se montó fue el watchdog. Con el mando de la placa al máximo, un programa que se colgara podía dejar el calor encendido. Así que el programa del fuego mantiene al día un fichero de latido, y un segundo programa en la misma Pi fuerza el relé a apagado y detiene el programa del fuego si ese latido pasa 10 segundos sin renovarse. En las pruebas cortó el relé en once segundos o menos todas las veces. Si la propia Pi se reinicia, una línea de su configuración de arranque mantiene el pin del relé a nivel bajo desde el primer instante, así que la placa sigue apagada hasta que algo la pida.</p>
+<p>La parada del batido funciona con los vatios. Espera a que la potencia suba y se estabilice, y entonces para la batidora. Comparada después con cuatro tandas que yo había parado de oído, cayó entre 2 y 11 segundos de mi parada, con un desfase medio de 4,8 segundos.</p>
+<p>La parada del ghee lleva una cuenta continua del tostado, calculada a partir del tiempo y la temperatura juntos, y apaga la placa al llegar a 7,5. La cuenta va en minutos a 248 °F, que son 120 °C, así que un minuto más frío cuenta menos, y 7,5 es donde terminaron mis mejores tandas. El 22 de noviembre lo hizo por sí sola a las 11:48:28.</p>
+<p>Todo eso funciona en la Pi de la cocina y sigue funcionando cuando se cae la wifi. Claude es otra cosa. Funciona en los servidores de Anthropic, así que el 22 de noviembre la parte en la que escribía y arrancaba programas necesitaba internet. Los programas que dejó en la Pi no la necesitan, y tampoco la detección, las paradas ni el watchdog.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>Qué decide</h2>
-    <p>Dos cosas. Si la carga ha subido y después ha bajado lo suficiente como para cantar el corte, y si la placa debe estar encendida o apagada para quedarse en 250 F.</p>
-    <p>No sabe lo que es el yogur. No sabe lo que es la mantequilla. Sabe que un número subió durante un rato y después se fue cayendo, y que esa forma significa que el trabajo está terminado.</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="Dos botes altos de ghee cuajado y pálido con tapa de rosca y etiquetas transparentes sobre la barandilla de una terraza, con botes más pequeños de cierre de clip desenfocados por detrás." loading="lazy" decoding="async">
-      <figcaption>Para qué sirve esa forma</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>Qué viene después</h2>
-    <p>Cuatro sentidos en vez de uno.</p>
-    <p>El taladro se va y su sitio lo ocupa una KitchenAid, enchufada a la red a través de un relé que la Pi puede conmutar con dos cables finos. La sonda de temperatura pasa de la placa a la Pi, que es lo que de verdad importa, porque una sonda que registra es una sonda que puedes poner en una gráfica. Una cámara para ver romperse la espuma. Un micrófono, porque una olla que ha dejado de chisporrotear suena distinto.</p>
-    <p>El medidor de potencia es el que mantiene viva la historia de antes. La corriente en un circuito de doce voltios es lo único que esta máquina ha medido en su vida. Pasa el motor a la red y a ese sensor no le queda nada que leer, así que su sitio lo ocupa un medidor en la red y vuelve la misma curva, con la tensión y el factor de potencia al lado.</p>
-    <p>En el dibujo no hay ningún botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y lo que corta la corriente será la palanca de la propia batidora, donde ningún software llega.</p>
-    <p>Nada de esto está construido. Las piezas se pidieron en octubre.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-es-narrow.svg" width="460" height="1020">
-          <img src="images/beast2-es.svg" width="1120" height="740" alt="Esquema eléctrico preliminar de la segunda máquina de ghee, que está planeada pero no construida. Una Raspberry Pi lee una cámara OV5647, un micrófono USB y una sonda de temperatura DS18B20. Dos cables finos de la Pi conmutan un relé IoT en la línea de la red, y un medidor de potencia PZEM-004T devuelve las lecturas por USB. El relé alimenta al medidor y el medidor alimenta una batidora KitchenAid de 690 W." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Qué aspecto tiene la siguiente</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index-es.html">&lsaquo; Volver a la historia</a>
-    <p>Yogur, el batidor, el corte, y una hora mirando el color.</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>Las fotos son todas de una misma tanda, en agosto de 2026. El batidor, los botes terminados y la segunda tanda se fotografiaron más tarde.</p>
-  <p class="contact">Preguntas, correcciones, o has construido uno tú mismo. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
+<footer>
+  <p>El esquema eléctrico lo dibujó el propio script de esquemas del sitio a partir de las piezas que se usaron de verdad, quitando las fotos de las piezas.</p>
+  <p class="contact">Preguntas, correcciones, o si tú también has construido uno. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
   <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
 
