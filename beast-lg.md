@@ -1,94 +1,115 @@
 ---
 output: beast-lg.html
-skip_text: Genda ku bikwatibwako
-lang_label: Olulimi
+layout: v3
+title: Ebitundu n'okuyunga waya · AI Ghee
+description: Beast 1, Beast 2 ne Beast 1.5 zaakolebwa mu ki, engeri esooka gye yayungibwamu waya, ne buli emu kye yasobola okuwulira.
+og_type: website
+og_title: Ebitundu n'okuyunga waya
+og_description: Drill ku lubaawo olusalirako, ekyuma ekyasigala ku lupapula, ne mixer erina kamera. Ebitundu, waya, n'engeri buli kimu gye kyayimirizibwanga.
+schema_image: images/beast.jpg
+og_image: images/card-lg.jpg
+og_image_alt: Ekyuma ky'omuzigo ekyasooka, drill enywezeddwa ku lubaawo olw'omuti okumpi n'essanduuko ya electronics
+og_url: https://mindtensorml.github.io/ai-ghee/beast-lg.html
+skip_text: Genda ku bitundu
 lang: lg
 stem: beast
 locale: lg_UG
-title: Ensolo · Omuzigo gwa AI
-description: Cordless drill, olubaawo olusalirako, hotplate ne Raspberry Pi. Buli kitundu ky'ekyuma ky'omuzigo kikola ki.
-og_title: Ensolo
-og_description: Cordless drill, olubaawo olusalirako ne Raspberry Pi. Buli kitundu ky'ekyuma ky'omuzigo kikola ki.
-schema_image: images/beast.jpg
-og_image_alt: Ekyuma ky'omuzigo, nga kiriko ebigambo AI yakola Ghee
-og_image: images/card-lg.jpg
-og_url: https://mindtensorml.github.io/ai-ghee/beast-lg.html
-mark: Ekyuma
+lang_label: Olulimi
+mark: AI Ghee
 nav_text: Olugero
 nav_href: index-lg.html
-nav_side: left
-kicker: Enzimba
-headline: Ensolo
-standfirst: Byonna ebiri ku kyuma kino byava mu dduuka ly'ebyuma oba mu kabada k'omu ffumbiro. Buli kitundu kikola ki, kiri wano.
-next_text: Ddayo ku lugero
-next_href: index-lg.html
-next_blurb: Amata agakutte, ekisundo, akadde omuzigo lwe gwavaayo, n'essaawa emu ng'otunuulira langi.
-credit: Ebifaananyi byonna byakubibwa mu kusunda okumu mu August 2026. Ebifaananyi by'ekisundo, eby'eccupa ez'omuzigo omuweze n'eby'omulundi ogwokubiri byakubibwa oluvannyuma.
+main_id: parts
+credit: Ekifaananyi ky'okuyunga waya kyakubibwa script ya schematic ey'omukutu guno, okuva ku bitundu ebyakozesebwa ddala, nga ebifaananyi by'ebitundu biggyiddwamu.
 contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga kino.
 ---
 
-## Kyakolebwa ku ki
+::: div.opening
+::: div.intro
+# Ebitundu n'okuyunga waya
 
-Cordless drill ekola omulimu gw'okwetooloosa. Etudde mu clamp enywezebbwa ku lubaawo olusalirako. Olubaawo lwe lukuuma byonna nga bisimbiddwa bulungi waggulu w'entamu. Omutwe gw'ekisundo gwa muti omukalubo ku muggo gwa stainless steel, nga gunywezebbwa sikuluvu so si gaamu. Eyo nsonga lwaki nnakikola nzennyini mu kifo ky'okukigula.
+Buli kimu wano kyava mu dduuka ly'ebyuma oba mu kabada k'omu ffumbiro. Wansi waliwo buli kyuma kye kyazimbibwamu, engeri ekisooka gye kyayungibwamu waya, ne buli kimu kye kyasobola okuwulira.
+:::
+:::
 
-Electronics ziri mu ssanduuko ya pulasitiika entangaavu ey'okuterekamu emmere, okusinga olw'okusobola okulaba oba waliwo ekikwatidde omuliro. Raspberry Pi ye awandiika log. Ebbatani eddene erya kyenvu lisala amasannyalaze agagenda ku motor, era tewali kya software kisobola okulikyusa.
+::: section.sec aria-labelledby=h-senses
+::: div.text
+## Buli kimu kye kyasobola okuwulira {#h-senses}
+:::
+::: div.wide-table
+::: table.senses
+| Okuwulira | Beast 1 {yazimbibwa Agusito} | Beast 2 {ku lupapula, Okitobba} | Beast 1.5 {Okitobba okutuuka Novemba} |
+| Motor bw'esika ennyo | current ya motor, ku ludda lwa 12 V | {.drawn} power meter ku masannyalaze ag'ekisenge | power meter ku masannyalaze ag'ekisenge |
+| Ebbugumu mu ntamu | probe, nga efumba | {.drawn} probe | thermocouple ne probe |
+| Ebbugumu ku ngulu | {.no} nedda | {.no} nedda | sensor ya infrared |
+| Amaaso | {.no} nedda | {.drawn} kamera | kamera ku kantu ak'amagulu asatu |
+| Amatu | {.no} nedda | {.drawn} maayikolofooni | maayikolofooni |
+:::
 
-![Drill, olubaawo, essanduuko, ebbatani](images/beast-wide.jpg "Ekyuma ku kaawunta y'omu ffumbiro, nga kiraga drill mu clamp, olubaawo olw'omuti, essanduuko entangaavu erimu electronics ne Raspberry Pi wansi.")
+{.small} Ebiri mu nnukuta ezeesulise byakubibwa ku lupapula ne bigulibwa, naye tebyayungibwa.
+:::
+:::
 
-| Motor | Cordless drill, nga enywezebbwa mu clamp, era nga ekola wansi nnyo w'amaanyi gaayo gonna |
-| Ekisundo | Omuti omukalubo ne stainless steel, nnakikola so saakigula |
-| Ebbugumu | Hotplate, nga AC regulator egikoleeza n'egizikiza |
-| Omubiri | Olubaawo olusalirako n'essanduuko ya pulasitiika |
-| Amasannyalaze | 12 V switch mode supply, nga eva ku kisenge |
-| Obwongo | Raspberry Pi, nga awandiika mu CSV |
-| Okuwulira | Current ne voltage nga kisunda, probe mu ntamu nga kifumba |
-| Okuyimiriza | Ebbatani limu eddene, nga liyungibwa butereevu |
+::: section.sec#beast-1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, Agusito 2026
 
-## Engeri gye kiyungibwa
+## Drill, olubaawo, essanduuko, ebbatani {#h-b1}
 
-Waya nnya za signal, ne loop emu ennene ya motor. Pi ye asalawo amaanyi meka n'oludda ki, H bridge ye esindika current yennyini, era ebibiri tebituukagana. Waya yonna Pi akwatako eyitamu current entonotono nnyo.
+![Beast 1 yonna.](images/beast-wide.jpg "Beast 1 ku kaawunta y'omu ffumbiro, drill mu clamp yaayo ku lubaawo olw'omuti, essanduuko entangaavu erimu electronics ne Raspberry Pi wansi"){.fig-r}
 
-Ekitundu ekisaanira okutunuulirwa ye bbatani. Teriyungibwa ku Pi n'akatono. Libeera mu loop ya motor, era lye lisala loop, kale tewali nsobi ya software eyinza okulisendasenda obutayimirira. Kye Pi asobola kwe kukitegeera. Bw'aba asaba ebitundu 30 ku kikumi ate sensor n'eddamu n'ekiri wansi wa 200 mA, ategeera nti loop eggule. Alekera awo okusaba.
+Drill ya bbaatule y'ekola okwetooloola. Ekwatiddwa mu clamp enywezeddwa ku lubaawo olusalirako, olukuuma buli kimu nga kyenkanankana waggulu w'entamu. Electronics ziri mu ssanduuko ya pulasitiika entangaavu ey'emmere.
 
-Sensor eri ku loop y'emu, naye oludda lwayo olulowooza lufuna amasannyalaze okuva ku Pi. Kyekyo ekigireetera okuddamu ne bwe supply eba nga ezikidde. Obukodyo bwonna obw'okukebera bbatani buli mu kyo.
+::: dl.parts
+Motor | Drill ya bbaatule, mu clamp, ng'ekola wansi nnyo w'amaanyi gaayo gonna
+Driver | H bridge ya BTS7960 ku pini nnya eza Pi
+Sensor | Sensor ya current eya INA260, esomebwa ng'eyita mu I2C
+Ekisundo | Emikono gy'omuti omukalubo n'olukoba lwa stainless ku muggo gw'ekyuma, nga binywezeddwa ne sikuluvu
+Amasannyalaze | Supply ya 12 V eya switch mode ne fyuuzi ya 15 A
+Obwongo | Raspberry Pi, ng'ewandiika mu fayiro ya CSV
+Ebbugumu | Hotplate ku 250 °F eyagiteereddwako, kwe kugamba 121 °C
+Probe | Probe y'ebbugumu mu ntamu nga efumba
+Okuyimiriza | Ebbatani limu eddene erya kyenvu, eriyungiddwa butereevu
+:::
 
-![Enkola y'okuyungibwa](images/schematic-lg.svg "Diagram y'ekyuma ky'omuzigo. Raspberry Pi akoleeza H bridge ya BTS7960 ng'ayita mu waya nnya za signal, era asoma sensor ya current ya INA260 ng'ayita mu I2C. Supply ya 12 V, fyuuzi ya 15 A, ebbatani ery'okuyimiriza mu kabenje ne sensor byonna biyungibwa olukalala lumu mu loop ya motor, loop Pi atakwatako n'akatono.")
+Ebbatani teriyungiddwa ku Pi n'akatono. Liri mu loop ya motor era likutula loop eyo, kale tewali nsobi ya software esobola kulisendasenda obutayimiriza. Pi esobola kukimanya kyokka. Bw'esaba ebitundu 30 ku kikumi ate sensor n'eddamu nti current eri wansi wa 200 mA, etegeera nti loop nzigule, n'elekera awo okusaba.
+:::
+![Olunyiriri olugazi ye loop ya motor. Tandikira ku supply, oyitire mu fyuuzi, mu bbatani erya kyenvu ne mu sensor ya current, oluvannyuma mu H bridge ne mu drill. Pi eyogera ne H bridge ne sensor byokka, era eyo y'ensonga lwaki okunyiga ebbatani kukola ne bwe Pi eba ng'ekwamye.](images/schematic-plain.svg "Okuyunga waya kwa Beast 1. Raspberry Pi efuga H bridge ya BTS7960 ng'eyita mu waya nnya eza signal, era esoma sensor ya current eya INA260 ng'eyita mu I2C. Supply ya volt 12, fyuuzi ya amp 15, ebbatani ery'okuyimiriza ne sensor biri ku lunyiriri lumu mu loop ya motor, Pi gy'etakwatako n'akatono"){.wiring}
+:::
 
-## Kiteekebwa wa
+::: section.sec#beast-2 aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, Okitobba 2026
 
-Waggulu wa sinki. Entamu egenda mu sinki, ekisaanikira ekitereevu ekiriko ekituli ky'omuggo kitudde waggulu, era buli kifuluma kigwa mu kifo ekitali kya nsonga.
+## Ku lupapula kwokka {#h-b2}
 
-Ekitundu kino tewali akiteeka mu bifaananyi ebirangirira. Ekitundu kimu ku bibiri eby'okuzimba ekintu mu ffumbiro kiri mu kusalawo akasasiro akakkirizibwa okugenda wa.
+Mu nteekateeka drill evaawo, mixer ya KitchenAid ya 690 W n'etuula ku relay y'amasannyalaze ag'ekisenge Pi gy'esobola okukoleeza n'okuzikiza. Current ya motor ku loop ya 12 V ye yali ekintu kyokka Beast 1 kye yasobola okuwulira, kale power meter ku masannyalaze ag'ekisenge y'etwala ekifo kyayo. Enkula y'emu ekomawo okuva mu yo, nga voltage ne power factor bigattiddwako.
 
-![Mu kifo kyakyo, nga kikola](images/rig-sink.jpg "Ekyuma nga kinywezebbwa mu kifo kyakyo waggulu wa sinki y'omu ffumbiro, nga wansi waliwo laptop eraga plots eziri mu kukola.")
+Mu nteekateeka temwali bbatani erya kimyufu. Outlets za relay zisigala nga tezirina masannyalaze okutuusa Pi lw'ezisaba, ate lever ya mixer yennyini kye kiyimiriza software yonna ky'etasobola kutuukako. Enteekateeka y'okuzimba eriko olunaku 22 Okitobba, era Beast 2 teyazimbibwa.
+:::
+:::
 
-## Ki kye kyetegereza
+::: section.sec#beast-1-5 aria-labelledby=h-b15
+::: div.text
+{.dateline} Beast 1.5, Okitobba okutuuka Novemba 2026
 
-Nga kisunda, current ne voltage ku layini ya motor, nga kipima omulundi gumu buli ssekonda era nga kiwandiika butereevu mu fayiro. Nga kifumba, probe mu ntamu, era regulator ekoleeza n'ezikiza hotplate okukuuma namba.
+## Mixer, ekitundu kimu kimu {#h-b15}
 
-Tewali maayikolofooni, tewali kamera, era ekyo kye kyaddako okutereezebwa. Okutuusa kaakano, nnasuubira nti omugugu gwokka bwe gusobola okuzuula omuzigo lwe guvaayo, ebirala biyinza okulindirira.
+Mu kifo ky'okuzimba Beast 2 omulundi gumu, ebitundu byayo nnabigattanga ku mixer eyali edda ku kaawunta, kimu ku kimu.
 
-![Trace eyita mu kiseera ky'okukola](images/laptop.jpg "Skrini ya laptop eraga plots bbiri eziri mu kukola ez'ebipimo bya motor, waggulu wa terminal log egenda etambula.")
+::: dl.parts
+Okusunda | KitchenAid y'emu, ku relay
+Ebbugumu | Hotplate ya koyilo ya 1100 W, ku relay
+Okuwulira | Power meter ku masannyalaze ag'ekisenge, thermocouple ne probe mu ntamu, sensor ya infrared, kamera, maayikolofooni
+Obwongo | Raspberry Pi 3
+Okutabula | Ekitabuzi ekinywezebwa ku mugo, okuva mu dduuka ly'ebintu by'omu ffumbiro
+:::
 
-## Ki kye kisalawo
+Watchdog ye yasooka okuteekebwamu nga tewannaba kirala kyonna. Ng'ekikyusa kya hotplate kyennyini kiri ku maanyi gonna, pulogulaamu eyandikwamye yandirese ebbugumu nga likoledde. Kale pulogulaamu efuga hotplate ezza buggya fayiro ya heartbeat buli kaseera, ate pulogulaamu eyookubiri ku Pi y'emu n'ezikiza relay era n'eyimiriza pulogulaamu ya hotplate singa heartbeat eyo emala ssekonda 10 nga tezziddwa buggya. Mu kugezesa yasala relay mu ssekonda ezitasukka kkumi n'emu buli mulundi. Pi yennyini bw'eddamu okutandika, olunyiriri mu nteekateeka zaayo ez'okutandika lukuuma pini ya relay wansi okuva ku kaseera akasooka, kale hotplate esigala nga nzikize okutuusa ekintu lwe kigisaba.
 
-Bintu bibiri. Oba omugugu gulinnye n'oluvannyuma gugudde okumala okukakasa nti omuzigo gwavuddeyo, n'oba hotplate erina kukoleezebwa oba kuzikizibwa okusigala ku 250 F.
+Okuyimiriza okusunda kukola ku watts. Kulindirira amaanyi galinnye ne gatereera, olwo ne kuyimiriza mixer. Bwe nnakugeraageranya oluvannyuma ku mirundi ena gye nnali nnayimiriza nga mpuliriza, kwayimiriza wakati wa ssekonda 2 ne 11 okuva ku we nnayimiriza nze, nga ku kigero ssekonda 4.8.
 
-Tekimanyi amata agakutte. Tekimanyi n'omuzigo. Ekimanyi kiri nti namba yalinnya okumala akadde, oluvannyuma n'egwa, era nti enkula eyo etegeeza nti omulimu guweze.
+Okuyimiriza omuzigo kubala okufuuka bbulawuni, nga kukozesa obudde n'ebbugumu awamu, era kuzikiza hotplate ku 7.5. Okubala kuli mu ddakiika ku 248 °F, kwe kugamba 120 °C, kale eddakiika ey'ebbugumu eritono ebalibwa ng'entono, era 7.5 we waakoma emirundi gyange egyasinga obulungi. Nga 22 Novemba kwakikola kwokka ku 11:48:28.
 
-![Enkula eyo kye kikola](images/batch-big.jpg "Eccupa bbiri empanvu z'omuzigo ogukutte ogwa kyenvu okumpi n'omweru, nga zirina ebisaanikira ebizingibwa n'ebipande ebitangaavu, nga ziyimiridde ku lubaawo lw'olubalaza, n'eccupa entono ez'ebisaanikira ebikwata nga zitalabika bulungi emabega.")
-
-
-## Ki kye kiddako
-
-Engeri nnya z'okuwulira mu kifo ky'emu.
-
-Drill egenda, KitchenAid n'etwala ekifo kyayo. Ekola ku masannyalaze ag'ekisenge ng'eyita mu relay gye Pi asobola okukoleeza ng'akozesa waya bbiri entonotono. Probe y'ebbugumu eva ku hotplate n'egenda ku Pi. Ekyo kye kitundu ekikulu, kubanga probe ewandiika log ye probe gy'osobola okuteeka mu plot. Kamera ey'okulaba ejjovu nga ligwa. Maayikolofooni, kubanga entamu etakyabwatuka evuga mu ngeri endala.
-
-Power meter ye ekuuma olugero olw'edda nga lukyaliwo. Ekyuma kino kyawuliranga kimu kyokka, current ku loop ya 12 V. Motor bw'eteekebwa ku masannyalaze ag'ekisenge, sensor eyo tesigala na kintu kyonna ky'esoma. Kale mita eri ku masannyalaze etwala ekifo kyayo, era enkula y'emu n'ekomawo, nga voltage ne power factor bigattiddwako.
-
-Ku diagram tewali bbatani erya myufu. Outlets za relay zisigala nga zizikidde okutuusa Pi lw'azisaba. Ate lever ya mixer yennyini enaayimiriza ekyuma, era tewali software esobola okugituukako.
-
-Tewali kimu ku bino ekikoleddwa. Ebitundu byalagizibwa mu October.
-
-![Ekiddako bwe kifaanana](images/beast2-lg.svg "Diagram y'ekyuma ky'omuzigo eky'okubiri, nga bwe kiteekateekeddwa naye nga tekinnakolebwa. Raspberry Pi asoma kamera ya OV5647, maayikolofooni ya USB ne probe ya DS18B20 epima ebbugumu. Waya bbiri entonotono okuva ku Pi zikoleeza relay ya IoT eri ku layini y'amasannyalaze ag'ekisenge, era power meter ya PZEM-004T eddiza ebipimo ng'eyita mu USB. Relay ewa meter amasannyalaze, ate meter n'egawa mixer ya KitchenAid ya 690 W.")
+Ebyo byonna bikola ku Pi eri mu ffumbiro, era bigenda mu maaso n'okukola ne Wi-Fi bw'evaako. Claude wa njawulo. Akolera ku servers za Anthropic, kale nga 22 Novemba ekitundu mwe yawandiikira n'atandika pulogulaamu kyali kyetaaga yintaneeti. Pulogulaamu ze yaleka ku Pi tezigyetaaga, era bwe kityo bwe kiri n'okuwulira, okuyimiriza ne watchdog.
+:::
+:::
