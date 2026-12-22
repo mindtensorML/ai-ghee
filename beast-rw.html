@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Beast · AI Ghee</title>
-<meta name="description" content="Perceuse ya batiri, urubaho rw&#x27;igikoni, réchaud na Raspberry Pi. Icyo igice cyose cya rig ya ghee gikora.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="The Beast">
-<meta property="og:description" content="Perceuse ya batiri, urubaho rw&#x27;igikoni na Raspberry Pi. Icyo igice cyose cya rig ya ghee gikora.">
+<title>Ibice n&#x27;insinga · AI Ghee</title>
+<meta name="description" content="Icyo Beast 1, Beast 2 na Beast 1.5 zari zigizwe na cyo, uko iya mbere yari ihujwe n&#x27;insinga, n&#x27;icyo buri imwe yashoboraga kumva.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ibice n&#x27;insinga">
+<meta property="og:description" content="Perceuse iri ku rubaho rw&#x27;igikoni, imashini yagumye ku mpapuro, na mixer ifite caméra. Ibice, insinga n&#x27;uburyo bwo guhagarara.">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-rw.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast-rw.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Imashini ya ghee, yanditseho AI irakora Ghee">
+<meta property="og:image:alt" content="Imashini ya mbere ya ghee, perceuse ifatirijwe ku rubaho rw&#x27;ibiti iruhande rw&#x27;agasanduku k&#x27;électronique">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="rw_RW">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
@@ -62,148 +62,111 @@
 <link rel="alternate" hreflang="x-default" href="https://mindtensorml.github.io/ai-ghee/beast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-classic.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "The Beast",
-  "description": "Perceuse ya batiri, urubaho rw'igikoni na Raspberry Pi. Icyo igice cyose cya rig ya ghee gikora.",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "rw",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast-rw.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
-<a class="skip" href="#story">Simbukira ku bikubiyemo</a>
+<a class="skip" href="#parts">Simbukira ku bice</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index-rw.html">&lsaquo; Inkuru</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="Ururimi, Ikinyarwanda"><span class="here">Ikinyarwanda</span></summary><ul lang="" role="list"><li><a class="lang" href="beast.html" lang="en" hreflang="en"><bdi dir="ltr">English</bdi></a></li><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-ru.html" lang="ru" hreflang="ru"><bdi dir="ltr">Русский</bdi></a></li><li><a class="lang" href="beast-es.html" lang="es" hreflang="es"><bdi dir="ltr">Español</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-eu.html" lang="eu" hreflang="eu"><bdi dir="ltr">Euskara</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-ja.html" lang="ja" hreflang="ja"><bdi dir="ltr">日本語</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li><li><a class="lang" href="beast-ko.html" lang="ko" hreflang="ko"><bdi dir="ltr">한국어</bdi></a></li></ul></details></nav>
-  <a class="mark" href="index-rw.html"><img src="logo.svg" alt="" width="24" height="24">Imashini</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">AI Ghee</a>
+  <nav class="links"><a href="index-rw.html">Inkuru</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">Uko yubatswe</p>
-  <h1>The Beast</h1>
-  <p class="standfirst">Ibintu byose biri kuri iyi rig byavuye mu iduka ry&#x27;ibikoresho cyangwa mu tiroire y&#x27;igikoni. Dore icyo igice cyose gikora koko.</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>Ibice n'insinga</h1>
+<p>Ibintu byose biri hano byavuye mu iduka ry'ibikoresho cyangwa mu tiroire y'igikoni. Hepfo hari icyo buri mashini yubatswemo, uko iya mbere yahujwe n'insinga, n'icyo buri imwe yashoboraga kumva.</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>Ibyo igizwemo</h2>
-    <p class="lead">Perceuse ya batiri ni yo izunguza. Ifatirijwe ku rubaho rw'igikoni, kandi urwo rubaho ni rwo rugumisha byose ku murongo hejuru y'inkono. Umutwe w'igicundo ni ibiti bikomeye ku cyuma, bifatanye vis atari ibomo. Ni na yo mpamvu nagikoze aho kugura igiteguye.</p>
-    <p>Électronique ibamo mu gasanduku ka plastiki ibonerana k'ibiryo, ahanini ngo mbone niba hari ikintu cyafashe umuriro. Raspberry Pi ni yo yandika log. Buto nini y'umuhondo ica amashanyarazi ya moteur, kandi nta kintu cyo mu logiciel gishobora kubihindura.</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="Rig iri ku meza y&#x27;igikoni, igaragaza perceuse ifatirijwe, urubaho rw&#x27;ibiti, agasanduku kibonerana kirimo électronique na Raspberry Pi hasi." loading="lazy" decoding="async">
-      <figcaption>Perceuse, urubaho, agasanduku, buto</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">Moteur</span><span class="v">Perceuse ya batiri, ifatirijwe, igenda munsi cyane y'umuvuduko wayo wose</span></li>
-      <li><span class="k">Igicundo</span><span class="v">Ibiti bikomeye na inox, byakozwe atari byaguzwe</span></li>
-      <li><span class="k">Ubushyuhe</span><span class="v">Réchaud, icanwa kandi izimywa na régulateur ya AC</span></li>
-      <li><span class="k">Umugongo</span><span class="v">Urubaho rw'igikoni n'agasanduku ka plastiki k'ibiryo</span></li>
-      <li><span class="k">Amashanyarazi</span><span class="v">Alimentation ya 12 V yo mu bwoko bwa switch mode, ivuye ku rukuta</span></li>
-      <li><span class="k">Ubwonko</span><span class="v">Raspberry Pi, yandika mu dosiye ya CSV</span></li>
-      <li><span class="k">Kumva</span><span class="v">Courant na voltage mu gucunda, sonde mu nkono mu guteka</span></li>
-      <li><span class="k">Guhagarika</span><span class="v">Buto imwe nini, ihujwe n'insinga gusa</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">Icyo buri imwe yashoboraga kumva</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">Ubushobozi</th><th scope="col">Beast 1<span>yubatswe muri Kanama</span></th><th scope="col">Beast 2<span>yashushanyijwe mu Kwakira</span></th><th scope="col">Beast 1.5<span>Ukwakira kugeza Ugushyingo</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Imbaraga moteur ikoresha</th><td>courant ya moteur, ku ruhande rwa 12 V</td><td class="drawn">compteur y'amashanyarazi</td><td>compteur y'amashanyarazi</td></tr>
+<tr><th scope="row">Ubushyuhe bw'inkono</th><td>sonde, mu guteka</td><td class="drawn">sonde</td><td>thermocouple na sonde</td></tr>
+<tr><th scope="row">Ubushyuhe bw'ubuso</th><td class="no">oya</td><td class="no">oya</td><td>capteur ya infrarouge ipima ahantu hamwe</td></tr>
+<tr><th scope="row">Kubona</th><td class="no">oya</td><td class="drawn">caméra</td><td>caméra kuri trépied ntoya</td></tr>
+<tr><th scope="row">Kumva amajwi</th><td class="no">oya</td><td class="drawn">micro</td><td>micro</td></tr>
+</tbody>
+</table>
+<p class="small">Inyandiko iberamye isobanura ibyashushanyijwe bigatumizwa, ariko bitigeze bihuzwa n'insinga.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>Uko ihujwe</h2>
-    <p>Insinga enye za signal, n'uruziga rumwe runini. Pi ni yo ibara ingufu n'icyerekezo, pont H ni yo isunika courant koko, kandi ibyo byombi ntibihura na rimwe. Nta nsinga Pi ikoraho itwara courant irenga milliampères nkeya.</p>
-    <p>Igice gikwiye kurebwa ni buto. Ntabwo ihujwe na Pi na gato. Iba mu ruziga rwa moteur kandi ni yo irucamo, bityo nta kosa ryo mu logiciel rishobora kubuza imashini guhagarara. Icyo Pi ishobora ni kubimenya. Niba isaba mirongo itatu ku ijana naho capteur yerekana munsi ya milliampères magana abiri, Pi ibona ko uruziga rufunguye, igahagarika gusaba.</p>
-    <p>Capteur iri kuri urwo ruziga rumwe, ariko uruhande rwayo rw'ubwenge rukoresha amashanyarazi ya Pi. Ni yo mpamvu igumya kwitaba n'ubwo alimentation yazimye. Ubwo ni bwo bwenge bwose buri inyuma y'isuzuma rya buto.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-rw-narrow.svg" width="460" height="900">
-          <img src="images/schematic-rw.svg" width="1120" height="740" alt="Igishushanyo cy&#x27;umuyoboro wa rig ya ghee. Raspberry Pi itwara pont H ya BTS7960 inyuze mu nsinga enye za signal kandi isoma capteur ya courant INA260 inyuze kuri I2C. Alimentation ya 12 V, fusible ya 15 A, buto yo guhagarika byihutirwa na capteur biri ku murongo umwe mu ruziga rwa moteur, uruziga Pi itakoraho na rimwe." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Igishushanyo cy'umuyoboro</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Beast 1, Kanama 2026</p>
+<h2 id="h-b1">Perceuse, urubaho, agasanduku, buto</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="Beast 1 ku meza y&#x27;igikoni, perceuse mu cyuma kiyifashe ku rubaho rw&#x27;ibiti, agasanduku kabonerana k&#x27;électronique na Raspberry Pi hasi" width="1200" height="1600" loading="lazy">
+    <figcaption>Beast 1 yose uko yakabaye.</figcaption>
+  </figure>
+<p>Perceuse ya batiri ni yo izunguruka. Ifashwe n'icyuma gifungiye ku rubaho rw'igikoni, kandi urwo rubaho ni rwo rugumisha byose ku murongo hejuru y'inkono. Électronique iba mu gasanduku ka plastiki k'ibiryo kabonerana.</p>
+<dl class="parts">
+<dt>Moteur</dt><dd>Perceuse ya batiri, ifatirijwe, ikora munsi cyane y'umuvuduko wayo wose</dd>
+<dt>Igenzura</dt><dd>Pont H ya BTS7960 kuri pin enye za Pi</dd>
+<dt>Capteur</dt><dd>Capteur ya courant INA260, isomwa hakoreshejwe I2C</dd>
+<dt>Igicundo</dt><dd>Amaboko y'ibiti bikomeye n'umukandara wa inox ku nkoni y'icyuma, bifatanyijwe vis</dd>
+<dt>Amashanyarazi</dt><dd>Alimentation ya 12 V yo mu bwoko bwa switch mode na fusible ya 15 A</dd>
+<dt>Ubwonko</dt><dd>Raspberry Pi, yandika mu dosiye ya CSV</dd>
+<dt>Ubushyuhe</dt><dd>Réchaud kuri 250 °F yayo bwite, ni ukuvuga 121 °C</dd>
+<dt>Sonde</dt><dd>Sonde y'ubushyuhe mu nkono mu gihe cyo guteka</dd>
+<dt>Guhagarika</dt><dd>Buto imwe nini y'umuhondo, ihujwe n'insinga gusa</dd>
+</dl>
+<p>Buto ntabwo ihujwe na Pi na gato. Iba mu ruziga rwa moteur kandi ni yo irucamo, bityo nta kosa ryo muri logiciel rishobora kuyibuza guhagarika. Icyo Pi ishobora ni ukubimenya gusa. Niba isaba mirongo itatu ku ijana naho capteur ikerekana munsi ya milliampères magana abiri, Pi imenya ko uruziga rufunguye, igahagarika gusaba.</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Uko Beast 1 ihujwe n&#x27;insinga. Raspberry Pi iyobora pont H ya BTS7960 inyuze mu nsinga enye za signal, kandi isoma capteur ya courant INA260 inyuze kuri I2C. Alimentation ya 12 V, fusible ya 15 A, buto yo guhagarika na capteur biri ku murongo umwe mu ruziga rwa moteur, uruziga Pi idakoraho na rimwe" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>Umurongo munini ni uruziga rwa moteur. Tangirira kuri alimentation, uzenguruke unyuze kuri fusible, kuri buto y'umuhondo no kuri capteur ya courant, hanyuma kuri pont H no kuri perceuse. Pi ivugana na pont H na capteur gusa, ni yo mpamvu gukanda buto bikora n'iyo Pi yaba yahagaze.</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>Aho ishyirwa</h2>
-    <p>Hejuru ya lavabo. Inkono ijya imbere mu lavabo, hejuru hashyirwa ipfundikizo ritambitse ryacukuwemo umwobo icyuma kinyuramo, kandi ikintu cyose cyasohoka kigwa ahantu bidateye ikibazo.</p>
-    <p>Iki ni igice ntawe ushyira mu bishushanyo byiza. Kimwe cya kabiri cyo kubaka ikintu mu gikoni ni ugufata icyemezo cy'aho umwanda wemerewe kujya.</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="Rig ifatirijwe mu mwanya wayo hejuru ya lavabo y&#x27;igikoni, hasi hari laptop yerekana ibishushanyo bya nonaha." loading="lazy" decoding="async">
-      <figcaption>Mu mwanya wayo, rig iri gukora</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Beast 2, Ukwakira 2026</p>
+<h2 id="h-b2">Ku mpapuro gusa</h2>
+<p>Muri gahunda, perceuse ivaho maze KitchenAid ya 690 W igashyirwa kuri relais y'amashanyarazi yo ku rukuta, Pi ishobora gucana no kuzimya. Courant ya moteur ku ruziga rwa 12 V ni cyo kintu cyonyine Beast 1 yashoboraga kumva, bityo compteur y'amashanyarazi ifata umwanya wayo. Itanga umurongo umwe n'uwa mbere, hamwe na voltage na facteur de puissance iruhande rwawo.</p>
+<p>Muri gahunda nta buto y'umutuku yarimo. Prises za relais zihora zitarimo amashanyarazi kugeza Pi izisabye, kandi levier ya mixer ubwayo ni uburyo bwo guhagarika nta logiciel ishobora kugeraho. Gahunda yo kubaka yanditswe ku wa 22 Ukwakira, kandi Beast 2 ntiyigeze yubakwa.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>Icyo ireba</h2>
-    <p>Igihe icunda, courant na voltage ku murongo wa moteur, bipimwa nk'inshuro imwe kuri segonda bikandikwa ako kanya mu dosiye. Igihe iteka, ni sonde iri mu nkono, naho régulateur ica réchaud ikayigarura ngo umubare ugume uko uri.</p>
-    <p>Nta micro, nta caméra, kandi ni cyo kintu cya mbere nshaka kuzuza. Icyo nizeraga kugeza ubu ni iki. Niba charge yonyine ihagije mu kubona igihe amavuta acika, ibindi birashobora gutegereza.</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="Écran ya laptop yerekana ibishushanyo bibiri bya nonaha by&#x27;ibipimo bya moteur, hasi hari log ya terminal igenda inyerera." loading="lazy" decoding="async">
-      <figcaption>Umurongo ugenda mu gihe cy'akazi</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Beast 1.5, Ukwakira kugeza Ugushyingo 2026</p>
+<h2 id="h-b15">Mixer, igice kimwe kimwe</h2>
+<p>Aho kubaka Beast 2 icyarimwe, nongeye ibice byayo kuri mixer yari isanzwe ku meza, igikoresho kimwe kimwe.</p>
+<dl class="parts">
+<dt>Gucunda</dt><dd>KitchenAid ya mbere nyine, kuri relais</dd>
+<dt>Ubushyuhe</dt><dd>Réchaud ya résistance ya 1100 W, kuri relais</dd>
+<dt>Kumva</dt><dd>Compteur y'amashanyarazi, thermocouple na sonde mu nkono, capteur ya infrarouge ipima ahantu hamwe, caméra, micro</dd>
+<dt>Ubwonko</dt><dd>Raspberry Pi 3</dd>
+<dt>Kuvanga</dt><dd>Akuma ko kuvanga gafatirwa ku nkono, kaguzwe mu iduka ry'ibikoresho by'igikoni</dd>
+</dl>
+<p>Watchdog ni yo yashyizweho mbere y'ibindi byose. Kubera ko bouton ya réchaud ubwayo iba iri ku ngufu zose, porogaramu igize ikibazo igahagarara yashoboraga gusiga umuriro waka. Ni yo mpamvu porogaramu y'umuriro ihora ivugurura dosiye ya heartbeat. Porogaramu ya kabiri iri kuri iyo Pi ihatira relais kuzima, ikanahagarika porogaramu y'umuriro, iyo heartbeat imaze amasegonda 10 itavuguruwe. Mu igerageza, buri gihe yaciye relais mu masegonda atarenze cumi n'umwe. Pi ubwayo iramutse yongeye gutangira, umurongo umwe mu igenamiterere ryayo ryo gutangira ugumisha pin ya relais hasi kuva ako kanya ka mbere, bityo réchaud ikaguma izimye kugeza hari ikiyisabye.</p>
+<p>Guhagarika gucunda bishingiye kuri watts. Porogaramu itegereza ko ingufu zizamuka zikagera aho zidahinduka, hanyuma igahagarika mixer. Igihe nayigereranyaga nyuma n'ibikorwa bine nari narahagaritse nkoresheje ugutwi, yahagararaga hagati y'amasegonda 2 na 11 uvuye aho jye nahagaritse, ku kigereranyo amasegonda 4.8.</p>
+<p>Guhagarika ghee bibara uko guhinduka ikigina kugenda, bihereye ku gihe n'ubushyuhe icyarimwe, kandi bizimya réchaud umubare ugeze kuri 7.5. Umubare ubarwa mu minota kuri 248 °F, ni ukuvuga 120 °C, bityo umunota ukonje kurushaho ubarwa nk'aho ari muto. Kandi 7.5 ni ho ibikorwa byanjye byiza kurusha ibindi byarangiriye. Ku wa 22 Ugushyingo yabikoze ubwayo saa 11:48:28.</p>
+<p>Ibyo byose bikorera kuri Pi iri mu gikoni, kandi bikomeza gukora n'iyo Wi-Fi ivuyeho. Claude yo ni ukundi. Ikorera kuri serveurs za Anthropic, bityo ku wa 22 Ugushyingo, igice cyo kwandika no gutangiza porogaramu cyari gikeneye internet. Porogaramu yasize kuri Pi ntizikeneye internet, kandi no kumva, guhagarika na watchdog ntibiyikeneye.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>Icyo yemeza</h2>
-    <p>Ibintu bibiri. Niba charge yazamutse hanyuma yagwa bihagije ngo ivuge ko amavuta yacitse, na niba réchaud igomba kuba icanye cyangwa yazimye ngo igume kuri 250 F.</p>
-    <p>Ntizi icyo ikivuguto ari cyo. Ntizi icyo amavuta ari yo. Icyo izi ni iki. Umubare wazamutse akanya hanyuma uragwa, kandi iyo shusho isobanura ko akazi karangiye.</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="Amacupa abiri maremare ya ghee yafashe y&#x27;umuhondo woroheje afite impfundikizo zizingwa na étiquette zibonerana, ahagaze ku rubaho, inyuma hari amacupa mato afunga clip atabonerana neza." loading="lazy" decoding="async">
-      <figcaption>Icyo iyo shusho ikorerwa</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>Ibikurikira</h2>
-    <p>Uburyo bune bwo kumva aho kuba bumwe.</p>
-    <p>Perceuse ivaho, KitchenAid ifata umwanya wayo. Ikora ku mashanyarazi yo ku rukuta inyuze mu relais Pi ishobora kucana ikoresheje insinga ebyiri nto. Sonde y'ubushyuhe iva kuri réchaud ijya kuri Pi. Ni iyo mpinduka ifite akamaro, kuko sonde yandika log ni sonde ushobora gushushanya ibipimo byayo. Caméra yo kureba igihe ifuro ricika. Micro, kuko inkono yaretse guturika yumvikana ukundi.</p>
-    <p>Compteur y'ingufu ni yo ikomeza inkuru ya mbere. Courant mu ruziga rwa 12 V ni cyo kintu cyonyine iyi mashini yumvaga. Ushyize moteur ku mashanyarazi yo ku rukuta, capteur ntacyo isigaye isoma. Ni yo mpamvu compteur iri ku murongo w'amashanyarazi ifata umwanya wayo, naho umurongo nk'uwa mbere ugaruka, hamwe na voltage na facteur de puissance iruhande rwawo.</p>
-    <p>Nta buto y'umutuku iri ku gishushanyo. Prises za relais zihora zizimye kugeza igihe Pi izisabye. Levier ya mixer ubwayo ni yo izaba ihagarika, kandi nta kintu cyo mu logiciel gishobora kuyigeraho.</p>
-    <p>Nta kimwe cyubatswe. Ibikoresho byatumijwe mu Kwakira.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-rw-narrow.svg" width="460" height="1020">
-          <img src="images/beast2-rw.svg" width="1120" height="740" alt="Igishushanyo cy&#x27;umuyoboro w&#x27;imashini ya kabiri ya ghee iteganyijwe, kandi iyo mashini ntiyubatswe. Raspberry Pi isoma caméra OV5647, micro ya USB na sonde y&#x27;ubushyuhe DS18B20. Insinga ebyiri nto zivuye kuri Pi zigenga relais ya IoT iri ku murongo w&#x27;amashanyarazi, naho compteur y&#x27;ingufu PZEM-004T yohereza ibipimo kuri Pi inyuze kuri USB. Amashanyarazi ava kuri relais ajya kuri compteur, hanyuma ku mixer ya KitchenAid ya 690 W." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Uko imashini ikurikira isa</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index-rw.html">&lsaquo; Garuka ku nkuru</a>
-    <p>Ikivuguto, igicundo, akanya amavuta acikamo, n'isaha yose yo kureba ibara.</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>Amafoto yose ni y'igikorwa kimwe cyo mu Kanama 2026. Igicundo, amacupa yarangiye n'igikorwa cya kabiri byafatiwe amafoto nyuma.</p>
+<footer>
+  <p>Igishushanyo cy'insinga cyakozwe na script y'uru rubuga ubwayo, gihereye ku bice byakoreshejwe koko, amafoto y'ibice akurwamo.</p>
   <p class="contact">Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
   <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
