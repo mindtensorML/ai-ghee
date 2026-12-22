@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Piztia · Adimen artifizialak egindako ghee</title>
-<meta name="description" content="Bateriazko zulagailu bat, ebakitzeko ohol bat, plaka elektriko bat eta Raspberry Pi bat. Ghee egiteko makinaren zati bakoitzak zer egiten duen.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Piztia">
-<meta property="og:description" content="Bateriazko zulagailu bat, ebakitzeko ohol bat eta Raspberry Pi bat. Ghee egiteko makinaren zati bakoitzak zer egiten duen.">
+<title>Piezak eta kableatua · AA-ghee</title>
+<meta name="description" content="Beast 1, Beast 2 eta Beast 1.5 zerez eginda zeuden, lehenengoa nola kableatu zen, eta bakoitzak zer senti zezakeen.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Piezak eta kableatua">
+<meta property="og:description" content="Ebakitzeko ohol baten gaineko zulagailu bat, paperean geratu zen makina bat, eta kamera duen oragailu bat. Piezak, kableatua eta gelditzeko moduak.">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-eu.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast-eu.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ghee egiteko makina, AAk egina Ghee hitzekin">
+<meta property="og:image:alt" content="Ghee egiteko lehen makina, egurrezko ohol bati estukailuz lotutako zulagailu bat elektronika-kutxa baten ondoan">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="eu_ES">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
@@ -62,148 +62,111 @@
 <link rel="alternate" hreflang="x-default" href="https://mindtensorml.github.io/ai-ghee/beast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-classic.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Piztia",
-  "description": "Bateriazko zulagailu bat, ebakitzeko ohol bat eta Raspberry Pi bat. Ghee egiteko makinaren zati bakoitzak zer egiten duen.",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "eu",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast-eu.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
-<a class="skip" href="#story">Edukira joan</a>
+<a class="skip" href="#parts">Piezetara joan</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index-eu.html">&lsaquo; Istorioa</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="Hizkuntza, Euskara"><span class="here">Euskara</span></summary><ul lang="" role="list"><li><a class="lang" href="beast.html" lang="en" hreflang="en"><bdi dir="ltr">English</bdi></a></li><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-rw.html" lang="rw" hreflang="rw"><bdi dir="ltr">Ikinyarwanda</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-ru.html" lang="ru" hreflang="ru"><bdi dir="ltr">Русский</bdi></a></li><li><a class="lang" href="beast-es.html" lang="es" hreflang="es"><bdi dir="ltr">Español</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-ja.html" lang="ja" hreflang="ja"><bdi dir="ltr">日本語</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li><li><a class="lang" href="beast-ko.html" lang="ko" hreflang="ko"><bdi dir="ltr">한국어</bdi></a></li></ul></details></nav>
-  <a class="mark" href="index-eu.html"><img src="logo.svg" alt="" width="24" height="24">Makina</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">AA-ghee</a>
+  <nav class="links"><a href="index-eu.html">Istorioa</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">Eraikuntza</p>
-  <h1>Piztia</h1>
-  <p class="standfirst">Makina honetan dagoen guztia burdindegi batetik edo sukaldeko tiradera batetik atera da. Hona hemen zati bakoitzak benetan zer egiten duen.</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>Piezak eta kableatua</h1>
+<p>Hemengo guztia burdindegi batetik edo sukaldeko tiradera batetik etorri zen. Behean dago makina bakoitza zerez eraiki zen, lehenengoa nola kableatu zen eta bakoitzak zer senti zezakeen.</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>Zerez dago eginda</h2>
-    <p class="lead">Biratzen duena bateriazko zulagailu bat da. Ebakitzeko ohol bati torlojuz lotutako estukailu batean dago, eta oholak mantentzen du dena lapikoaren gainean lerrokatuta. Irabiagailuaren burua zur gogorrezkoa da, altzairuzko ardatz baten gainean, torlojuz muntatua eta ez itsatsia, eta hori da erosi beharrean neuk egiteko arrazoia.</p>
-    <p>Elektronika plastikozko janari-ontzi garden batean bizi da, batez ere zerbaitek su hartu duen ikusteko. Erregistroaz Raspberry Pi bat arduratzen da. Botoi hori handiak motorraren korrontea eteten du, eta softwareak ez du hori baliogabetzeko modurik.</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="Makina sukaldeko mahaigainean, zulagailua bere estukailuan, egurrezko ohola, elektronikaren kutxa gardena eta Raspberry Pi bat oinarrian." loading="lazy" decoding="async">
-      <figcaption>Zulagailua, ohola, kutxa, botoia</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">Motorra</span><span class="v">Bateriazko zulagailua, estututa, abiadura osotik oso behera</span></li>
-      <li><span class="k">Irabiagailua</span><span class="v">Zur gogorra eta altzairu herdoilgaitza, egina eta ez erosia</span></li>
-      <li><span class="k">Beroa</span><span class="v">Plaka elektrikoa, erregulagailu batek piztu eta itzalita</span></li>
-      <li><span class="k">Egitura</span><span class="v">Ebakitzeko ohol bat eta plastikozko janari-ontzi bat</span></li>
-      <li><span class="k">Elikadura</span><span class="v">12 V-ko iturri komutatua, hormatik</span></li>
-      <li><span class="k">Burmuina</span><span class="v">Raspberry Pi, CSV batean erregistratzen</span></li>
-      <li><span class="k">Zentzumena</span><span class="v">Korrontea eta tentsioa irabiatzean, zunda bat lapikoan egostean</span></li>
-      <li><span class="k">Gelditzea</span><span class="v">Botoi handi bat, zuzenean kableatua</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">Bakoitzak zer senti zezakeen</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">Zentzumena</th><th scope="col">Beast 1<span>eraikia abuztuan</span></th><th scope="col">Beast 2<span>marraztua urrian</span></th><th scope="col">Beast 1.5<span>urritik azarora</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Motorrak zenbat tiratzen duen</th><td>motorraren korrontea, 12 V-ko aldean</td><td class="drawn">sareko potentzia-neurgailua</td><td>sareko potentzia-neurgailua</td></tr>
+<tr><th scope="row">Lapikoaren tenperatura</th><td>zunda bat, egostean</td><td class="drawn">zunda bat</td><td>termopare bat eta zunda bat</td></tr>
+<tr><th scope="row">Azalaren tenperatura</th><td class="no">ez</td><td class="no">ez</td><td>infragorri-sentsore puntuala</td></tr>
+<tr><th scope="row">Ikusmena</th><td class="no">ez</td><td class="drawn">kamera</td><td>kamera tripode txiki batean</td></tr>
+<tr><th scope="row">Entzumena</th><td class="no">ez</td><td class="drawn">mikrofonoa</td><td>mikrofonoa</td></tr>
+</tbody>
+</table>
+<p class="small">Letra etzanak esan nahi du marraztu eta eskatu zela, baina ez zela inoiz kableatu.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>Nola dago kableatuta</h2>
-    <p>Lau seinale-kable eta begizta lodi bat. Pi-ak kalkulatzen du zenbat indarrez eta zein aldera, H zubia da korrontea benetan bultzatzen duena, eta biek ez dute inoiz bat egiten. Pi-ak ukitzen duen ezerk ez du miliampere gutxi batzuk baino gehiago eramaten.</p>
-    <p>Botoia da begiratzea merezi duen zatia. Ez dago Pi-ari kableatuta inondik ere. Motorraren begiztan dago eta begizta hori eteten du, beraz softwareko akats batek ezin du konbentzitu ez gelditzeko. Pi-ak egin dezakeena konturatzea da. Ehuneko hogeita hamar eskatzen ari bada eta sentsoreak berrehun miliampere baino gutxiago ematen badu, begizta irekita dagoela ondorioztatzen du eta eskatzeari uzten dio.</p>
-    <p>Sentsorea begizta berean dago, baina bere alde logikoa Pi-tik elikatzen da, eta horregatik erantzuten du oraindik elikadura itzalita dagoenean. Horretan datza botoiaren egiaztapenaren truku osoa.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-eu-narrow.svg" width="460" height="900">
-          <img src="images/schematic-eu.svg" width="1120" height="740" alt="Ghee egiteko makinaren zirkuitu-eskema. Raspberry Pi batek BTS7960 H zubi bat gidatzen du lau seinale-kableren bitartez eta INA260 korronte-sentsore bat irakurtzen du I2C bidez. 12 V-ko iturri bat, 15 A-ko fusible bat, larrialdiko gelditze-botoia eta sentsorea seriean daude motorraren begiztan, eta Pi-ak ez du inoiz ukitzen." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Zirkuituaren eskema</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Beast 1, 2026ko abuztua</p>
+<h2 id="h-b1">Zulagailua, ohola, kutxa, botoia</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="Beast 1 sukaldeko mahaigainean, zulagailua bere estukailuan egurrezko oholaren gainean, elektronika-kutxa gardena eta Raspberry Pi bat oinarrian" width="1200" height="1600" loading="lazy">
+    <figcaption>Beast 1 osorik.</figcaption>
+  </figure>
+<p>Bateriazko zulagailu batek egiten du biraketa, ebakitzeko ohol bati torlojuz lotutako estukailu batean eutsita. Oholak dena lerrokatuta mantentzen du lapikoaren gainean. Elektronika janari-ontzi garden batean dago.</p>
+<dl class="parts">
+<dt>Motorra</dt><dd>Bateriazko zulagailua, estututa, abiadura osotik oso behera</dd>
+<dt>Gidaria</dt><dd>BTS7960 H zubia, Pi-aren lau pinetan</dd>
+<dt>Sentsorea</dt><dd>INA260 korronte-sentsorea, I2C bidez irakurria</dd>
+<dt>Irabiagailua</dt><dd>Zur gogorrezko besoak eta altzairu herdoilgaitzezko uztai bat altzairuzko ardatzean, torlojuz lotuta</dd>
+<dt>Elikadura</dt><dd>12 V-ko iturri komutatua eta 15 A-ko fusiblea</dd>
+<dt>Burmuina</dt><dd>Raspberry Pi, CSV fitxategi batean erregistratzen</dd>
+<dt>Beroa</dt><dd>Plaka elektrikoa, bere 250 °F-ko (121 °C) doikuntzan</dd>
+<dt>Zunda</dt><dd>Tenperatura-zunda bat lapikoan, egostean</dd>
+<dt>Gelditzea</dt><dd>Botoi hori handi bat, zuzenean kableatua</dd>
+</dl>
+<p>Botoia ez dago Pi-ari kableatuta inondik ere. Motorraren begiztan dago eta begizta eteten du, beraz softwareko akats batek ezin du konbentzitu ez gelditzeko. Pi-ak konturatu besterik ezin du egin. Ehuneko hogeita hamar eskatzen badu eta sentsoreak berrehun miliampere baino gutxiago ematen badu, begizta irekita dagoela ondorioztatzen du eta eskatzeari uzten dio.</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Beast 1-en kableatua. Raspberry Pi batek BTS7960 H zubi bat gidatzen du lau seinale-kableren bitartez eta INA260 korronte-sentsore bat irakurtzen du I2C bidez. 12 volteko iturri bat, 15 anpereko fusible bat, gelditze-botoia eta sentsorea seriean daude motorraren begiztan, eta Pi-ak ez du inoiz begizta hori ukitzen" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>Lerro lodia motorraren begizta da. Hasi iturrian eta egin bira fusiblean, botoi horian eta korronte-sentsorean zehar, eta gero H zubira eta zulagailura. Pi-ak H zubiarekin eta sentsorearekin bakarrik hitz egiten du, eta horregatik funtzionatzen du botoiak Pi-a blokeatuta badago ere.</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>Non jartzen da</h2>
-    <p>Harraskaren gainean. Lapikoa harraskaren barruan doa, gainean estalki lau bat jartzen da ardatzarentzat zulo bat eginda, eta ihes egiten duen guztia inporta ez duen toki batera erortzen da.</p>
-    <p>Hau da inork 3D irudietan jartzen ez duen zatia. Sukaldean zerbait eraikitzearen erdia zikinkeria nora joan daitekeen erabakitzea da.</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="Makina posizioan estututa sukaldeko harraskaren gainean, azpian ordenagailu eramangarri bat zuzeneko grafikoak erakusten." loading="lazy" decoding="async">
-      <figcaption>Kokatuta, saioaren erdian</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Beast 2, 2026ko urria</p>
+<h2 id="h-b2">Paperean bakarrik</h2>
+<p>Planean zulagailua desagertu egiten da, eta 690 W-ko KitchenAid bat Pi-ak komuta dezakeen sareko errele batean jartzen da. 12 V-ko begizta bateko motor-korrontea izan zen Beast 1-ek senti zezakeen gauza bakarra, beraz sareko potentzia-neurgailu batek hartzen du haren lekua. Kurba bera itzultzen da hortik, tentsioa eta potentzia-faktorea ondoan dituela.</p>
+<p>Planean ez zegoen botoi gorririk. Errelearen hartuneak hilda daude Pi-ak eskatu arte, eta oragailuaren palanka bera da softwareak iritsi ezin duen etena. Eraikuntza-planak urriaren 22ko data du, eta Beast 2 ez zen inoiz eraiki.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>Zer zaintzen du</h2>
-    <p>Irabiatzen ari denean, korrontea eta tentsioa motorraren linean, segundoko behin inguru neurtuta eta zuzenean fitxategi batera idatzita. Egosten ari denean, horren ordez zunda bat lapikoan, eta erregulagailuak plaka sartu eta kentzen du zenbakiari eusteko.</p>
-    <p>Mikrofonorik ez eta kamerarik ez, eta hori da konpondu nahi dudan hurrengo gauza. Orain arteko apustua zen kargak berak bakarrik haustura topatzeko balio badu, gainerakoa zain egon daitekeela.</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="Ordenagailu eramangarriaren pantaila, motorraren irakurketen bi grafiko zuzenean, azpian terminaleko erregistro bat pasatzen." loading="lazy" decoding="async">
-      <figcaption>Zuzeneko trazua saio batean</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Beast 1.5, 2026ko urritik azarora</p>
+<h2 id="h-b15">Oragailua, pieza bat aldi bakoitzean</h2>
+<p>Beast 2 bat-batean eraiki beharrean, haren piezak mahaigainean lehendik zegoen oragailuari gehitu nizkion, gailu bat aldi bakoitzean.</p>
+<dl class="parts">
+<dt>Irabiagailua</dt><dd>KitchenAid bera, errelean</dd>
+<dt>Beroa</dt><dd>1100 W-ko erresistentzia-plaka, errelean</dd>
+<dt>Zentzumenak</dt><dd>Sareko potentzia-neurgailua, termopare bat eta zunda bat lapikoan, infragorri-sentsore puntual bat, kamera bat, mikrofono bat</dd>
+<dt>Burmuina</dt><dd>Raspberry Pi 3</dd>
+<dt>Eragitea</dt><dd>Sukalde-denda bateko pintzadun eragingailu bat</dd>
+</dl>
+<p>Zaintzailea jarri zen lehenik, beste ezer baino lehen. Plakaren kontrol-botoia goi-goian dagoela, blokeatutako programa batek beroa piztuta utz zezakeen. Horregatik, erretzailearen programak bihotz-taupada fitxategi bat freskatzen du etengabe, eta Pi bereko bigarren programa batek errelea itzaltzera behartzen du eta erretzailea gelditzen du bihotz-taupada hori 10 segundoz zahartzen bada. Probetan, hamaika segundo baino lehen moztu zuen errelea aldi guztietan. Pi-a bera berrabiarazten bada, abio-ezarpenetako lerro batek errelearen pina behean eusten du lehen unetik, eta plaka itzalita geratzen da zerbaitek eskatu arte.</p>
+<p>Irabiatzearen gelditzea watt-etan oinarritzen da. Potentzia igo eta egonkortu arte itxaroten du, eta gero oragailua gelditzen du. Gero belarriz gelditutako lau sortarekin alderatu nuen. Nire gelditzetik 2 eta 11 segundo artera geratu zen, batez beste 4,8 segundora.</p>
+<p>Gheearen gelditzeak marroitzearen kontaketa jarraitua darama, denboratik eta tenperaturatik batera kalkulatua, eta plaka itzaltzen du 7,5ean. Kontaketa 248 °F-ko minututan egiten da, beraz minutu hotzago batek gutxiago balio du, eta nire sortarik onenak 7,5ean amaitu ziren. Azaroaren 22an bere kabuz egin zuen hori, 11:48:28an.</p>
+<p>Hori guztia sukaldeko Pi-an dabil, eta wifia erortzen denean ere jarraitzen du. Claude bestelakoa da. Anthropicen zerbitzarietan dabil, beraz azaroaren 22an programak idatzi eta abiarazteko zatiak internet behar izan zuen. Pi-an utzi zituen programek ez dute behar, ezta sentsoreek, gelditzeek edo zaintzaileak ere.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>Zer erabakitzen du</h2>
-    <p>Bi gauza. Karga nahikoa igo eta gero nahikoa jaitsi den, haustura dela esateko, eta plaka piztuta edo itzalita egon behar duen 250 F-tan egoteko.</p>
-    <p>Ez daki zer den jogurta. Ez daki zer den gurina. Badaki zenbaki bat igo zela tarte batez eta gero behera joan zela, eta forma horrek lana eginda dagoela esan nahi duela.</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="Ghee zurbil eta gatzatuz beteta bi poto altu, torloju-tapekin eta etiketa gardenekin, terrazako eskudel baten gainean, atzean klip-itxieradun poto txikiagoak lauso." loading="lazy" decoding="async">
-      <figcaption>Zertarako da forma hori</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>Zer dator hurrena</h2>
-    <p>Zentzumen bakar baten ordez lau.</p>
-    <p>Zulagailuak alde egiten du eta KitchenAid batek hartzen du bere lekua. Sareko korrontearekin ibiliko da, Pi-ak bi kable finekin komuta dezakeen errele baten bidez. Tenperatura-zunda plaka elektrikotik Pi-ra pasatzen da, eta hori da inporta duen zatia, erregistratzen duen zunda bat grafikoan marraztu ahal den zunda bat delako. Kamera bat aparraren haustura ikusteko. Mikrofono bat, zipriztintzeari utzi dion lapikoak beste soinu bat egiten duelako.</p>
-    <p>Potentzia-neurgailua da istorio zaharrari bizirik eusten diona. Hamabi volteko begizta bateko korrontea izan da makina honek inoiz neurtu duen gauza bakarra. Eraman motorra sarera eta sentsore horrek ez du jada zer irakurri, beraz sareko neurgailu batek hartzen du bere lekua eta kurba bera itzultzen da, tentsioa eta potentzia-faktorea ondoan dituela.</p>
-    <p>Ez dago botoi gorririk eskeman. Errelearen hartuneek ez dute korronterik Pi-ak eskatzen duen arte, eta irabiagailuaren palanka bera izango da softwareak ukitu ezin duen etena.</p>
-    <p>Ez dago ezer eraikita. Piezak urrian eskatu ziren.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-eu-narrow.svg" width="460" height="1020">
-          <img src="images/beast2-eu.svg" width="1120" height="740" alt="Ghee egiteko bigarren makinaren zirkuitu-eskemaren aurrebista. Makina hori ez dago eraikita. Raspberry Pi batek OV5647 kamera bat, USB mikrofono bat eta DS18B20 tenperatura-zunda bat irakurtzen ditu. Pi-tik ateratzen diren bi kable finek sareko IoT errele bat komutatzen dute, eta PZEM-004T potentzia-neurgailu batek USB bidez bidaltzen ditu datuak. Erreleak neurgailua elikatzen du eta neurgailuak 690 W-ko KitchenAid irabiagailu bat elikatzen du." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Nolakoa izango da hurrengoa</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index-eu.html">&lsaquo; Istoriora itzuli</a>
-    <p>Jogurta, irabiagailua, haustura, eta ordu bat kolorea begiratzen.</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>Argazkiak saio bakar batekoak dira, 2026ko abuztukoak. Irabiagailua, poto beteak eta bigarren sorta geroago atera ziren.</p>
+<footer>
+  <p>Kableatuaren marrazkia webgunearen beraren eskema-scriptak egin zuen, benetan erabilitako piezetatik abiatuta eta piezen irudiak kenduta.</p>
   <p class="contact">Galderak, zuzenketak, edo zuk zeuk horrelako bat eraiki duzu. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
   <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
