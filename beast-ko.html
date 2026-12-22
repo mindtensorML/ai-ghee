@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>야수 · AI 기 만들기</title>
-<meta name="description" content="코드리스 드릴, 도마, 핫플레이트, 그리고 Raspberry Pi. 기를 만드는 장치의 각 부분이 하는 일.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="야수">
-<meta property="og:description" content="코드리스 드릴, 도마, 그리고 Raspberry Pi. 기를 만드는 장치의 각 부분이 하는 일.">
+<title>부품과 배선 · AI 기 만들기</title>
+<meta name="description" content="Beast 1, Beast 2, Beast 1.5가 무엇으로 만들어졌는지, 첫 번째 기계를 어떻게 배선했는지, 각각 무엇을 감지할 수 있었는지.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="부품과 배선">
+<meta property="og:description" content="도마 위의 드릴, 종이 위에만 남은 기계, 카메라를 단 스탠드 믹서. 부품과 배선, 그리고 멈추는 장치들.">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-ko.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast-ko.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="기를 만드는 기계, AI가 기를 만든다는 문구와 함께">
+<meta property="og:image:alt" content="첫 번째 기 만드는 기계. 나무 판에 고정된 드릴과 그 옆의 전자부품 상자">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
@@ -62,148 +62,111 @@
 <link rel="alternate" hreflang="x-default" href="https://mindtensorml.github.io/ai-ghee/beast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-classic.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "야수",
-  "description": "코드리스 드릴, 도마, 그리고 Raspberry Pi. 기를 만드는 장치의 각 부분이 하는 일.",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "ko",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast-ko.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
-<a class="skip" href="#story">본문으로 건너뛰기</a>
+<a class="skip" href="#parts">부품 목록으로 건너뛰기</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index-ko.html">&lsaquo; 이 이야기</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="언어, 한국어"><span class="here">한국어</span></summary><ul lang="" role="list"><li><a class="lang" href="beast.html" lang="en" hreflang="en"><bdi dir="ltr">English</bdi></a></li><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-rw.html" lang="rw" hreflang="rw"><bdi dir="ltr">Ikinyarwanda</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-ru.html" lang="ru" hreflang="ru"><bdi dir="ltr">Русский</bdi></a></li><li><a class="lang" href="beast-es.html" lang="es" hreflang="es"><bdi dir="ltr">Español</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-eu.html" lang="eu" hreflang="eu"><bdi dir="ltr">Euskara</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-ja.html" lang="ja" hreflang="ja"><bdi dir="ltr">日本語</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li></ul></details></nav>
-  <a class="mark" href="index-ko.html"><img src="logo.svg" alt="" width="24" height="24">이 기계</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">AI 기 만들기</a>
+  <nav class="links"><a href="index-ko.html">이야기</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">제작</p>
-  <h1>야수</h1>
-  <p class="standfirst">이 장치에 올라간 것은 전부 철물점이나 주방 서랍에서 왔다. 각 부분이 실제로 무엇을 하는지 적었다.</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>부품과 배선</h1>
+<p>여기 있는 건 전부 철물점이나 주방 서랍에서 왔다. 아래에 기계마다 무엇으로 만들었는지, 첫 번째 기계를 어떻게 배선했는지, 각각 무엇을 감지할 수 있었는지 적었다.</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>무엇으로 만들었는지</h2>
-    <p class="lead">돌리는 일은 코드리스 드릴이 한다. 도마에 볼트로 물린 클램프에 들어가 있고, 냄비 위에서 모든 것의 위치를 잡아주는 건 그 판이다. 교반기 머리는 스틸 샤프트에 단단한 나무를 올린 것이고, 붙인 게 아니라 나사로 조였다. 사지 않고 만든 이유가 거기에 있다.</p>
-    <p>전자부품은 투명한 플라스틱 반찬통 안에 산다. 대체로는 뭔가 불이 붙었는지 볼 수 있게 하려고 그렇게 했다. 기록은 Raspberry Pi가 돌린다. 커다란 노란 버튼은 모터로 가는 전원을 끊고, 소프트웨어의 어떤 것도 그걸 덮어쓰지 못한다.</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="주방 조리대 위의 장치. 클램프에 들어간 드릴, 나무 판, 투명한 전자부품 상자, 그리고 아래쪽의 Raspberry Pi가 보인다." loading="lazy" decoding="async">
-      <figcaption>드릴, 판, 상자, 버튼</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">모터</span><span class="v">코드리스 드릴, 클램프에 물려서 최고 속도보다 훨씬 낮게</span></li>
-      <li><span class="k">교반기</span><span class="v">단단한 나무와 스테인리스, 사지 않고 만든 것</span></li>
-      <li><span class="k">열</span><span class="v">핫플레이트, 교류 전력 조절기가 켜고 끈다</span></li>
-      <li><span class="k">골격</span><span class="v">도마 한 장과 플라스틱 반찬통 하나</span></li>
-      <li><span class="k">전원</span><span class="v">12 V 스위칭 전원, 벽에서</span></li>
-      <li><span class="k">두뇌</span><span class="v">Raspberry Pi, CSV로 기록</span></li>
-      <li><span class="k">감각</span><span class="v">교반 중에는 전류와 전압, 가열 중에는 냄비에 꽂은 프로브</span></li>
-      <li><span class="k">정지</span><span class="v">큰 버튼 하나, 직접 배선</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">각 기계가 감지할 수 있었던 것</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">감각</th><th scope="col">Beast 1<span>8월 제작</span></th><th scope="col">Beast 2<span>10월 설계</span></th><th scope="col">Beast 1.5<span>10월부터 11월</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">모터가 얼마나 세게 끄는지</th><td>모터 전류, 12 V 쪽</td><td class="drawn">상용 전원 전력 계측기</td><td>상용 전원 전력 계측기</td></tr>
+<tr><th scope="row">냄비 온도</th><td>조리 중 프로브</td><td class="drawn">프로브</td><td>열전대와 프로브</td></tr>
+<tr><th scope="row">표면 온도</th><td class="no">없음</td><td class="no">없음</td><td>적외선 스팟 센서</td></tr>
+<tr><th scope="row">시각</th><td class="no">없음</td><td class="drawn">카메라</td><td>작은 삼각대 위의 카메라</td></tr>
+<tr><th scope="row">청각</th><td class="no">없음</td><td class="drawn">마이크</td><td>마이크</td></tr>
+</tbody>
+</table>
+<p class="small">기울임꼴은 설계하고 주문까지 했지만 배선은 하지 않았다는 뜻이다.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>어떻게 배선했는지</h2>
-    <p>가는 신호선 네 개와 굵은 루프 하나. 얼마나 센 힘으로 어느 방향으로 돌릴지는 Pi가 정하고, 전류를 실제로 밀어주는 것은 H 브리지이고, 이 둘은 만나지 않는다. Pi가 닿는 곳에는 몇 밀리암페어보다 큰 전류가 흐르지 않는다.</p>
-    <p>볼 만한 부분은 버튼이다. Pi에는 아예 연결되어 있지 않다. 모터 루프 안에 앉아서 그 루프를 끊는다. 그래서 어떤 소프트웨어 결함도 멈추지 말라고 설득할 수 없다. Pi가 할 수 있는 일은 알아차리는 것이다. 삼십 퍼센트를 내라고 하고 있는데 센서가 이백 밀리암페어 미만을 돌려주면, 루프가 열렸다고 판단하고 요구를 멈춘다.</p>
-    <p>센서도 같은 루프에 올라가 있지만 로직 쪽 전원은 Pi에서 받는다. 그래서 본체 전원이 꺼져 있어도 답을 한다. 버튼 확인이 되는 원리는 전부 이것으로 되어 있다.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-ko-narrow.svg" width="460" height="900">
-          <img src="images/schematic-ko.svg" width="1120" height="740" alt="기를 만드는 장치의 회로도. Raspberry Pi가 신호선 네 개로 BTS7960 H 브리지를 구동하고 I2C로 INA260 전류 센서를 읽는다. 12 V 전원, 15 A 퓨즈, 비상 정지 버튼, 전류 센서가 모터 루프에 하나씩 이어 붙어 있고 Pi는 그 루프에 전혀 닿지 않는다." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>회로도</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Beast 1, 2026년 8월</p>
+<h2 id="h-b1">드릴, 판, 상자, 버튼</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="주방 조리대 위의 Beast 1. 나무 판의 클램프에 물린 드릴, 투명한 전자부품 상자, 아래쪽의 Raspberry Pi" width="1200" height="1600" loading="lazy">
+    <figcaption>Beast 1의 전체 모습.</figcaption>
+  </figure>
+<p>돌리는 일은 코드리스 드릴이 한다. 드릴은 도마에 볼트로 고정한 클램프에 물려 있고, 그 도마가 냄비 위에서 모든 것의 줄을 맞춰 준다. 전자부품은 투명한 반찬통 안에 들어 있다.</p>
+<dl class="parts">
+<dt>모터</dt><dd>코드리스 드릴, 클램프에 물려 최고 속도보다 훨씬 낮게 돌림</dd>
+<dt>드라이버</dt><dd>Pi 핀 네 개에 연결한 BTS7960 H 브리지</dd>
+<dt>센서</dt><dd>INA260 전류 센서, I2C로 읽음</dd>
+<dt>교반기</dt><dd>단단한 나무 날개와 스테인리스 밴드를 스틸 샤프트에 나사로 조립</dd>
+<dt>전원</dt><dd>12 V 스위칭 전원과 15 A 퓨즈</dd>
+<dt>두뇌</dt><dd>Raspberry Pi, CSV 파일로 기록</dd>
+<dt>열</dt><dd>핫플레이트 자체 설정 250 °F, 섭씨 121도</dd>
+<dt>프로브</dt><dd>조리 중 냄비에 꽂는 온도 프로브</dd>
+<dt>정지</dt><dd>큰 노란 버튼 하나, 직접 배선</dd>
+</dl>
+<p>버튼은 Pi에 아예 연결되어 있지 않다. 모터 루프 안에 들어가 그 루프를 끊는다. 그래서 어떤 소프트웨어 결함도 멈추지 말라고 설득할 수 없다. Pi는 알아차릴 수 있을 뿐이다. 삼십 퍼센트를 요청했는데 센서가 이백 밀리암페어 미만을 돌려주면, 루프가 열렸다고 판단하고 요청을 멈춘다.</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Beast 1의 배선. Raspberry Pi가 신호선 네 개로 BTS7960 H 브리지를 구동하고 I2C로 INA260 전류 센서를 읽는다. 12 V 전원, 15 A 퓨즈, 정지 버튼, 센서가 모터 루프에 직렬로 이어져 있고 Pi는 이 루프에 전혀 닿지 않는다" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>굵은 선이 모터 루프다. 전원에서 출발해 퓨즈, 노란 버튼, 전류 센서를 지나 H 브리지와 드릴로 한 바퀴 돈다. Pi는 H 브리지와 센서하고만 통신한다. 그래서 Pi가 멈춰 버려도 버튼은 듣는다.</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>어디에 놓는지</h2>
-    <p>싱크대 위. 냄비는 수조 안에 들어가고 평평한 덮개가 위에 올라가며 샤프트가 지나갈 구멍이 뚫려 있다. 밖으로 튀는 것은 아무래도 상관없는 자리에 떨어진다.</p>
-    <p>이건 아무도 렌더링에는 넣지 않는 부분이다. 주방에서 뭔가 만드는 일의 절반은 지저분한 것이 어디로 가도 되는지 정하는 일로 되어 있다.</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="주방 싱크대 위 자리에 고정된 장치. 그 아래 노트북이 실시간 그래프를 보여주고 있다." loading="lazy" decoding="async">
-      <figcaption>자리에 놓고 작업하는 중</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Beast 2, 2026년 10월</p>
+<h2 id="h-b2">종이 위에서만</h2>
+<p>계획에서는 드릴이 빠진다. 그 자리에 690 W KitchenAid가 들어가고, Pi가 켜고 끌 수 있는 상용 전원 릴레이에 연결된다. 12 V 루프의 모터 전류는 Beast 1이 느낄 수 있었던 유일한 것이었다. 그래서 상용 전원 쪽의 전력 계측기가 그 자리를 대신한다. 거기서도 같은 곡선이 나오고, 전압과 역률이 함께 따라온다.</p>
+<p>계획에는 빨간 버튼이 없었다. 릴레이의 콘센트는 Pi가 요청할 때까지 전기가 들어오지 않는다. 어떤 소프트웨어도 닿지 못하는 정지 장치는 믹서에 달린 레버가 맡는다. 제작 계획서의 날짜는 10월 22일이고, Beast 2는 끝내 만들어지지 않았다.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>무엇을 보는지</h2>
-    <p>교반하는 동안은 모터 선의 전류와 전압을 1초에 한 번쯤 받아서 바로 파일에 쓴다. 가열하는 동안은 대신 냄비에 꽂은 프로브를 보고, 조절기가 핫플레이트를 켜고 끄면서 숫자를 유지한다.</p>
-    <p>마이크도 카메라도 없고, 그게 다음에 고치고 싶은 것이다. 지금까지 걸어 본 판단은 부하만으로 버터가 분리되는 순간을 찾을 수 있다면 나머지는 기다려도 된다는 것이었다.</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="노트북 화면. 모터 읽기값의 실시간 그래프 두 개가 흐르는 터미널 로그 위에 떠 있다." loading="lazy" decoding="async">
-      <figcaption>작업 중의 실시간 기록</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Beast 1.5, 2026년 10월부터 11월</p>
+<h2 id="h-b15">믹서에 부품을 하나씩</h2>
+<p>Beast 2를 한 번에 만드는 대신, 그 부품을 이미 조리대 위에 있던 믹서에 장치 하나씩 차례로 붙였다.</p>
+<dl class="parts">
+<dt>교반</dt><dd>같은 KitchenAid, 릴레이에 연결</dd>
+<dt>열</dt><dd>1100 W 코일 핫플레이트, 릴레이에 연결</dd>
+<dt>감각</dt><dd>상용 전원 전력 계측기, 냄비 속 열전대와 프로브, 적외선 스팟 센서, 카메라, 마이크</dd>
+<dt>두뇌</dt><dd>Raspberry Pi 3</dd>
+<dt>젓기</dt><dd>주방용품점에서 산 클립식 젓개</dd>
+</dl>
+<p>가장 먼저 들어간 건 워치독이다. 핫플레이트 자체의 손잡이를 최대로 돌려 두면, 프로그램이 멈췄을 때 열이 켜진 채로 남을 수 있다. 그래서 버너 프로그램은 하트비트 파일을 계속 새로 갱신한다. 같은 Pi에서 도는 두 번째 프로그램은 그 하트비트가 10초 동안 갱신되지 않으면 릴레이를 강제로 끄고 버너 프로그램을 멈춘다. 시험해 보니 매번 11초 안에 릴레이를 끊었다. Pi 자체가 재시작되면 부팅 설정의 한 줄이 맨 처음 순간부터 릴레이 핀을 low로 붙잡아 둔다. 그래서 무언가가 요청할 때까지 핫플레이트는 꺼진 채로 있다.</p>
+<p>교반 정지는 와트를 보고 작동한다. 전력이 올라갔다가 평평해지기를 기다린 뒤 믹서를 멈춘다. 내가 귀로 듣고 멈췄던 네 배치와 나중에 비교해 보니, 내가 멈춘 시점과 2초에서 11초 차이가 났고 평균은 4.8초였다.</p>
+<p>기 정지는 시간과 온도를 함께 따져 갈변 정도를 계속 세다가 7.5에서 핫플레이트를 끈다. 단위는 248 °F, 섭씨 120도에서 보낸 1분이다. 그래서 그보다 낮은 온도의 1분은 덜 쳐준다. 7.5는 내가 가장 잘 만든 배치들이 끝난 지점이다. 11월 22일에는 11:48:28에 스스로 그렇게 했다.</p>
+<p>이 모든 것은 주방의 Pi에서 돌고, Wi-Fi가 끊겨도 계속 돈다. Claude는 다르다. Anthropic의 서버에서 돌기 때문에, 11월 22일에 Claude가 프로그램을 쓰고 시작한 부분에는 인터넷이 필요했다. Claude가 Pi에 남기고 간 프로그램들은 인터넷이 필요 없다. 감지, 정지 장치, 워치독도 마찬가지다.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>무엇을 판단하는지</h2>
-    <p>두 가지. 부하가 올라갔다가 분리라고 부를 만큼 충분히 떨어졌는지, 그리고 250 F에 머물려면 판이 켜져 있어야 하는지 꺼져 있어야 하는지.</p>
-    <p>요구르트가 무엇인지 모른다. 버터가 무엇인지도 모른다. 어떤 숫자가 한동안 올라갔다가 떨어졌다는 것, 그리고 이 형태가 일이 끝났다는 뜻이라는 것을 안다.</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="데크 난간에 서 있는, 연노랗게 굳은 기가 담긴 키 큰 병 두 개. 스크류 뚜껑과 투명 라벨이 달려 있고 뒤로 작은 클립 뚜껑 병들이 흐릿하게 보인다." loading="lazy" decoding="async">
-      <figcaption>이 형태가 무엇을 위한 것인지</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>다음에 무엇이 오는지</h2>
-    <p>감각 하나 대신 네 개.</p>
-    <p>드릴은 빠지고 그 자리에 KitchenAid가 들어간다. 상용 전원으로 돌고, 그 전원은 Pi가 가는 선 두 개로 켤 수 있는 릴레이를 지나서 들어온다. 온도 프로브는 핫플레이트에서 떨어져 Pi로 옮겨 온다. 중요한 건 이쪽이다. 기록을 남기는 프로브라야 그래프로 그릴 수 있기 때문이다. 거품이 꺼지는 순간을 보는 카메라. 그리고 마이크. 튀는 소리가 멎은 냄비는 소리가 다르기 때문이다.</p>
-    <p>전력 계측기는 옛 이야기를 그대로 이어 주는 부품이다. 십이 볼트 루프에 흐르는 전류는 이 기계가 여태 감지해 본 유일한 것이었다. 모터를 상용 전원으로 옮기면 그 센서는 읽을 것이 없어진다. 그래서 상용 전원 쪽에 붙는 계측기가 그 자리를 대신하고, 같은 곡선이 다시 돌아온다. 전압과 역률이 그 옆에 같이 붙는다.</p>
-    <p>도면에는 빨간 버튼이 없다. 릴레이의 콘센트는 Pi가 요구할 때까지 죽어 있고, 어떤 소프트웨어도 닿을 수 없는 차단은 믹서에 달린 레버가 맡는다.</p>
-    <p>아무것도 만들지 않았다. 부품은 10월에 주문했다.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-ko-narrow.svg" width="460" height="1020">
-          <img src="images/beast2-ko.svg" width="1120" height="740" alt="기를 만드는 두 번째 장치의 미리보기 회로도. 계획만 있고 아직 만들지 않았다. Raspberry Pi가 OV5647 카메라, USB 마이크, DS18B20 온도 프로브를 읽는다. Pi에서 나온 가는 선 두 개가 상용 전원 쪽의 IoT 릴레이를 켜고 끈다. PZEM-004T 전력 계측기는 USB로 값을 되돌려 보낸다. 릴레이가 계측기에 전원을 보내고, 계측기가 690 W KitchenAid 믹서에 전원을 보낸다." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>다음 것은 어떻게 생겼는지</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index-ko.html">&lsaquo; 이야기로 돌아가기</a>
-    <p>요구르트, 교반기, 버터가 분리되는 순간, 그리고 한 시간 동안 색을 본 이야기.</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>사진은 2026년 8월의 한 회차에서 찍은 것이다. 교반기, 완성된 병, 두 번째 배치는 나중에 찍었다.</p>
+<footer>
+  <p>배선도는 실제로 쓴 부품을 바탕으로 이 사이트의 회로도 스크립트가 그렸고, 부품 그림은 뺐다.</p>
   <p class="contact">질문, 정정, 또는 직접 이런 걸 만들어 봤다는 이야기. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
   <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
