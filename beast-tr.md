@@ -1,94 +1,115 @@
 ---
 output: beast-tr.html
-title: Canavar · Yapay zekânın yaptığı ghee
-description: Akülü bir matkap, bir kesme tahtası, elektrikli bir ocak ve bir Raspberry Pi. Ghee düzeneğinin her parçası ne yapıyor.
-og_title: Canavar
-og_description: Akülü bir matkap, bir kesme tahtası ve bir Raspberry Pi. Ghee düzeneğinin her parçası ne yapıyor.
+layout: v3
+title: Parçalar ve kablolama · Yapay Zekâ Ghee
+description: Beast 1, Beast 2 ve Beast 1.5'un nelerden yapıldığı, ilkinin nasıl kablolandığı ve her birinin neyi algılayabildiği.
+og_type: website
+og_title: Parçalar ve kablolama
+og_description: Kesme tahtasında bir matkap, kâğıt üzerinde kalan bir makine ve kameralı bir stand mikser. Parçalar, kablolama ve durdurma düzenleri.
 schema_image: images/beast.jpg
-og_image_alt: Ghee makinesi, üzerinde Yapay zekâdan Ghee yazısıyla
 og_image: images/card-tr.jpg
+og_image_alt: İlk ghee makinesi, bir elektronik kutusunun yanında ahşap bir tahtaya kelepçelenmiş bir matkap
 og_url: https://mindtensorml.github.io/ai-ghee/beast-tr.html
-skip_text: İçeriğe geç
+skip_text: Parçalara geç
 lang_label: Dil
 lang: tr
 stem: beast
 locale: tr_TR
-mark: Makine
+mark: Yapay Zekâ Ghee
 nav_text: Hikâye
 nav_href: index-tr.html
-nav_side: left
-kicker: Yapım
-headline: Canavar
-standfirst: Bu düzenekteki her şey ya bir hırdavatçıdan ya da bir mutfak çekmecesinden geldi. Her parçanın gerçekte ne yaptığı burada yazıyor.
-next_text: Hikâyeye dön
-next_href: index-tr.html
-next_blurb: Yoğurt, yayık, kopma ve bir saat boyunca renge bakmak.
-credit: Fotoğrafların tamamı 2026 Ağustos'undaki tek bir çalışmadan. Yayık, dolu kavanozlar ve ikinci parti sonradan çekildi.
-contact_text: Sorular, düzeltmeler, ya da siz de böyle bir şey yaptıysanız.
+main_id: parts
+credit: Kablolama çizimini sitenin kendi şema betiği, gerçekte kullanılan parçalardan çizdi. Parçaların fotoğrafları çizimden çıkarıldı.
+contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız.
 ---
 
-## Nelerden yapıldığı
+::: div.opening
+::: div.intro
+# Parçalar ve kablolama
 
-Çevirme işini akülü bir matkap yapıyor. Kesme tahtasına vidalanmış bir mengenenin içinde duruyor, tahta da her şeyi tencerenin üzerinde hizada tutan parça. Yayık kafası çelik bir mil üzerinde sert ahşap, tutkalla değil vidayla birleştirildi, onu satın almak yerine kendim yapmamın sebebi de tam olarak bu.
+Buradaki her şey bir hırdavatçıdan ya da bir mutfak çekmecesinden geldi. Aşağıda her makinenin nelerden yapıldığı, ilkinin nasıl kablolandığı ve her birinin neyi algılayabildiği var.
+:::
+:::
 
-Elektronik şeffaf plastik bir saklama kabının içinde yaşıyor, çoğunlukla bir şeyin alev alıp almadığını görebilmem için. Kaydı bir Raspberry Pi tutuyor. Büyük sarı düğme motora giden akımı kesiyor ve yazılımdaki hiçbir şey onu geçersiz kılamıyor.
+::: section.sec aria-labelledby=h-senses
+::: div.text
+## Her biri neyi algılayabiliyordu {#h-senses}
+:::
+::: div.wide-table
+::: table.senses
+| Duyu | Beast 1 {Ağustos'ta yapıldı} | Beast 2 {Ekim'de çizildi} | Beast 1.5 {Ekim'den Kasım'a} |
+| Motor ne kadar zorlanıyor | motor akımı, 12 V tarafı | {.drawn} şebeke güç ölçeri | şebeke güç ölçeri |
+| Tencere sıcaklığı | bir sonda, pişirirken | {.drawn} bir sonda | termokupl ve bir sonda |
+| Yüzey sıcaklığı | {.no} yok | {.no} yok | kızılötesi nokta sensörü |
+| Görme | {.no} yok | {.drawn} kamera | küçük bir tripodda kamera |
+| İşitme | {.no} yok | {.drawn} mikrofon | mikrofon |
+:::
 
-![Matkap, tahta, kutu, düğme](images/beast-wide.jpg "Mutfak tezgahındaki düzenek, mengenesindeki matkap, ahşap tahta, şeffaf elektronik kutusu ve en altta bir Raspberry Pi görünüyor.")
+{.small} İtalik olanlar çizilip sipariş edildi ama hiç bağlanmadı.
+:::
+:::
 
-| Motor | Akülü matkap, mengeneli, tam hızın çok altında çalışıyor |
-| Yayık | Sert ahşap ve paslanmaz çelik, satın alınmadı yapıldı |
-| Isı | Elektrikli ocak, bir güç regülatörüyle açılıp kapanıyor |
-| İskelet | Bir kesme tahtası ve bir plastik saklama kabı |
-| Güç | 12 V anahtarlamalı güç kaynağı, prizden |
-| Beyin | Raspberry Pi, bir CSV dosyasına kaydediyor |
-| Algı | Yayıklamada akım ve gerilim, pişirmede tencerede bir sonda |
-| Durdurma | Tek büyük düğme, sabit kablolu |
+::: section.sec#beast-1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, Ağustos 2026
 
-## Nasıl bağlandığı
+## Matkap, tahta, kutu, düğme {#h-b1}
 
-Dört sinyal kablosu ve bir kalın güç devresi. Pi ne kadar sert ve hangi yöne diye hesaplıyor, akımı gerçekte iten şey H köprüsü. İkisi hiç buluşmuyor. Pi'nin dokunduğu hiçbir şey birkaç miliamperden fazlasını taşımıyor.
+![Beast 1'in tamamı.](images/beast-wide.jpg "Mutfak tezgâhında Beast 1. Mengenesindeki matkap ahşap tahtanın üstünde, yanında şeffaf elektronik kutusu ve altta bir Raspberry Pi"){.fig-r}
 
-Düğme bakmaya değer parça. Pi'ye hiç bağlı değil. Motor devresinin üzerinde duruyor ve devreyi kesiyor, yani hiçbir yazılım hatası onu durmamaya ikna edemiyor. Pi'nin yapabildiği şey bunu fark etmek. Yüzde otuz istiyorsa ve sensörden iki yüz miliamperden azı dönüyorsa, devrenin açık olduğunu anlayıp istemeyi bırakıyor.
+Çevirme işini akülü bir matkap yapıyor. Matkap bir mengenede duruyor, mengene de her şeyi tencerenin üstünde hizada tutan bir kesme tahtasına vidalı. Elektronik şeffaf bir saklama kabının içinde.
 
-Sensör aynı devrenin üzerinde ama mantık tarafı Pi'den besleniyor, kaynak kapalıyken bile cevap vermesinin sebebi bu. Düğme kontrolünün arkasındaki bütün numara da bu.
+::: dl.parts
+Motor | Akülü matkap, mengeneyle tutuluyor, tam hızın çok altında çalışıyor
+Sürücü | Pi'nin dört pinine bağlı BTS7960 H köprüsü
+Sensör | INA260 akım sensörü, I2C üzerinden okunuyor
+Yayık | Çelik bir mil üzerinde sert ahşap kollar ve paslanmaz bir bant, vidayla birleştirildi
+Güç | 12 V anahtarlamalı güç kaynağı ve 15 A sigorta
+Beyin | Raspberry Pi, bir CSV dosyasına kaydediyor
+Isı | Kendi 250 °F (121 °C) ayarında çalışan bir elektrikli ocak
+Sonda | Pişirme sırasında tencerede bir sıcaklık sondası
+Durdurma | Tek büyük sarı düğme, doğrudan kablolu
+:::
 
-![Devre şeması](images/schematic-tr.svg "Ghee düzeneğinin devre şeması. Bir Raspberry Pi, dört sinyal kablosu üzerinden BTS7960 H köprüsünü sürüyor ve INA260 akım sensörünü I2C üzerinden okuyor. 12 V güç kaynağı, 15 A sigorta, acil durdurma düğmesi ve sensör, Pi'nin hiç dokunmadığı motor devresinde seri olarak duruyor.")
+Düğme Pi'ye hiç bağlı değil. Motor devresinin üstünde duruyor ve devreyi kesiyor, yani hiçbir yazılım hatası onu durmamaya ikna edemez. Pi'nin yapabildiği tek şey bunu fark etmek. Yüzde otuz istiyorsa ve sensör iki yüz miliamperin altında bir değer bildiriyorsa, devrenin açık olduğunu anlıyor ve istemeyi bırakıyor.
+:::
+![Kalın çizgi motor devresi. Güç kaynağından başlayın, sigortadan, sarı düğmeden ve akım sensöründen geçin, sonra H köprüsü ve matkap gelir. Pi yalnızca H köprüsüyle ve sensörle konuşuyor. Pi çökmüş olsa bile düğmeye basmanın işe yaramasının sebebi bu.](images/schematic-plain.svg "Beast 1'in kablolaması. Bir Raspberry Pi, dört sinyal kablosu üzerinden BTS7960 H köprüsünü sürüyor ve INA260 akım sensörünü I2C üzerinden okuyor. 12 voltluk güç kaynağı, 15 amperlik sigorta, durdurma düğmesi ve sensör, Pi'nin hiç dokunmadığı motor devresinde seri bağlı duruyor"){.wiring}
+:::
 
-## Nerede durduğu
+::: section.sec#beast-2 aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, Ekim 2026
 
-Lavabonun üstünde. Tencere gözün içine giriyor, üstüne mil için delik açılmış düz bir kapak oturuyor, kaçan her şey de önemsiz bir yere düşüyor.
+## Yalnızca kâğıt üzerinde {#h-b2}
 
-Bu, kimsenin görsele koymadığı kısım. Bir mutfakta bir şey yapmanın yarısı, pisliğin nereye gitmesine izin verildiğine karar vermek.
+Planda matkap yok. Yerinde, Pi'nin açıp kapatabildiği bir şebeke rölesine bağlı 690 W'lık bir KitchenAid var. Beast 1'in hissedebildiği tek şey 12 V'luk bir devredeki motor akımıydı, bu yüzden onun yerini şebeke hattındaki bir güç ölçer alıyor. Aynı eğri ondan da geri geliyor, yanında gerilim ve güç katsayısıyla birlikte.
 
-![Yerinde, çalışmanın ortasında](images/rig-sink.jpg "Mutfak lavabosunun üzerine kelepçelenmiş düzenek, altında canlı grafikleri gösteren bir dizüstü bilgisayar.")
+Planda kırmızı bir düğme yoktu. Rölenin prizleri Pi isteyene kadar ölü kalıyor, mikserin kendi kolu da hiçbir yazılımın ulaşamayacağı bir durdurma. Yapım planının tarihi 22 Ekim ve Beast 2 hiç yapılmadı.
+:::
+:::
 
-## Neyi izlediği
+::: section.sec#beast-1-5 aria-labelledby=h-b15
+::: div.text
+{.dateline} Beast 1.5, Ekim ile Kasım 2026 arası
 
-Yayıklarken motor hattındaki akım ve gerilim, saniyede bir kez örneklenip doğrudan bir dosyaya yazılıyor. Pişirirken onun yerine tencerede bir sonda var, regülatör de sayıyı tutmak için ocağı devreye alıp çıkarıyor.
+## Mikser, her seferinde bir parça {#h-b15}
 
-Mikrofon yok, kamera yok. Düzeltmek istediğim ilk şey de bu. Şimdiye kadarki bahis şuydu, yük tek başına kopmayı bulmaya yetiyorsa gerisi bekleyebilir.
+Beast 2'yi bir seferde yapmak yerine parçalarını tezgâhta zaten duran miksere ekledim, her seferinde bir cihaz.
 
-![Çalışma sırasında canlı eğri](images/laptop.jpg "Bir dizüstü bilgisayar ekranında, kayan terminal kaydının üstünde motor ölçümlerinin iki canlı grafiği.")
+::: dl.parts
+Yayık | Aynı KitchenAid, röleye bağlı
+Isı | 1100 W'lık rezistanslı bir ocak, röleye bağlı
+Duyular | Şebeke güç ölçeri, tencerede bir termokupl ve bir sonda, kızılötesi nokta sensörü, kamera, mikrofon
+Beyin | Raspberry Pi 3
+Karıştırma | Bir mutfak dükkânından alınmış, kenara takılan bir karıştırıcı
+:::
 
-## Neye karar verdiği
+Her şeyden önce watchdog kuruldu. Ocağın kendi düğmesi tam açıkken, çöken bir program ısıyı açık bırakabilirdi. Bu yüzden ocak programı bir nabız dosyasını sürekli tazeliyor. Aynı Pi'deki ikinci bir program, o nabız 10 saniye boyunca tazelenmezse röleyi zorla kapatıyor ve ocak programını durduruyor. Denemelerde röleyi her seferinde on bir saniye içinde kesti. Pi'nin kendisi yeniden başlarsa, açılış ayarlarındaki bir satır röle pinini ilk andan itibaren düşük tutuyor. Böylece bir şey istenene kadar ocak kapalı kalıyor.
 
-İki şey. Yükün kopmayı ilan etmeye yetecek kadar yükselip sonra düşüp düşmediği. Bir de plakanın 250 F'de kalmak için açık mı kapalı mı olması gerektiği.
+Yayığı durduran mantık vatla çalışıyor. Gücün yükselip düzleşmesini bekliyor, sonra mikseri durduruyor. Sonradan kulakla durdurduğum dört partiyle karşılaştırdım. Benim durdurduğum andan 2 ile 11 saniye uzağa düştü, ortalamada 4,8 saniye.
 
-Yoğurdun ne olduğunu bilmiyor. Tereyağının ne olduğunu bilmiyor. Bir sayının bir süre yükseldiğini sonra geri düştüğünü biliyor. Bu biçimin işin bittiği anlamına geldiğini de biliyor.
+Ghee'yi durduran mantık, zaman ve sıcaklıktan birlikte hesaplanan sürekli bir kızarma sayımı tutuyor ve 7,5'te ocağı kapatıyor. Sayım 248 °F (120 °C) sıcaklıkta geçen dakika cinsinden, yani daha serin bir dakika daha az sayılıyor. En iyi partilerim 7,5'te bitmişti. 22 Kasım'da bunu 11:48:28'de kendi kendine yaptı.
 
-![Biçim ne işe yarıyor](images/batch-big.jpg "Vida kapaklı ve şeffaf etiketli, soluk donmuş ghee dolu iki uzun kavanoz bir teras korkuluğunda duruyor, arkalarında bulanık küçük mandal kapaklı kavanozlar var.")
-
-
-## Sırada ne geldiği
-
-Tek duyu yerine dört duyu.
-
-Matkap gidiyor, yerini bir KitchenAid alıyor. Şebeke elektriğiyle çalışıyor, arada da Pi'nin iki ince kabloyla açıp kapatabildiği bir röle var. Sıcaklık sondası ocaktan ayrılıp Pi'ye bağlanıyor. Önemli olan kısım da bu, çünkü kayıt tutan bir sonda grafiğe dökebileceğiniz bir sonda demek. Köpüğün çökmesini görmesi için bir kamera. Bir de mikrofon, çünkü cızırdamayı bırakmış bir tencerenin sesi farklı.
-
-Eski hikâyeyi ayakta tutan parça güç ölçer. Bu makinenin bugüne kadar algıladığı tek şey on iki voltluk bir devredeki akımdı. Motoru şebekeye taşıyınca o sensörün okuyacak bir şeyi kalmıyor. Yerini şebeke hattındaki bir ölçer alıyor, aynı eğri de geri geliyor, yanında gerilim ve güç katsayısı var.
-
-Çizimde kırmızı bir düğme yok. Rölenin prizleri Pi isteyene kadar ölü kalıyor, akımı kesecek şey de mikserin kendi kolu olacak ve hiçbir yazılım o kola ulaşamıyor.
-
-Bunların hiçbiri yapılmadı. Parçalar Ekim'de sipariş edildi.
-
-![Sıradaki neye benziyor](images/beast2-tr.svg "Planlanan ikinci ghee makinesinin ön devre şeması, bu makine henüz yapılmadı. Bir Raspberry Pi, OV5647 kamerayı, bir USB mikrofonu ve DS18B20 sıcaklık sondasını okuyor. Pi'den çıkan iki ince kablo şebeke hattındaki bir IoT röleyi anahtarlıyor, bir PZEM-004T güç ölçer de USB üzerinden geri bildirim veriyor. Röle ölçeri besliyor, ölçer de 690 W'lık bir KitchenAid mikseri besliyor.")
+Bunların hepsi mutfaktaki Pi'de çalışıyor ve Wi-Fi gidince de çalışmayı sürdürüyor. Claude farklı. Anthropic'in sunucularında çalışıyor, bu yüzden 22 Kasım'da program yazıp başlattığı kısım internet gerektirdi. Pi'de bıraktığı programların internete ihtiyacı yok. Algılamanın, durdurmaların ve watchdog'un da yok.
+:::
+:::
