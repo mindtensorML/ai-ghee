@@ -1,203 +1,195 @@
 ---
 output: index-de.html
-title: Ghee, von einer KI gemacht
-description: Dieses Ghee habe ich als Kind jeden Tag gegessen und nie selbst gemacht. Also habe ich eine KI gefragt, wie das geht, und sie dann gebeten, die ganze Sache für mich zu übernehmen.
+layout: v3
+title: Die Maschine, die wusste, wann Schluss ist · KI-Ghee
+description: Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte es nie selbst gemacht. 2026 habe ich es gelernt, indem ich eine KI gefragt habe, und dabei Maschinen gebaut, die jedes Mal mehr vom Kochen übernahmen. Beast 1, Beast 2 und Beast 1.5, August bis November 2026.
+og_type: website
 og_title: Die Maschine, die wusste, wann Schluss ist
-og_description: Dieses Ghee habe ich als Kind jeden Tag gegessen und nie selbst gemacht. Also habe ich eine Maschine gebaut, die den Moment spürt, in dem die Butter bricht.
+og_description: Ein Akkuschrauber auf einem Schneidebrett, eine Maschine, die nur auf dem Papier existierte, und der Aufbau, der am 22. November 2026 den Herd bediente.
 schema_image: images/ghee.jpg
-og_image_alt: Die Ghee-Maschine, beschriftet mit KI macht Ghee
 og_image: images/card-de.jpg
+og_image_alt: Ein Topf fertiges Ghee, tief und klar bernsteinfarben, mit etwas Schaum an einem Rand
 og_url: https://mindtensorml.github.io/ai-ghee/index-de.html
-skip_text: Zum Inhalt springen
+skip_text: Zur Geschichte springen
 lang_label: Sprache
 lang: de
 stem: index
 locale: de_DE
 mark: KI-Ghee
-nav_text: Die Maschine
+nav_text: Teile und Verdrahtung
 nav_href: beast-de.html
-nav_side: right
-kicker: JDS KI-GHEE
-headline: Die Maschine, die wusste, wann Schluss ist
-standfirst: Dieses Ghee habe ich als Kind jeden Tag gegessen und nie selbst gemacht. Also habe ich eine KI gefragt, wie das geht. Dann habe ich sie gebeten, die ganze Sache für mich zu übernehmen.
-video: UG-S1qJc5ig
-video_caption: Alles davon, in 30 Sekunden
-next_text: Die Maschine aus der Nähe
-next_href: beast-de.html
-next_blurb: Woraus sie besteht, wo gemessen wird, und was der Aufbau wirklich beobachtet.
-credit: Die Fotos stammen alle aus einem einzigen Durchlauf im August 2026. Der Quirl, die fertigen Gläser und die zweite Charge wurden später fotografiert.
+main_id: story
+credit: Die Fotos stammen aus der Küche, in der das alles passiert ist, August bis November 2026. Die Bilder der Topfkamera und das zweite Diagramm sind vom 22. November. Beide Diagramme sind aus den Logs gezeichnet, so wie sie aufgezeichnet wurden.
 contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
-note_label: Hinweis zu diesem Diagramm anzeigen
-footnote: Die durchgezogene Linie stammt aus dem Sensorlog des Durchlaufs auf diesen Fotos. Sie ist ein gleitender Median, und die schattierte Fläche dahinter enthält die mittlere Hälfte der Messwerte. Alle Rohwerte auf einmal gezeichnet ergeben nur einen Block Tinte, daher diese Wahl. Die gestrichelte Linie ist die idealisierte Form einer Butterung, von Hand gezeichnet, um zu zeigen, wonach das Signal sucht. Log und Skript liegen beide im Repository.
 ---
 
-## Ich hatte es immer nur gegessen
+::: div.opening
+::: div.intro
+# Die Maschine, die wusste, wann Schluss ist
 
-Das Ghee, das ich kenne, kam aus Dörfern. Wiederverwendete Gläser, von Leuten, die es so lange auf dieselbe Weise machen, dass dort niemand es für eine Technik hält.
+Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte nie selbst eine Charge gemacht. 2026 fing ich an, eine KI zu fragen, wie das geht. Wie lange lässt man die Milch stehen, und wie klingt der Topf kurz vor dem Ende? Jede Antwort führte zu drei neuen Fragen. Irgendwann stellte ich die, um die es mir die ganze Zeit gegangen war. Könnte sie das Kochen für mich übernehmen?
+
+Hier steht, was zwischen August und November daraus wurde. Zwei Maschinen wurden gebaut, und eine blieb auf dem Papier.
+:::
+::: aside.jarnote aria-labelledby=jar
+![](images/batch-jar.jpg "Ein Bügelglas mit blassem, festem Ghee, auf dem Etikett ein QR-Code und das Wort घ्यू"){.bare}
+## Falls Sie eines meiner Gläser in der Hand halten {#jar}
 
-Es schmeckt nicht wie die Dose aus dem Laden.
+Darin ist Ghee und sonst nichts. Butter, langsam gekocht, bis das Wasser verschwunden ist und das Milcheiweiß gebräunt hat. Das Wort auf dem Etikett ist घ्यू, das nepalesische Wort für Ghee.
 
-Und ich hatte nie eine einzige Charge gemacht. Ich wusste nicht, wie lange die Milch stehen muss, wie kalt der Joghurt sein soll, oder wie der Topf klingt, wenn es so weit ist.
+Wenn Sie eine Frage dazu haben, schreiben Sie mir an [aighee@proton.me](mailto:aighee@proton.me).
+:::
+:::
 
-## Es fängt mit Joghurt an, nicht mit Sahne
+![Die erste Charge im August, fast fertig. Auf YouTube gibt es einen [Film von 30 Sekunden](https://www.youtube.com/watch?v=UG-S1qJc5ig) davon.](images/ghee.jpg "Ein Stahltopf mit fertigem Ghee, tief und klar bernsteinfarben, mit etwas Schaum an einem Rand"){.full.crop-pan.eager}
 
-Das meiste industrielle Ghee fängt mit Sahne an. Der traditionelle Weg fängt einen Tag früher an, manchmal zwei, mit Sahne, genauer gesagt eingekochter Vollmilch, die zu Joghurt angesetzt wird und über Nacht sauer werden darf.
+::: section.tradition aria-labelledby=h-old
+![Der Quirl geht in den Joghurt. Noch ist nichts passiert, und eine halbe Stunde lang wird auch nicht viel passieren.](images/bilona.jpg "Ein vierarmiger hölzerner Quirlkopf in einem Topf mit weißem, festem Joghurt"){.tall-photo}
+::: div.text
+## Es fängt mit Joghurt an, nicht direkt mit Sahne {#h-old}
 
-Dieses Säuern ist entscheidend, denn ohne es bekommt man Butterschmalz. Das ist schön, aber es ist kein Ghee.
+Das Ghee, das ich kenne, kam aus Dörfern, in wiederverwendeten Gläsern. Gemacht haben es Leute, die es schon so lange auf dieselbe Weise tun, dass dort niemand von einer Technik spricht. Es schmeckt nicht wie die Dose aus dem Laden.
 
-![Milch und Sahne von gestern, über Nacht dick geworden](images/yogurt.jpg "Eine weite Stahlschüssel mit dickem, festem Joghurt, über einem Topf in der Küchenspüle gehalten.")
+Das meiste Ghee aus der Fabrik fängt mit Sahne an. Im Dorf beginnt es einen oder zwei Tage früher. Die Milch wird aufgekocht, abgekühlt und mit einem Löffel Joghurt von der letzten Charge angesetzt. In Indien heißt dieser Joghurt Dahi. Meinen habe ich zwei Tage draußen stehen lassen. Dann wird der ganze Topf mit einem hölzernen Quirl geschlagen, bis sich die Butter von der Buttermilch löst. Dieses Buttern meine ich, wenn ich Bilona sage. In vielen Haushalten sammelt man die Butter über mehrere Tage und schmilzt sie erst dann ein.[^1]
 
-## Zwei Tage auf der Arbeitsfläche
+Das Säuern ist mir der wichtigste Schritt. Lässt man ihn weg, bekommt man Butterschmalz. Das ist wunderbar, aber es ist nicht das Ghee, mit dem ich aufgewachsen bin. Das National Dairy Development Board in Indien stellt beides nebeneinander. Ghee aus Joghurt nennt es kräftiger und etwas säuerlich, mit einem nussigen Duft.[^1] Wegen dieses Dufts mache ich mir überhaupt die Mühe.
 
-Warme Milch, ein Löffel Joghurt von gestern untergerührt, und dann lässt man alles die ganze Nacht in Ruhe und die Bakterien machen ihre Arbeit. Meinen habe ich zwei Tage stehen lassen.
+### Was der Ayurveda darüber sagt {#h-ayur}
 
-Das ist Fermentation, und es ist der Schritt, den die kommerzielle Version überspringt. Lebende Kulturen, vor allem Lactobacillus, arbeiten sich durch die Lactose und machen daraus Milchsäure. Die Milch wird dicker. Sie wird sauer. Am Morgen ist sie etwas anderes.
-
-Daher kommt alles Gute. Aufgespaltene Lactose, die leichter im Magen liegt. Fette und Proteine, die besser verfügbar werden. Buttersäure, die kurzkettige Fettsäure, von der die Darmschleimhaut tatsächlich lebt, und davon steckt mehr in so gemachtem Ghee als in Ghee, das aus süßer Sahne zusammengerührt wurde.
-
-Ayurveda verschreibt genau diese Version schon sehr lange.
-
-Was ich sagen kann, ist, dass die Kultur den Geruch macht. Dieser Geruch ist der größte Teil des Grundes, sich überhaupt die Mühe zu machen.
-
-![Über Nacht fest geworden, fertig zum Buttern](images/set-yogurt.jpg "Ein Topf mit dickem, festem Joghurt in der Küchenspüle, fertig zum Buttern.")
-
-## Die Methode hat einen Namen
-
-Bilona. Joghurt in einen Topf, einen hölzernen Quirl hinein, und dann bewegt man ihn hin und her, bis die Butter aufgibt und aufsteigt.
-
-Den Quirl habe ich selbst gebaut. Die, die ich online fand, waren verklebt, und keiner wollte mir sagen, was für ein Kleber das war. So ein Ding steckt eine halbe Stunde im Essen, da wollte ich nicht raten. Hartholz, Edelstahlschrauben, auf eine Rührerwelle geschraubt, die ich schon in einer Schublade hatte.
-
-Vier Arme und ein Stahlband, das sie im Winkel hält. Alles geschraubt, also geht es auch wieder auseinander.
-
-![Geschraubt, nicht geklebt](images/churn-front.jpg "Der hölzerne Quirlkopf steht draußen auf einem Geländer, vier Hartholzarme an eine Stahlwelle geschraubt und von einem Metallband gehalten.")
-![Vier Arme, im Winkel gehalten](images/churn-top.jpg "Der Quirlkopf von oben entlang der Welle gesehen, die vier Arme bilden ein Kreuz, in der Mitte ein geklemmtes Edelstahlband.")
-
-Es dauert etwa eine halbe Stunde, und die meiste Zeit davon passiert nichts Interessantes. Also genau die Art von Arbeit, von der man träumt, sie abzugeben.
-
-![Der Quirl geht hinein. Noch ist nichts passiert.](images/bilona.jpg "Ein vierarmiger hölzerner Quirlkopf steht in einem Topf mit weißem Joghurt.")
-
-## Also habe ich gefragt
-
-Die Leute, die das wirklich können, arbeiten nicht nach Rezepten, und keiner von ihnen stand in meiner Küche. Also gingen die Fragen stattdessen in ein Chatfenster.
-
-Wie lange ansetzen. Wie kalt der Joghurt bleiben muss. Wie schnell man drehen darf, bevor die Reibung den Topf erwärmt und die Butter verdirbt. Jede Antwort öffnete drei weitere.
-
-Dann stellte ich die Frage, die ich eigentlich meinte. Könntest du es einfach machen?
-
-> Die Frage war nicht mehr, wie mache ich Ghee. Sie war, könntest du es für mich machen.
-
-## Das Biest
-
-Ein Akkuschrauber. Der Quirl aus einer Schublade und dem Baumarkt. Eine Frischhaltedose für die Elektronik, ein Schneidebrett als Rückgrat, und ein großer gelber Stoppknopf, weil alles mit einem Motor einen haben sollte.
-
-Es hat fast nichts gekostet und sieht auch so aus. Und das ist irgendwie der Punkt.
-
-![Das Biest](images/beast.jpg "Der Aufbau steht auf einer Küchenarbeitsfläche. Ein Akkuschrauber an ein Holzbrett geklemmt, eine durchsichtige Kunststoffdose mit Elektronik, und ein gelber Not-Aus-Knopf.")
-
-| Motor | Akkuschrauber, in einer Klemme gehalten |
-| Quirl | Hartholz und Edelstahl, gebaut statt gekauft |
-| Hirn | Raspberry Pi, zeichnet einmal pro Sekunde auf |
-| Sinn | Motorstrom beim Buttern, ein Temperaturfühler beim Kochen |
-| Stopp | Ein großer Knopf, fest verdrahtet, trennt den Strom |
-
-## Drehen ist der leichte Teil
-
-Joghurt drehen kann jeder. Das Schwierige ist zu wissen, wann man aufhören muss.
-
-Hört man zu früh auf, hat man dicken Schaum. Macht man zu lange weiter, schlägt man die Butter zurück in die Buttermilch und verliert sie. Das Fenster verschiebt sich, je nach Fett, Temperatur und wie der Tag so läuft.
-
-Niemand nimmt dafür die Uhr. Man hört hin. Das Schwappen geht von einem gleichmäßigen Wirbeln in ein ungleichmäßiges Klatschen über, und dann greift man hinein.
-
-![Fünfundzwanzig Minuten über der Küchenspüle](images/churning.jpg "Der Akkuschrauber läuft über einem abgedeckten Topf in einer Edelstahlspüle, daneben die Elektronikdose.")
-
-## Ein Sinn, und nur einer
-
-Also habe ich ihr einen Sinn gegeben. Sie beobachtet, wie stark der Motor zieht.
-
-Zwanzig Minuten lang nichts. Die Last liegt bei etwa 2700 mA und wandert ein wenig umher. Dann sammelt sich das Fett und der Akkuschrauber muss sich durch etwas Dickeres schieben. Die Last steigt auf 4700 und hält dort einen Moment, und dann lässt die Butter die Flüssigkeit los und die Last fällt ab.
-
-Keine Kamera, kein Modell, nichts Raffiniertes. Eine Zahl, die steigt und dann fällt.
-
-![Motorstrom über die ganze Butterung, aus dem Log [*]](images/signal-de.svg "Ein Diagramm des Motorstroms über eine Butterung. Die Last liegt zwanzig Minuten lang nahe 2700 Milliampere, steigt, während sich das Fett sammelt, erreicht ihren Höchstwert nahe 4700 und fällt dann ab.")
-
-## Sie hat von selbst angehalten
-
-Sie lief. Ich ging etwas anderes machen, und als ich zurückkam, hatte sie sich selbst abgeschaltet.
-
-Blassgelbe Butterkörner in trüber Buttermilch. Niemand hat ihr die Zeit gesagt. Sie hat das aus dem Einzigen herausgelesen, was sie fühlen konnte.
-
-![Der Bruch](images/break.jpg "Ein Topf mit ausgebutterter Masse, blassgelbe Butterkörner schwimmen in trüber Buttermilch.")
-
-## Dann sind wieder Hände dran
-
-Die Körner zusammensammeln und zu einer Kugel drücken. In kaltem Wasser waschen, immer wieder, bis das Wasser nicht mehr trüb abläuft.
-
-Jeder Tropfen Buttermilch, den man übrig lässt, verbrennt im nächsten Schritt. Diesen Teil habe ich nicht automatisiert, und ich wollte es auch nicht.
-
-![Zusammendrücken](images/press.jpg "Zwei Hände drücken lose Butterkörner über einem Sieb zu einer Kugel zusammen.")
-![Was übrig bleibt](images/buttermilk.jpg "Ein Topf dünner weißer Buttermilch bleibt in der Spüle, nachdem die Butter herausgehoben wurde.")
-
-## Der zweite Sinn
-
-Die Motorlast sagte dem Aufbau, wann er aufhören soll. Das Kochen ist ein anderes Problem, denn jetzt sucht man keinen Moment, sondern versucht einen zu halten.
-
-Der Topf geht also auf eine Kochplatte, mit einem Temperaturfühler darin und einem Leistungsregler, der die Platte ein- und ausschaltet, damit die Zahl dort bleibt, wo man sie hingesetzt hat. Ich habe 250 F eingestellt, umgerechnet 121 °C, und dort blieb sie etwa eine Stunde lang.
-
-Ein Mensch, der eine Stunde lang einen Topf bewacht, wird unaufmerksam. Dem Regler wird nicht langweilig.
-
-![250 die ganze Kochzeit gehalten](images/hotplate.jpg "Das Bedienfeld der Kochplatte mit einer roten Digitalanzeige, die 250 zeigt, und darüber der Rand des Ghee-Topfs.")
-
-## Eine Stunde lang der Farbe zusehen
-
-Butter in den Topf, und dann läuft es meistens von allein.
-
-Sie schmilzt. Sie schäumt weiß und laut. Das Wasser kocht weg und das Geräusch verliert sich. Die Milchfeststoffe sinken ab und werden braun, und der Geruch wandert von Butter zu etwas Geröstetem. Wenn der Topf still wird und die Flüssigkeit klar läuft, ist es fertig.
-
-Ich habe trotzdem fast alles davon angeschaut, weil es schön ist, dabei zuzusehen. Aber nichts, was ich tat, hat am Ergebnis etwas geändert.
-
-![Butter hinein](images/clar-1.jpg "Ein Haufen blasser gewaschener Butter in einem Stahltopf, bevor Hitze dazukommt.")
-![Schäumen](images/clar-2.jpg "Der Topf voll lautem weißem Schaum, während das Wasser aus der Butter kocht.")
-![Es klärt sich](images/clar-3.jpg "Die Flüssigkeit wird golden und durchscheinend, kleine Feststoffe schweben darin.")
-![Golden](images/clar-4.jpg "Tiefgoldenes Fett blubbert, dunkler werdende Milchfeststoffe über der ganzen Oberfläche.")
-![Feststoffe unten](images/clar-5.jpg "Gebräunte Milchfeststoffe sammeln sich unter einem dünnen Schaum am Topfboden.")
-
-## Ghee
-
-Klar, bernsteinfarben, und es riecht wie die Gläser, aus denen ich als Kind gegessen habe. Das war der einzige Test, den ich hatte, und er ist bestanden.
-
-![Gefiltert und noch warm](images/ghee.jpg "Ein Topf fertiges Ghee, tief klares Bernstein mit etwas Schaum an einem Rand.")
-
-Es kam warm und klar in die Gläser. Am nächsten Tag war es blass und körnig fest geworden.
-
-Ich habe ein Etikett draufgeklebt. Das Wort darauf ist Nepali für Ghee, und der Code daneben bringt einen zurück auf diese Seite.
-
-![Zwei Gläser, fest und beschriftet](images/jars.jpg "Zwei Gläser mit blassem festem Ghee auf einem Holzgeländer im Freien, jedes mit einem Papieretikett, das das nepalesische Wort für Ghee, den Namen JD's AI Ghee und einen QR-Code trägt.")
-
-Die erste Charge, die ich je gemacht habe. Gemacht habe ich sie eigentlich nicht.
-
-## Neun Gläser beim zweiten Mal
-
-Der erste Durchlauf ergab zwei Gläser, und das war alles. Dieser hier hat das Geländer gefüllt.
-
-Neun Gläser. Zwei hohe Schraubgläser vorn an der Kamera, sechs Bügelgläser in der Mitte, und ein kleines ganz hinten am letzten Pfosten.
-
-![Die zweite Charge, dasselbe Geländer](images/batch.jpg "Neun Gläser mit blassem festem Ghee auf einem hölzernen Terrassengeländer im Freien, zwei hohe Schraubgläser vorn an der Kamera und dahinter Bügelgläser in einer Reihe.")
-
-Das Etikett ist jetzt anders. Die ersten zwei Gläser trugen eines aus rosa Papier, mit OUR STORY oben darüber gedruckt. Diese hier sind aus klarer Folie, das Ghee scheint also hinter der Schrift durch, und der Code daneben führt weiterhin zurück auf diese Seite.
-
-![Das Etikett, zweite Fassung](images/batch-jar.jpg "Ein Bügelglas mit blassem festem Ghee steht auf dem Terrassengeländer, mit einem klaren Etikett, das einen QR-Code, das nepalesische Wort für Ghee und den Namen JD's AI Ghee trägt.")
-![Fest, und leicht körnig](images/batch-set.jpg "Eine Nahaufnahme von zwei Bügelgläsern nebeneinander, das feste Ghee darin blassgelb und durch das Glas feinkörnig.")
-
-Es wurde im selben blassen Gelb fest wie die erste Partie, was ich nicht sicher erwartet hatte.
-
-## Was ich als Nächstes will
-
-Im Moment weiß die Maschine zwei Dinge. Wann sie mit dem Buttern aufhören muss, und welche Temperatur sie halten soll.
-
-Als Nächstes will ich ihr Augen und Ohren geben. Eine Kamera, damit sie den Schaum zusammenfallen und die Feststoffe braun werden sieht und die Hitze selbst wählt, statt eine Zahl zu halten, die ich ihr vorgegeben habe. Und ein Mikrofon, weil ein großer Teil davon, woran man fertiges Ghee erkennt, der still werdende Topf ist.
-
-Der Akkuschrauber könnte wahrscheinlich auch eine zweite Schicht übernehmen. Sobald die Butter im Topf ist, will sie gerührt werden, und da steht schon ein Motor herum und tut nichts.
-
-Dann die Schleife. Die Ansetzzeit ändern, die Geschwindigkeit ändern, probieren was herauskommt, behalten was funktioniert hat, und noch einmal von vorn. Dreißig Durchläufe, und sie landet irgendwo, wo ich nie nachgesehen hätte.
-
-Ich wusste sowieso nie so richtig, wo ich nachsehen soll.
+Im Ayurveda heißt Ghee Ghrita. Die Charaka Samhita, einer seiner klassischen Texte, zählt vier Fette auf, nämlich Ghee, Öl, tierisches Fett und Mark. Ghee steht an erster Stelle, weil es annimmt, was man darin kocht, und dabei seinen eigenen Charakter behält.[^2] Die Ärzte der Tradition nutzten das und kochten Kräuter langsam in Ghee ein. Ayurvedische Apotheken in Indien stellen Arzneighee bis heute auf diese Weise her.[^3]
+
+Die Texte bevorzugen Ghee von der Kuh. Ghee, das jahrelang gelagert wurde, behandeln sie als eigene Zutat mit eigenem Namen, Purana Ghrita.[^4]
+
+Auch im Gottesdienst hat es seinen Platz. In den vedischen Riten wurde es ins heilige Feuer gegossen, und die alten Texte nennen den Feuergott Agni „butterantlitzig“.[^5] Dass es so viel galt, hatte auch einen praktischen Grund. Beim Kochen verdampft fast das ganze Wasser. In der Hitze und ohne Kühlschrank hielt sich Ghee deshalb weit länger als Butter.[^6]
+
+### Warum es langsam gehen muss {#h-slow}
+
+Ist das Wasser verkocht, sinkt das Milcheiweiß ab und beginnt zu bräunen. Das passiert bei etwa 110 bis 120 °C, also 230 bis 248 °F, und daher kommt der Geschmack von Ghee.[^6] Zu viel Hitze am Anfang, und der Schaum steigt über den Rand. Am 22. November wäre genau das fast passiert. Das Bräunen ist auch das, was Beast 1.5 zählen sollte, weiter unten auf dieser Seite.
+:::
+::: ol.sources aria-label=Quellen
+- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Die Methode aus dem Dorf und der Vergleich der Aromen.
+- [2] Charaka Samhita, Sutrasthana 13.13, auf [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [3] Savrikar und Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
+- [4] Kataria und Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, sowie Charaka Samhita, Chikitsasthana 10.25, auf [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Nur zitiert dafür, was die Texte bevorzugen und wie sie es nennen.
+- [5] Macdonell und Keith, Vedic Index, zitiert auf [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), sowie das Sanskrit-Wörterbuch von Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Haltbarkeit und die Temperatur, bei der das Bräunen einsetzt.
+:::
+:::
+
+::: section.churn-made aria-labelledby=h-churn
+::: div.text
+## Ein Quirl, selbst zusammengeschraubt {#h-churn}
+
+Die Quirle, die ich kaufen konnte, waren mit etwas verklebt, das mir niemand benennen wollte. Dieser Kleber hätte eine halbe Stunde im Joghurt gesteckt. Also habe ich selbst einen gebaut. Vier Arme aus Hartholz, in der Mitte ein Edelstahlband, das sie im Winkel hält, und eine Stahlwelle, die ich schon in einer Schublade hatte.
+:::
+::: div.pair
+![](images/churn-front.jpg "Der hölzerne Quirlkopf steht draußen auf einem Geländer, vier Hartholzarme an eine Stahlwelle geschraubt und von einem Metallband gehalten")
+![Von der Seite und von oben.](images/churn-top.jpg "Der Quirlkopf, entlang der Welle von oben gesehen, die vier Arme als Kreuz von einem Edelstahlband gehalten")
+:::
+:::
+
+::: section.beast1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, 16. August 2026
+
+## Ein Akkuschrauber, der spürte, wann die Butter bricht {#h-b1}
+
+![Beast 1 im August auf der Arbeitsfläche, bevor es über die Spüle kam.](images/beast.jpg "Beast 1 auf einer Küchenarbeitsfläche. Ein Akkuschrauber an ein aufrechtes Holzbrett geklemmt, eine rot und durchsichtige Kunststoffdose mit Elektronik und ein gelber Not-Aus-Knopf"){.fig-r}
+
+Beast 1 war ein Akkuschrauber in einer Klemme. Die Klemme war auf ein Schneidebrett geschraubt, das alles über dem Topf in einer Flucht hält. Die Elektronik wohnt in einer durchsichtigen Frischhaltedose, vor allem damit ich sehe, ob etwas Feuer gefangen hat. Dazu kommt ein großer gelber Stoppknopf, weil alles mit einem Motor einen haben sollte.
+
+Wer von Hand buttert, hört, wann Schluss ist. Das Schwappen im Topf geht von einem Wirbeln in ein Klatschen über. Macht man danach weiter, schlägt man die Butter zurück in die Buttermilch. Beast 1 hatte kein Ohr und keine Kamera. Beim Buttern spürte es nur, wie stark der Motor zog. Das maß ein Raspberry Pi, in Milliampere.
+
+Ich habe es um 09:27 Uhr gestartet. In den ersten zwanzig Minuten wanderte der Strom zwischen etwa 2.300 und 3.000 mA hin und her. Gegen 09:47 Uhr begann sich das Fett zu sammeln, und der Akkuschrauber musste sich durch etwas Dickeres arbeiten. Um 09:52 Uhr stieg der Strom über 4.600 mA und fiel dann ab, als die Butter brach. Der Pi schaltete den Motor aus.
+:::
+![Motorstrom am 16. August. Die dunkle Linie ist ein gleitender Median über eine Minute, und das goldene Band enthält die mittlere Hälfte der Messwerte. Das [Rohlog](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) liegt auf GitHub.](images/churn.svg "Diagramm des Motorstroms beim Buttern am 16. August. Zwanzig Minuten lang flach, ab etwa 09:47 Uhr steigend bis zu einem Höchstwert um 09:52 Uhr, danach Abfall auf null"){.chart}
+::: div.sink
+![Mitten im Durchlauf. Der Topf steht in der Spüle unter einem Deckel mit einem Loch für die Welle. Was herausspritzt, landet dort, wo es nicht stört.](images/rig-sink.jpg "Der Aufbau, festgeklemmt über der Küchenspüle, darunter ein Laptop mit laufenden Diagrammen")
+![Der Bruch. Blasse Butter in trüber Buttermilch.](images/break.jpg "Ein Topf mit gebrochener Butter, blassgelbe Butterkörner schwimmen in trüber Buttermilch")
+:::
+:::
+
+::: section.wash aria-labelledby=h-wash
+::: div.text.far
+## Waschen, und eine Stunde am Herd {#h-wash}
+
+Nach dem Bruch sind wieder die Hände dran. Ich drücke die Butter zu einer Kugel und spüle sie unter kaltem Wasser, bis es klar abläuft. Jeder Rest Buttermilch in der Butter verbrennt später. Diesen Teil habe ich nie automatisiert, und ich wollte es auch nicht.
+
+Die Butter kommt in einen Stahltopf auf eine Kochplatte, eingestellt auf 250 °F, das sind 121 °C. Sie schmilzt und schäumt dann weiß und laut auf, während das Wasser verkocht. Eine Weile hört man nichts anderes. Dann wird es leiser. Das Milcheiweiß sinkt ab und bräunt, und der Geruch wandert von Butter zu etwas, das an Röstbrot erinnert. Wenn der Topf still wird und das Fett klar läuft, ist es fertig. Das ist etwa eine Stunde, nachdem er auf die Platte kam.
+:::
+::: div.strip
+![Die Buttermilch herausdrücken](images/press.jpg "Eine Hand drückt gewaschene Butter über einer Schüssel Wasser zu einer Kugel")
+![Kalter Topf](images/clar-1.jpg "Gewaschene Butter in einem Stahltopf, bevor Hitze dazukommt")
+![Das Wasser kocht weg](images/clar-3.jpg "Geschmolzene Butter kocht, gelb und trüb, mit kleinen Feststoffen")
+![Das Eiweiß färbt sich](images/clar-4.jpg "Goldenes Fett, das noch schäumt, dunkler werdende Feststoffe über der ganzen Oberfläche")
+![Später, braun geworden](images/clar-5.jpg "Spät beim Kochen, dunkel gebräunte Feststoffe auf einem blassen Schaum")
+:::
+::: div.text
+Es roch wie die Gläser, aus denen ich als Kind gegessen habe, und das war der einzige Test, den ich hatte. Die erste Charge füllte zwei Gläser. Die zweite füllte neun. Auf jedes Etikett kamen das nepalesische Wort für Ghee und ein Code, der auf diese Seite zurückführt.
+:::
+![Die zweite Charge auf dem Terrassengeländer.](images/batch.jpg "Neun Gläser mit blassem, festem Ghee auf einem hölzernen Terrassengeländer, vorn zwei hohe Schraubgläser, dahinter Bügelgläser"){.full.crop-rail}
+:::
+
+::: section.paper aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, Oktober 2026
+
+## Die Maschine, die auf dem Papier blieb {#h-b2}
+
+Im Oktober hatte der Akkuschrauber getan, was ich von ihm brauchte, und ich wollte eine Maschine, die mehr als eine Sache wahrnehmen kann. Beast 2 war der Plan. Eine KitchenAid-Küchenmaschine mit 690 W an einem Relais, das der Pi schalten kann. Ein Leistungsmesser in der Netzleitung statt der Messung des Motorstroms. Ein Temperaturfühler im Topf, eine Kamera für den Schaum und ein Mikrofon, um ihn zu hören.
+
+Ich habe sie gezeichnet und die Teile bestellt, und der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 nie. Alles auf einmal neu zu verdrahten war mehr, als die Küche brauchte. Also kamen die Teile eins nach dem anderen an die Küchenmaschine, die ohnehin schon auf der Arbeitsfläche stand. Die Liste steht auf der [Seite mit den Teilen](beast-de.html#beast-2).
+:::
+:::
+
+::: section.nov22 aria-labelledby=h-b15
+::: div.text.long
+{.dateline} Beast 1.5, 22. November 2026
+
+## Der Morgen, an dem sie den Herd bediente {#h-b15}
+
+Diese Küchenmaschine, nach und nach um die Teile von Beast 2 ergänzt, ist Beast 1.5. Ende November hatte sie einen Leistungsmesser, ein Relais, ein Thermoelement und einen Fühler im Topf, einen Infrarot-Punktsensor, eine Kamera, ein Mikrofon und einen Clip-on-Rührer aus einem Küchenladen.
+:::
+::: div.oct28
+![](images/beast15-oct28.jpg "Ein Stahltopf mit dunkel gebräuntem Ghee auf einer schwarzen Kochplatte auf einem Schneidebrett, über dem Rand ein rot-weißer Clip-on-Rührer")
+![{28. Okt.} Der erste Tag, an dem sie als Beast 1.5 lief. Die Elektronik steckte in einem durchsichtigen Glas neben der Platte. Die Charge an diesem Tag geriet etwas angebrannt.](images/beast15-oct28-jar.jpg "Ein durchsichtiges Kunststoffglas voller roter und weißer Kabel und kleiner Platinen, Kabel laufen über eine dunkle Arbeitsfläche")
+:::
+::: div.lead
+![{10:58} Am 22. November, mit meinem Handy fotografiert. Die Elektronik war inzwischen in eine durchsichtige Box umgezogen, beschriftet mit Relais und Bypass. Kamera und Infrarotsensor saßen auf einem kleinen Stativ und schauten in den Topf.](images/beast15-nov22.jpg "Ein Stahltopf mit geschmolzener Butter auf einer schwarzen Kochplatte auf einem Schneidebrett neben dem Herd, über dem Rand ein roter Clip-on-Rührer. Davor eine durchsichtige Kunststoffbox mit Verdrahtung, mit rotem Filzstift beschriftet, und ein kleines Stativ mit Kamera und Sensor über dem Topf")
+::: ol.log "aria-label=Das Kochen nach der Uhr"
+- {10:31} Schaumprogramm startet, Hitze auf 30 Prozent
+- {10:46} Platte auf voller Leistung
+- {11:05} ein letzter Schaumstoß
+- {11:10} Wasser verkocht, Bräunungszähler startet
+- {11:48:28} Platte aus, Fühler bei 229,6 °F (109,8 °C)
+:::
+:::
+::: div.text
+Am 22. November habe ich ihr den Herd überlassen. Claude, ein KI-Modell von Anthropic, führte das Kochen, indem es Programme auf dem Pi startete und wechselte. Ich saß auf einem Hocker und sah zu. Nach etwa zwanzig Minuten stieg der Schaum bis zum Rand, und ich habe den Knopf selbst zugedreht.
+
+Während der Topf ruhte, schrieb Claude ein kurzes Programm. Alle 30 Sekunden nahm es ein Bild von der Topfkamera und maß, wie viel der Oberfläche weißer Schaum war und wie viel klare Butter. Danach stellte es die Hitze ein. Es begann bei 30 Prozent und blieb dort. Als der Schaum zurückging, erhöhte es die Leistung in Schritten von fünf Punkten, und um 10:46 Uhr lief die Platte auf voller Leistung. Nichts kochte über. Um 11:05 Uhr bedeckte ein letzter Schaumstoß 13 Prozent des Topfs, und das Programm ließ die Leistung, wo sie war.
+:::
+::: div.frames
+![{10:31} Schaum auf 74 Prozent des Topfs. Hitze 30 Prozent.](images/foam-1.jpg "Der Blick der Topfkamera, die Oberfläche fast ganz von blassem Schaum bedeckt, über dem Rand ein Clip-on-Rührer")
+![{10:40} Der Schaum ist auf ein Viertel geschrumpft. Hitze 60.](images/foam-3.jpg "Derselbe Blick, auf einem großen Teil der Oberfläche ist klare gelbe Butter zu sehen")
+![{10:50} Klares Kochen auf voller Leistung.](images/foam-5.jpg "Derselbe Blick, die ganze Oberfläche klare goldene Butter, die sprudelnd kocht")
+:::
+![Alle 75 Bilder, die das Programm aufnahm, 10:31 bis 11:08 Uhr. Hell ist Schaum, die goldene Linie ist klare Butter, die dunklen Stufen sind die Hitze.](images/foam.svg "Diagramm des Kochens am 22. November von 10:31 bis 11:08 Uhr. Der Schaum fällt bis 10:48 Uhr von 74 Prozent der Oberfläche auf unter 5 Prozent, während die Hitze von 30 Prozent bis zur vollen Leistung um 10:46 Uhr steigt"){.chart}
+::: div.text
+Claude hat dieses Programm geschrieben, und das Programm lief von selbst auf dem Raspberry Pi neben dem Herd. Ans Internet hat es keine einzige Anfrage geschickt.
+
+Als das Wasser um 11:10 Uhr verkocht war, übernahm ein zweites Programm und führte laufend Buch über das Bräunen. Es zählt in Minuten bei 248 °F, also 120 °C. Eine Minute, die kühler verläuft, zählt deshalb weniger. Bei 7,5 sollte es aufhören. Um 11:48:28 Uhr schaltete es die Platte von selbst ab, und der Fühler im Ghee zeigte 229,6 °F, gut 110 °C.
+
+Meine Frau war begeistert. Ein Freund, der sich mit Ghee wirklich auskennt und nicht leicht zufrieden ist, auch. Ich finde trotzdem, es hätte besser werden können.
+:::
+:::
+
+::: section.after aria-labelledby=h-look
+::: div.text
+## Wer was gemacht hat {#h-look}
+
+Probiert haben das Ghee in dieser Küche nur Menschen, nie eine Maschine, und die Butter wird immer noch von Hand gewaschen. Den Rest geben Familien weiter, indem man zusieht. Ich habe ihn gelernt, indem ich die KI nach Ansetzzeiten, Quirltempo und dem Grund für den steigenden Schaum gefragt habe. Beast 1 fand den Bruch mit einer einzigen Regel für eine einzige Zahl und wusste nichts über Butter. Beast 1.5 konnte den Topf sehen. Am 22. November steuerte es die Hitze von 10:31 bis 11:48 Uhr, mit einem Programm, das mitten im Kochen geschrieben wurde.
+
+Aus dem Aufbau wurde Beast 3. Es steht am selben Herd und lernt die ganze Küche kennen, nicht nur Ghee. Eine eigene Seite hat es noch nicht. Diese hier bleibt als Bericht darüber, wie alles anfing, und der Code auf den Gläsern wird weiter hierher führen.
+:::
+:::

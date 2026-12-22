@@ -1,94 +1,115 @@
 ---
 output: beast-de.html
-title: Das Biest · Ghee, von einer KI gemacht
-description: Ein Akkuschrauber, ein Schneidebrett, eine Kochplatte und ein Raspberry Pi. Was jedes Teil des Ghee-Aufbaus tut.
-og_title: Das Biest
-og_description: Ein Akkuschrauber, ein Schneidebrett und ein Raspberry Pi. Was jedes Teil des Ghee-Aufbaus tut.
+layout: v3
+title: Teile und Verdrahtung · KI-Ghee
+description: Woraus Beast 1, Beast 2 und Beast 1.5 bestanden, wie das erste verdrahtet war und was jedes wahrnehmen konnte.
+og_type: website
+og_title: Teile und Verdrahtung
+og_description: Ein Akkuschrauber auf einem Schneidebrett, eine Maschine, die auf dem Papier blieb, und eine Küchenmaschine mit Kamera. Die Teile, die Verdrahtung und wie jede anhält.
 schema_image: images/beast.jpg
-og_image_alt: Die Ghee-Maschine, beschriftet mit KI macht Ghee
 og_image: images/card-de.jpg
+og_image_alt: Die erste Ghee-Maschine, ein Akkuschrauber an ein Holzbrett geklemmt, daneben eine Dose mit Elektronik
 og_url: https://mindtensorml.github.io/ai-ghee/beast-de.html
-skip_text: Zum Inhalt springen
+skip_text: Zu den Teilen springen
 lang_label: Sprache
 lang: de
 stem: beast
 locale: de_DE
-mark: Die Maschine
+mark: KI-Ghee
 nav_text: Die Geschichte
 nav_href: index-de.html
-nav_side: left
-kicker: Der Aufbau
-headline: Das Biest
-standfirst: Alles an diesem Aufbau kam aus dem Baumarkt oder aus einer Küchenschublade. Hier steht, was jedes Teil tatsächlich tut.
-next_text: Zurück zur Geschichte
-next_href: index-de.html
-next_blurb: Joghurt, der Quirl, der Bruch, und eine Stunde lang der Farbe zusehen.
-credit: Die Fotos stammen alle aus einem einzigen Durchlauf im August 2026. Der Quirl, die fertigen Gläser und die zweite Charge wurden später fotografiert.
+main_id: parts
+credit: Die Verdrahtungszeichnung hat das Schaltplan-Skript der Website aus den tatsächlich verbauten Teilen erstellt, ohne die Fotos der Teile.
 contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
 ---
 
-## Woraus sie besteht
+::: div.opening
+::: div.intro
+# Teile und Verdrahtung
 
-Ein Akkuschrauber übernimmt das Drehen. Er sitzt in einer Klemme, die auf ein Schneidebrett geschraubt ist, und das Brett hält alles über dem Topf in einer Flucht. Der Quirlkopf ist Hartholz auf einer Stahlwelle, geschraubt statt geklebt, und genau deshalb habe ich ihn gebaut statt gekauft.
+Alles hier stammt aus dem Baumarkt oder aus einer Küchenschublade. Unten steht, woraus jede Maschine gebaut war, wie die erste verdrahtet war und was jede wahrnehmen konnte.
+:::
+:::
 
-Die Elektronik wohnt in einer durchsichtigen Frischhaltedose, vor allem damit ich sehen kann, ob etwas Feuer gefangen hat. Ein Raspberry Pi übernimmt die Aufzeichnung. Der große gelbe Knopf trennt den Strom zum Motor, und keine Software darf ihn überstimmen.
+::: section.sec aria-labelledby=h-senses
+::: div.text
+## Was jede wahrnehmen konnte {#h-senses}
+:::
+::: div.wide-table
+::: table.senses
+| Sinn | Beast 1 {gebaut Aug.} | Beast 2 {gezeichnet Okt.} | Beast 1.5 {Okt. bis Nov.} |
+| Wie stark der Motor zieht | Motorstrom, auf der 12-V-Seite | {.drawn} Leistungsmesser am Netz | Leistungsmesser am Netz |
+| Temperatur im Topf | ein Fühler, beim Kochen | {.drawn} ein Fühler | Thermoelement und ein Fühler |
+| Temperatur der Oberfläche | {.no} nein | {.no} nein | Infrarot-Punktsensor |
+| Sehen | {.no} nein | {.drawn} Kamera | Kamera auf einem kleinen Stativ |
+| Hören | {.no} nein | {.drawn} Mikrofon | Mikrofon |
+:::
 
-![Akkuschrauber, Brett, Dose, Knopf](images/beast-wide.jpg "Der Aufbau auf einer Küchenarbeitsfläche, mit dem Akkuschrauber in seiner Klemme, dem Holzbrett, der durchsichtigen Elektronikdose und einem Raspberry Pi am Fuß.")
+{.small} Kursiv heißt gezeichnet und bestellt, aber nie angeschlossen.
+:::
+:::
 
-| Motor | Akkuschrauber, geklemmt, läuft weit unter voller Drehzahl |
-| Quirl | Hartholz und Edelstahl, gebaut statt gekauft |
-| Hitze | Kochplatte, von einem Leistungsregler ein- und ausgeschaltet |
-| Rahmen | Ein Schneidebrett und eine Frischhaltedose |
-| Strom | Schaltnetzteil mit 12 V, aus der Steckdose |
-| Hirn | Raspberry Pi, schreibt in eine CSV |
-| Sinn | Strom und Spannung beim Buttern, ein Fühler im Topf beim Kochen |
-| Stopp | Ein großer Knopf, fest verdrahtet |
+::: section.sec#beast-1 aria-labelledby=h-b1
+::: div.text
+{.dateline} Beast 1, August 2026
 
-## Wie sie verdrahtet ist
+## Akkuschrauber, Brett, Dose, Knopf {#h-b1}
 
-Vier Signalleitungen und ein dicker Kreis. Der Pi rechnet aus, wie stark und in welche Richtung, die H-Brücke schiebt den Strom tatsächlich, und die beiden treffen sich nie. Nichts, was der Pi berührt, führt mehr als ein paar Milliampere.
+![Beast 1 im Ganzen.](images/beast-wide.jpg "Beast 1 auf einer Küchenarbeitsfläche, der Akkuschrauber in seiner Klemme auf dem Holzbrett, die durchsichtige Elektronikdose und ein Raspberry Pi am Fuß"){.fig-r}
 
-Der Knopf ist das Teil, das man sich ansehen sollte. Er ist überhaupt nicht mit dem Pi verbunden. Er sitzt im Motorkreis und trennt ihn, also kann kein Softwarefehler ihm das Anhalten ausreden. Was der Pi kann, ist es zu merken. Wenn er dreißig Prozent anfordert und der Sensor mit weniger als zweihundert Milliampere zurückkommt, schließt er daraus, dass der Kreis offen ist, und hört auf zu fordern.
+Ein Akkuschrauber übernimmt das Drehen. Er sitzt in einer Klemme, die auf ein Schneidebrett geschraubt ist, und das Brett hält alles über dem Topf in einer Flucht. Die Elektronik steckt in einer durchsichtigen Frischhaltedose.
 
-Der Sensor sitzt im selben Kreis, aber seine Logikseite hängt am Pi, und deshalb antwortet er auch dann noch, wenn die Versorgung aus ist. Das ist der ganze Trick hinter der Knopfprüfung.
+::: dl.parts
+Motor | Akkuschrauber, geklemmt, läuft weit unter voller Drehzahl
+Treiber | H-Brücke BTS7960 an vier Pins des Pi
+Sensor | Stromsensor INA260, über I2C ausgelesen
+Quirl | Arme aus Hartholz und ein Edelstahlband auf einer Stahlwelle, verschraubt
+Strom | Schaltnetzteil mit 12 V und eine Sicherung mit 15 A
+Hirn | Raspberry Pi, schreibt in eine CSV-Datei
+Hitze | Eine Kochplatte auf ihrer eigenen Stufe 250 °F, das sind 121 °C
+Fühler | Ein Temperaturfühler im Topf beim Kochen
+Stopp | Ein großer gelber Knopf, fest verdrahtet
+:::
 
-![Schaltplan](images/schematic-de.svg "Schaltplan des Ghee-Aufbaus. Ein Raspberry Pi steuert eine H-Brücke BTS7960 über vier Signalleitungen und liest einen Stromsensor INA260 über I2C. Ein Netzteil mit 12 V, eine Sicherung mit 15 A, der Not-Aus-Knopf und der Sensor liegen in Reihe im Motorkreis, den der Pi nie berührt.")
+Der Knopf ist überhaupt nicht mit dem Pi verbunden. Er sitzt im Motorkreis und unterbricht ihn, also kann kein Softwarefehler ihm das Anhalten ausreden. Der Pi kann es nur bemerken. Wenn er dreißig Prozent anfordert und der Sensor weniger als zweihundert Milliampere meldet, schließt er daraus, dass der Kreis offen ist, und hört auf zu fordern.
+:::
+![Die dicke Linie ist der Motorkreis. Er beginnt am Netzteil und läuft über die Sicherung, den gelben Knopf und den Stromsensor, dann über die H-Brücke zum Akkuschrauber. Der Pi spricht nur mit der H-Brücke und dem Sensor. Deshalb wirkt der Knopf auch dann, wenn der Pi abgestürzt ist.](images/schematic-plain.svg "Verdrahtung von Beast 1. Ein Raspberry Pi steuert eine H-Brücke BTS7960 über vier Signalleitungen und liest einen Stromsensor INA260 über I2C. Ein Netzteil mit 12 Volt, eine Sicherung mit 15 Ampere, der Stoppknopf und der Sensor liegen in Reihe im Motorkreis, den der Pi nie berührt"){.wiring}
+:::
 
-## Wo sie steht
+::: section.sec#beast-2 aria-labelledby=h-b2
+::: div.text.short
+{.dateline} Beast 2, Oktober 2026
 
-Über der Spüle. Der Topf kommt ins Becken, darauf liegt ein flacher Deckel mit einem Loch für die Welle, und was entwischt, landet irgendwo, wo es nicht stört.
+## Nur auf dem Papier {#h-b2}
 
-Das ist der Teil, den niemand in die Visualisierung packt. Die halbe Arbeit, etwas in einer Küche zu bauen, besteht darin zu entscheiden, wohin die Sauerei darf.
+Im Plan ist der Akkuschrauber verschwunden. An seiner Stelle steht eine KitchenAid mit 690 W an einem Netzrelais, das der Pi schalten kann. Der Motorstrom in einem Kreis mit 12 V war das Einzige, was Beast 1 spüren konnte. Deshalb tritt ein Leistungsmesser in der Netzleitung an seine Stelle. Er liefert dieselbe Kurve, dazu Spannung und Leistungsfaktor.
 
-![In Position, mitten im Durchlauf](images/rig-sink.jpg "Der Aufbau sitzt festgeklemmt über der Küchenspüle, darunter ein Laptop mit laufenden Diagrammen.")
+Ein roter Knopf kam im Plan nicht vor. Die Steckdosen des Relais bleiben stromlos, bis der Pi sie anfordert, und der Hebel der Küchenmaschine selbst ist ein Stopp, an den keine Software herankommt. Der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 nie.
+:::
+:::
 
-## Was sie beobachtet
+::: section.sec#beast-1-5 aria-labelledby=h-b15
+::: div.text
+{.dateline} Beast 1.5, Oktober bis November 2026
 
-Beim Buttern Strom und Spannung auf der Motorleitung, etwa einmal pro Sekunde abgetastet und direkt in eine Datei geschrieben. Beim Kochen stattdessen ein Fühler im Topf, und der Regler schaltet die Kochplatte zu und weg, um die Zahl zu halten.
+## Die Küchenmaschine, ein Teil nach dem anderen {#h-b15}
 
-Kein Mikrofon und keine Kamera, und das ist das Nächste, was ich ändern will. Die Wette war bisher, dass der Rest warten kann, wenn die Last allein reicht, um den Bruch zu finden.
+Statt Beast 2 in einem Zug zu bauen, habe ich seine Teile an die Küchenmaschine gehängt, die schon auf der Arbeitsfläche stand. Ein Gerät nach dem anderen.
 
-![Die Live-Kurve während eines Durchlaufs](images/laptop.jpg "Ein Laptop-Bildschirm zeigt zwei laufende Diagramme der Motorwerte über einem scrollenden Terminal-Log.")
+::: dl.parts
+Buttern | Dieselbe KitchenAid, am Relais
+Hitze | Eine Spiralkochplatte mit 1100 W, am Relais
+Sinne | Leistungsmesser am Netz, ein Thermoelement und ein Fühler im Topf, ein Infrarot-Punktsensor, eine Kamera, ein Mikrofon
+Hirn | Raspberry Pi 3
+Rühren | Ein Clip-on-Rührer aus einem Küchenladen
+:::
 
-## Was sie entscheidet
+Der Watchdog kam als Allererstes hinein. Steht der eigene Drehknopf der Platte auf voll, könnte ein abgestürztes Programm die Hitze anlassen. Deshalb hält das Brennerprogramm eine Herzschlag-Datei frisch. Ein zweites Programm auf demselben Pi schaltet das Relais ab und stoppt den Brenner, sobald dieser Herzschlag 10 Sekunden lang ausbleibt. Im Test hat es das Relais jedes Mal innerhalb von elf Sekunden getrennt. Startet der Pi selbst neu, hält eine Zeile in seinen Starteinstellungen den Relais-Pin vom ersten Augenblick an auf Low. Die Platte bleibt also aus, bis etwas sie anfordert.
 
-Zwei Dinge. Ob die Last weit genug gestiegen und dann gefallen ist, um den Bruch auszurufen, und ob die Platte an oder aus sein soll, um auf 250 F zu bleiben.
+Der Stopp beim Buttern arbeitet mit Watt. Er wartet, bis die Leistung steigt und sich einpendelt, und hält dann die Küchenmaschine an. Ich habe das hinterher mit vier Chargen verglichen, die ich nach Gehör gestoppt hatte. Er lag zwischen 2 und 11 Sekunden neben meinem Stopp, im Schnitt 4,8 Sekunden.
 
-Sie weiß nicht, was Joghurt ist. Sie weiß nicht, was Butter ist. Sie weiß, dass eine Zahl eine Weile lang stieg und dann abfiel, und dass diese Form bedeutet, dass die Arbeit erledigt ist.
+Der Stopp für das Ghee führt laufend Buch über das Bräunen, berechnet aus Zeit und Temperatur zusammen, und schaltet die Platte bei 7,5 ab. Gezählt wird in Minuten bei 248 °F, also 120 °C. Eine kühlere Minute zählt deshalb weniger, und bei 7,5 endeten meine besten Chargen. Am 22. November tat er das um 11:48:28 Uhr von selbst.
 
-![Wofür die Form gut ist](images/batch-big.jpg "Zwei hohe Gläser mit blassem festem Ghee, mit Schraubdeckeln und klaren Etiketten, stehen auf einem Terrassengeländer, dahinter unscharf kleinere Bügelgläser.")
-
-
-## Was als Nächstes kommt
-
-Vier Sinne statt einem.
-
-Der Akkuschrauber kommt weg, und eine KitchenAid nimmt seinen Platz ein. Sie läuft am Netz, über ein Relais, das der Pi mit zwei dünnen Leitungen schalten kann. Der Temperaturfühler wandert von der Kochplatte weg an den Pi, und das ist der Teil, auf den es ankommt, denn ein Fühler, der aufzeichnet, ist ein Fühler, aus dem ein Diagramm wird. Eine Kamera, die zusieht, wie der Schaum zusammenfällt. Ein Mikrofon, weil ein Topf, der aufgehört hat zu spritzen, anders klingt.
-
-Der Leistungsmesser ist das Teil, das die alte Geschichte am Leben hält. Strom in einem Kreis mit zwölf Volt war das Einzige, was diese Maschine je gemessen hat. Geht der Motor ans Netz, hat dieser Sensor nichts mehr zu lesen. Also tritt ein Messgerät in der Netzleitung an seine Stelle, und dieselbe Kurve kommt zurück, mit Spannung und Leistungsfaktor daneben.
-
-Auf der Zeichnung ist kein roter Knopf. Die Steckdosen des Relais bleiben tot, bis der Pi sie anfordert, und der Hebel der Küchenmaschine selbst wird die Trennstelle sein, an die keine Software herankommt.
-
-Nichts davon ist gebaut. Die Teile wurden im Oktober bestellt.
-
-![Wie die nächste aussieht](images/beast2-de.svg "Vorschau-Schaltplan der geplanten zweiten Ghee-Maschine, die noch nicht gebaut ist. Ein Raspberry Pi liest eine Kamera OV5647, ein USB-Mikrofon und einen Temperaturfühler DS18B20. Zwei dünne Leitungen vom Pi schalten ein IoT-Relais in der Netzleitung, und ein Leistungsmesser PZEM-004T meldet über USB zurück. Das Relais speist den Leistungsmesser und der Leistungsmesser speist eine KitchenAid-Küchenmaschine mit 690 Watt.")
+All das läuft auf dem Pi in der Küche und läuft weiter, wenn das WLAN ausfällt. Bei Claude ist das anders. Es läuft auf den Servern von Anthropic. Für den Teil am 22. November, in dem es Programme schrieb und startete, brauchte es deshalb das Internet. Die Programme, die es auf dem Pi hinterlassen hat, brauchen es nicht, und die Sensoren, die Stopps und der Watchdog auch nicht.
+:::
+:::
