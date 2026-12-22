@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Зверь · Гхи, сделанное ИИ</title>
-<meta name="description" content="Аккумуляторная дрель, разделочная доска, плитка и Raspberry Pi. Что делает каждая часть установки для гхи.">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Зверь">
-<meta property="og:description" content="Аккумуляторная дрель, разделочная доска и Raspberry Pi. Что делает каждая часть установки для гхи.">
+<title>Детали и проводка · ИИ-гхи</title>
+<meta name="description" content="Из чего были сделаны Зверь 1, Зверь 2 и Зверь 1.5, как был подключён первый из них и что мог чувствовать каждый.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Детали и проводка">
+<meta property="og:description" content="Дрель на разделочной доске, машина, которая осталась на бумаге, и планетарный миксер с камерой. Детали, проводка и то, как каждая из них останавливается.">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-ru.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast-ru.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Машина для гхи, с надписью ИИ делает Гхи">
+<meta property="og:image:alt" content="Первая машина для гхи, дрель в зажиме на деревянной доске рядом с контейнером с электроникой">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
@@ -62,149 +62,112 @@
 <link rel="alternate" hreflang="x-default" href="https://mindtensorml.github.io/ai-ghee/beast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-classic.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Зверь",
-  "description": "Аккумуляторная дрель, разделочная доска и Raspberry Pi. Что делает каждая часть установки для гхи.",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "ru",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast-ru.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
-<a class="skip" href="#story">Перейти к содержанию</a>
+<a class="skip" href="#parts">Перейти к деталям</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index-ru.html">&lsaquo; История</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="Язык, Русский"><span class="here">Русский</span></summary><ul lang="" role="list"><li><a class="lang" href="beast.html" lang="en" hreflang="en"><bdi dir="ltr">English</bdi></a></li><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-rw.html" lang="rw" hreflang="rw"><bdi dir="ltr">Ikinyarwanda</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-es.html" lang="es" hreflang="es"><bdi dir="ltr">Español</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-eu.html" lang="eu" hreflang="eu"><bdi dir="ltr">Euskara</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-ja.html" lang="ja" hreflang="ja"><bdi dir="ltr">日本語</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li><li><a class="lang" href="beast-ko.html" lang="ko" hreflang="ko"><bdi dir="ltr">한국어</bdi></a></li></ul></details></nav>
-  <a class="mark" href="index-ru.html"><img src="logo.svg" alt="" width="24" height="24">Машина</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">ИИ-гхи</a>
+  <nav class="links"><a href="index-ru.html">История</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">Сборка</p>
-  <h1>Зверь</h1>
-  <p class="standfirst">Всё в этой установке пришло либо из хозяйственного магазина, либо из кухонного ящика. Вот что на самом деле делает каждая часть.</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>Детали и проводка</h1>
+<p>Всё здесь пришло из хозяйственного магазина или из кухонного ящика. Ниже написано, из чего была собрана каждая машина, как был подключён первый Зверь и что мог чувствовать каждый из них.</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>Из чего она собрана</h2>
-    <p class="lead">Крутит аккумуляторная дрель. Она сидит в зажиме, прикрученном к разделочной доске, и именно доска держит всё выстроенным над кастрюлей. Головка мутовки это твёрдое дерево на стальном валу, собранное на винтах, а не на клею, и именно поэтому я сделал её, а не купил.</p>
-    <p>Электроника живёт в прозрачном пластиковом контейнере, в основном чтобы я видел, не загорелось ли что-нибудь. Записью занимается Raspberry Pi. Большая жёлтая кнопка разрывает питание мотора, и ничто в софте не может её переспорить.</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="Установка на кухонной столешнице, видны дрель в зажиме, деревянная доска, прозрачный контейнер с электроникой и Raspberry Pi внизу." loading="lazy" decoding="async">
-      <figcaption>Дрель, доска, контейнер, кнопка</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">Мотор</span><span class="v">Аккумуляторная дрель в зажиме, обороты сильно ниже полных</span></li>
-      <li><span class="k">Мутовка</span><span class="v">Твёрдое дерево и нержавейка, сделана, а не куплена</span></li>
-      <li><span class="k">Нагрев</span><span class="v">Плитка, которую регулятор мощности включает и выключает</span></li>
-      <li><span class="k">Каркас</span><span class="v">Разделочная доска и пластиковый контейнер</span></li>
-      <li><span class="k">Питание</span><span class="v">Импульсный блок 12 V, из розетки</span></li>
-      <li><span class="k">Мозг</span><span class="v">Raspberry Pi, пишет в CSV</span></li>
-      <li><span class="k">Чувство</span><span class="v">Ток и напряжение при сбивании, датчик в кастрюле при вытапливании</span></li>
-      <li><span class="k">Стоп</span><span class="v">Одна большая кнопка, жёстко в проводах</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">Что мог чувствовать каждый</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">Чувство</th><th scope="col">Зверь 1<span>собран в августе</span></th><th scope="col">Зверь 2<span>нарисован в октябре</span></th><th scope="col">Зверь 1.5<span>с октября по ноябрь</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Насколько тяжело тянет мотор</th><td>ток мотора в цепи 12 V</td><td class="drawn">измеритель мощности в сети</td><td>измеритель мощности в сети</td></tr>
+<tr><th scope="row">Температура в кастрюле</th><td>щуп во время варки</td><td class="drawn">щуп</td><td>термопара и щуп</td></tr>
+<tr><th scope="row">Температура поверхности</th><td class="no">нет</td><td class="no">нет</td><td>точечный инфракрасный датчик</td></tr>
+<tr><th scope="row">Зрение</th><td class="no">нет</td><td class="drawn">камера</td><td>камера на маленьком штативе</td></tr>
+<tr><th scope="row">Слух</th><td class="no">нет</td><td class="drawn">микрофон</td><td>микрофон</td></tr>
+</tbody>
+</table>
+<p class="small">Курсивом отмечено то, что было нарисовано и заказано, но так и не подключено.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>Как она собрана по схеме</h2>
-    <p>Четыре сигнальных провода и один толстый контур. Pi считает, насколько сильно и в какую сторону, ток на самом деле толкает H-мост, и эти двое никогда не встречаются. Через то, чего касается Pi, не идёт больше нескольких миллиампер.</p>
-    <p>Кнопка это та часть, на которую стоит посмотреть. Она вообще не подключена к Pi. Она стоит в контуре мотора и разрывает его, так что никакой сбой в софте не отговорит её остановиться. Что Pi может, так это заметить. Если он просит тридцать процентов, а датчик возвращает меньше двухсот миллиампер, он делает вывод, что контур разомкнут, и перестаёт просить.</p>
-    <p>Датчик стоит в том же контуре, но его логическая часть питается от Pi, и поэтому он отвечает даже тогда, когда питание снято. В этом весь фокус проверки кнопки.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-ru-narrow.svg" width="460" height="900">
-          <img src="images/schematic-ru.svg" width="1120" height="740" alt="Схема установки для гхи. Raspberry Pi управляет H-мостом BTS7960 по четырём сигнальным линиям и читает датчик тока INA260 по I2C. Блок питания 12 V, предохранитель 15 A, кнопка аварийного останова и датчик включены последовательно в контур двигателя, которого Pi никогда не касается." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Схема</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Зверь 1, август 2026</p>
+<h2 id="h-b1">Дрель, доска, контейнер, кнопка</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="Зверь 1 на кухонной столешнице, дрель в зажиме на деревянной доске, прозрачный контейнер с электроникой и Raspberry Pi внизу" width="1200" height="1600" loading="lazy">
+    <figcaption>Зверь 1 целиком.</figcaption>
+  </figure>
+<p>Крутит аккумуляторная дрель. Она сидит в зажиме, прикрученном болтами к разделочной доске, и доска держит всё на одной линии над кастрюлей. Электроника стоит в прозрачном пищевом контейнере.</p>
+<dl class="parts">
+<dt>Мотор</dt><dd>Аккумуляторная дрель в зажиме, обороты сильно ниже полных</dd>
+<dt>Драйвер</dt><dd>H-мост BTS7960 на четырёх выводах Pi</dd>
+<dt>Датчик</dt><dd>Датчик тока INA260, читается по I2C</dd>
+<dt>Мутовка</dt><dd>Лопасти из твёрдого дерева и нержавеющий обруч на стальном валу, всё на винтах</dd>
+<dt>Питание</dt><dd>Импульсный блок питания 12 V и предохранитель 15 A</dd>
+<dt>Мозг</dt><dd>Raspberry Pi, пишет лог в CSV-файл</dd>
+<dt>Нагрев</dt><dd>Плитка на собственной уставке 250 °F, это около 121 °C</dd>
+<dt>Щуп</dt><dd>Термощуп в кастрюле во время варки</dd>
+<dt>Стоп</dt><dd>Одна большая жёлтая кнопка, жёстко в проводке</dd>
+</dl>
+<p>Кнопка вообще не подключена к Pi. Она стоит в контуре мотора и разрывает его, так что никакой сбой в софте не уговорит её не останавливаться. Pi может только заметить. Если он просит тридцать процентов, а датчик сообщает меньше двухсот миллиампер, он делает вывод, что контур разомкнут, и перестаёт просить.</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Проводка Зверя 1. Raspberry Pi управляет H-мостом BTS7960 по четырём сигнальным проводам и читает датчик тока INA260 по I2C. Блок питания на 12 вольт, предохранитель на 15 ампер, кнопка останова и датчик включены последовательно в контур мотора, которого Pi никогда не касается" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>Толстая линия показывает контур мотора. Начните от блока питания и пройдите по кругу через предохранитель, жёлтую кнопку и датчик тока, потом через H-мост к дрели. Pi общается только с H-мостом и датчиком, и поэтому кнопка срабатывает, даже если Pi завис.</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>Где она стоит</h2>
-    <p>Над раковиной. Кастрюля идёт в чашу, сверху ложится плоская крышка с прорезанным отверстием под вал, и всё, что сбегает, попадает туда, где это не важно.</p>
-    <p>Это та часть, которую никто не кладёт в рендер. Половина работы, когда собираешь что-то на кухне, уходит на решение о том, куда разрешено деваться беспорядку.</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="Установка закреплена над кухонной раковиной, под ней ноутбук показывает графики в реальном времени." loading="lazy" decoding="async">
-      <figcaption>На месте, посреди прогона</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Зверь 2, октябрь 2026</p>
+<h2 id="h-b2">Только на бумаге</h2>
+<p>В плане дрели больше нет, а на её месте стоит KitchenAid на 690 W, подключённый через сетевое реле, которое может переключать Pi. Ток мотора в контуре на 12 V был единственным, что чувствовал Зверь 1, поэтому его место занимает измеритель мощности на сетевой линии. Он возвращает ту же кривую, а рядом с ней напряжение и коэффициент мощности.</p>
+<p>Красной кнопки в плане не было. Розетки реле остаются обесточенными, пока Pi их не попросит, а собственный рычаг миксера работает как стоп, до которого не дотянется никакой софт. План сборки датирован 22 октября, и Зверя 2 так и не собрали.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>За чем она следит</h2>
-    <p>Пока идёт сбивание, за током и напряжением на линии мотора, примерно раз в секунду, и прямо в файл. Пока идёт вытапливание, вместо этого за датчиком в кастрюле, а регулятор то включает плитку, то выключает, чтобы держать число.</p>
-    <p>Ни микрофона, ни камеры, и это следующее, что я хочу исправить. Ставка до сих пор была в том, что если одной нагрузки хватает, чтобы найти перелом, остальное может подождать.</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="Экран ноутбука с двумя графиками показаний мотора в реальном времени над бегущим логом в терминале." loading="lazy" decoding="async">
-      <figcaption>График в реальном времени во время прогона</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Зверь 1.5, с октября по ноябрь 2026</p>
+<h2 id="h-b15">Миксер, по одной детали за раз</h2>
+<p>Вместо того чтобы собирать Зверя 2 целиком, я добавлял его детали к миксеру, который уже стоял на столешнице, по одному устройству за раз.</p>
+<dl class="parts">
+<dt>Сбивание</dt><dd>Тот же KitchenAid, на реле</dd>
+<dt>Нагрев</dt><dd>Электроплитка со спиралью на 1100 W, на реле</dd>
+<dt>Чувства</dt><dd>Измеритель мощности в сети, термопара и щуп в кастрюле, точечный инфракрасный датчик, камера, микрофон</dd>
+<dt>Мозг</dt><dd>Raspberry Pi 3</dd>
+<dt>Перемешивание</dt><dd>Навесная мешалка из магазина кухонной посуды</dd>
+</dl>
+<p>Сторожевую программу (watchdog) я поставил раньше всего остального. Если собственная ручка плитки выкручена на полную, упавшая программа могла бы оставить нагрев включённым. Поэтому программа нагрева постоянно обновляет файл пульса, а вторая программа на том же Pi принудительно выключает реле и останавливает программу нагрева, если пульс не обновлялся 10 секунд. На испытаниях она каждый раз размыкала реле в пределах одиннадцати секунд. Если перезапускается сам Pi, строчка в его настройках загрузки с первого мгновения держит вывод реле в низком уровне, так что плитка остаётся выключенной, пока её кто-нибудь не включит.</p>
+<p>Стоп сбивания работает по ваттам. Он ждёт, пока мощность вырастет и выйдет на ровное плато, а потом останавливает миксер. Потом я сверил его с четырьмя партиями, которые останавливал на слух. Он срабатывал в промежутке от 2 до 11 секунд от моей остановки и в среднем расходился с ней на 4,8 секунды.</p>
+<p>Стоп для гхи ведёт непрерывный счёт побурения, который рассчитывается по времени и температуре вместе, и выключает плитку на 7,5. Счёт идёт в минутах при 248 °F, это 120 °C, так что более прохладная минута весит меньше, а на 7,5 заканчивались мои лучшие партии. 22 ноября он сделал это сам в 11:48:28.</p>
+<p>Всё это работает на Pi на кухне и продолжает работать, когда пропадает Wi-Fi. С Claude по-другому. Он работает на серверах Anthropic, так что 22 ноября та часть, где он писал и запускал программы, требовала интернета. Программам, которые он оставил на Pi, интернет не нужен, как и датчикам, стопам и сторожу.</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>Что она решает</h2>
-    <p>Две вещи. Поднялась ли нагрузка и упала ли потом достаточно, чтобы объявить перелом, и должна ли плитка быть включена или выключена, чтобы стоять на 250 F.</p>
-    <p>Она не знает, что такое йогурт. Она не знает, что такое масло. Она знает, что число какое-то время росло, а потом ушло вниз, и что эта форма означает, что работа закончена.</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="Две высокие банки застывшего бледного гхи с винтовыми крышками и прозрачными этикетками стоят на перилах террасы, за ними размыты банки поменьше с бугельным замком." loading="lazy" decoding="async">
-      <figcaption>Для чего нужна эта форма</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>Что будет дальше</h2>
-    <p>Четыре чувства вместо одного.</p>
-    <p>Дрель уходит, и на её место встаёт KitchenAid. Он работает от сети через реле, которое Pi может переключать двумя тонкими проводами. Датчик температуры переезжает с плитки на Pi, и вот это главное, потому что датчик, который пишет лог, можно вывести на график. Камера, чтобы видеть, как опадает пена. Микрофон, потому что кастрюля, которая перестала плеваться, звучит иначе.</p>
-    <p>Старую историю держит именно измеритель мощности. Ток в контуре на двенадцать вольт был единственным, что эта машина вообще чувствовала. Перенеси мотор в сеть, и этому датчику больше нечего читать, поэтому его место занимает измеритель на сетевой линии, и та же кривая возвращается, а рядом с ней напряжение и коэффициент мощности.</p>
-    <p>На схеме нет красной кнопки. Розетки реле остаются мёртвыми, пока Pi их не попросит, а цепь будет разрывать собственный рычаг миксера, до которого софт не дотянется.</p>
-    <p>Ничего из этого не собрано. Детали заказаны в октябре.</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-ru-narrow.svg" width="460" height="1020">
-          <img src="images/beast2-ru.svg" width="1120" height="740" alt="Предварительная схема планируемой второй машины для гхи, которая ещё не собрана. Raspberry Pi читает камеру OV5647, USB-микрофон и датчик температуры DS18B20. Два тонких провода от Pi переключают IoT-реле на сетевой линии, а измеритель мощности PZEM-004T отчитывается обратно по USB. Реле питает измеритель, а измеритель питает миксер KitchenAid мощностью 690 W." loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>Как выглядит следующая</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index-ru.html">&lsaquo; Назад к истории</a>
-    <p>Йогурт, мутовка, перелом и час наблюдения за цветом.</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>Все фотографии сделаны за один прогон в августе 2026 года. Мутовку, готовые банки и вторую партию снимали позже.</p>
-  <p class="contact">Вопросы, поправки, или вы собрали такую же сами. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
+<footer>
+  <p>Схему проводки нарисовал собственный скрипт сайта по деталям, которые действительно стояли в машине, только без фотографий самих деталей.</p>
+  <p class="contact">Вопросы, поправки, или вы сами собрали что-то подобное. <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
   <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
 
