@@ -453,6 +453,46 @@ def here_label(meta):
     return here.upper()
 
 
+def render_switcher(meta):
+    """The language disclosure, shared by the classic and the v3 masthead."""
+    # The languages go behind a disclosure rather than sitting in the line.
+    # Nine of them already wrapped to a second row inside the text column, and
+    # the plan is more. `details` does this with no JavaScript at all, which
+    # keeps the site at zero, and it is keyboard operable as it comes.
+    #
+    # One switcher link per other language, labelled in the language it leads
+    # to and carrying that language so a screen reader says the word properly.
+    others = alternates(meta)
+    if not others:
+        return ""
+    # Each link carries its own direction as well as its own language. The
+    # names are bare words so most of them would come out right anyway, but
+    # a right to left name sitting in a left to right list is exactly the
+    # case the bidi algorithm needs telling about, and the panel is the one
+    # place on the site where all of the languages are on screen at once.
+    # The direction belongs on an inline, not on the block. On the
+    # block it also resolves `text-align: start` to the other side, so the
+    # Arabic name sat flush right while the eighteen around it sat flush
+    # left. `bdi` isolates the name exactly as before and leaves the row
+    # alone.
+    items = "".join(
+        f'<li><a class="lang" href="{a["href"]}" lang="{a["code"]}" '
+        f'hreflang="{a["code"]}">'
+        f'<bdi dir="{direction(a["code"])}">{a["label"]}</bdi>'
+        f'</a></li>' for a in others)
+    label = here_label(meta)
+    # The word in front of the language name was hard coded English on
+    # every page, so a screen reader on the Arabic or the Japanese page
+    # read out one English word from nowhere. It comes from the front
+    # matter now, the same way the chart note label does, and falls back
+    # to English only where English is the page.
+    word = meta.get("lang_label", "Language")
+    return (
+        f'<details class="langs"><summary aria-label="{word}, '
+        f'{label}"><span class="here">{label}</span></summary>'
+        f'<ul lang="" role="list">{items}</ul></details>')
+
+
 def render_nav(meta):
     # the mark is decorative here, the name is right beside it, so alt is empty
     glyph = (f'<img src="logo.svg" alt="" width="24" height="24">'
@@ -484,41 +524,9 @@ def render_nav(meta):
             f'<a class="page want" href="{html.escape(meta.get("review_href", ""), quote=True)}"'
             f' lang="en">{html.escape(meta["review_text"])}</a>')
 
-    # The languages go behind a disclosure rather than sitting in the line.
-    # Nine of them already wrapped to a second row inside the text column, and
-    # the plan is more. `details` does this with no JavaScript at all, which
-    # keeps the site at zero, and it is keyboard operable as it comes.
-    #
-    # One switcher link per other language, labelled in the language it leads
-    # to and carrying that language so a screen reader says the word properly.
-    others = alternates(meta)
-    if others:
-        # Each link carries its own direction as well as its own language. The
-        # names are bare words so most of them would come out right anyway, but
-        # a right to left name sitting in a left to right list is exactly the
-        # case the bidi algorithm needs telling about, and the panel is the one
-        # place on the site where all of the languages are on screen at once.
-        # The direction belongs on an inline, not on the block. On the
-        # block it also resolves `text-align: start` to the other side, so the
-        # Arabic name sat flush right while the eighteen around it sat flush
-        # left. `bdi` isolates the name exactly as before and leaves the row
-        # alone.
-        items = "".join(
-            f'<li><a class="lang" href="{a["href"]}" lang="{a["code"]}" '
-            f'hreflang="{a["code"]}">'
-            f'<bdi dir="{direction(a["code"])}">{a["label"]}</bdi>'
-            f'</a></li>' for a in others)
-        label = here_label(meta)
-        # The word in front of the language name was hard coded English on
-        # every page, so a screen reader on the Arabic or the Japanese page
-        # read out one English word from nowhere. It comes from the front
-        # matter now, the same way the chart note label does, and falls back
-        # to English only where English is the page.
-        word = meta.get("lang_label", "Language")
-        links.append(
-            f'<details class="langs"><summary aria-label="{word}, '
-            f'{label}"><span class="here">{label}</span></summary>'
-            f'<ul lang="" role="list">{items}</ul></details>')
+    switcher = render_switcher(meta)
+    if switcher:
+        links.append(switcher)
 
     if not links:
         return mark
@@ -865,12 +873,21 @@ def render_v3(body):
 
 def render_nav_v3(meta):
     mark = html.escape(meta.get("mark", "AI Ghee"))
-    link = ""
+    links = []
     if meta.get("nav_text"):
-        link = (f'\n  <nav class="links"><a href="{html.escape(meta.get("nav_href", ""), quote=True)}">'
-                f'{html.escape(meta["nav_text"])}</a></nav>')
-    return (f'  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">'
-            f"{mark}</a>{link}")
+        links.append(f'<a href="{html.escape(meta.get("nav_href", ""), quote=True)}">'
+                     f'{html.escape(meta["nav_text"])}</a>')
+    # REDESIGN 2026, 22 Dec. v3 shipped with no switcher, so a jar holder on
+    # the English page had no way to find the twenty translations. It is the
+    # same zero JavaScript disclosure the classic masthead used, generated from
+    # the `languages:` line, sitting after the page link. The mark goes home
+    # in the language being read, not to the English page.
+    switcher = render_switcher(meta)
+    if switcher:
+        links.append(switcher)
+    nav = f'\n  <nav class="links">{"".join(links)}</nav>' if links else ""
+    return (f'  <a class="mark" href="{home_href(meta)}"><img src="logo.svg" alt="" width="24" height="24">'
+            f"{mark}</a>{nav}")
 
 
 def build(md_path, template, site=None):

@@ -431,3 +431,105 @@ body, .parts dd, figcaption, .opening h1, .jarnote h2, h2 { overflow-wrap: break
   .parts { grid-template-columns: minmax(0, 1fr); }
   .parts dt { min-width: 0; margin-top: 0.5rem; }
 }
+
+/* The language switcher, 22 Dec 2026. v3 went live without one and the
+   English page, where the jar QR lands, then had no way to the twenty
+   translations. It is the classic `details` disclosure, zero JavaScript,
+   restyled to the v3 masthead. No uppercase and no tracking, so the label
+   showing the page's own language needs no script correction, the same as the
+   page link beside it. The panel hangs off the masthead rather than the
+   button, so it can never leave the column, and it opens away from the edge. */
+.top { position: relative; }
+/* the negative margin keeps the masthead its old height now that the padded
+   tap boxes are flex items */
+.top .links:has(.langs) { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; column-gap: 1rem; row-gap: 0.2rem; margin-block: -0.3rem; }
+.langs summary {
+  list-style: none; cursor: pointer; white-space: nowrap;
+  color: var(--muted); padding: 0.45rem 0.25rem;
+}
+.langs summary::-webkit-details-marker { display: none; }
+/* the chevron, drawn, and it turns when the panel opens */
+.langs summary::after {
+  content: ""; display: inline-block; width: 0.4em; height: 0.4em;
+  margin-inline-start: 0.55em; vertical-align: 0.22em;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg); transition: transform 0.15s ease;
+}
+.langs[open] summary::after { transform: rotate(-135deg); vertical-align: 0.02em; }
+@media (prefers-reduced-motion: reduce) { .langs summary::after { transition: none; } }
+.langs summary:hover, .langs[open] summary { color: var(--ink); }
+.langs ul {
+  position: absolute; top: calc(100% - 0.4rem); inset-inline-end: 1.5rem; z-index: 20;
+  margin: 0; padding: 0.5rem; list-style: none;
+  /* width, not min-width, so max-width can clamp it on a phone at 200 per cent */
+  width: max-content; max-width: calc(100% - 3rem);
+  column-gap: 0.4rem;
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(34, 26, 19, 0.08);
+  font-size: 0.9375rem;
+}
+/* Two columns when there is room for two whole names side by side, one when
+   there is not, so a phone at 200 per cent never splits a name mid word. */
+@supports (columns: 2) { .langs ul:has(li:nth-child(12)) { columns: 8em 2; } }
+.langs li { break-inside: avoid; }
+.top .langs ul a {
+  display: block; padding: 0.3rem 0.7rem; border-radius: 3px;
+  overflow-wrap: anywhere; color: var(--muted); font-size: 1em;
+}
+.top .langs ul a:hover { background: var(--gold-pale); color: var(--ink); text-decoration: none; }
+/* The per script corrections measured for the classic panel, kept as the same
+   ratios to the panel's own size. Devanagari fills less of its em and Han all
+   of it. Korean takes none, measured, and must not be added to the Han line. */
+.top .langs ul a:is([hreflang="ne"], [hreflang="hi"], [hreflang="new"]) { font-size: 1.16em; }
+.top .langs ul a[hreflang="bn"] { font-size: 1.46em; }
+.top .langs ul a:is([hreflang="zh"], [hreflang="ja"], [hreflang="yue"]) { font-size: 0.976em; }
+.top .langs ul a[hreflang="ar"] { font-size: 1.07em; }
+@media (max-width: 640px) {
+  .langs ul { inset-inline-end: 1.1rem; max-width: calc(100% - 2.2rem); }
+}
+
+/* 200 per cent text on a wide screen, 22 Dec 2026. The side photograph hangs
+   past the reading column into the margin by a fixed number of rem, chosen for
+   ordinary text. When the reader doubles the text the hang doubles while the
+   window stays the same width, so every page scrolled sideways by 336 to
+   592px from 1024px up. The query is in rem on the page's own width, so it
+   fires only when the text is large for the space and never at 100 per cent.
+   The photograph then sits inside the column the way it does on a tablet. */
+main.page { container: page / inline-size; }
+@media (min-width: 1181px) {
+  @container page (max-width: 63rem) {
+    .note, .note.left, .tradition .note { float: none; width: auto; margin: 0.2rem 0 1.1rem 1.4rem; text-align: left; }
+    .fig-l { margin-left: 0; float: none; width: 18rem; max-width: 100%; }
+    .fig-l figcaption { text-align: left; }
+    .fig-r { float: none; width: 18rem; max-width: 100%; margin: 0.4rem 0 1.4rem auto; }
+    [dir="rtl"] .note, [dir="rtl"] .note.left, [dir="rtl"] .tradition .note { margin: 0.2rem 1.4rem 1.1rem 0; text-align: right; }
+    [dir="rtl"] .fig-l { margin-right: 0; }
+    [dir="rtl"] .fig-l figcaption { text-align: right; }
+    [dir="rtl"] .fig-r { margin: 0.4rem auto 1.4rem 0; }
+  }
+}
+@media (min-width: 901px) and (max-width: 1180px) {
+  @container page (max-width: 50rem) {
+    .fig-r { float: none; width: 18rem; max-width: 100%; margin: 0.4rem 0 1.4rem auto; }
+    [dir="rtl"] .fig-r { margin: 0.4rem auto 1.4rem 0; }
+  }
+}
+/* The senses table at 200 per cent on a wide screen. Its scroller kept the
+   page still, but in German and Ukrainian the table itself still ran past the
+   window, from 621px up. The query is in rem and only above 620px, where at
+   ordinary text the section is always wider than 36rem, so 100 per cent never
+   sees it. Below 621px the phone rule already does this. The table takes the
+   full column and long words may break. */
+@media (min-width: 621px) {
+  @container (max-width: 36rem) {
+    .wide-table, [dir="rtl"] .wide-table { margin-left: 0; margin-right: 0; }
+    .senses { font-size: 0.8125rem; }
+    .senses th, .senses td { padding-right: 0.5rem; overflow-wrap: anywhere; hyphens: auto; }
+    [dir="rtl"] .senses th, [dir="rtl"] .senses td { padding-right: 0; padding-left: 0.5rem; }
+  }
+}
+/* Tap boxes for links in text and in the footer, 22 Dec 2026. They were 16
+   to 20px tall on a phone against the 24px WCAG 2.2 asks for. Vertical padding
+   on an inline grows the box and moves no line. `:where` keeps it from
+   outranking the larger padding the source numbers already carry. */
+:where(main, footer) a { padding-block: 0.3rem; }
