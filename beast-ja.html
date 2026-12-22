@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ザ・ビースト · AIが作るギー</title>
-<meta name="description" content="コードレスドリル、まな板、電熱プレート、Raspberry Pi。ギーを作る装置のどの部分が何をしているか。">
-<meta property="og:type" content="article">
-<meta property="og:title" content="ザ・ビースト">
-<meta property="og:description" content="コードレスドリル、まな板、Raspberry Pi。ギーを作る装置のどの部分が何をしているか。">
+<title>部品と配線 · AIギー</title>
+<meta name="description" content="Beast 1、Beast 2、Beast 1.5 がそれぞれ何でできていたか。最初の一台がどう配線されていたか。それぞれが何を感じ取れたか。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="部品と配線">
+<meta property="og:description" content="まな板に据えたドリル、図面のまま終わった機械、カメラのついたスタンドミキサー。部品と配線と、止めるための仕組み。">
 <meta property="og:image" content="https://mindtensorml.github.io/ai-ghee/images/card-ja.jpg">
 <meta property="og:url" content="https://mindtensorml.github.io/ai-ghee/beast-ja.html">
 <meta property="og:site_name" content="JD&#x27;s AI Ghee">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ギーを作る機械、AIがギーを作ると書かれている">
+<meta property="og:image:alt" content="最初のギーの機械。木の板にクランプで留めたドリルと、その横の電子部品の箱">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#f4ead7">
+<meta name="theme-color" content="#f2f0eb">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_GB">
 <meta property="og:locale:alternate" content="ne_NP">
@@ -62,148 +62,111 @@
 <link rel="alternate" hreflang="x-default" href="https://mindtensorml.github.io/ai-ghee/beast.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-classic.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "ザ・ビースト",
-  "description": "コードレスドリル、まな板、Raspberry Pi。ギーを作る装置のどの部分が何をしているか。",
-  "image": "https://mindtensorml.github.io/ai-ghee/images/beast.jpg",
-  "inLanguage": "ja",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://mindtensorml.github.io/ai-ghee/beast-ja.html"
-  },
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Person",
-    "name": "JD"
-  },
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "JD's AI Ghee",
-    "url": "https://mindtensorml.github.io/ai-ghee/"
-  }
-}
-</script>
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
-<a class="skip" href="#story">本文へ飛ぶ</a>
+<a class="skip" href="#parts">部品の一覧へ飛ぶ</a>
 
 <header class="top">
-  <nav class="links"><a class="page" href="index-ja.html">&lsaquo; この話</a><a class="page want" href="review.html" lang="en">Review a jar</a><details class="langs"><summary aria-label="言語, 日本語"><span class="here">日本語</span></summary><ul lang="" role="list"><li><a class="lang" href="beast.html" lang="en" hreflang="en"><bdi dir="ltr">English</bdi></a></li><li><a class="lang" href="beast-ne.html" lang="ne" hreflang="ne"><bdi dir="ltr">नेपाली</bdi></a></li><li><a class="lang" href="beast-fr.html" lang="fr" hreflang="fr"><bdi dir="ltr">Français</bdi></a></li><li><a class="lang" href="beast-rw.html" lang="rw" hreflang="rw"><bdi dir="ltr">Ikinyarwanda</bdi></a></li><li><a class="lang" href="beast-lg.html" lang="lg" hreflang="lg"><bdi dir="ltr">Oluganda</bdi></a></li><li><a class="lang" href="beast-de.html" lang="de" hreflang="de"><bdi dir="ltr">Deutsch</bdi></a></li><li><a class="lang" href="beast-zh.html" lang="zh" hreflang="zh"><bdi dir="ltr">中文</bdi></a></li><li><a class="lang" href="beast-ru.html" lang="ru" hreflang="ru"><bdi dir="ltr">Русский</bdi></a></li><li><a class="lang" href="beast-es.html" lang="es" hreflang="es"><bdi dir="ltr">Español</bdi></a></li><li><a class="lang" href="beast-hi.html" lang="hi" hreflang="hi"><bdi dir="ltr">हिन्दी</bdi></a></li><li><a class="lang" href="beast-tr.html" lang="tr" hreflang="tr"><bdi dir="ltr">Türkçe</bdi></a></li><li><a class="lang" href="beast-eu.html" lang="eu" hreflang="eu"><bdi dir="ltr">Euskara</bdi></a></li><li><a class="lang" href="beast-ka.html" lang="ka" hreflang="ka"><bdi dir="ltr">ქართული</bdi></a></li><li><a class="lang" href="beast-new.html" lang="new" hreflang="new"><bdi dir="ltr">नेपाल भाषा</bdi></a></li><li><a class="lang" href="beast-bn.html" lang="bn" hreflang="bn"><bdi dir="ltr">বাংলা</bdi></a></li><li><a class="lang" href="beast-fil.html" lang="fil" hreflang="fil"><bdi dir="ltr">Filipino</bdi></a></li><li><a class="lang" href="beast-yue.html" lang="yue" hreflang="yue"><bdi dir="ltr">廣東話</bdi></a></li><li><a class="lang" href="beast-ar.html" lang="ar" hreflang="ar"><bdi dir="rtl">العربية</bdi></a></li><li><a class="lang" href="beast-uk.html" lang="uk" hreflang="uk"><bdi dir="ltr">Українська</bdi></a></li><li><a class="lang" href="beast-ko.html" lang="ko" hreflang="ko"><bdi dir="ltr">한국어</bdi></a></li></ul></details></nav>
-  <a class="mark" href="index-ja.html"><img src="logo.svg" alt="" width="24" height="24">この機械</a>
+  <a class="mark" href="./"><img src="logo.svg" alt="" width="24" height="24">AIギー</a>
+  <nav class="links"><a href="index-ja.html">この話</a></nav>
 </header>
 
-<div class="hero wrap">
-  <p class="kicker">組み立て</p>
-  <h1>ザ・ビースト</h1>
-  <p class="standfirst">この装置に乗っているものは全部、ホームセンターか台所の引き出しから来ている。どの部分が実際に何をしているかを書いた。</p>
+<main id="parts" class="page">
+
+<div class="opening">
+<div class="intro">
+<h1>部品と配線</h1>
+<p>ここにあるものは全部、ホームセンターか台所の引き出しから来ている。以下に書いたのは、それぞれの機械が何でできていたか、最初の一台がどう配線されていたか、それぞれが何を感じ取れたか。</p>
 </div>
-
-<main id="story">
-
-<section class="wrap">
-  <p class="num">01</p>
-  <h2>何でできているか</h2>
-    <p class="lead">回す仕事はコードレスドリルがやっている。まな板にボルトで留めたクランプに収まっていて、鍋の上で全部の位置を揃えているのはその板だ。撹拌ヘッドはスチールシャフトに硬い木がついたもので、接着ではなくねじ留め。買わずに自分で作った理由はそこにある。</p>
-    <p>電子部品は透明なプラスチックの保存容器に住んでいる。だいたいは、何か燃えていないかを見られるようにするためだ。記録は Raspberry Pi がやっている。大きな黄色いボタンはモーターの電源を切り、ソフトウェアのどこからもそれを上書きできない。</p>
-    <figure>
-      <img src="images/beast-wide.jpg" width="1200" height="1600" alt="台所の調理台の上の装置。クランプに収まったドリル、木の板、電子部品の入った透明な箱、そして下のほうに Raspberry Pi が見えている。" loading="lazy" decoding="async">
-      <figcaption>ドリル、板、箱、ボタン</figcaption>
-    </figure>
-    <ul class="spec" role="list">
-      <li><span class="k">モーター</span><span class="v">コードレスドリル、クランプ固定、全速よりかなり低い回転</span></li>
-      <li><span class="k">撹拌ヘッド</span><span class="v">硬い木とステンレス、買わずに作った</span></li>
-      <li><span class="k">加熱</span><span class="v">電熱プレート、交流の電力調整器で入り切り</span></li>
-      <li><span class="k">骨組み</span><span class="v">まな板一枚とプラスチックの保存容器</span></li>
-      <li><span class="k">電源</span><span class="v">12 V のスイッチング電源、壁から</span></li>
-      <li><span class="k">頭脳</span><span class="v">Raspberry Pi、CSV に記録</span></li>
-      <li><span class="k">感覚</span><span class="v">撹拌中は電流と電圧、加熱中は鍋に入れたプローブ</span></li>
-      <li><span class="k">停止</span><span class="v">大きなボタン一つ、直接配線</span></li>
-    </ul>
+</div>
+<section class="sec" aria-labelledby="h-senses">
+<div class="text">
+<h2 id="h-senses">それぞれが感じ取れたもの</h2>
+</div>
+<div class="wide-table">
+<table class="senses">
+<thead>
+<tr><th scope="col">感覚</th><th scope="col">Beast 1<span>8月に製作</span></th><th scope="col">Beast 2<span>10月に設計</span></th><th scope="col">Beast 1.5<span>10月から11月</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">モーターがどれだけ強く引いているか</th><td>モーター電流、12 V 側</td><td class="drawn">商用電源の電力計</td><td>商用電源の電力計</td></tr>
+<tr><th scope="row">鍋の温度</th><td>プローブ、加熱中のみ</td><td class="drawn">プローブ</td><td>熱電対とプローブ</td></tr>
+<tr><th scope="row">表面の温度</th><td class="no">なし</td><td class="no">なし</td><td>赤外線スポット温度センサー</td></tr>
+<tr><th scope="row">視覚</th><td class="no">なし</td><td class="drawn">カメラ</td><td>小さな三脚に乗せたカメラ</td></tr>
+<tr><th scope="row">聴覚</th><td class="no">なし</td><td class="drawn">マイク</td><td>マイク</td></tr>
+</tbody>
+</table>
+<p class="small">斜体は、図面を引いて部品も注文したが、配線までは至らなかったもの。</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">02</p>
-  <h2>どう配線してあるか</h2>
-    <p>細い信号線が四本と、太いループが一つ。どれくらいの力でどちら向きかを決めるのは Pi で、実際に電流を押しているのは H ブリッジ。この二つは決して出会わない。Pi が触るところには、数ミリアンペアより大きい電流は流れていない。</p>
-    <p>見ておく価値があるのはボタンだ。Pi にはまったく繋がっていない。モーターのループの中に入っていて、それを切る。だからソフトウェアのどんな不具合も、止まるなと説き伏せることができない。Pi にできるのは気づくことだ。三十パーセント出せと言っているのにセンサーが二百ミリアンペア未満を返してきたら、ループが開いていると判断して、言うのをやめる。</p>
-    <p>センサーも同じループに乗っているけれど、ロジック側の電源は Pi から取っている。だから本体の電源が落ちていても返事をする。ボタンの確認の仕掛けは、全部これでできている。</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/schematic-ja-narrow.svg" width="460" height="900">
-          <img src="images/schematic-ja.svg" width="1120" height="740" alt="ギーを作る装置の回路図。Raspberry Pi が四本の信号線で BTS7960 の H ブリッジを駆動し、I2C で INA260 の電流センサーを読む。12 V の電源、15 A のヒューズ、非常停止ボタン、電流センサーがモーターのループに直列に入っていて、そのループに Pi は一度も触れない。" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>回路図</figcaption>
-    </figure>
+<section class="sec" id="beast-1" aria-labelledby="h-b1">
+<div class="text">
+<p class="dateline">Beast 1、2026年8月</p>
+<h2 id="h-b1">ドリル、板、箱、ボタン</h2>
+<figure class="fig-r">
+    <img src="images/beast-wide.jpg" alt="台所の調理台の上の Beast 1。クランプに収まったドリル、木の板、電子部品の入った透明な箱、そして下のほうに Raspberry Pi" width="1200" height="1600" loading="lazy">
+    <figcaption>Beast 1 の全体。</figcaption>
+  </figure>
+<p>回す仕事はコードレスドリルがやる。まな板にボルトで留めたクランプに収まっていて、鍋の上で全部の位置を揃えているのはその板だ。電子部品は透明な食品用の保存容器に入っている。</p>
+<dl class="parts">
+<dt>モーター</dt><dd>コードレスドリル、クランプで固定、全速よりかなり低い回転で使う</dd>
+<dt>ドライバー</dt><dd>BTS7960 の H ブリッジ、Pi のピン四本につなぐ</dd>
+<dt>センサー</dt><dd>INA260 電流センサー、I2C で読む</dd>
+<dt>撹拌ヘッド</dt><dd>硬い木の腕とステンレスのバンドを、スチールのシャフトにねじで組んだもの</dd>
+<dt>電源</dt><dd>12 V のスイッチング電源と 15 A のヒューズ</dd>
+<dt>頭脳</dt><dd>Raspberry Pi、CSV ファイルに記録</dd>
+<dt>加熱</dt><dd>電熱プレート、本体の設定で 250 °F(121 °C)</dd>
+<dt>プローブ</dt><dd>加熱中に鍋に入れておく温度プローブ</dd>
+<dt>停止</dt><dd>大きな黄色いボタン一つ、直接配線</dd>
+</dl>
+<p>ボタンは Pi にはまったくつながっていない。モーターのループの中に入っていて、それを断ち切る。だからソフトウェアのどんな不具合も、止まるなと説き伏せることはできない。Pi にできるのは気づくことだけだ。三十パーセント出せと言っているのにセンサーが二百ミリアンペア未満を返してきたら、ループが開いていると判断して、言うのをやめる。</p>
+</div>
+<figure class="wiring">
+    <picture>
+      <source media="(max-width: 700px)" srcset="images/schematic-plain-narrow.svg" width="460" height="900">
+      <img src="images/schematic-plain.svg" alt="Beast 1 の配線。Raspberry Pi が四本の信号線で BTS7960 の H ブリッジを駆動し、I2C で INA260 の電流センサーを読む。12 V の電源、15 A のヒューズ、停止ボタン、センサーがモーターのループに直列に入っていて、そのループに Pi は一度も触れない" width="1120" height="740" loading="lazy">
+    </picture>
+    <figcaption>太い線がモーターのループ。電源から出発して、ヒューズ、黄色いボタン、電流センサーを回り、H ブリッジとドリルへ。Pi が話すのは H ブリッジとセンサーだけだ。だから Pi が落ちていても、ボタンを押せば止まる。</figcaption>
+  </figure>
 </section>
 
-<section class="wrap">
-  <p class="num">03</p>
-  <h2>どこに置くか</h2>
-    <p>シンクの上。鍋は水槽に入れて、上に平らな蓋をかぶせ、シャフトを通す穴を開けてある。飛び出したものは、どうでもいい場所に落ちる。</p>
-    <p>これは誰もレンダリングには入れない部分だ。台所で何かを作ることの半分は、汚れていい場所を決めることでできている。</p>
-    <figure>
-      <img src="images/rig-sink.jpg" width="1300" height="1733" alt="台所のシンクの上に固定された装置。その下でノートパソコンがリアルタイムのグラフを表示している。" loading="lazy" decoding="async">
-      <figcaption>所定の位置、作業の途中</figcaption>
-    </figure>
+<section class="sec" id="beast-2" aria-labelledby="h-b2">
+<div class="text short">
+<p class="dateline">Beast 2、2026年10月</p>
+<h2 id="h-b2">図面の上だけ</h2>
+<p>計画ではドリルはいなくなり、Pi で入り切りできる商用電源のリレーに 690 W の KitchenAid がつながる。Beast 1 が感じ取れたのは、12 V のループを流れるモーター電流だけだった。だからその代わりに、商用電源側に電力計をつける。そこから同じ曲線が戻ってきて、電圧と力率も横に並ぶ。</p>
+<p>図面に赤いボタンはなかった。リレーのコンセントは Pi が頼むまで死んだままで、ミキサー自身のレバーが、ソフトウェアの手の届かない停止になる。製作計画の日付は10月22日。Beast 2 は結局作らなかった。</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">04</p>
-  <h2>何を見ているか</h2>
-    <p>撹拌しているあいだは、モーター線の電流と電圧を一秒に一回くらい拾って、そのままファイルに書いている。加熱しているあいだは代わりに鍋に入れたプローブを見て、調整器が電熱プレートを入り切りして数字を保つ。</p>
-    <p>マイクもカメラもない。次に直したいのはそこだ。これまでの賭けは、負荷だけでバターが離れる瞬間を見つけられるなら残りは後回しでいい、というものだった。</p>
-    <figure>
-      <img src="images/laptop.jpg" width="1400" height="980" alt="ノートパソコンの画面。モーターの読み取り値のリアルタイムのグラフが二つあり、その下でターミナルのログが流れている。" loading="lazy" decoding="async">
-      <figcaption>作業中のリアルタイムの記録</figcaption>
-    </figure>
+<section class="sec" id="beast-1-5" aria-labelledby="h-b15">
+<div class="text">
+<p class="dateline">Beast 1.5、2026年10月から11月</p>
+<h2 id="h-b15">ミキサーに、部品を一つずつ</h2>
+<p>Beast 2 を一気に作る代わりに、その部品を、もう調理台に乗っていたミキサーに一つずつ足していった。</p>
+<dl class="parts">
+<dt>撹拌</dt><dd>同じ KitchenAid、リレーにつないで</dd>
+<dt>加熱</dt><dd>1100 W のコイル式電熱プレート、リレーにつないで</dd>
+<dt>感覚</dt><dd>商用電源の電力計、熱電対と鍋のプローブ、赤外線スポット温度センサー、カメラ、マイク</dd>
+<dt>頭脳</dt><dd>Raspberry Pi 3</dd>
+<dt>かき混ぜ</dt><dd>台所用品店で買ったクリップ式のかき混ぜ器</dd>
+</dl>
+<p>最初に入れたのはウォッチドッグだった。プレート本体のつまみは全開にしてあるので、プログラムが落ちれば火が入ったままになりかねない。そこでバーナーのプログラムはハートビートのファイルを常に書き換え続け、同じ Pi の上の二つめのプログラムが、そのハートビートが10秒途絶えたらリレーを強制的に切ってバーナーを止める。試験では毎回、十一秒以内にリレーが切れた。Pi そのものが再起動した場合は、起動設定の一行が最初の瞬間からリレーのピンをローに保つ。だから何かが求めるまで、プレートは切れたままだ。</p>
+<p>撹拌の停止はワット数で動く。電力が上がって横ばいになるのを待ち、そこでミキサーを止める。僕が耳で止めた四回分と後から照らし合わせると、僕が止めた時点から2秒から11秒の範囲に収まり、ずれは平均4.8秒だった。</p>
+<p>ギーの停止は、時間と温度の両方から割り出した色づきの積算を取り続け、7.5になったらプレートを切る。単位は248 °F、つまり120 °C での一分で、それより低い温度の一分は少なく数えられる。7.5は、僕のいちばんうまくいった分が終わったところだ。11月22日には、これを11:48:28に自分でやった。</p>
+<p>こうしたことは全部台所の Pi の上で動いていて、Wi-Fi が切れても動き続ける。Claude は違う。Anthropic のサーバーの上で動いているので、11月22日にプログラムを書いて起動した部分にはインターネットが必要だった。Pi に残していったプログラムには必要ない。センサーも、停止の仕組みも、ウォッチドッグも同じだ。</p>
+</div>
 </section>
 
-<section class="wrap">
-  <p class="num">05</p>
-  <h2>何を決めているか</h2>
-    <p>二つ。負荷が上がってから十分に落ちて分離と呼べるかどうか、それと 250 F にとどまるためにプレートを入れるか切るか。</p>
-    <p>ヨーグルトが何かは知らない。バターが何かも知らない。数字がしばらく上がってそれから落ちていったこと、そしてこの形が仕事が終わったという意味だということを知っている。</p>
-    <figure>
-      <img src="images/batch-big.jpg" width="1400" height="1000" alt="デッキの手すりに立つ、薄く固まったギーの入った背の高い瓶が二つ。ねじ蓋と透明なラベルがついていて、後ろに小さいクリップ蓋の瓶がぼけて写っている。" loading="lazy" decoding="async">
-      <figcaption>この形が何のためにあるのか</figcaption>
-    </figure>
-</section>
-
-<section class="wrap">
-  <p class="num">06</p>
-  <h2>次に来るのは何か</h2>
-    <p>感覚が一つから四つになる。</p>
-    <p>ドリルはいなくなって、代わりに KitchenAid が入る。動くのは壁のコンセントの電気で、途中に Pi が二本の細い線で入り切りできるリレーを挟んである。温度プローブは電熱プレートから離れて Pi につながる。大事なのはそこだ。記録を取るプローブは、グラフに描けるプローブだから。泡が引くところを見るためのカメラ。それとマイク。跳ねるのが止まった鍋は音が違うから。</p>
-    <p>古い話を生かしておくのは電力計だ。この機械がこれまで感じ取ってきたのは、12 V のループに流れる電流だけだった。モーターを壁の電源に移すと、あのセンサーには読むものが何もなくなる。だから代わりに商用電源のほうへ電力計を付ける。すると同じ曲線が戻ってくる。電圧と力率も横に並ぶ。</p>
-    <p>図面に赤いボタンはない。リレーのコンセントは Pi が頼むまで死んだままだ。電源を切るのはミキサー自身のレバーで、ソフトウェアの手はそこに届かない。</p>
-    <p>どれもまだ作っていない。部品は10月に注文した。</p>
-    <figure>
-      <div class="chart">
-        <picture>
-          <source media="(max-width: 620px)" srcset="images/beast2-ja-narrow.svg" width="460" height="1020">
-          <img src="images/beast2-ja.svg" width="1120" height="740" alt="計画中の二台目のギーを作る装置の回路図のプレビュー。この装置はまだ作っていない。Raspberry Pi が OV5647 のカメラ、USB のマイク、DS18B20 の温度プローブを読む。Pi から出た二本の細い線が商用電源のループに入った IoT リレーを入り切りし、PZEM-004T の電力計が USB で値を返す。リレーが電力計に電気を送り、電力計が 690 W の KitchenAid のスタンドミキサーに送る。" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <figcaption>次の一台はどんな形か</figcaption>
-    </figure>
-
-  <div class="next">
-    <a href="index-ja.html">&lsaquo; 話に戻る</a>
-    <p>ヨーグルト、撹拌ヘッド、バターが離れる瞬間、そして一時間色を見ていた話。</p>
-  </div>
-</section>
 
 </main>
 
-<footer class="wrap">
-  <p>写真は2026年8月の一回の作業から。撹拌ヘッド、できあがった瓶、二回目の分は後から撮った。</p>
+<footer>
+  <p>配線図は、実際に使った部品をもとに、このサイト自身の回路図スクリプトが描いたもの。部品の写真は外してある。</p>
   <p class="contact">質問、間違いの指摘、あるいは自分でも作ってみたという話。 <a href="mailto:aighee@proton.me">aighee@proton.me</a></p>
   <p class="legal"><a lang="en" hreflang="en" href="https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&amp;entry.1407966721=B1">Holding a jar? Tell me how it was</a> · <a lang="en" hreflang="en" href="privacy.html">Privacy</a> · <a lang="en" hreflang="en" href="terms.html">Terms</a></p>
 </footer>
