@@ -12,6 +12,7 @@ review_text: Review a jar
 follow_text: Follow Beast 3
 follow_href:
 review_href: review.html
+stems: index beast beasts
 ---
 
 # Shared settings
