@@ -1,5 +1,5 @@
 ---
-output: index.html
+output: beasts.html
 layout: v3
 title: The machine that knew when to stop · AI Ghee
 description: I grew up on village ghee and had never made it. In 2026 I learned how by asking an AI, and built machines that took on more of the cooking each time. Beast 1, Beast 1.5 and Beast 2, August to November 2026.
@@ -9,8 +9,9 @@ og_description: A drill churn on a chopping board, then two mixer rigs, one of w
 schema_image: images/ghee.jpg
 og_image: images/card-en.jpg
 og_image_alt: A pot of finished ghee, deep clear amber with a little foam at one edge
-og_url: https://mindtensorml.github.io/ai-ghee/
+og_url: https://mindtensorml.github.io/ai-ghee/beasts.html
 skip_text: Skip to the story
+languages: en|English|en_GB
 lang: en
 stem: index
 locale: en_GB

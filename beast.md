@@ -16,7 +16,7 @@ stem: beast
 locale: en_GB
 mark: AI Ghee
 nav_text: The story
-nav_href: index.html
+nav_href: beasts.html
 main_id: parts
 credit: The wiring drawing was made by the site's own schematic script from the parts actually used, with the pictures of the parts taken out.
 contact_text: Questions, corrections, or you've built one of these yourself.

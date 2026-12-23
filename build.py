@@ -882,6 +882,12 @@ def render_nav_v3(meta):
     # same zero JavaScript disclosure the classic masthead used, generated from
     # the `languages:` line, sitting after the page link. The mark goes home
     # in the language being read, not to the English page.
+    # The first page the QR lands on carries the review link up here, where a
+    # jar holder looks, as the classic masthead did from 20 Oct 2026. Opt in by
+    # `nav_review`, the form address, so other v3 pages stay byte identical.
+    if meta.get("nav_review") and meta.get("review_text"):
+        links.append(f'<a class="want" href="{html.escape(meta["nav_review"], quote=True)}"'
+                     f' lang="en">{html.escape(meta["review_text"])}</a>')
     switcher = render_switcher(meta)
     if switcher:
         links.append(switcher)
@@ -900,7 +906,11 @@ def build(md_path, template, site=None):
     globals()["NOTE_LABEL"] = meta.get("note_label", "See note about this chart")
     globals()["LTR_RUNS"] = meta["dir"] == "rtl"
 
-    v3 = meta.get("layout") == "v3"
+    # HOW IT'S MADE, 22 Dec 2026 (Q45, preview only). `layout: home` is the
+    # short first page the QR lands on. It is written in the v3 block grammar
+    # and adds one stylesheet of its own, named by `extra_stylesheet`, so its
+    # rules cannot leak into the story or the parts page.
+    v3 = meta.get("layout") in ("v3", "home")
     if v3:
         template = open(TEMPLATE_V3, encoding="utf-8").read()
         sections = render_v3(body)
@@ -956,6 +966,13 @@ def build(md_path, template, site=None):
     if not v3 and meta["lang"] != "en":
         sheet = meta.get("classic_stylesheet", "style-classic.css")
     page = page.replace("{{stylesheet}}", sheet)
+    # Like head_extra, the slot takes its newline with it when unused, so every
+    # page without the key comes out byte identical.
+    extra = meta.get("extra_stylesheet", "")
+    page = page.replace(
+        "{{extra_css}}\n",
+        f'<link rel="stylesheet" href="{html.escape(extra, quote=True)}">\n'
+        if extra else "")
     page = page.replace("{{video}}", render_video(meta))
     page = page.replace("{{sections}}", sections)
     page = page.replace("{{footer}}", render_footer(meta))
