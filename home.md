@@ -20,7 +20,7 @@ nav_text: The Beasts
 nav_href: beasts.html
 nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1
 main_id: made
-credit: Photographs are from the kitchen. The churn, the butter and the moving clip are from 21 November 2026, the stove from 22 November, and the jar from the second batch in September. Both charts are drawn from Beast 2's logs, which are on GitHub with the site.
+credit: Photographs are from the kitchen. The churn, the butter and the churn clip are from 21 November 2026, the stove and the browning time-lapse from 22 November, and the jar from the second batch in September. Both charts are drawn from Beast 2's logs, which are on GitHub with the site.
 contact_text: Questions, corrections, or you've built one of these yourself.
 ---
 
@@ -35,7 +35,7 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 ::: div.film role=group "aria-label=The cook in four photographs"
 ![Churn](images/howmade/churn.jpg "A clear plastic tub of electronics with a small camera on a tripod, beside a red stand mixer whose bowl is overflowing with churned cream"){.eager}
 !loop[Butter](images/howmade/churn-loop "Inside the mixer bowl, yellow butter clumped round the whisk in thin buttermilk" images/howmade/butter.jpg)
-!loop[Brown](images/howmade/browning-timelapse "A steel pot of melted butter on a hotplate by the stove, a red stirrer across the rim, the tub of electronics and a camera tripod in front" images/howmade/brown.jpg)
+!loop[Brown](images/howmade/browning-timelapse "Looking down into the pot as the butter melts, foams white, clears to gold and browns, a red stirrer turning across it" images/howmade/brown-done.jpg)
 ![Jar](images/howmade/jar.jpg "A clip top jar of pale yellow set ghee on a wooden rail, its label printed with a QR code and the word घ्यू")
 :::
 :::
@@ -88,6 +88,11 @@ Thank you. The August and September jars were churned by Beast 1, a drill. Later
 :::
 
 ::: section.more aria-labelledby=h-more
+::: a.trio href=beasts.html aria-hidden=true tabindex=-1
+![](images/beasts/beast1.jpg ""){.bare}
+![](images/beasts/beast15.jpg ""){.bare}
+![](images/beasts/beast2.jpg ""){.bare}
+:::
 ## [Meet the Beasts](beasts.html) {#h-more}
 
 From a drill in August to the stove in November. The whole story, the parts and the wiring.

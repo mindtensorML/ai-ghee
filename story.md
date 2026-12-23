@@ -20,14 +20,20 @@ nav_text: Parts and wiring
 nav_href: beast.html
 main_id: story
 extra_stylesheet: beasts.css
-credit: The kitchen photographs are from where all of this happened, August to November 2026. The others are from Nepal and the Himalaya. The pot camera frames and the second chart are from 22 November. Both charts are drawn from the logs as recorded.
+credit: The kitchen photographs are from where all of this happened, August to November 2026. The others are from Nepal and the Himalaya. The pot camera frames, the time-lapse and the last two charts are from 22 November. Every chart is drawn from the logs as recorded.
 contact_text: Questions, corrections, or you've built one of these yourself.
 ---
+::: header.cover
+![The first batch in August, nearly done. There's a [30 second film](https://www.youtube.com/watch?v=UG-S1qJc5ig) of it on YouTube.](images/ghee.jpg "A steel pot of finished ghee, deep clear amber, with a little foam left at one edge"){.eager}
+::: div.cover-title
+{.kicker} Beast 1, Beast 1.5 and Beast 2. August to November 2026.
+
+# The machine that knew when to stop
+:::
+:::
 
 ::: div.opening
 ::: div.intro
-# The machine that knew when to stop
-
 I grew up on village ghee and had never made a batch of it. In 2026 I started asking an AI how. How long do you leave the milk to set, and what does the pot sound like near the end? Every answer led to three more questions, until I asked the one I'd meant all along, which was whether it could do the cooking for me.
 
 This is what came of that between August and November. Three machines got built.
@@ -69,18 +75,18 @@ The same parts rehoused in a big plastic tub. It churned, then ran the stove.
 :::
 :::
 
-![The first batch in August, nearly done. There's a [30 second film](https://www.youtube.com/watch?v=UG-S1qJc5ig) of it on YouTube.](images/ghee.jpg "A steel pot of finished ghee, deep clear amber, with a little foam left at one edge"){.full.crop-pan.eager}
-
 ::: section.tradition aria-labelledby=h-old
+::: header.plate
+![A village in the hills of Nepal. Land this green is what feeds the cows.](images/village/terraces.jpg "Stone houses with tin roofs on a green hillside, rice terraces stepping down below them"){.wide}
+::: div.plate-title
+## It starts with curd, not straight cream {#h-old}
+:::
+:::
 ![The churn goes into the curd. Nothing has happened yet, and for about half an hour not much will.](images/bilona.jpg "A four armed wooden churn head resting in a pot of white set curd"){.tall-photo}
 ::: div.text
-## It starts with curd, not straight cream {#h-old}
-
 The ghee I know came from villages, in reused jars, made by people who have done it the same way for so long that nobody there calls it a technique. It doesn't taste like the tin from the shop.
 
 ::: div.village
-![A village in the hills of Nepal. Land this green is what feeds the cows.](images/village/terraces.jpg "Stone houses with tin roofs on a green hillside, rice terraces stepping down below them"){.wide}
-![Browning done the old way, in a big iron kadhai over a wood fire.](images/village/kadhai.jpg "A woman stirs a wide iron pan of white liquid with a long ladle, the pan set on a mud stove with a wood fire burning underneath, in a sunny yard")
 ![Where the milk comes from. A buffalo by a fallen log.](images/village/buffalo.jpg "A black water buffalo tethered on a grassy bank beside a fallen tree trunk, a small white animal lying on the log")
 ![Bhratang, in Manang. To me some of the best ghee seems to carry the taste of these mountains.](images/village/river.jpg "A pale blue river running between pine covered slopes under bare grey mountains"){.wide}
 :::
@@ -102,6 +108,10 @@ It has a place in worship too. In the Vedic rites it was poured into the sacred 
 ### Why it has to be slow {#h-slow}
 
 Once the water has boiled off, the milk solids sink and start to brown. That happens at roughly 110 to 120 °C, or 230 to 248 °F, and it's where the flavour of ghee comes from.[^6] Too much heat early on and the foam climbs over the rim, which nearly happened on 22 November. The browning is also what Beast 2 was told to count, further down this page.
+:::
+::: div.mirror "aria-label=Browning, the old way and Beast 2's way"
+![Browning done the old way, in a big iron kadhai over a wood fire.](images/village/kadhai.jpg "A woman stirs a wide iron pan of white liquid with a long ladle, the pan set on a mud stove with a wood fire burning underneath, in a sunny yard")
+!loop[The same step on 22 November, with Beast 2 at the heat. Its whole cook, in eleven seconds.](images/howmade/browning-timelapse "Looking down into Beast 2's pot on 22 November as the butter melts, foams white, clears to gold and browns, a red stirrer turning across it" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Sources
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. The village method and the comparison of flavours.
@@ -128,12 +138,12 @@ The churns I could buy were glued with something nobody would name, and that glu
 :::
 
 ::: section.beast1 aria-labelledby=h-b1
+::: div.split
+![Beast 1 on the counter in August, before it went over the sink.](images/beast.jpg "Beast 1 on a kitchen counter. A drill clamped to an upright wooden board, a red and clear plastic box of electronics, and a yellow emergency stop button"){.stick}
 ::: div.text
 {.dateline} Beast 1, 16 August 2026
 
 ## A cordless drill that could feel the butter break {#h-b1}
-
-![Beast 1 on the counter in August, before it went over the sink.](images/beast.jpg "Beast 1 on a kitchen counter. A drill clamped to an upright wooden board, a red and clear plastic box of electronics, and a yellow emergency stop button"){.fig-r}
 
 Beast 1 was a cordless drill in a clamp, bolted to a chopping board that keeps everything in line over the pot. The electronics live in a clear food box, mostly so I can see whether anything has caught fire, and there's a big yellow stop button because anything with a motor should have one.
 
@@ -141,7 +151,13 @@ A cook stops the churn by ear. The slosh in the pot changes from a swirl to a sl
 
 I started it at 09:27. For the first twenty minutes the current wandered between about 2,300 and 3,000 mA. Around 09:47 the fat started to gather and the drill had to push through something thicker. At 09:52 it went past 4,600 mA and then fell away as the butter broke, and the Pi switched the motor off.
 :::
-![Motor current on 16 August. The dark line is a one minute running median and the gold band holds the middle half of the readings. The [raw log](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) is on GitHub.](images/churn.svg "Chart of motor current through the churn on 16 August, flat for twenty minutes, rising from about 09:47 to a peak at 09:52, then dropping to zero"){.chart}
+:::
+::: div.stat
+{.num} 09:52
+
+{.what} Past 4,600 mA, then the break. The Pi switched the drill off.
+:::
+![Motor current on 16 August. The dark line is a one minute running median and the gold band holds the middle half of the readings. The [raw log](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) is on GitHub.](images/churn.svg "Chart of motor current through the churn on 16 August, flat for twenty minutes, rising from about 09:47 to a peak at 09:52, then dropping to zero"){.chart.draw}
 ::: div.sink
 ![Mid run. The pot sits in the sink under a cover with a hole for the shaft, so anything that escapes lands somewhere it doesn't matter.](images/rig-sink.jpg "The rig clamped above the kitchen sink with a laptop below it showing live plots")
 ![The break. Pale butter in cloudy buttermilk.](images/break.jpg "A pot of broken butter, pale yellow curds floating in cloudy buttermilk")
@@ -170,16 +186,17 @@ It smelled like the jars I grew up eating from, which was the only test I had. T
 :::
 
 ::: section.paper aria-labelledby=h-b2
+::: div.split.flip
+![Beast 2 on the counter on 21 November, the night it churned.](images/beasts/beast2-counter.jpg "A big clear plastic tub of electronics on a wooden board, a small camera on a tripod above it, on a granite counter"){.stick}
 ::: div.text.short
 {.dateline} Beast 2, October 2026
 
 ## The one in the big plastic tub {#h-b2}
 
-![Beast 2 on the counter on 21 November, the night it churned.](images/beasts/beast2-counter.jpg "A big clear plastic tub of electronics on a wooden board, a small camera on a tripod above it, on a granite counter"){.note}
-
 By October the drill had done what I needed, and I wanted a machine that could sense more than one thing. Beast 2 was the plan. A 690 W KitchenAid stand mixer on a relay the Pi could switch, a power meter on the mains in place of the motor current, a temperature probe in the pot, a camera to watch the foam and a microphone to hear it.
 
 I drew it and ordered the parts, and the build plan is dated 22 October. Rewiring everything at once was more than the kitchen needed, so the parts went one at a time onto the mixer that was already on the counter. Beast 2 did get built in the end, on 17 November, as the rig in a big plastic tub with the camera and the infrared sensor on one plate. The list is on the [parts page](beast.html#beast-2).
+:::
 :::
 :::
 
@@ -195,8 +212,11 @@ That mixer, with Beast 2's parts added one by one, was Beast 1.5. Its electronic
 ![](images/beast15-oct28.jpg "A steel pot of darkly browned ghee on a black hotplate on a chopping board, a red and white clip-on stirrer across the rim")
 ![{28 Oct} The first day it ran as Beast 1.5, with the electronics stuffed into a clear jar beside the plate. That day's batch came out slightly burnt.](images/beast15-oct28-jar.jpg "A clear plastic jar stuffed with red and white wires and small circuit boards, cables running out across a dark counter")
 :::
+::: div.scrolly
 ::: div.lead
 ![{10:58} On 22 November, by my phone. By then the electronics had moved into a clear box marked relay and bypass, and the camera and the infrared sensor sat on a small tripod looking into the pot.](images/beast15-nov22.jpg "A steel pot of melted butter on a black hotplate on a chopping board beside the range, a red clip-on stirrer across the rim. In front, a clear plastic box of wiring labelled in red marker, and a small tripod holding a camera and a sensor over the pot")
+:::
+::: div.text
 ::: ol.log "aria-label=The cook by the clock"
 - {10:31} foam program starts, heat at 30 percent
 - {10:46} plate on full
@@ -204,23 +224,30 @@ That mixer, with Beast 2's parts added one by one, was Beast 1.5. Its electronic
 - {11:10} water gone, browning count starts
 - {11:48:28} plate off, probe at 229.6 °F
 :::
-:::
-::: div.text
+
 On 22 November I handed it the stove. Claude, an AI model made by Anthropic, ran the cook by starting and changing programs on the Pi, and I sat on a stool and watched. About twenty minutes in the foam climbed toward the rim and I turned the knob off myself.
 
 While the pot sat, Claude wrote a short program. Every 30 seconds it took a frame from the pot camera, measured how much of the surface was white foam and how much was clear butter, and set the heat from that. It started at 30 percent and held there. As the foam fell back it stepped the power up five points at a time, and by 10:46 the plate was on full. Nothing went over the side. At 11:05 a last puff of foam covered 13 percent of the pot and the program left the power where it was.
+:::
 :::
 ::: div.frames
 ![{10:31} Foam over 74 percent of the pot. Heat 30 percent.](images/foam-1.jpg "The pot camera's view, the surface almost all pale foam, a clip-on stirrer across the rim")
 ![{10:40} Foam down to a quarter. Heat 60.](images/foam-3.jpg "The same view with clear yellow butter showing across much of the surface")
 ![{10:50} Boiling clear on full power.](images/foam-5.jpg "The same view, the whole surface clear golden butter at a rolling boil")
 :::
-![All 75 frames the program took, 10:31 to 11:08. Pale is foam, the gold line is clear butter, the dark steps are the heat.](images/foam.svg "Chart of the 22 November cook from 10:31 to 11:08. Foam falls from 74 percent of the surface to under 5 percent by 10:48 while the heat steps up from 30 percent to full at 10:46"){.chart}
+![All 75 frames the program took, 10:31 to 11:08. Pale is foam, the gold line is clear butter, the dark steps are the heat.](images/foam.svg "Chart of the 22 November cook from 10:31 to 11:08. Foam falls from 74 percent of the surface to under 5 percent by 10:48 while the heat steps up from 30 percent to full at 10:46"){.chart.draw}
 ::: div.text
 Claude wrote that program, and the program ran by itself on the Raspberry Pi next to the stove. It made no calls to the internet.
 
 Once the water was gone, at 11:10, a second program took over and kept a running count of browning. It counts in minutes at 248 °F, so a minute spent cooler than that counts for less. It was told to stop at 7.5, and it switched the plate off by itself at 11:48:28, with the probe in the ghee reading 229.6 °F.
+:::
+::: div.stat
+{.num} 11:48:28
 
+{.what} Plate off. Beast 2 did it by itself, with the ghee at 229.6 °F.
+:::
+![The pot temperature while the butter browned on 22 November, with the plate pulsing underneath. Beast 2 switched the plate off at 11:48 with the probe at 229.6 °F.](images/howmade/brown-temp.svg "Chart of pot temperature from 11:09 to 11:48 on 22 November. It climbs from 215 to about 232 °F and settles near 230 while the plate pulses on and off, then the plate goes off at 11:48 with the probe at 229.6 °F"){.chart.draw}
+::: div.text
 My wife loved it. So did a friend who really knows ghee and isn't easy to please. I still think it could have been better than it was.
 :::
 :::

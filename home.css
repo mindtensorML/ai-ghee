@@ -209,3 +209,31 @@ footer > * { margin-left: 0; }
 @media (min-width: 901px) {
   @container page (max-width: 52rem) { .proofs { grid-template-columns: minmax(0, 1fr); } }
 }
+
+/* RAISE, 23 Dec 2026 (Nova, Q47). Measured against the ED's IFC stories.
+   The hero gets more of the screen, and the way into the Beasts is the three
+   machines themselves, since most people come for the photographs. The
+   photos are a second, unfocusable copy of the heading's link. */
+@media (min-width: 901px) {
+  .how { grid-template-columns: minmax(0, 1fr) minmax(0, 38rem); gap: 4rem; min-height: min(84vh, 52rem); }
+  .how h1 { font-size: clamp(3.4rem, 1.2rem + 5vw, 6.2rem); }
+}
+.more { padding: 4.5rem 0 1rem; }
+.trio {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.8rem; margin: 0 0 1.6rem;
+  text-decoration: none;
+}
+.trio:hover { background: none; }
+.trio img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; background: #2b231c; }
+.more h2 { font: 700 clamp(2rem, 1.3rem + 2.6vw, 3.4rem)/1.02 var(--sans); letter-spacing: -0.03em; margin: 0 0 0.5rem; }
+.more h2 a { text-decoration: none; }
+.more h2 a:hover { background: none; text-decoration: underline; text-decoration-color: var(--gold); }
+.more p { font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem); }
+@media (max-width: 640px) { .trio { gap: 0.4rem; } .trio img { border-radius: 8px; } }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .trio img { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    .trio img:nth-child(2) { animation-range: entry 8% entry 78%; }
+    .trio img:nth-child(3) { animation-range: entry 16% entry 86%; }
+  }
+}

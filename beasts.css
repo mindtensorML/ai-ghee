@@ -50,12 +50,189 @@
 [dir="rtl"] .shrine { float: left; margin: 0.3rem 1.4rem 1rem 0; }
 @media (max-width: 520px) { .shrine, [dir="rtl"] .shrine { float: none; width: auto; margin: 1rem 0; } }
 
+
+/* ==================================================================
+   THE PHOTO ESSAY, 23 Dec 2026 (Nova, Q47). The ED called the plain
+   archive "very amateur" and set his own IFC scrollytelling stories as
+   the floor. Those pin a dimmed photo and scroll dark panels over it.
+   This page keeps every photograph at full strength, puts type over a
+   photo only where a scrim keeps the subject clear, pairs the old way
+   with the machine, and makes each data moment a number from the logs
+   followed by the chart that proves it. Pure CSS, no script. Motion
+   only inside @supports (animation-timeline) and only for readers who
+   have not asked for less. Findings in Org/teams/launch/research/
+   2026-12-23-trends.md, addendum.
+   ================================================================== */
+
+/* the cover. The first batch fills the window and the title sits on it */
+.cover {
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  width: auto; margin-inline: calc(50% - 50vw); background: #221a13;
+}
+.cover figure { display: contents; }
+.cover img {
+  grid-area: 1 / 1; width: 100%; height: min(82vh, 52rem); min-height: 26rem;
+  object-fit: cover; object-position: 50% 58%;
+}
+.cover-title {
+  grid-area: 1 / 1; align-self: end; z-index: 1; color: #fff;
+  padding: 7rem max(1.5rem, calc(50vw - 38rem + 1.5rem)) 3.2rem;
+  background: linear-gradient(to top, rgba(20, 14, 9, 0.9) 0%, rgba(20, 14, 9, 0.62) 55%, rgba(20, 14, 9, 0) 100%);
+}
+.cover h1 {
+  font: 700 clamp(2.7rem, 1.2rem + 5.4vw, 6.4rem)/0.96 var(--sans); letter-spacing: -0.04em;
+  margin: 0; max-width: 11em; text-wrap: balance; color: #fff;
+}
+.cover .kicker {
+  margin: 0 0 1.1rem; font: 600 0.9375rem/1.35 var(--sans); letter-spacing: 0.01em; color: #f1e3b0;
+}
+.cover figcaption {
+  grid-area: 2 / 1; max-width: 76rem; width: 100%; margin: 0 auto; padding: 0.75rem 1.5rem 0;
+  color: #e4dccd; background: #221a13; padding-bottom: 0.9rem;
+}
+.cover figcaption a { color: #fff; }
+.opening { padding-top: 3rem; }
+.opening .intro p:first-child { font-size: clamp(1.3125rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.5; }
+
+/* chapter plate. A full bleed photograph with the chapter title on it */
+.plate {
+  grid-column: 1 / -1; grid-row: 1; display: grid; grid-template-columns: minmax(0, 1fr);
+  /* auto width with negative margins, not 100vw. A 100vw grid item would
+     size the section's columns and starve the reading column. */
+  width: auto; margin: 0 calc(50% - 50vw) 3.5rem; background: #221a13;
+}
+.tradition { grid-template-columns: minmax(0, 25rem) minmax(0, 34rem) minmax(0, 1fr); }
+.plate figure { display: contents; }
+.plate img { grid-area: 1 / 1; width: 100%; height: min(78vh, 46rem); min-height: 22rem; object-fit: cover; }
+.plate-title {
+  grid-area: 1 / 1; align-self: end; z-index: 1;
+  padding: 6rem max(1.5rem, calc(50vw - 38rem + 1.5rem)) 2.6rem;
+  background: linear-gradient(to top, rgba(20, 14, 9, 0.88) 0%, rgba(20, 14, 9, 0.55) 55%, rgba(20, 14, 9, 0) 100%);
+}
+.plate h2 {
+  font: 700 clamp(2.2rem, 1.1rem + 4vw, 4.8rem)/1 var(--sans); letter-spacing: -0.035em;
+  color: #fff; margin: 0; max-width: 12em; text-wrap: balance;
+}
+.plate figcaption {
+  grid-area: 2 / 1; max-width: 76rem; width: 100%; margin: 0 auto; padding: 0.75rem 1.5rem 0.9rem;
+  color: #e4dccd; background: #221a13;
+}
+.tradition { margin-top: 5rem; }
+.tradition .tall-photo { grid-row: 2; position: sticky; top: 1.5rem; }
+.tradition .text { grid-row: 2; }
+.tradition .mirror { grid-row: 3; }
+.tradition .sources { grid-row: 4; }
+.churn-made h2 { text-wrap: pretty; }
+
+/* the mirror. The same step two ways, the kadhai and Beast 2's pot */
+.mirror {
+  grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem; margin: 3.5rem 0 1rem; align-items: start;
+}
+.mirror figure { margin: 0; }
+.mirror img, .mirror video { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; background: #2b231c; }
+.mirror .loop .still { display: none; }
+.mirror > figure:first-child img { object-position: 50% 62%; }
+.mirror figcaption { font-size: 0.9375rem; max-width: 30rem; }
+
+/* full bleed breaths between chapters */
+.page > figure.full img { height: min(70vh, 40rem); min-height: 16rem; object-fit: cover; }
+.full { margin-top: 5rem; }
+
+/* a big photograph that holds still while the text beside it scrolls */
+.split {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 34rem); gap: 4rem; align-items: start;
+}
+.split.flip { grid-template-columns: minmax(0, 29rem) minmax(0, 1fr); }
+.split.flip .stick { order: 2; }
+.split .stick { margin: 0; position: sticky; top: 1.5rem; }
+.split .stick img { display: block; width: 100%; height: auto; max-height: 86vh; object-fit: cover; border-radius: 14px; }
+.split .text { margin: 0; }
+.split .text h2, .nov22 > .text h2, .wash h2, .after h2, .churn-made h2 {
+  font: 700 clamp(2rem, 1.2rem + 2.6vw, 3.4rem)/1.02 var(--sans); letter-spacing: -0.03em; margin: 0 0 1.4rem; text-wrap: balance;
+}
+.dateline { font-weight: 600; letter-spacing: 0.01em; }
+
+/* a data moment. One number from the logs, as large as the page allows */
+.stat {
+  width: auto; margin: 4.5rem calc(50% - 50vw) 0;
+  padding: clamp(3rem, 2rem + 5vw, 7rem) max(1.5rem, calc(50vw - 38rem + 1.5rem));
+  background: radial-gradient(120% 140% at 85% 0%, #5a3a22 0%, #221a13 62%); color: #f6f1e6;
+}
+.stat .num {
+  margin: 0; font: 700 clamp(4.2rem, 1.5rem + 12vw, 13rem)/0.9 var(--sans); letter-spacing: -0.05em;
+  color: var(--gold); font-variant-numeric: tabular-nums;
+}
+.stat .what { margin: 1.4rem 0 0; font: 500 clamp(1.2rem, 1rem + 0.8vw, 1.75rem)/1.35 var(--sans); max-width: 26em; color: #f6f1e6; }
+.stat + figure.chart { margin-top: 2.6rem; }
+.chart img { display: block; width: 100%; height: auto; }
+
+/* the 22 November photograph holds while the log and the story pass it */
+.scrolly {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3.5rem; align-items: start; margin: 2.5rem 0 1rem;
+}
+.nov22 .scrolly .lead { display: block; margin: 0; position: sticky; top: 1.5rem; }
+.scrolly .lead img { display: block; width: 100%; height: auto; max-height: 88vh; object-fit: cover; border-radius: 14px; }
+.scrolly .text { margin: 0; max-width: 34rem; }
+.scrolly .log { margin-top: 0; font-size: 1rem; }
+.oct28 img, .frames img, .sink img, .pair img { border-radius: 10px; }
+
+/* the hour at the stove, five frames on one baseline */
+.wash .strip { display: grid; grid-template-columns: 1fr 0.8fr 1.2fr 1fr 0.8fr; gap: 0.8rem; align-items: end; margin-left: 0; max-width: none; }
+.wash .strip figure { width: auto; }
+.wash .strip img { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+/* the end of the record, set dark like the page's data moments */
+.after {
+  margin-top: 6rem; padding: clamp(2.4rem, 2rem + 3vw, 4.5rem) clamp(1.6rem, 1rem + 3vw, 4rem);
+  border-radius: 24px; color: #f6f1e6; background: radial-gradient(120% 140% at 85% 0%, #5a3a22 0%, #221a13 60%);
+}
+.after .text { margin-left: 0; max-width: 40rem; }
+.after h2 { color: #fff; }
+.after a { color: #fff; }
+
+/* chapter numbers, drawn by CSS so translators never touch them */
+.page { counter-reset: chapter; }
+.split .dateline::before, .nov22 > .text .dateline::before {
+  counter-increment: chapter; content: "0" counter(chapter); display: inline-block;
+  margin-inline-end: 0.8rem; padding-inline-end: 0.8rem; border-inline-end: 2px solid var(--gold); color: var(--ink);
+}
+
+@media (max-width: 1180px) {
+  .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; }
+  .split.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .tradition .tall-photo { grid-row: 2; }
+}
 @media (max-width: 900px) {
   .beasts { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .beasts .card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; }
   .beasts img { grid-row: 1 / span 3; aspect-ratio: 4 / 5; height: 100%; }
   .beasts h2 { margin-top: 1rem; }
   .beasts p.when { margin-top: 0.6rem; }
+  .tradition { display: block; }
+  .tradition .tall-photo { position: static; }
+  .split, .split.flip, .scrolly { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }
+  .split.flip .stick { order: 0; }
+  .split .stick, .nov22 .scrolly .lead { position: static; max-width: 30rem; }
+  .split .stick img, .scrolly .lead img { max-height: none; }
+  .wash .strip { grid-template-columns: 1fr 1fr; }
+  .wash .strip figure:first-child { grid-column: 1 / 3; }
+}
+@media (max-width: 640px) {
+  .cover img { height: 78vh; min-height: 24rem; max-height: 44rem; }
+  .cover-title { padding: 5rem 1.1rem 1.8rem; }
+  .cover figcaption, .plate figcaption { padding: 0.65rem 1.1rem 0.8rem; }
+  .plate { margin-bottom: 2.2rem; }
+  .plate img { height: 62vh; min-height: 18rem; }
+  .plate-title { padding: 4rem 1.1rem 1.6rem; }
+  .mirror { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; margin-top: 2.5rem; }
+  .stat { margin-top: 3rem; padding-left: 1.1rem; padding-right: 1.1rem; }
+  .split .stick { margin: 0 -1.1rem; max-width: none; }
+  .nov22 .scrolly .lead { max-width: none; } /* style.css already bleeds its figure */
+  .split .stick img, .scrolly .lead img { border-radius: 0; }
+  .split .stick figcaption, .scrolly .lead figcaption { padding: 0 1.1rem; }
+  .after { border-radius: 18px; margin-top: 4rem; }
+  .full { margin-top: 3.5rem; }
 }
 @media (max-width: 420px) {
   .beasts .card { display: flex; }
@@ -66,10 +243,41 @@
 @media (min-width: 901px) {
   @container page (max-width: 52rem) {
     .beasts { grid-template-columns: minmax(0, 1fr); }
+    .tradition { display: block; }
+    .tradition .tall-photo { position: static; max-width: 24rem; }
+    .split, .split.flip, .scrolly { grid-template-columns: minmax(0, 1fr); }
+    .split.flip .stick { order: 0; }
+    .split .stick, .nov22 .scrolly .lead { position: static; max-width: 30rem; }
+    .mirror { grid-template-columns: minmax(0, 1fr); }
   }
 }
+
+/* motion on scroll, only where the browser has view timelines and only for
+   readers who have not asked for less. Without either, everything shows. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .cover img { animation: settle linear both; animation-timeline: view(); animation-range: exit 0% exit 100%; }
+    .plate img, .page > figure.full img { animation: settle-in linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
+    .chart.draw img { animation: draw linear both; animation-timeline: view(); animation-range: entry 25% cover 55%; }
+    .stat .num { animation: lift linear both; animation-timeline: view(); animation-range: entry 10% cover 40%; }
+    .beasts .card, .mirror figure, .village figure, .frames figure, .oct28 figure, .sink figure,
+    .pair figure, .wash .strip figure, .after {
+      animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%;
+    }
+    .mirror figure:nth-child(2), .frames figure:nth-child(2), .beasts .card:nth-child(2) { animation-range: entry 8% entry 78%; }
+    .frames figure:nth-child(3), .beasts .card:nth-child(3) { animation-range: entry 16% entry 86%; }
+  }
+}
+@keyframes settle { from { transform: scale(1); } to { transform: scale(1.08); } }
+@keyframes settle-in { from { transform: scale(1.1); } to { transform: scale(1); } }
+@keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes lift { from { opacity: 0.15; transform: translateY(2.5rem); } to { opacity: 1; transform: none; } }
+@keyframes rise { from { opacity: 0; transform: translateY(1.6rem); } to { opacity: 1; transform: none; } }
+.plate, .cover, .page > figure.full { overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) {
   .beasts .card { transition: none; }
   .beasts .card:hover { transform: none; }
+  .mirror .loop video { display: none; }
+  .mirror .loop .still { display: block; }
 }
