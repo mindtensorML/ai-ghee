@@ -281,3 +281,12 @@
   .mirror .loop video { display: none; }
   .mirror .loop .still { display: block; }
 }
+
+/* Q47, 23 Dec 2026 (Willa). The rtl twins of the two blocks above that cancel
+   the text column's start margin. style.css gives rtl pages that margin on the
+   right, so cancelling only the left left the Arabic strip and end block
+   pushed in by --in. And the end block's glow moves to the start corner. */
+[dir="rtl"] .wash .strip { margin-right: 0; }
+[dir="rtl"] .after .text { margin-right: 0; }
+[dir="rtl"] .after { background: radial-gradient(120% 140% at 15% 0%, #5a3a22 0%, #221a13 60%); }
+[dir="rtl"] .beasts h2::after { content: " \2190"; }

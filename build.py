@@ -90,13 +90,28 @@ LTR_RUNS = False
 # character, so aighee@proton.me stays whole. Split, it drew as proton.me@aighee
 # on the Arabic page.
 _L = "A-Za-z0-9\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u024f\u1e00-\u1eff"
+# Q47, 23 Dec 2026 (Willa). A thousands comma between digits and a degree sign
+# before a unit belong to the run too. Without them `4,600 mA` split into a bare
+# `4,` and a wrapped `600 mA`, and `229.6 °F` wrapped only the F, so both could
+# draw backwards on the Arabic page.
 TECH_RUN = re.compile(
-    rf"[{_L}][{_L}.+\-/_@]*(?:[ \u00a0][{_L}][{_L}.+\-/_@]*)*")
+    rf"[{_L}](?:[{_L}.+\-/_@]|,(?=\d))*(?:[ \u00a0]\u00b0?[{_L}](?:[{_L}.+\-/_@]|,(?=\d))*)*")
 
 # A tag and a character entity are both atomic. Splitting on them keeps the
 # substitution out of href values, out of aria-label text and out of the
 # middle of something like &middot;, all of which it would otherwise mangle.
 ATOMIC = re.compile(r"(<[^>]*>|&[a-zA-Z]+;|&#\d+;)")
+
+
+def _wrap_run(m):
+    run = m.group(0)
+    if not re.search("[A-Za-z]", run):
+        return run
+    # Q47. Sentence punctuation after the run stays outside it, so on an rtl
+    # page `229.6 °F.` ends with its full stop at the left, not between the
+    # unit and the Arabic word before it.
+    core = run.rstrip(".+-/_@")
+    return f'<bdi dir="ltr">{core}</bdi>{run[len(core):]}'
 
 
 def protect_runs(text):
@@ -105,10 +120,7 @@ def protect_runs(text):
         return text
     parts = ATOMIC.split(text)
     for i in range(0, len(parts), 2):          # the odd ones are the atoms
-        parts[i] = TECH_RUN.sub(
-            lambda m: (f'<bdi dir="ltr">{m.group(0)}</bdi>'
-                       if re.search("[A-Za-z]", m.group(0)) else m.group(0)),
-            parts[i])
+        parts[i] = TECH_RUN.sub(_wrap_run, parts[i])
     return "".join(parts)
 
 
@@ -356,6 +368,56 @@ def render_sections(body, numerals="latin"):
 
 # ------------------------------------------------------------------ languages
 
+# Q47, 23 Dec 2026 (Willa). Every output this run will write, filled by a
+# pre-scan in main() before any page is rendered, so a page can tell which of
+# its siblings exist. Empty when build() is called on its own.
+PAGES = set()
+LANG = "en"
+
+# The site's own pages that exist once per language. A translated page that
+# links to the English name of one of them is sent to its own language's copy
+# instead, when that copy is being built. So a translator can copy
+# `href=beasts.html` from the master untouched and the French page still lands
+# on beasts-fr.html.
+LOCAL_STEMS = ("index", "beasts", "beast")
+LOCAL_HREF = re.compile(r'href="(\./|(?:index|beasts|beast)\.html)(#[^"]*)?"')
+
+# The four drawn charts. A translated page names the English file and gets
+# the `-XX` twin written by make_chartlangs.py when it exists, so the image
+# paths stay identical to the master for check_lang.
+LOCAL_CHARTS = ("images/churn.svg", "images/foam.svg",
+                "images/howmade/churn-watts.svg", "images/howmade/brown-temp.svg")
+
+
+def local_href(href):
+    """An English page name, swapped for this language's copy if it is built."""
+    if LANG == "en":
+        return href
+    m = re.match(r"^(\./|(?:index|beasts|beast)\.html)(#.*)?$", href)
+    if not m:
+        return href
+    stem = "index" if m.group(1) == "./" else m.group(1)[:-5]
+    name = page_file(stem, "-" + LANG)
+    if PAGES and name not in PAGES:
+        return href
+    return name + (m.group(2) or "")
+
+
+def localise_links(markup):
+    if LANG == "en":
+        return markup
+    return LOCAL_HREF.sub(lambda m: f'href="{local_href(m.group(1) + (m.group(2) or ""))}"', markup)
+
+
+def local_chart(src):
+    """The `-XX` twin of a chart, when this page is translated and it exists."""
+    if LANG == "en" or src not in LOCAL_CHARTS:
+        return src
+    stem, _, ext = src.rpartition(".")
+    twin = f"{stem}-{LANG}.{ext}"
+    return twin if os.path.exists(os.path.join(HERE, twin)) else src
+
+
 def languages(meta):
     """The site's languages, in the order they are declared in site.md.
 
@@ -425,9 +487,15 @@ def alternates(meta):
         url = page_url(base, stem, lang["suffix"])
         return "./" if url.rstrip("/") == base.rstrip("/") else page_file(stem, lang["suffix"])
 
+    # Q47, 23 Dec 2026 (Willa). Only languages whose page this build actually
+    # writes. While the story is English only, beasts.html offers nothing, and
+    # as each beasts-XX lands it appears in every sibling's switcher and
+    # hreflang set with no front matter edit. Byte identical before Q47,
+    # because every index and beast page already existed.
     return [{**lang, "href": href(lang),
              "url": page_url(base, stem, lang["suffix"])}
-            for lang in languages(meta) if lang["code"] != here]
+            for lang in languages(meta) if lang["code"] != here
+            and (not PAGES or page_file(stem, lang["suffix"]) in PAGES)]
 
 
 def home_href(meta):
@@ -808,7 +876,7 @@ def v3_loop(m):
 
 
 def v3_figure(m):
-    src, cap, alt = m.group("src"), m.group("cap"), m.group("alt") or m.group("cap")
+    src, cap, alt = local_chart(m.group("src")), m.group("cap"), m.group("alt") or m.group("cap")
     cls = (m.group("cls") or "").replace(".", " ").split()
     # `slot` marks a photograph that is promised but not yet here (the ED's
     # Nepal village pictures, 23 Dec). It renders once the file exists.
@@ -952,7 +1020,7 @@ def render_nav_v3(meta):
     mark = html.escape(meta.get("mark", "AI Ghee"))
     links = []
     if meta.get("nav_text"):
-        links.append(f'<a href="{html.escape(meta.get("nav_href", ""), quote=True)}">'
+        links.append(f'<a href="{html.escape(local_href(meta.get("nav_href", "")), quote=True)}">'
                      f'{html.escape(meta["nav_text"])}</a>')
     # REDESIGN 2026, 22 Dec. v3 shipped with no switcher, so a jar holder on
     # the English page had no way to find the twenty translations. It is the
@@ -986,6 +1054,7 @@ def build(md_path, template, site=None):
     meta.setdefault("dir", direction(meta["lang"]))
     globals()["NOTE_LABEL"] = meta.get("note_label", "See note about this chart")
     globals()["LTR_RUNS"] = meta["dir"] == "rtl"
+    globals()["LANG"] = meta["lang"]
     globals()["FOLLOW"] = {"href": meta.get("follow_href", "").strip(),
                            "text": meta.get("follow_text", "").strip()}
 
@@ -996,7 +1065,7 @@ def build(md_path, template, site=None):
     v3 = meta.get("layout") in ("v3", "home")
     if v3:
         template = open(TEMPLATE_V3, encoding="utf-8").read()
-        sections = render_v3(body)
+        sections = localise_links(render_v3(body))
         tail = ""
     else:
         sections = render_sections(body, meta.get("numerals", "latin"))
@@ -1099,6 +1168,23 @@ def main():
     template = open(TEMPLATE, encoding="utf-8").read()
     site = load_site()
     written, pages = [], []
+    # Q47 pre-scan. Which file each markdown page writes, so alternates() and
+    # the link and chart swaps know their siblings before the first page is
+    # rendered. Two sources naming one output is an error, never a silent
+    # overwrite, which is the trap when story-XX.md (old, index-XX.html) and
+    # home-XX.md are both present.
+    owner = {}
+    for name in sorted(os.listdir(HERE)):
+        if name.endswith(".md"):
+            meta, _ = split_front_matter(open(os.path.join(HERE, name), encoding="utf-8").read())
+            if meta and meta.get("output"):
+                if meta["output"] in owner:
+                    print(f"  {name} and {owner[meta['output']]} both write {meta['output']}",
+                          file=sys.stderr)
+                    return 1
+                owner[meta["output"]] = name
+    PAGES.clear()
+    PAGES.update(owner)
     for name in sorted(os.listdir(HERE)):
         if name.endswith(".md"):
             result = build(os.path.join(HERE, name), template, site)
@@ -1116,8 +1202,10 @@ def main():
     # keeps being served, the sitemap shrinks to match, and the build still
     # exits 0 with nothing to say.
     expected = []
+    # `stems:` in site.md names the pages every language must have. Q47 adds
+    # beasts to it once the twenty story-XX pages are in (q47_integrate.py).
     for lang in languages(site):
-        for stem in ("index", "beast"):
+        for stem in site.get("stems", "index beast").split():
             expected.append(page_file(stem, lang["suffix"]))
     missing = [p for p in expected if p not in pages]
     if missing:

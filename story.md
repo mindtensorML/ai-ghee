@@ -11,7 +11,6 @@ og_image: images/card-en.jpg
 og_image_alt: A pot of finished ghee, deep clear amber with a little foam at one edge
 og_url: https://mindtensorml.github.io/ai-ghee/beasts.html
 skip_text: Skip to the story
-languages: en|English|en_GB
 lang: en
 stem: beasts
 locale: en_GB

@@ -166,7 +166,7 @@ footer > * { margin-left: 0; }
 .proofs figcaption { font: 400 0.9688rem/1.5 var(--sans); color: var(--muted); margin-top: 0.8rem; max-width: none; }
 .proof .local {
   display: inline-block; margin: 1.6rem 0 0; font: 600 0.9375rem/1.45 var(--sans); color: var(--ink);
-  border-left: 3px solid var(--gold); padding: 0.2rem 0 0.2rem 0.9rem;
+  border-inline-start: 3px solid var(--gold); padding-block: 0.2rem; padding-inline: 0.9rem 0;
 }
 
 /* next, Beast 3, the one dark band on the page */
@@ -237,3 +237,15 @@ footer > * { margin-left: 0; }
     .trio img:nth-child(3) { animation-range: entry 16% entry 86%; }
   }
 }
+
+/* Q47, 23 Dec 2026 (Willa). The v3 mirror for right to left pages (ar).
+   .proofs and .trio are grids and .kicker is inline-flex, so their order
+   mirrors by itself in rtl: the first chart and the first photo sit on the
+   right and the live dot leads the kicker from the right. What does not
+   mirror by itself is written here. The charts themselves keep drawing left to
+   right, because their time axis runs that way in every language. */
+[dir="rtl"] .film figcaption { left: auto; right: 1rem; }
+[dir="rtl"] .film figure::after { transform-origin: right; }
+[dir="rtl"] .next { background: radial-gradient(120% 140% at 15% 0%, #5a3a22 0%, #221a13 60%); }
+@media (prefers-reduced-motion: reduce) { [dir="rtl"] .film figcaption { left: auto; right: 0.6rem; } }
+[dir="rtl"] .more h2 a::after { content: " \2190"; }
