@@ -17,7 +17,7 @@ stem: beast
 locale: es_ES
 mark: Ghee IA
 nav_text: La historia
-nav_href: index-es.html
+nav_href: beasts-es.html
 main_id: parts
 credit: El esquema eléctrico lo dibujó el propio script de esquemas del sitio a partir de las piezas que se usaron de verdad, quitando las fotos de las piezas.
 contact_text: Preguntas, correcciones, o si tú también has construido uno.
