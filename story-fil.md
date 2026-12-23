@@ -5,7 +5,7 @@ title: Ang makinang alam kung kailan titigil · Ghee ng AI
 description: Lumaki ako sa ghee ng nayon pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay itinanong ko sa isang AI kung paano, at gumawa ako ng mga makinang mas marami ang inaako sa pagluluto sa bawat bagong bersyon. Beast 1, Beast 2 at Beast 1.5, mula Agosto hanggang Nobyembre 2026.
 og_type: website
 og_title: Ang makinang alam kung kailan titigil
-og_description: Isang drill na pambati sa ibabaw ng sangkalan, isang makinang hanggang papel lang, at ang rig na nagpatakbo ng kalan noong 22 Nobyembre 2026.
+og_description: Isang drill na pambati sa ibabaw ng sangkalan, at pagkatapos ay dalawang mixer rig, na isa sa kanila ang nagpatakbo ng kalan noong 22 Nobyembre 2026.
 schema_image: images/ghee.jpg
 og_image: images/card-fil.jpg
 og_image_alt: Isang kalderong tapos nang ghee, malalim at malinaw na ambar na may kaunting bula sa isang gilid
@@ -29,7 +29,7 @@ contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
 
 Lumaki ako sa ghee ng nayon, pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay sinimulan kong itanong sa isang AI kung paano. Gaano katagal iiwan ang gatas para mamuo, at ano ang tunog ng kaldero kapag malapit na itong matapos? Bawat sagot ay nagbukas ng tatlo pang tanong. Hanggang sa naitanong ko rin ang talagang gusto kong itanong mula pa sa simula. Kaya ba nitong magluto para sa akin?
 
-Ito ang kinalabasan niyon mula Agosto hanggang Nobyembre. Dalawang makina ang nabuo, at isa ang nanatili sa papel.
+Ito ang kinalabasan niyon mula Agosto hanggang Nobyembre. Tatlong makina ang nabuo.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Isang de-klip na garapon ng maputla at namuong ghee, may QR code at ang salitang घ्यू sa etiketa"){.bare}
@@ -134,11 +134,11 @@ Ang amoy nito ay katulad ng mga garapong pinagkainan ko noong bata ako, at iyon 
 ::: div.text.short
 {.dateline} Beast 2, Oktubre 2026
 
-## Ang nanatili sa papel {#h-b2}
+## Ang nasa malaking plastik na kahon {#h-b2}
 
 Pagsapit ng Oktubre ay nagawa na ng drill ang kailangan ko, at gusto ko na ng makinang kayang makaramdam ng higit sa isang bagay. Iyon ang plano para sa Beast 2. Isang 690 W na KitchenAid stand mixer sa relay na kayang sindihan at patayin ng Pi, isang power meter sa saksakan kapalit ng kuryente ng motor, isang probe ng temperatura sa kaldero, isang kamera para bantayan ang bula, at isang mikropono para pakinggan ito.
 
-Iginuhit ko ito at nag-order ng mga piyesa, at may petsang 22 Oktubre ang plano ng pagbuo. Hindi kailanman nabuo ang Beast 2. Sobra na para sa kusina ang pagpapalit ng lahat ng wiring nang sabay-sabay, kaya isa-isang ikinabit ang mga piyesa sa mixer na nasa counter na. Nasa [pahina ng mga piyesa](beast-fil.html#beast-2) ang listahan.
+Iginuhit ko ito at nag-order ng mga piyesa, at may petsang 22 Oktubre ang plano ng pagbuo. Sobra na para sa kusina ang pagpapalit ng lahat ng wiring nang sabay-sabay, kaya isa-isang ikinabit ang mga piyesa sa mixer na nasa counter na. Nabuo rin ang Beast 2 sa huli, bilang rig na nasa malaking plastik na kahon at may kamera. Nasa [pahina ng mga piyesa](beast-fil.html#beast-2) ang listahan.
 :::
 :::
 

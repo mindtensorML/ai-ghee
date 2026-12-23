@@ -5,7 +5,7 @@ title: Mga piyesa at wiring · Ghee ng AI
 description: Kung saan gawa ang Beast 1, Beast 2 at Beast 1.5, paano ikinabit ang una, at ano ang kayang maramdaman ng bawat isa.
 og_type: website
 og_title: Mga piyesa at wiring
-og_description: Isang drill sa sangkalan, isang makinang hanggang papel lang, at isang stand mixer na may kamera. Ang mga piyesa, ang wiring at ang mga hinto.
+og_description: Isang drill sa sangkalan, at pagkatapos ay isang stand mixer na may power meter, relay at kamera. Ang mga piyesa, ang wiring at ang mga hinto.
 schema_image: images/beast.jpg
 og_image: images/card-fil.jpg
 og_image_alt: Ang unang makina ng ghee, isang drill na nakaipit sa kahoy na tabla sa tabi ng kahon ng electronics
@@ -37,7 +37,7 @@ Lahat ng narito ay galing sa hardware o sa drawer ng kusina. Nasa ibaba kung saa
 :::
 ::: div.wide-table
 ::: table.senses
-| Pandama | Beast 1 {nabuo Ago} | Beast 2 {iginuhit Okt} | Beast 1.5 {Okt hanggang Nob} |
+| Pandama | Beast 1 {nabuo Ago} | Beast 2 {plano Okt} | Beast 1.5 {Okt hanggang Nob} |
 | Gaano kalakas humila ang motor | kuryente ng motor, sa 12 V | {.drawn} power meter sa saksakan | power meter sa saksakan |
 | Temperatura ng kaldero | isang probe, habang nagluluto | {.drawn} isang probe | thermocouple at isang probe |
 | Temperatura ng ibabaw | {.no} wala | {.no} wala | infrared spot sensor |
@@ -45,7 +45,7 @@ Lahat ng narito ay galing sa hardware o sa drawer ng kusina. Nasa ibaba kung saa
 | Pandinig | {.no} wala | {.drawn} mikropono | mikropono |
 :::
 
-{.small} Ang naka-italic ay iginuhit at na-order pero hindi kailanman ikinabit.
+{.small} Ang naka-italic ay ang plano noong Oktubre.
 :::
 :::
 
@@ -80,11 +80,11 @@ Hindi nakakabit sa Pi ang pindutan. Nasa loop ito ng motor at pinapatid ito, kay
 ::: div.text.short
 {.dateline} Beast 2, Oktubre 2026
 
-## Sa papel lang {#h-b2}
+## Ang plano, saka ang kahon {#h-b2}
 
 Sa plano ay wala na ang drill, at isang 690 W na KitchenAid ang nakakabit sa relay sa saksakan na kayang sindihan at patayin ng Pi. Ang kuryente ng motor sa 12 V na loop ang tanging naramdaman ng Beast 1, kaya isang power meter sa saksakan ang papalit dito. Bumabalik mula rito ang parehong kurba, kasama ang boltahe at power factor sa tabi nito.
 
-Walang pulang pindutan sa plano. Nananatiling patay ang mga saksakan ng relay hanggang hingin ng Pi, at ang sariling lever ng mixer ang hintong hindi maaabot ng anumang software. May petsang 22 Oktubre ang plano ng pagbuo, at hindi kailanman nabuo ang Beast 2.
+Walang pulang pindutan sa plano. Nananatiling patay ang mga saksakan ng relay hanggang hingin ng Pi, at ang sariling lever ng mixer ang hintong hindi maaabot ng anumang software. May petsang 22 Oktubre ang plano ng pagbuo. Nabuo rin ang Beast 2 sa huli, isang piyesa sa bawat pagkakataon, bilang rig na nasa malaking plastik na kahon at may kamera.
 :::
 :::
 

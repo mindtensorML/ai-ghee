@@ -5,7 +5,7 @@ title: Pièces et câblage · Ghee IA
 description: De quoi étaient faites Beast 1, Beast 2 et Beast 1.5, comment la première était câblée, et ce que chacune pouvait sentir.
 og_type: website
 og_title: Pièces et câblage
-og_description: Une perceuse sur une planche à découper, une machine restée sur le papier, et un robot pâtissier avec une caméra. Les pièces, le câblage et les arrêts.
+og_description: Une perceuse sur une planche à découper, puis un robot pâtissier avec un wattmètre, un relais et une caméra. Les pièces, le câblage et les arrêts.
 schema_image: images/beast.jpg
 og_image: images/card-fr.jpg
 og_image_alt: La première machine à ghee, une perceuse serrée sur une planche en bois à côté d'une boîte d'électronique, avec les mots Fait par l'IA Ghee
@@ -37,7 +37,7 @@ Tout ce qui est ici vient d'un magasin de bricolage ou d'un tiroir de cuisine. V
 :::
 ::: div.wide-table
 ::: table.senses
-| Sens | Beast 1 {construite en août} | Beast 2 {dessinée en oct.} | Beast 1.5 {d'oct. à nov.} |
+| Sens | Beast 1 {construite en août} | Beast 2 {prévue en oct.} | Beast 1.5 {d'oct. à nov.} |
 | L'effort du moteur | courant du moteur, côté 12 V | {.drawn} wattmètre sur le secteur | wattmètre sur le secteur |
 | Température de la casserole | une sonde, pendant la cuisson | {.drawn} une sonde | thermocouple et sonde |
 | Température de surface | {.no} non | {.no} non | capteur infrarouge sans contact |
@@ -45,7 +45,7 @@ Tout ce qui est ici vient d'un magasin de bricolage ou d'un tiroir de cuisine. V
 | Ouïe | {.no} non | {.drawn} micro | micro |
 :::
 
-{.small} L'italique signale ce qui a été dessiné et commandé, mais jamais câblé.
+{.small} L'italique signale le plan d'octobre.
 :::
 :::
 
@@ -80,11 +80,11 @@ Le bouton n'est pas relié au Pi du tout. Il est dans la boucle du moteur et il 
 ::: div.text.short
 {.dateline} Beast 2, octobre 2026
 
-## Sur le papier seulement {#h-b2}
+## Le plan, puis le bac {#h-b2}
 
 Dans le plan, la perceuse disparaît et un KitchenAid de 690 W est branché derrière un relais secteur que le Pi peut commander. Le courant du moteur sur une boucle de 12 V avait été la seule chose que Beast 1 pouvait sentir. C'est donc un wattmètre sur le secteur qui prend sa place. La même courbe en ressort, avec la tension et le facteur de puissance à côté.
 
-Il n'y avait pas de bouton rouge dans le plan. Les prises du relais restent sans courant tant que le Pi ne les demande pas, et le levier du robot lui-même est un arrêt qu'aucun logiciel ne peut atteindre. Le plan de montage est daté du 22 octobre, et Beast 2 n'a jamais été construite.
+Il n'y avait pas de bouton rouge dans le plan. Les prises du relais restent sans courant tant que le Pi ne les demande pas, et le levier du robot lui-même est un arrêt qu'aucun logiciel ne peut atteindre. Le plan de montage est daté du 22 octobre. Beast 2 a fini par être construite, une pièce à la fois, sous la forme du montage logé dans un grand bac en plastique, avec une caméra.
 :::
 :::
 

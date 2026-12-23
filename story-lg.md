@@ -5,7 +5,7 @@ title: Ekyuma ekyamanya akadde k'okuyimirira · AI Ghee
 description: Nnakula ndya omuzigo ogw'omu byalo, naye nga sigukolangako. Mu 2026 nnayiga okugukola nga mbuuza AI, ne nzimba ebyuma ebyagenda bikwata ekitundu ekinene ku kufumba buli mulundi. Beast 1, Beast 2 ne Beast 1.5, okuva mu Agusito okutuuka mu Novemba 2026.
 og_type: website
 og_title: Ekyuma ekyamanya akadde k'okuyimirira
-og_description: Drill esunda ng'enywezeddwa ku lubaawo olusalirako, ekyuma ekyasigala ku lupapula, n'ekyuma ekyafuga sitoovu nga 22 Novemba 2026.
+og_description: Drill esunda ng'enywezeddwa ku lubaawo olusalirako, oluvannyuma ebyuma bibiri ebya mixer, ekimu ku byo ne kifuga sitoovu nga 22 Novemba 2026.
 schema_image: images/ghee.jpg
 og_image: images/card-lg.jpg
 og_image_alt: Entamu y'omuzigo omutangaavu ogwa langi ya zzaabu, nga ku ludda lumu kuliko ejjovu ttono
@@ -29,7 +29,7 @@ contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga 
 
 Nnakula ndya omuzigo ogwava mu byalo, naye nga sigukolangako wadde omulundi gumu. Mu 2026 ne ntandika okubuuza AI engeri y'okugukola. Amata galekebwa bbanga ki okukwata? Entamu ewuuma etya ng'omuzigo gunaatera okuggya? Buli ky'okuddamu kyazaala ebibuuzo ebirala bisatu. Ku nkomerero ne mbuuza ekyo kye nnali njagala okumanya okuva ku lubereberye. Osobola okumfumbira ggwe?
 
-Bino bye byavaamu wakati wa Agusito ne Novemba. Ebyuma bibiri byazimbibwa, ate ekimu ne kisigala ku lupapula.
+Bino bye byavaamu wakati wa Agusito ne Novemba. Ebyuma bisatu byazimbibwa.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Eccupa ey'ekisaanikira ekikwata erimu omuzigo ogukutte ogwa kyenvu okumpi n'omweru, nga ku kipande kyayo kuliko koodi ya QR n'ekigambo घ्यू"){.bare}
@@ -134,11 +134,11 @@ Akawoowo kaagwo kaali ng'ak'eccupa ze nnalyangamu nga nkyali muto, era ekyo kye 
 ::: div.text.short
 {.dateline} Beast 2, Okitobba 2026
 
-## Ekyasigala ku lupapula {#h-b2}
+## Ekyali mu ssanduuko ennene eya pulasitiika {#h-b2}
 
 Mu Okitobba drill yali emaze okukola kye nnali nkyetaaga, ne njagala ekyuma ekisobola okuwulira ebintu ebisukka mu kimu. Beast 2 ye yali enteekateeka. Mixer ya KitchenAid ya 690 W ku relay Pi gy'esobola okukoleeza n'okuzikiza, power meter ku masannyalaze ag'ekisenge mu kifo kya current ya motor, probe y'ebbugumu mu ntamu, kamera okulaba ejjovu, ne maayikolofooni okuliwulira.
 
-Nnagikuba ku lupapula ne ndagiriza ebitundu, era enteekateeka y'okugizimba eriko olunaku 22 Okitobba. Beast 2 teyazimbibwa. Okuddamu okuyunga buli kimu omulundi gumu kyali kisukkiridde ku ekyo effumbiro kye lyali lyetaaga, kale ebitundu byagattibwa kimu ku kimu ku mixer eyali edda ku kaawunta. Olukalala luli ku [lupapula lw'ebitundu](beast-lg.html#beast-2).
+Nnagikuba ku lupapula ne ndagiriza ebitundu, era enteekateeka y'okugizimba eriko olunaku 22 Okitobba. Okuddamu okuyunga buli kimu omulundi gumu kyali kisukkiridde ku ekyo effumbiro kye lyali lyetaaga, kale ebitundu byagattibwa kimu ku kimu ku mixer eyali edda ku kaawunta. Ku nkomerero Beast 2 yazimbibwa, ng'ekyuma ekiri mu ssanduuko ennene eya pulasitiika nga kiriko kamera. Olukalala luli ku [lupapula lw'ebitundu](beast-lg.html#beast-2).
 :::
 :::
 

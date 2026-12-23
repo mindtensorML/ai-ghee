@@ -5,7 +5,7 @@ title: Ibice n'insinga · AI Ghee
 description: Icyo Beast 1, Beast 2 na Beast 1.5 zari zigizwe na cyo, uko iya mbere yari ihujwe n'insinga, n'icyo buri imwe yashoboraga kumva.
 og_type: website
 og_title: Ibice n'insinga
-og_description: Perceuse iri ku rubaho rw'igikoni, imashini yagumye ku mpapuro, na mixer ifite caméra. Ibice, insinga n'uburyo bwo guhagarara.
+og_description: Perceuse iri ku rubaho rw'igikoni, hanyuma mixer ifite compteur y'amashanyarazi, relais na caméra. Ibice, insinga n'uburyo bwo guhagarara.
 schema_image: images/beast.jpg
 og_image: images/card-rw.jpg
 og_image_alt: Imashini ya mbere ya ghee, perceuse ifatirijwe ku rubaho rw'ibiti iruhande rw'agasanduku k'électronique
@@ -37,7 +37,7 @@ Ibintu byose biri hano byavuye mu iduka ry'ibikoresho cyangwa mu tiroire y'igiko
 :::
 ::: div.wide-table
 ::: table.senses
-| Ubushobozi | Beast 1 {yubatswe muri Kanama} | Beast 2 {yashushanyijwe mu Kwakira} | Beast 1.5 {Ukwakira kugeza Ugushyingo} |
+| Ubushobozi | Beast 1 {yubatswe muri Kanama} | Beast 2 {yateganyijwe mu Kwakira} | Beast 1.5 {Ukwakira kugeza Ugushyingo} |
 | Imbaraga moteur ikoresha | courant ya moteur, ku ruhande rwa 12 V | {.drawn} compteur y'amashanyarazi | compteur y'amashanyarazi |
 | Ubushyuhe bw'inkono | sonde, mu guteka | {.drawn} sonde | thermocouple na sonde |
 | Ubushyuhe bw'ubuso | {.no} oya | {.no} oya | capteur ya infrarouge ipima ahantu hamwe |
@@ -45,7 +45,7 @@ Ibintu byose biri hano byavuye mu iduka ry'ibikoresho cyangwa mu tiroire y'igiko
 | Kumva amajwi | {.no} oya | {.drawn} micro | micro |
 :::
 
-{.small} Inyandiko iberamye isobanura ibyashushanyijwe bigatumizwa, ariko bitigeze bihuzwa n'insinga.
+{.small} Inyandiko iberamye isobanura gahunda yo mu Kwakira.
 :::
 :::
 
@@ -80,11 +80,11 @@ Buto ntabwo ihujwe na Pi na gato. Iba mu ruziga rwa moteur kandi ni yo irucamo, 
 ::: div.text.short
 {.dateline} Beast 2, Ukwakira 2026
 
-## Ku mpapuro gusa {#h-b2}
+## Gahunda, hanyuma isanduku {#h-b2}
 
 Muri gahunda, perceuse ivaho maze KitchenAid ya 690 W igashyirwa kuri relais y'amashanyarazi yo ku rukuta, Pi ishobora gucana no kuzimya. Courant ya moteur ku ruziga rwa 12 V ni cyo kintu cyonyine Beast 1 yashoboraga kumva, bityo compteur y'amashanyarazi ifata umwanya wayo. Itanga umurongo umwe n'uwa mbere, hamwe na voltage na facteur de puissance iruhande rwawo.
 
-Muri gahunda nta buto y'umutuku yarimo. Prises za relais zihora zitarimo amashanyarazi kugeza Pi izisabye, kandi levier ya mixer ubwayo ni uburyo bwo guhagarika nta logiciel ishobora kugeraho. Gahunda yo kubaka yanditswe ku wa 22 Ukwakira, kandi Beast 2 ntiyigeze yubakwa.
+Muri gahunda nta buto y'umutuku yarimo. Prises za relais zihora zitarimo amashanyarazi kugeza Pi izisabye, kandi levier ya mixer ubwayo ni uburyo bwo guhagarika nta logiciel ishobora kugeraho. Gahunda yo kubaka yanditswe ku wa 22 Ukwakira. Amaherezo Beast 2 yarubatswe, igice ku kindi, ari yo mashini iri mu isanduku nini ya plastiki ifite caméra.
 :::
 :::
 

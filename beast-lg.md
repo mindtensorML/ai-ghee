@@ -5,7 +5,7 @@ title: Ebitundu n'okuyunga waya · AI Ghee
 description: Beast 1, Beast 2 ne Beast 1.5 zaakolebwa mu ki, engeri esooka gye yayungibwamu waya, ne buli emu kye yasobola okuwulira.
 og_type: website
 og_title: Ebitundu n'okuyunga waya
-og_description: Drill ku lubaawo olusalirako, ekyuma ekyasigala ku lupapula, ne mixer erina kamera. Ebitundu, waya, n'engeri buli kimu gye kyayimirizibwanga.
+og_description: Drill ku lubaawo olusalirako, oluvannyuma mixer eriko power meter, relay ne kamera. Ebitundu, waya, n'engeri buli kimu gye kyayimirizibwanga.
 schema_image: images/beast.jpg
 og_image: images/card-lg.jpg
 og_image_alt: Ekyuma ky'omuzigo ekyasooka, drill enywezeddwa ku lubaawo olw'omuti okumpi n'essanduuko ya electronics
@@ -37,7 +37,7 @@ Buli kimu wano kyava mu dduuka ly'ebyuma oba mu kabada k'omu ffumbiro. Wansi wal
 :::
 ::: div.wide-table
 ::: table.senses
-| Okuwulira | Beast 1 {yazimbibwa Agusito} | Beast 2 {ku lupapula, Okitobba} | Beast 1.5 {Okitobba okutuuka Novemba} |
+| Okuwulira | Beast 1 {yazimbibwa Agusito} | Beast 2 {yateekebwateekebwa Okitobba} | Beast 1.5 {Okitobba okutuuka Novemba} |
 | Motor bw'esika ennyo | current ya motor, ku ludda lwa 12 V | {.drawn} power meter ku masannyalaze ag'ekisenge | power meter ku masannyalaze ag'ekisenge |
 | Ebbugumu mu ntamu | probe, nga efumba | {.drawn} probe | thermocouple ne probe |
 | Ebbugumu ku ngulu | {.no} nedda | {.no} nedda | sensor ya infrared |
@@ -45,7 +45,7 @@ Buli kimu wano kyava mu dduuka ly'ebyuma oba mu kabada k'omu ffumbiro. Wansi wal
 | Amatu | {.no} nedda | {.drawn} maayikolofooni | maayikolofooni |
 :::
 
-{.small} Ebiri mu nnukuta ezeesulise byakubibwa ku lupapula ne bigulibwa, naye tebyayungibwa.
+{.small} Ebiri mu nnukuta ezeesulise ye nteekateeka ya Okitobba.
 :::
 :::
 
@@ -80,11 +80,11 @@ Ebbatani teriyungiddwa ku Pi n'akatono. Liri mu loop ya motor era likutula loop 
 ::: div.text.short
 {.dateline} Beast 2, Okitobba 2026
 
-## Ku lupapula kwokka {#h-b2}
+## Enteekateeka, n'oluvannyuma essanduuko {#h-b2}
 
 Mu nteekateeka drill evaawo, mixer ya KitchenAid ya 690 W n'etuula ku relay y'amasannyalaze ag'ekisenge Pi gy'esobola okukoleeza n'okuzikiza. Current ya motor ku loop ya 12 V ye yali ekintu kyokka Beast 1 kye yasobola okuwulira, kale power meter ku masannyalaze ag'ekisenge y'etwala ekifo kyayo. Enkula y'emu ekomawo okuva mu yo, nga voltage ne power factor bigattiddwako.
 
-Mu nteekateeka temwali bbatani erya kimyufu. Outlets za relay zisigala nga tezirina masannyalaze okutuusa Pi lw'ezisaba, ate lever ya mixer yennyini kye kiyimiriza software yonna ky'etasobola kutuukako. Enteekateeka y'okuzimba eriko olunaku 22 Okitobba, era Beast 2 teyazimbibwa.
+Mu nteekateeka temwali bbatani erya kimyufu. Outlets za relay zisigala nga tezirina masannyalaze okutuusa Pi lw'ezisaba, ate lever ya mixer yennyini kye kiyimiriza software yonna ky'etasobola kutuukako. Enteekateeka y'okuzimba eriko olunaku 22 Okitobba. Ku nkomerero Beast 2 yazimbibwa, ekitundu ku kitundu, ng'ekyuma ekiri mu ssanduuko ennene eya pulasitiika nga kiriko kamera.
 :::
 :::
 

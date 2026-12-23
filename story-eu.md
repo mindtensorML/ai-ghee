@@ -5,7 +5,7 @@ title: Noiz gelditu zekien makina · AA-ghee
 description: Herriko gheearekin hazi nintzen, baina ez nuen inoiz egin. 2026an adimen artifizial bati galdetuz ikasi nuen, eta aldi bakoitzean sukaldaritzaren zati handiagoa hartzen zuten makinak eraiki nituen. Beast 1, Beast 2 eta Beast 1.5, 2026ko abuztutik azarora.
 og_type: website
 og_title: Noiz gelditu zekien makina
-og_description: Ebakitzeko ohol baten gaineko zulagailu-irabiagailu bat, paperean geratu zen makina bat, eta 2026ko azaroaren 22an sukaldea gobernatu zuen muntaia.
+og_description: Ebakitzeko ohol baten gaineko zulagailu-irabiagailu bat, eta gero oragailu-muntaia bi. Haietako batek gobernatu zuen sukaldea 2026ko azaroaren 22an.
 schema_image: images/ghee.jpg
 og_image: images/card-eu.jpg
 og_image_alt: Ghee egindako lapiko bat, anbar kolore sakon eta garbikoa, apar pixka bat ertz batean
@@ -29,7 +29,7 @@ contact_text: Galderak, zuzenketak, edo zuk zeuk horrelako bat eraiki duzu.
 
 Herriko gheearekin hazi nintzen, eta ez nuen inoiz sorta bat bera ere egin. 2026an adimen artifizial bati nola egiten den galdetzen hasi nintzen. Zenbat denbora utzi behar da esnea gatzatzen? Eta zer soinu egiten du lapikoak bukaera aldera? Erantzun bakoitzak beste hiru galdera ekartzen zituen. Azkenean hasieratik buruan nuena galdetu nion, ea berak egin ote zezakeen sukaldaritza nire ordez.
 
-Hau da abuztutik azarora bitartean horretatik atera zena. Bi makina eraiki ziren, eta bat paperean geratu zen.
+Hau da abuztutik azarora bitartean horretatik atera zena. Hiru makina eraiki ziren.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Klip-itxieradun poto bat ghee zurbil eta gatzatuarekin, etiketan QR kode bat eta घ्यू hitza"){.bare}
@@ -134,11 +134,11 @@ Txikitan jaten nituen potoen usaina zuen, eta hori zen nuen proba bakarra. Lehen
 ::: div.text.short
 {.dateline} Beast 2, 2026ko urria
 
-## Paperean geratu zena {#h-b2}
+## Plastikozko kutxa handikoa {#h-b2}
 
 Urrirako zulagailuak egina zuen behar nuena, eta gauza bat baino gehiago senti zezakeen makina bat nahi nuen. Beast 2 zen plana. 690 W-ko KitchenAid oragailu bat, Pi-ak komuta zezakeen errele batean. Sareko potentzia-neurgailu bat, motorraren korrontearen ordez. Tenperatura-zunda bat lapikoan, kamera bat aparra ikusteko eta mikrofono bat entzuteko.
 
-Marraztu egin nuen eta piezak eskatu nituen, eta eraikuntza-planak urriaren 22ko data du. Beast 2 ez zen inoiz eraiki. Dena batera berriro kableatzea sukaldeak behar zuena baino gehiago zen, eta piezak banan-banan joan ziren mahaigainean lehendik zegoen oragailura. Zerrenda [piezen orrian](beast-eu.html#beast-2) dago.
+Marraztu egin nuen eta piezak eskatu nituen, eta eraikuntza-planak urriaren 22ko data du. Dena batera berriro kableatzea sukaldeak behar zuena baino gehiago zen, eta piezak banan-banan joan ziren mahaigainean lehendik zegoen oragailura. Azkenean Beast 2 eraiki egin zen, plastikozko kutxa handi batean kamera batekin zegoen muntaia gisa. Zerrenda [piezen orrian](beast-eu.html#beast-2) dago.
 :::
 :::
 

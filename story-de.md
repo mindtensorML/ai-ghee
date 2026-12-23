@@ -5,7 +5,7 @@ title: Die Maschine, die wusste, wann Schluss ist · KI-Ghee
 description: Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte es nie selbst gemacht. 2026 habe ich es gelernt, indem ich eine KI gefragt habe, und dabei Maschinen gebaut, die jedes Mal mehr vom Kochen übernahmen. Beast 1, Beast 2 und Beast 1.5, August bis November 2026.
 og_type: website
 og_title: Die Maschine, die wusste, wann Schluss ist
-og_description: Ein Akkuschrauber auf einem Schneidebrett, eine Maschine, die nur auf dem Papier existierte, und der Aufbau, der am 22. November 2026 den Herd bediente.
+og_description: Ein Akkuschrauber auf einem Schneidebrett, dann zwei Aufbauten mit der Küchenmaschine, von denen einer am 22. November 2026 den Herd bediente.
 schema_image: images/ghee.jpg
 og_image: images/card-de.jpg
 og_image_alt: Ein Topf fertiges Ghee, tief und klar bernsteinfarben, mit etwas Schaum an einem Rand
@@ -29,7 +29,7 @@ contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
 
 Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte nie selbst eine Charge gemacht. 2026 fing ich an, eine KI zu fragen, wie das geht. Wie lange lässt man die Milch stehen, und wie klingt der Topf kurz vor dem Ende? Jede Antwort führte zu drei neuen Fragen. Irgendwann stellte ich die, um die es mir die ganze Zeit gegangen war. Könnte sie das Kochen für mich übernehmen?
 
-Hier steht, was zwischen August und November daraus wurde. Zwei Maschinen wurden gebaut, und eine blieb auf dem Papier.
+Hier steht, was zwischen August und November daraus wurde. Drei Maschinen wurden gebaut.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Ein Bügelglas mit blassem, festem Ghee, auf dem Etikett ein QR-Code und das Wort घ्यू"){.bare}
@@ -134,11 +134,11 @@ Es roch wie die Gläser, aus denen ich als Kind gegessen habe, und das war der e
 ::: div.text.short
 {.dateline} Beast 2, Oktober 2026
 
-## Die Maschine, die auf dem Papier blieb {#h-b2}
+## Die Maschine in der großen Kunststoffbox {#h-b2}
 
 Im Oktober hatte der Akkuschrauber getan, was ich von ihm brauchte, und ich wollte eine Maschine, die mehr als eine Sache wahrnehmen kann. Beast 2 war der Plan. Eine KitchenAid-Küchenmaschine mit 690 W an einem Relais, das der Pi schalten kann. Ein Leistungsmesser in der Netzleitung statt der Messung des Motorstroms. Ein Temperaturfühler im Topf, eine Kamera für den Schaum und ein Mikrofon, um ihn zu hören.
 
-Ich habe sie gezeichnet und die Teile bestellt, und der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 nie. Alles auf einmal neu zu verdrahten war mehr, als die Küche brauchte. Also kamen die Teile eins nach dem anderen an die Küchenmaschine, die ohnehin schon auf der Arbeitsfläche stand. Die Liste steht auf der [Seite mit den Teilen](beast-de.html#beast-2).
+Ich habe sie gezeichnet und die Teile bestellt, und der Bauplan ist auf den 22. Oktober datiert. Alles auf einmal neu zu verdrahten war mehr, als die Küche brauchte. Also kamen die Teile eins nach dem anderen an die Küchenmaschine, die ohnehin schon auf der Arbeitsfläche stand. Gebaut wurde Beast 2 am Ende doch, als der Aufbau in einer großen Kunststoffbox mit Kamera. Die Liste steht auf der [Seite mit den Teilen](beast-de.html#beast-2).
 :::
 :::
 

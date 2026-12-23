@@ -5,7 +5,7 @@ title: Parts and wiring · AI Ghee
 description: What Beast 1, Beast 2 and Beast 1.5 were made of, how the first one was wired, and what each could sense.
 og_type: website
 og_title: Parts and wiring
-og_description: A drill on a chopping board, a machine that stayed on paper, and a stand mixer with a camera. The parts, the wiring and the stops.
+og_description: A drill on a chopping board, then a stand mixer with a power meter, a relay and a camera. The parts, the wiring and the stops.
 schema_image: images/beast.jpg
 og_image: images/card-en.jpg
 og_image_alt: The first ghee machine, a drill clamped to a wooden board beside a box of electronics
@@ -36,7 +36,7 @@ Everything here came from a hardware shop or a kitchen drawer. Below is what eac
 :::
 ::: div.wide-table
 ::: table.senses
-| Sense | Beast 1 {built Aug} | Beast 2 {drawn Oct} | Beast 1.5 {Oct to Nov} |
+| Sense | Beast 1 {built Aug} | Beast 2 {planned Oct} | Beast 1.5 {Oct to Nov} |
 | How hard the motor pulls | motor current, 12 V side | {.drawn} mains power meter | mains power meter |
 | Pot temperature | a probe, while cooking | {.drawn} a probe | thermocouple and a probe |
 | Surface temperature | {.no} no | {.no} no | infrared spot sensor |
@@ -44,7 +44,7 @@ Everything here came from a hardware shop or a kitchen drawer. Below is what eac
 | Hearing | {.no} no | {.drawn} microphone | microphone |
 :::
 
-{.small} Italic means drawn and ordered, never wired up.
+{.small} Italic means the October plan.
 :::
 :::
 
@@ -79,11 +79,11 @@ The button isn't wired to the Pi at all. It sits in the motor loop and breaks it
 ::: div.text.short
 {.dateline} Beast 2, October 2026
 
-## On paper only {#h-b2}
+## The plan, then the tub {#h-b2}
 
 In the plan the drill is gone and a 690 W KitchenAid sits on a mains relay the Pi can switch. Motor current on a 12 V loop had been the only thing Beast 1 could feel, so a power meter on the mains takes its place. The same curve comes back from it, with voltage and power factor alongside.
 
-There was no red button in the plan. The relay's outlets stay dead until the Pi asks for them, and the mixer's own lever is a stop that no software can reach. The build plan is dated 22 October, and Beast 2 was never built.
+There was no red button in the plan. The relay's outlets stay dead until the Pi asks for them, and the mixer's own lever is a stop that no software can reach. The build plan is dated 22 October. Beast 2 did get built in the end, a part at a time, as the rig in a big plastic tub with a camera.
 :::
 :::
 

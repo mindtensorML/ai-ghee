@@ -5,7 +5,7 @@ title: Piezak eta kableatua · AA-ghee
 description: Beast 1, Beast 2 eta Beast 1.5 zerez eginda zeuden, lehenengoa nola kableatu zen, eta bakoitzak zer senti zezakeen.
 og_type: website
 og_title: Piezak eta kableatua
-og_description: Ebakitzeko ohol baten gaineko zulagailu bat, paperean geratu zen makina bat, eta kamera duen oragailu bat. Piezak, kableatua eta gelditzeko moduak.
+og_description: Ebakitzeko ohol baten gaineko zulagailu bat, eta gero potentzia-neurgailua, errelea eta kamera dituen oragailu bat. Piezak, kableatua eta gelditzeko moduak.
 schema_image: images/beast.jpg
 og_image: images/card-eu.jpg
 og_image_alt: Ghee egiteko lehen makina, egurrezko ohol bati estukailuz lotutako zulagailu bat elektronika-kutxa baten ondoan
@@ -37,7 +37,7 @@ Hemengo guztia burdindegi batetik edo sukaldeko tiradera batetik etorri zen. Beh
 :::
 ::: div.wide-table
 ::: table.senses
-| Zentzumena | Beast 1 {eraikia abuztuan} | Beast 2 {marraztua urrian} | Beast 1.5 {urritik azarora} |
+| Zentzumena | Beast 1 {eraikia abuztuan} | Beast 2 {planifikatua urrian} | Beast 1.5 {urritik azarora} |
 | Motorrak zenbat tiratzen duen | motorraren korrontea, 12 V-ko aldean | {.drawn} sareko potentzia-neurgailua | sareko potentzia-neurgailua |
 | Lapikoaren tenperatura | zunda bat, egostean | {.drawn} zunda bat | termopare bat eta zunda bat |
 | Azalaren tenperatura | {.no} ez | {.no} ez | infragorri-sentsore puntuala |
@@ -45,7 +45,7 @@ Hemengo guztia burdindegi batetik edo sukaldeko tiradera batetik etorri zen. Beh
 | Entzumena | {.no} ez | {.drawn} mikrofonoa | mikrofonoa |
 :::
 
-{.small} Letra etzanak esan nahi du marraztu eta eskatu zela, baina ez zela inoiz kableatu.
+{.small} Letra etzanak urriko plana esan nahi du.
 :::
 :::
 
@@ -80,11 +80,11 @@ Botoia ez dago Pi-ari kableatuta inondik ere. Motorraren begiztan dago eta begiz
 ::: div.text.short
 {.dateline} Beast 2, 2026ko urria
 
-## Paperean bakarrik {#h-b2}
+## Plana, eta gero kutxa {#h-b2}
 
 Planean zulagailua desagertu egiten da, eta 690 W-ko KitchenAid bat Pi-ak komuta dezakeen sareko errele batean jartzen da. 12 V-ko begizta bateko motor-korrontea izan zen Beast 1-ek senti zezakeen gauza bakarra, beraz sareko potentzia-neurgailu batek hartzen du haren lekua. Kurba bera itzultzen da hortik, tentsioa eta potentzia-faktorea ondoan dituela.
 
-Planean ez zegoen botoi gorririk. Errelearen hartuneak hilda daude Pi-ak eskatu arte, eta oragailuaren palanka bera da softwareak iritsi ezin duen etena. Eraikuntza-planak urriaren 22ko data du, eta Beast 2 ez zen inoiz eraiki.
+Planean ez zegoen botoi gorririk. Errelearen hartuneak hilda daude Pi-ak eskatu arte, eta oragailuaren palanka bera da softwareak iritsi ezin duen etena. Eraikuntza-planak urriaren 22ko data du. Azkenean Beast 2 eraiki egin zen, pieza bat aldi bakoitzean, plastikozko kutxa handi batean kamera batekin zegoen muntaia gisa.
 :::
 :::
 

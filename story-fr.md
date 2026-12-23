@@ -5,7 +5,7 @@ title: La machine qui savait quand s'arrêter · Ghee IA
 description: J'ai grandi avec le ghee des villages sans jamais en avoir fait. En 2026, j'ai appris en posant mes questions à une IA, puis j'ai construit des machines qui prenaient chaque fois un peu plus la cuisine en main. Beast 1, Beast 2 et Beast 1.5, d'août à novembre 2026.
 og_type: website
 og_title: La machine qui savait quand s'arrêter
-og_description: Une baratte à perceuse sur une planche à découper, une machine restée sur le papier, et le montage qui a tenu les fourneaux le 22 novembre 2026.
+og_description: Une baratte à perceuse sur une planche à découper, puis deux montages autour d'un robot, dont l'un a tenu les fourneaux le 22 novembre 2026.
 schema_image: images/ghee.jpg
 og_image: images/card-fr.jpg
 og_image_alt: La première machine à ghee, une perceuse serrée sur une planche en bois à côté d'une boîte d'électronique, avec les mots Fait par l'IA Ghee
@@ -29,7 +29,7 @@ contact_text: Des questions, des corrections, ou vous en avez construit un vous 
 
 J'ai grandi avec le ghee des villages et je n'en avais jamais fait une seule fournée. En 2026, j'ai commencé à demander à une IA comment on s'y prend. Combien de temps faut-il laisser prendre le lait, et quel bruit fait la casserole vers la fin ? Chaque réponse amenait trois nouvelles questions. Puis j'ai posé celle que j'avais en tête depuis le début. Est-ce qu'elle pouvait faire la cuisine à ma place ?
 
-Voici ce qui en est sorti entre août et novembre. Deux machines ont été construites, et une troisième est restée sur le papier.
+Voici ce qui en est sorti entre août et novembre. Trois machines ont été construites.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Un bocal à fermeture à clip rempli de ghee figé et pâle, avec un QR code et le mot घ्यू sur l'étiquette"){.bare}
@@ -134,11 +134,11 @@ Le beurre va dans une casserole en inox, sur une plaque chauffante réglée sur 
 ::: div.text.short
 {.dateline} Beast 2, octobre 2026
 
-## Celle qui est restée sur le papier {#h-b2}
+## Celle du grand bac en plastique {#h-b2}
 
 En octobre, la perceuse avait fait ce que j'attendais d'elle, et je voulais une machine capable de sentir plus d'une chose. Ce devait être Beast 2. Un robot pâtissier KitchenAid de 690 W branché sur un relais que le Pi pouvait commander, un wattmètre sur le secteur à la place du courant du moteur, une sonde de température dans la casserole, une caméra pour regarder la mousse et un micro pour l'entendre.
 
-Je l'ai dessinée et j'ai commandé les pièces, et le plan de montage est daté du 22 octobre. Beast 2 n'a jamais été construite. Tout recâbler d'un coup, c'était plus que ce dont la cuisine avait besoin. Les pièces sont donc allées une par une sur le robot qui était déjà sur le plan de travail. La liste est sur la [page des pièces](beast-fr.html#beast-2).
+Je l'ai dessinée et j'ai commandé les pièces, et le plan de montage est daté du 22 octobre. Tout recâbler d'un coup, c'était plus que ce dont la cuisine avait besoin. Les pièces sont donc allées une par une sur le robot qui était déjà sur le plan de travail. Beast 2 a fini par être construite, sous la forme du montage logé dans un grand bac en plastique, avec une caméra. La liste est sur la [page des pièces](beast-fr.html#beast-2).
 :::
 :::
 

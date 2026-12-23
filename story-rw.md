@@ -5,7 +5,7 @@ title: Imashini yamenye igihe cyo guhagarara · AI Ghee
 description: Nakuze ndya ghee yo mu byaro bya Nepal, ariko sinari narigeze nyikora. Muri 2026 niga kuyikora mbaza AI, nubaka imashini zagiye zifata igice kinini cyo guteka uko zakurikiranaga. Beast 1, Beast 2 na Beast 1.5, kuva muri Kanama kugeza mu Gushyingo 2026.
 og_type: website
 og_title: Imashini yamenye igihe cyo guhagarara
-og_description: Perceuse icunda iri ku rubaho rw'igikoni, imashini yagumye ku mpapuro, n'imashini yagenzuye umuriro ku wa 22 Ugushyingo 2026.
+og_description: Perceuse icunda iri ku rubaho rw'igikoni, hanyuma imashini ebyiri zubakiye kuri mixer, imwe muri zo ikaba yaragenzuye umuriro ku wa 22 Ugushyingo 2026.
 schema_image: images/ghee.jpg
 og_image: images/card-rw.jpg
 og_image_alt: Inkono ya ghee yarangiye, umuhondo wijimye ubonerana, hasigaye ifuro rike ku ruhande rumwe
@@ -29,7 +29,7 @@ contact_text: Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi.
 
 Nakuze ndya ghee yo mu byaro bya Nepal, ariko nta na rimwe nari narayikoze. Muri 2026 ntangira kubaza AI uko ikorwa. Amata amara igihe kingana iki kugira ngo abe ikivuguto? Inkono yumvikana ite iyo ghee yegereje kurangira? Igisubizo cyose cyazanaga ibindi bibazo bitatu. Amaherezo mbaza icyo nari nshaka kubaza kuva mbere. Ese yashobora kuyiteka mu cyimbo cyanjye?
 
-Ibi ni byo byavuyemo hagati ya Kanama n'Ugushyingo. Hubatswe imashini ebyiri, indi imwe iguma ku mpapuro.
+Ibi ni byo byavuyemo hagati ya Kanama n'Ugushyingo. Hubatswe imashini eshatu.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Icupa rifunga clip ririmo ghee yafashe y'umuhondo woroheje, kuri étiquette yaryo hari code ya QR n'ijambo घ्यू"){.bare}
@@ -134,11 +134,11 @@ Yanukaga nk'amacupa nakuriyeho ndya, kandi icyo ni cyo kizamini cyonyine nari mf
 ::: div.text.short
 {.dateline} Beast 2, Ukwakira 2026
 
-## Iyagumye ku mpapuro {#h-b2}
+## Iyari mu isanduku nini ya plastiki {#h-b2}
 
 Mu Kwakira perceuse yari imaze gukora icyo nari nyikeneyeho, kandi nashakaga imashini ishobora kumva ibintu birenze kimwe. Beast 2 yari umugambi. Mixer ya KitchenAid ya 690 W iri kuri relais Pi ishobora gucana no kuzimya, compteur y'amashanyarazi ku muriro wo ku rukuta mu mwanya wa courant ya moteur, sonde y'ubushyuhe mu nkono, caméra yo kureba ifuro na micro yo kuryumva.
 
-Narayishushanyije ntumiza n'ibikoresho, kandi gahunda yo kuyubaka yanditswe ku wa 22 Ukwakira. Beast 2 ntiyigeze yubakwa. Guhindura insinga zose icyarimwe byari birenze ibyo igikoni cyari gikeneye, nuko ibikoresho bishyirwa kuri mixer yari isanzwe ku meza, kimwe kimwe. Urutonde ruri ku [rupapuro rw'ibice](beast-rw.html#beast-2).
+Narayishushanyije ntumiza n'ibikoresho, kandi gahunda yo kuyubaka yanditswe ku wa 22 Ukwakira. Guhindura insinga zose icyarimwe byari birenze ibyo igikoni cyari gikeneye, nuko ibikoresho bishyirwa kuri mixer yari isanzwe ku meza, kimwe kimwe. Amaherezo Beast 2 yarubatswe, ari yo mashini iri mu isanduku nini ya plastiki ifite caméra. Urutonde ruri ku [rupapuro rw'ibice](beast-rw.html#beast-2).
 :::
 :::
 

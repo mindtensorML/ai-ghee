@@ -5,7 +5,7 @@ title: Parçalar ve kablolama · Yapay Zekâ Ghee
 description: Beast 1, Beast 2 ve Beast 1.5'un nelerden yapıldığı, ilkinin nasıl kablolandığı ve her birinin neyi algılayabildiği.
 og_type: website
 og_title: Parçalar ve kablolama
-og_description: Kesme tahtasında bir matkap, kâğıt üzerinde kalan bir makine ve kameralı bir stand mikser. Parçalar, kablolama ve durdurma düzenleri.
+og_description: Kesme tahtasında bir matkap, ardından güç ölçerli, röleli ve kameralı bir stand mikser. Parçalar, kablolama ve durdurma düzenleri.
 schema_image: images/beast.jpg
 og_image: images/card-tr.jpg
 og_image_alt: İlk ghee makinesi, bir elektronik kutusunun yanında ahşap bir tahtaya kelepçelenmiş bir matkap
@@ -37,7 +37,7 @@ Buradaki her şey bir hırdavatçıdan ya da bir mutfak çekmecesinden geldi. A�
 :::
 ::: div.wide-table
 ::: table.senses
-| Duyu | Beast 1 {Ağustos'ta yapıldı} | Beast 2 {Ekim'de çizildi} | Beast 1.5 {Ekim'den Kasım'a} |
+| Duyu | Beast 1 {Ağustos'ta yapıldı} | Beast 2 {Ekim'de planlandı} | Beast 1.5 {Ekim'den Kasım'a} |
 | Motor ne kadar zorlanıyor | motor akımı, 12 V tarafı | {.drawn} şebeke güç ölçeri | şebeke güç ölçeri |
 | Tencere sıcaklığı | bir sonda, pişirirken | {.drawn} bir sonda | termokupl ve bir sonda |
 | Yüzey sıcaklığı | {.no} yok | {.no} yok | kızılötesi nokta sensörü |
@@ -45,7 +45,7 @@ Buradaki her şey bir hırdavatçıdan ya da bir mutfak çekmecesinden geldi. A�
 | İşitme | {.no} yok | {.drawn} mikrofon | mikrofon |
 :::
 
-{.small} İtalik olanlar çizilip sipariş edildi ama hiç bağlanmadı.
+{.small} İtalik olanlar Ekim planı.
 :::
 :::
 
@@ -80,11 +80,11 @@ Düğme Pi'ye hiç bağlı değil. Motor devresinin üstünde duruyor ve devreyi
 ::: div.text.short
 {.dateline} Beast 2, Ekim 2026
 
-## Yalnızca kâğıt üzerinde {#h-b2}
+## Önce plan, sonra kutu {#h-b2}
 
 Planda matkap yok. Yerinde, Pi'nin açıp kapatabildiği bir şebeke rölesine bağlı 690 W'lık bir KitchenAid var. Beast 1'in hissedebildiği tek şey 12 V'luk bir devredeki motor akımıydı, bu yüzden onun yerini şebeke hattındaki bir güç ölçer alıyor. Aynı eğri ondan da geri geliyor, yanında gerilim ve güç katsayısıyla birlikte.
 
-Planda kırmızı bir düğme yoktu. Rölenin prizleri Pi isteyene kadar ölü kalıyor, mikserin kendi kolu da hiçbir yazılımın ulaşamayacağı bir durdurma. Yapım planının tarihi 22 Ekim ve Beast 2 hiç yapılmadı.
+Planda kırmızı bir düğme yoktu. Rölenin prizleri Pi isteyene kadar ölü kalıyor, mikserin kendi kolu da hiçbir yazılımın ulaşamayacağı bir durdurma. Yapım planının tarihi 22 Ekim. Beast 2 sonunda parça parça yapıldı. Büyük plastik bir kutuda duran, kameralı düzenek oydu.
 :::
 :::
 

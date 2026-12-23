@@ -5,7 +5,7 @@ title: Piezas y cableado · Ghee IA
 description: Con qué se hicieron Beast 1, Beast 2 y Beast 1.5, cómo se cableó la primera y qué podía percibir cada una.
 og_type: website
 og_title: Piezas y cableado
-og_description: Un taladro sobre una tabla de cortar, una máquina que se quedó en el papel y una batidora amasadora con cámara. Las piezas, el cableado y las paradas.
+og_description: Un taladro sobre una tabla de cortar, y luego una batidora amasadora con medidor de potencia, relé y cámara. Las piezas, el cableado y las paradas.
 schema_image: images/beast.jpg
 og_image: images/card-es.jpg
 og_image_alt: La primera máquina del ghee, un taladro sujeto a una tabla de madera junto a una caja de electrónica
@@ -37,7 +37,7 @@ Todo lo que hay aquí salió de una ferretería o de un cajón de la cocina. Aba
 :::
 ::: div.wide-table
 ::: table.senses
-| Sentido | Beast 1 {construida en agosto} | Beast 2 {dibujada en octubre} | Beast 1.5 {de octubre a noviembre} |
+| Sentido | Beast 1 {construida en agosto} | Beast 2 {planeada en octubre} | Beast 1.5 {de octubre a noviembre} |
 | Cuánta fuerza hace el motor | corriente del motor, lado de 12 V | {.drawn} medidor de potencia en la red | medidor de potencia en la red |
 | Temperatura de la olla | una sonda, durante la cocción | {.drawn} una sonda | termopar y una sonda |
 | Temperatura de la superficie | {.no} no | {.no} no | sensor de infrarrojos puntual |
@@ -45,7 +45,7 @@ Todo lo que hay aquí salió de una ferretería o de un cajón de la cocina. Aba
 | Oído | {.no} no | {.drawn} micrófono | micrófono |
 :::
 
-{.small} La cursiva indica que se dibujó y se pidió, pero nunca se llegó a cablear.
+{.small} La cursiva indica lo que decía el plan de octubre.
 :::
 :::
 
@@ -80,11 +80,11 @@ El botón no está cableado a la Pi en absoluto. Está dentro del circuito del m
 ::: div.text.short
 {.dateline} Beast 2, octubre de 2026
 
-## Solo en papel {#h-b2}
+## Primero el plan, luego la caja {#h-b2}
 
 En el plan el taladro desaparece y una KitchenAid de 690 W va enchufada a un relé de red que la Pi puede conmutar. La corriente del motor en un circuito de 12 V había sido lo único que Beast 1 podía notar, así que su sitio lo ocupa un medidor de potencia en la red. De él sale la misma curva, con la tensión y el factor de potencia al lado.
 
-En el plan no había botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y la propia palanca de la batidora es una parada a la que ningún software llega. El plan de montaje tiene fecha del 22 de octubre, y Beast 2 nunca se construyó.
+En el plan no había botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y la propia palanca de la batidora es una parada a la que ningún software llega. El plan de montaje tiene fecha del 22 de octubre. Al final Beast 2 sí se construyó, pieza a pieza, como el montaje metido en una caja de plástico grande con cámara.
 :::
 :::
 

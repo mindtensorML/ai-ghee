@@ -5,7 +5,7 @@ title: The machine that knew when to stop · AI Ghee
 description: I grew up on village ghee and had never made it. In 2026 I learned how by asking an AI, and built machines that took on more of the cooking each time. Beast 1, Beast 2 and Beast 1.5, August to November 2026.
 og_type: website
 og_title: The machine that knew when to stop
-og_description: A drill churn on a chopping board, a machine that stayed on paper, and the rig that ran the stove on 22 November 2026.
+og_description: A drill churn on a chopping board, then two mixer rigs, one of which ran the stove on 22 November 2026.
 schema_image: images/ghee.jpg
 og_image: images/card-en.jpg
 og_image_alt: A pot of finished ghee, deep clear amber with a little foam at one edge
@@ -28,7 +28,7 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 
 I grew up on village ghee and had never made a batch of it. In 2026 I started asking an AI how. How long do you leave the milk to set, and what does the pot sound like near the end? Every answer led to three more questions, until I asked the one I'd meant all along, which was whether it could do the cooking for me.
 
-This is what came of that between August and November. Two machines got built and one stayed on paper.
+This is what came of that between August and November. Three machines got built.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "A clip top jar of pale set ghee with a QR code and the word घ्यू on its label"){.bare}
@@ -133,11 +133,11 @@ It smelled like the jars I grew up eating from, which was the only test I had. T
 ::: div.text.short
 {.dateline} Beast 2, October 2026
 
-## The one that stayed on paper {#h-b2}
+## The one in the big plastic tub {#h-b2}
 
 By October the drill had done what I needed, and I wanted a machine that could sense more than one thing. Beast 2 was the plan. A 690 W KitchenAid stand mixer on a relay the Pi could switch, a power meter on the mains in place of the motor current, a temperature probe in the pot, a camera to watch the foam and a microphone to hear it.
 
-I drew it and ordered the parts, and the build plan is dated 22 October. Beast 2 was never built. Rewiring everything at once was more than the kitchen needed, so the parts went one at a time onto the mixer that was already on the counter. The list is on the [parts page](beast.html#beast-2).
+I drew it and ordered the parts, and the build plan is dated 22 October. Rewiring everything at once was more than the kitchen needed, so the parts went one at a time onto the mixer that was already on the counter. Beast 2 did get built in the end, as the rig in a big plastic tub with a camera. The list is on the [parts page](beast.html#beast-2).
 :::
 :::
 

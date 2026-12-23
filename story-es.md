@@ -5,7 +5,7 @@ title: La máquina que sabía cuándo parar · Ghee IA
 description: Crecí comiendo ghee de pueblo y nunca lo había hecho. En 2026 aprendí preguntándole a una IA, y construí máquinas que cada vez se encargaban de una parte mayor de la cocina. Beast 1, Beast 2 y Beast 1.5, de agosto a noviembre de 2026.
 og_type: website
 og_title: La máquina que sabía cuándo parar
-og_description: Un taladro batiendo sobre una tabla de cortar, una máquina que se quedó en el papel y el montaje que llevó el fuego el 22 de noviembre de 2026.
+og_description: Un taladro batiendo sobre una tabla de cortar, luego dos montajes con la batidora, y uno de ellos llevó el fuego el 22 de noviembre de 2026.
 schema_image: images/ghee.jpg
 og_image: images/card-es.jpg
 og_image_alt: Una olla de ghee terminado, de un ámbar intenso y limpio, con un poco de espuma en un borde
@@ -29,7 +29,7 @@ contact_text: Preguntas, correcciones, o si tú también has construido uno.
 
 Crecí comiendo ghee de pueblo y nunca había hecho una tanda. En 2026 empecé a preguntarle a una IA cómo se hacía. ¿Cuánto tiempo se deja cuajar la leche? ¿Cómo suena la olla cuando le falta poco? Cada respuesta traía tres preguntas más, hasta que hice la que en el fondo quería hacer desde el principio. ¿Podía cocinarlo ella por mí?
 
-Esto es lo que salió de ahí entre agosto y noviembre. Se construyeron dos máquinas, y otra se quedó en el papel.
+Esto es lo que salió de ahí entre agosto y noviembre. Se construyeron tres máquinas.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Un bote de cierre de clip con ghee cuajado y pálido, con un código QR y la palabra घ्यू en la etiqueta"){.bare}
@@ -134,11 +134,11 @@ Olía como los botes de los que comía de pequeño, y esa era la única prueba q
 ::: div.text.short
 {.dateline} Beast 2, octubre de 2026
 
-## La que se quedó en el papel {#h-b2}
+## La de la caja de plástico grande {#h-b2}
 
 En octubre el taladro ya había hecho lo que yo necesitaba, y quería una máquina capaz de percibir más de una cosa. Beast 2 era el plan. Una batidora amasadora KitchenAid de 690 W enchufada a un relé que la Pi pudiera conmutar, un medidor de potencia en la red en lugar de la corriente del motor, una sonda de temperatura en la olla, una cámara para vigilar la espuma y un micrófono para oírla.
 
-La dibujé y pedí las piezas, y el plan de montaje tiene fecha del 22 de octubre. Beast 2 nunca se construyó. Recablearlo todo de una vez era más de lo que la cocina necesitaba, así que las piezas fueron entrando de una en una en la batidora que ya estaba en la encimera. La lista está en la [página de las piezas](beast-es.html#beast-2).
+La dibujé y pedí las piezas, y el plan de montaje tiene fecha del 22 de octubre. Recablearlo todo de una vez era más de lo que la cocina necesitaba, así que las piezas fueron entrando de una en una en la batidora que ya estaba en la encimera. Al final Beast 2 sí se construyó, como el montaje metido en una caja de plástico grande con cámara. La lista está en la [página de las piezas](beast-es.html#beast-2).
 :::
 :::
 

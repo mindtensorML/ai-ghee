@@ -5,7 +5,7 @@ title: Ne zaman duracağını bilen makine · Yapay Zekâ Ghee
 description: Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da yapay zekâya sorarak nasıl yapıldığını öğrendim ve her seferinde yemeğin biraz daha fazlasını üstlenen makineler yaptım. Ağustos'tan Kasım 2026'ya Beast 1, Beast 2 ve Beast 1.5.
 og_type: website
 og_title: Ne zaman duracağını bilen makine
-og_description: Kesme tahtasına bağlı matkaplı bir yayık, kâğıt üzerinde kalan bir makine ve 22 Kasım 2026'da ocağı yöneten düzenek.
+og_description: Kesme tahtasına bağlı matkaplı bir yayık, ardından iki mikser düzeneği. Bunlardan biri 22 Kasım 2026'da ocağı yönetti.
 schema_image: images/ghee.jpg
 og_image: images/card-tr.jpg
 og_image_alt: Bitmiş ghee dolu bir tencere, koyu ve berrak kehribar rengi, bir kenarında biraz köpük
@@ -29,7 +29,7 @@ contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız
 
 Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da bir yapay zekâya nasıl yapıldığını sormaya başladım. Süt mayalanmaya ne kadar bırakılır, sona yaklaşırken tencerenin sesi nasıl değişir? Her cevap üç yeni soru getirdi. Sonunda baştan beri sormak istediğim soruya geldim. Bu işi benim yerime yapabilir miydi?
 
-Ağustos ile Kasım arasında bundan çıkanlar burada. İki makine yapıldı, biri de kâğıt üzerinde kaldı.
+Ağustos ile Kasım arasında bundan çıkanlar burada. Üç makine yapıldı.
 :::
 ::: aside.jarnote aria-labelledby=jar
 ![](images/batch-jar.jpg "Mandal kapaklı bir kavanozda soluk renkte donmuş ghee, etiketinde bir QR kodu ve घ्यू kelimesi"){.bare}
@@ -134,11 +134,11 @@ Kokusu çocukken içinden yediğim kavanozlar gibiydi. Elimdeki tek test buydu. 
 ::: div.text.short
 {.dateline} Beast 2, Ekim 2026
 
-## Kâğıt üzerinde kalan {#h-b2}
+## Büyük plastik kutudaki {#h-b2}
 
 Ekim'e gelindiğinde matkap istediğim işi görmüştü. Artık birden fazla şeyi algılayabilen bir makine istiyordum. Beast 2 bunun planıydı. Pi'nin açıp kapatabildiği bir röleye bağlı 690 W'lık bir KitchenAid stand mikser, motor akımı yerine şebeke hattında bir güç ölçer, tencerede bir sıcaklık sondası, köpüğü izleyecek bir kamera ve onu dinleyecek bir mikrofon.
 
-Çizimini yaptım ve parçaları sipariş ettim. Yapım planının tarihi 22 Ekim. Beast 2 hiç yapılmadı. Her şeyi bir anda yeniden kablolamak mutfağın ihtiyacından fazlaydı, bu yüzden parçalar tek tek, zaten tezgâhta duran miksere eklendi. Liste [parçalar sayfasında](beast-tr.html#beast-2).
+Çizimini yaptım ve parçaları sipariş ettim. Yapım planının tarihi 22 Ekim. Her şeyi bir anda yeniden kablolamak mutfağın ihtiyacından fazlaydı, bu yüzden parçalar tek tek, zaten tezgâhta duran miksere eklendi. Beast 2 sonunda yapıldı. Büyük plastik bir kutuda duran, kameralı düzenek oydu. Liste [parçalar sayfasında](beast-tr.html#beast-2).
 :::
 :::
 

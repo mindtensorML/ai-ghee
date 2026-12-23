@@ -5,7 +5,7 @@ title: Teile und Verdrahtung · KI-Ghee
 description: Woraus Beast 1, Beast 2 und Beast 1.5 bestanden, wie das erste verdrahtet war und was jedes wahrnehmen konnte.
 og_type: website
 og_title: Teile und Verdrahtung
-og_description: Ein Akkuschrauber auf einem Schneidebrett, eine Maschine, die auf dem Papier blieb, und eine Küchenmaschine mit Kamera. Die Teile, die Verdrahtung und wie jede anhält.
+og_description: Ein Akkuschrauber auf einem Schneidebrett, dann eine Küchenmaschine mit Leistungsmesser, Relais und Kamera. Die Teile, die Verdrahtung und wie jede anhält.
 schema_image: images/beast.jpg
 og_image: images/card-de.jpg
 og_image_alt: Die erste Ghee-Maschine, ein Akkuschrauber an ein Holzbrett geklemmt, daneben eine Dose mit Elektronik
@@ -37,7 +37,7 @@ Alles hier stammt aus dem Baumarkt oder aus einer Küchenschublade. Unten steht,
 :::
 ::: div.wide-table
 ::: table.senses
-| Sinn | Beast 1 {gebaut Aug.} | Beast 2 {gezeichnet Okt.} | Beast 1.5 {Okt. bis Nov.} |
+| Sinn | Beast 1 {gebaut Aug.} | Beast 2 {geplant Okt.} | Beast 1.5 {Okt. bis Nov.} |
 | Wie stark der Motor zieht | Motorstrom, auf der 12-V-Seite | {.drawn} Leistungsmesser am Netz | Leistungsmesser am Netz |
 | Temperatur im Topf | ein Fühler, beim Kochen | {.drawn} ein Fühler | Thermoelement und ein Fühler |
 | Temperatur der Oberfläche | {.no} nein | {.no} nein | Infrarot-Punktsensor |
@@ -45,7 +45,7 @@ Alles hier stammt aus dem Baumarkt oder aus einer Küchenschublade. Unten steht,
 | Hören | {.no} nein | {.drawn} Mikrofon | Mikrofon |
 :::
 
-{.small} Kursiv heißt gezeichnet und bestellt, aber nie angeschlossen.
+{.small} Kursiv steht für den Plan vom Oktober.
 :::
 :::
 
@@ -80,11 +80,11 @@ Der Knopf ist überhaupt nicht mit dem Pi verbunden. Er sitzt im Motorkreis und 
 ::: div.text.short
 {.dateline} Beast 2, Oktober 2026
 
-## Nur auf dem Papier {#h-b2}
+## Erst der Plan, dann die Box {#h-b2}
 
 Im Plan ist der Akkuschrauber verschwunden. An seiner Stelle steht eine KitchenAid mit 690 W an einem Netzrelais, das der Pi schalten kann. Der Motorstrom in einem Kreis mit 12 V war das Einzige, was Beast 1 spüren konnte. Deshalb tritt ein Leistungsmesser in der Netzleitung an seine Stelle. Er liefert dieselbe Kurve, dazu Spannung und Leistungsfaktor.
 
-Ein roter Knopf kam im Plan nicht vor. Die Steckdosen des Relais bleiben stromlos, bis der Pi sie anfordert, und der Hebel der Küchenmaschine selbst ist ein Stopp, an den keine Software herankommt. Der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 nie.
+Ein roter Knopf kam im Plan nicht vor. Die Steckdosen des Relais bleiben stromlos, bis der Pi sie anfordert, und der Hebel der Küchenmaschine selbst ist ein Stopp, an den keine Software herankommt. Der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 am Ende doch, Teil für Teil, als der Aufbau in einer großen Kunststoffbox mit Kamera.
 :::
 :::
 
