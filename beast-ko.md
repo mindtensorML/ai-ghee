@@ -17,7 +17,7 @@ locale: ko_KR
 lang_label: 언어
 mark: AI 기 만들기
 nav_text: 이야기
-nav_href: index-ko.html
+nav_href: beasts-ko.html
 main_id: parts
 credit: 배선도는 실제로 쓴 부품을 바탕으로 이 사이트의 회로도 스크립트가 그렸고, 부품 그림은 뺐다.
 contact_text: 질문, 정정, 또는 직접 이런 걸 만들어 봤다는 이야기.
