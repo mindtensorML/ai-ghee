@@ -17,7 +17,7 @@ stem: beast
 locale: ru_RU
 mark: ИИ-гхи
 nav_text: История
-nav_href: index-ru.html
+nav_href: beasts-ru.html
 main_id: parts
 credit: Схему проводки нарисовал собственный скрипт сайта по деталям, которые действительно стояли в машине, только без фотографий самих деталей.
 contact_text: Вопросы, поправки, или вы сами собрали что-то подобное.
