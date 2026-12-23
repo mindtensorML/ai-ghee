@@ -13,7 +13,7 @@ og_url: https://mindtensorml.github.io/ai-ghee/beasts.html
 skip_text: Skip to the story
 languages: en|English|en_GB
 lang: en
-stem: index
+stem: beasts
 locale: en_GB
 mark: AI Ghee
 nav_text: Parts and wiring
@@ -79,10 +79,10 @@ The same parts rehoused in a big plastic tub. It churned, then ran the stove.
 The ghee I know came from villages, in reused jars, made by people who have done it the same way for so long that nobody there calls it a technique. It doesn't taste like the tin from the shop.
 
 ::: div.village
-![A village in the hills of Nepal.](images/village/terraces.jpg "Stone houses with tin roofs on a green hillside, rice terraces stepping down below them"){.wide}
-![A big iron kadhai on a wood fire.](images/village/kadhai.jpg "A woman stirs a wide iron pan of white liquid with a long ladle, the pan set on a mud stove with a wood fire burning underneath, in a sunny yard")
-![A buffalo by a fallen log.](images/village/buffalo.jpg "A black water buffalo tethered on a grassy bank beside a fallen tree trunk, a small white animal lying on the log")
-![A river valley in the Himalaya.](images/village/river.jpg "A pale blue river running between pine covered slopes under bare grey mountains"){.wide}
+![A village in the hills of Nepal. Land this green is what feeds the cows.](images/village/terraces.jpg "Stone houses with tin roofs on a green hillside, rice terraces stepping down below them"){.wide}
+![Browning done the old way, in a big iron kadhai over a wood fire.](images/village/kadhai.jpg "A woman stirs a wide iron pan of white liquid with a long ladle, the pan set on a mud stove with a wood fire burning underneath, in a sunny yard")
+![Where the milk comes from. A buffalo by a fallen log.](images/village/buffalo.jpg "A black water buffalo tethered on a grassy bank beside a fallen tree trunk, a small white animal lying on the log")
+![Bhratang, in Manang. To me some of the best ghee seems to carry the taste of these mountains.](images/village/river.jpg "A pale blue river running between pine covered slopes under bare grey mountains"){.wide}
 :::
 
 Most factory ghee begins with cream. The village way begins a day or two earlier. Milk is boiled, cooled and set with a spoonful of the last batch of curd (yogurt, if you didn't grow up with the word). I let mine sit out for two days. Then the whole pot of curd is churned with a wooden beater until the butter lets go of the buttermilk, and that churning is what I mean by bilona. In a lot of homes the butter is saved up over several days and only then melted down.[^1]

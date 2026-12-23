@@ -132,3 +132,80 @@ footer > * { margin-left: 0; }
   .film .loop video { display: none; }
   .film .loop .still { display: block; }
 }
+
+/* SHIP ROUND, 23 Dec 2026 (Nova). The ED asked for a killer page with
+   animated graphs from real data. Research (Org/teams/launch/research/
+   2026-12-23-trends.md) said lead with the job, show real prototypes, put
+   Beast 3 in the first screen and answer the camera question plainly. */
+
+/* the kicker, Beast 3 in the first ten seconds, with a live dot */
+.how .kicker {
+  display: inline-flex; align-items: center; gap: 0.6rem; margin: 0 0 1.3rem;
+  font: 600 0.9375rem/1.3 var(--sans); color: var(--brown);
+  background: #fbfaf6; border: 1px solid var(--rule); border-radius: 999px; padding: 0.45rem 0.95rem;
+}
+.how .kicker::before {
+  content: ""; flex: none; width: 0.55rem; height: 0.55rem; border-radius: 50%;
+  background: var(--gold); box-shadow: 0 0 0 0 rgba(210, 176, 58, 0.6); animation: live 2s ease-out infinite;
+}
+@keyframes live { 0% { box-shadow: 0 0 0 0 rgba(210, 176, 58, 0.6); } 100% { box-shadow: 0 0 0 0.7rem rgba(210, 176, 58, 0); } }
+
+/* two moments from the logs, each chart drawn as it scrolls in */
+.proof { padding: 4.5rem 0 1rem; }
+.proof h2, .next h2 {
+  font: 700 clamp(2rem, 1.3rem + 2.6vw, 3.4rem)/1.02 var(--sans); letter-spacing: -0.03em; margin: 0 0 0.8rem;
+}
+.proof > .lede, .next .lede { font: 400 clamp(1.1rem, 1rem + 0.4vw, 1.3rem)/1.45 var(--sans); color: var(--muted); max-width: 34em; margin: 0 0 2.2rem; }
+.proofs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; }
+.proofs .card {
+  background: #fbfaf6; border: 1px solid var(--rule); border-radius: 18px; padding: 1.6rem 1.6rem 1.3rem;
+}
+.proofs .sub-h { font: 700 1.5rem/1.2 var(--sans); letter-spacing: -0.015em; margin: 0 0 1rem; }
+.proofs figure { margin: 0; }
+.proofs img { display: block; width: 100%; height: auto; }
+.proofs figcaption { font: 400 0.9688rem/1.5 var(--sans); color: var(--muted); margin-top: 0.8rem; max-width: none; }
+.proof .local {
+  display: inline-block; margin: 1.6rem 0 0; font: 600 0.9375rem/1.45 var(--sans); color: var(--ink);
+  border-left: 3px solid var(--gold); padding: 0.2rem 0 0.2rem 0.9rem;
+}
+
+/* next, Beast 3, the one dark band on the page */
+.next {
+  margin: 4rem 0 0; padding: clamp(2.4rem, 2rem + 3vw, 4.5rem) clamp(1.6rem, 1rem + 3vw, 4rem);
+  border-radius: 24px; color: #f6f1e6; background: radial-gradient(120% 140% at 85% 0%, #5a3a22 0%, #221a13 60%);
+}
+.next h2 { color: #fff; }
+.next .lede { color: #e4dccd; margin-bottom: 0; }
+.next .follow { margin: 1.6rem 0 0; }
+.next .follow a {
+  display: inline-block; text-decoration: none; font: 700 1.0625rem/1 var(--sans);
+  color: var(--ink); background: var(--gold); padding: 0.95rem 1.4rem; border-radius: 999px;
+}
+.more { padding: 3rem 0 1rem; }
+
+/* motion on scroll. Pure CSS, where the browser has view timelines. Without
+   them, or with reduced motion asked for, everything simply shows. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .proofs .draw img {
+      animation: draw linear both; animation-timeline: view(); animation-range: entry 20% cover 50%;
+    }
+    .steps li, .proofs .card, .next {
+      animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%;
+    }
+  }
+}
+@keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes rise { from { opacity: 0; transform: translateY(1.6rem); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .how .kicker::before { animation: none; } }
+
+@media (max-width: 900px) {
+  .proofs { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .proofs .card { padding: 1.1rem 1rem 1rem; }
+  .next { border-radius: 18px; }
+}
+@media (min-width: 901px) {
+  @container page (max-width: 52rem) { .proofs { grid-template-columns: minmax(0, 1fr); } }
+}

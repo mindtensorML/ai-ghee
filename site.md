@@ -9,6 +9,8 @@ contact_text: Questions, corrections, or you have built one of these yourself.
 contact_email: aighee@proton.me
 footer_links: [Holding a jar? Tell me how it was](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacy](privacy.html) · [Terms](terms.html)
 review_text: Review a jar
+follow_text: Follow Beast 3
+follow_href:
 review_href: review.html
 ---
 

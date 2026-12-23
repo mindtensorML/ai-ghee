@@ -12,7 +12,6 @@ og_image: images/card-en.jpg
 og_image_alt: A pot of finished ghee, deep clear amber with a little foam at one edge
 og_url: https://mindtensorml.github.io/ai-ghee/
 skip_text: Skip to how it's made
-languages: en|English|en_GB
 lang: en
 stem: index
 locale: en_GB
@@ -21,15 +20,17 @@ nav_text: The Beasts
 nav_href: beasts.html
 nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1
 main_id: made
-credit: Photographs are from the kitchen. The churn, the butter and the moving clip are from 21 November 2026, the stove from 22 November, and the jar from the second batch in September.
+credit: Photographs are from the kitchen. The churn, the butter and the moving clip are from 21 November 2026, the stove from 22 November, and the jar from the second batch in September. Both charts are drawn from Beast 2's logs, which are on GitHub with the site.
 contact_text: Questions, corrections, or you've built one of these yourself.
 ---
 
 ::: section.how aria-labelledby=h-how
 ::: div.how-text
+{.kicker} Real food from a real machine. Beast 3 is next.
+
 # How your ghee is made {#h-how}
 
-{.lede} Cream in, ghee out. A kitchen machine called Beast 2 does the two long jobs.
+{.lede} Cream in, ghee out. A kitchen machine called Beast 2 does the two long jobs, and it knows when to stop.
 :::
 ::: div.film role=group "aria-label=The cook in four photographs"
 ![Churn](images/howmade/churn.jpg "A clear plastic tub of electronics with a small camera on a tripod, beside a red stand mixer whose bowl is overflowing with churned cream"){.eager}
@@ -57,8 +58,37 @@ Thank you. The August and September jars were churned by Beast 1, a drill. Later
 [Tell me how it tasted](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1)
 :::
 
+::: section.proof aria-labelledby=h-proof
+## Two moments from the logs {#h-proof}
+
+{.lede} Read once a second, drawn exactly as recorded.
+
+::: div.proofs
+::: div.card
+### It felt the butter break {#h-break}
+
+![The mixer works harder as the cream thickens. When the butter broke the line jumped, and Beast 2 cut the mixer at 23:15:16 on 21 November.](images/howmade/churn-watts.svg "Chart of mixer power from 23:08 to 23:15 on 21 November. It runs near 200 watts, rises to about 320 as the cream whips, eases back, then jumps to a peak of 562 watts, and drops to zero at 23:15:16 when Beast 2 switches the mixer off"){.draw}
+:::
+::: div.card
+### It turned the heat off by itself {#h-off}
+
+![The pot temperature while the butter browned on 22 November, with the plate pulsing underneath. Beast 2 switched the plate off at 11:48 with the probe at 229.6 °F.](images/howmade/brown-temp.svg "Chart of pot temperature from 11:09 to 11:48 on 22 November. It climbs from 215 to about 232 °F and settles near 230 while the plate pulses on and off, then the plate goes off at 11:48 with the probe at 229.6 °F"){.draw}
+:::
+:::
+
+{.local} The browning program ran on a small computer beside the stove. It made no calls to the internet.
+:::
+
+::: section.next aria-labelledby=h-next
+## Next, Beast 3 {#h-next}
+
+{.lede} One camera over the stove. It is being built now, in the same kitchen, to learn a stove by watching it cook.
+
+!follow
+:::
+
 ::: section.more aria-labelledby=h-more
 ## [Meet the Beasts](beasts.html) {#h-more}
 
-From a drill in August to the stove in November. Beast 3 is being built now.
+From a drill in August to the stove in November. The whole story, the parts and the wiring.
 :::

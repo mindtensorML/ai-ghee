@@ -114,6 +114,7 @@ def protect_runs(text):
 
 # What a screen reader says for the [*] that points at the footnote. It is set
 # per page from the front matter, because it was English on the Nepali page.
+FOLLOW = {}
 NOTE_LABEL = "See note about this chart"
 
 
@@ -891,6 +892,17 @@ def render_v3(body):
             attrs = (f' id="{hid}"' if hid else "") + (' class="sub-h"' if level == 3 else "")
             out.append(f"<{tag}{attrs}>{v3_inline(text)}</{tag}>")
             continue
+        # FOLLOW DOOR, 23 Dec 2026 (Q48). A line reading `!follow` becomes a
+        # "Follow Beast 3" link only when site.md sets `follow_href`. Until the
+        # ED picks the channel and switches it on, the key is blank and the
+        # line renders nothing at all, so the page is byte identical either way.
+        if line.strip() == "!follow":
+            flush()
+            href, text = FOLLOW.get("href", ""), FOLLOW.get("text", "")
+            if href and text:
+                out.append(f'<p class="follow"><a href="{html.escape(href, quote=True)}">'
+                           f'{html.escape(text)}</a></p>')
+            continue
         m = V3_LOOP.match(line)
         if m:
             flush()
@@ -950,6 +962,10 @@ def render_nav_v3(meta):
     # The first page the QR lands on carries the review link up here, where a
     # jar holder looks, as the classic masthead did from 20 Oct 2026. Opt in by
     # `nav_review`, the form address, so other v3 pages stay byte identical.
+    # Q48, the follow door, switched off until `follow_href` is set (ED only).
+    if meta.get("follow_href") and meta.get("follow_text"):
+        links.append(f'<a class="follow" href="{html.escape(meta["follow_href"], quote=True)}">'
+                     f'{html.escape(meta["follow_text"])}</a>')
     if meta.get("nav_review") and meta.get("review_text"):
         links.append(f'<a class="want" href="{html.escape(meta["nav_review"], quote=True)}"'
                      f' lang="en">{html.escape(meta["review_text"])}</a>')
@@ -970,6 +986,8 @@ def build(md_path, template, site=None):
     meta.setdefault("dir", direction(meta["lang"]))
     globals()["NOTE_LABEL"] = meta.get("note_label", "See note about this chart")
     globals()["LTR_RUNS"] = meta["dir"] == "rtl"
+    globals()["FOLLOW"] = {"href": meta.get("follow_href", "").strip(),
+                           "text": meta.get("follow_text", "").strip()}
 
     # HOW IT'S MADE, 22 Dec 2026 (Q45, preview only). `layout: home` is the
     # short first page the QR lands on. It is written in the v3 block grammar
