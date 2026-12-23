@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Фотографии сделаны на кухне. Сбивание, масло и ролик со сбиванием сняты 21 ноября 2026 года, плита и таймлапс вытапливания 22 ноября, а банка относится ко второй партии, сентябрьской. Оба графика построены по логам Зверя 2, которые лежат на GitHub вместе с сайтом.
 contact_text: Вопросы, поправки, или вы сами собрали что-то подобное.
+review_text: Оценить банку
+footer_links: [Держите банку? Расскажите, как вам](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Конфиденциальность](privacy.html) · [Условия](terms.html)
+follow_text: Следить за Зверем 3
 ---
 
 ::: section.how aria-labelledby=h-how

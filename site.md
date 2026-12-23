@@ -46,11 +46,14 @@ Setting either key to nothing turns the masthead link off for that page.
 `review.md` does that, because a page does not link to itself, and
 `notfound.md` does it too, since that page is already moving somewhere else.
 
-All four labels stay in English on every translated page, because all of the
-pages they lead to are English only. `build.py` stamps `lang="en"` on them so a
-screen reader does not read them in the wrong voice. Overriding `footer_links`
-in a language's own two markdown files is all it would take to change that for
-that language.
+The values here are the English ones. Since 23 Dec 2026 (Q47 step 8) every
+translated page sets `review_text`, `footer_links` and `follow_text` in its own
+front matter, in its own language, and the translators keep the same strings in
+`translations/<code>/strings.json`. The form, privacy and terms pages behind the
+links are still English only, so `build.py` keeps `hreflang="en"` on those
+links. It stamps `lang="en"` only on a label that came from this file. When the
+form address changes, it changes here and in every translated page's
+`footer_links`, and `entry.1407966721=B1` must survive in all of them.
 
 The `languages:` line above is the only place a language is declared. A code,
 the name written in the language itself, and a locale. Filenames and sibling

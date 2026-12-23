@@ -21,6 +21,9 @@ nav_href: beasts-uk.html
 main_id: parts
 credit: Схему проводки намалював власний скрипт сайту за деталями, які справді використовувались, тільки без малюнків самих деталей.
 contact_text: Питання, виправлення, або ви теж зібрали щось подібне.
+review_text: Оцінити банку
+footer_links: [Тримаєте банку? Розкажіть, як вам](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Конфіденційність](privacy.html) · [Умови](terms.html)
+follow_text: Стежити за Beast 3
 ---
 
 ::: div.opening

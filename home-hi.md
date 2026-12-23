@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: तस्वीरें रसोई की हैं। मथने और मक्खन की तस्वीरें और मथने वाली क्लिप 21 नवंबर 2026 की हैं, चूल्हा और पकने का टाइम लैप्स 22 नवंबर का, और जार सितंबर वाले दूसरे बैच का। दोनों चार्ट बीस्ट 2 के लॉग से खींचे गए हैं, और वे लॉग साइट के साथ GitHub पर रखे हैं।
 contact_text: सवाल, सुधार, या आपने भी ऐसा कुछ बनाया हो तो।
+review_text: जार की समीक्षा करें
+footer_links: [हाथ में जार है? बताइए कैसा लगा](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [शर्तें](terms.html)
+follow_text: बीस्ट 3 को फ़ॉलो करें
 ---
 
 ::: section.how aria-labelledby=h-how

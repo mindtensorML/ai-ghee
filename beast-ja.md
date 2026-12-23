@@ -21,6 +21,9 @@ nav_href: beasts-ja.html
 main_id: parts
 credit: 配線図は、実際に使った部品をもとに、このサイト自身の回路図スクリプトが描いたもの。部品の写真は外してある。
 contact_text: 質問、間違いの指摘、あるいは自分でも作ってみたという話。
+review_text: 瓶のレビュー
+footer_links: [瓶をお持ちですか？感想を聞かせてください](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [プライバシー](privacy.html) · [利用規約](terms.html)
+follow_text: Beast 3 をフォロー
 ---
 
 ::: div.opening

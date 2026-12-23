@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Argazkiak sukaldekoak dira. Irabiatzea, gurina eta irabiatzearen klipa 2026ko azaroaren 21ekoak dira. Sukaldea eta marroitzearen bideo bizkortua azaroaren 22koak, eta potoa iraileko bigarren sortakoa. Bi grafikoak Beast 2-ren erregistroetatik marraztuta daude, eta erregistro horiek GitHuben daude, webgunearekin batera.
 contact_text: Galderak, zuzenketak, edo zuk zeuk horrelako bat eraiki duzu.
+review_text: Baloratu potoa
+footer_links: [Potoa duzu eskuan? Esadazu nolakoa zen](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Pribatutasuna](privacy.html) · [Baldintzak](terms.html)
+follow_text: Jarraitu Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

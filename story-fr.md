@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Les photos de cuisine ont été prises là où tout s'est passé, d'août à novembre 2026. Les autres viennent du Népal et de l'Himalaya. Les images de la caméra au-dessus de la casserole, la vidéo en accéléré et les deux derniers graphiques datent du 22 novembre. Chaque graphique est tracé à partir des logs, tels qu'ils ont été enregistrés.
 contact_text: Des questions, des corrections, ou vous en avez construit un vous aussi.
+review_text: Donner un avis
+footer_links: [Vous avez un bocal ? Dites-moi comment il était](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Confidentialité](privacy.html) · [Conditions](terms.html)
+follow_text: Suivre Beast 3
 ---
 ::: header.cover
 ![La première fournée, en août, presque terminée. Il y en a un [film de 30 secondes](https://www.youtube.com/watch?v=cHTi6nzLn_g) sur YouTube.](images/ghee.jpg "Une casserole en inox pleine de ghee terminé, d'un ambre profond et limpide, avec un reste de mousse sur un bord"){.eager}

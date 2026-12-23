@@ -21,6 +21,9 @@ nav_href: beasts-tr.html
 main_id: parts
 credit: Kablolama çizimini sitenin kendi şema betiği, gerçekte kullanılan parçalardan çizdi. Parçaların fotoğrafları çizimden çıkarıldı.
 contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız.
+review_text: Kavanozu değerlendir
+footer_links: [Elinizde bir kavanoz mu var? Nasıl olduğunu anlatın](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Gizlilik](privacy.html) · [Koşullar](terms.html)
+follow_text: Beast 3'ü takip et
 ---
 
 ::: div.opening

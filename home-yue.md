@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: 相全部喺廚房影。攪拌、牛油同攪拌短片係 2026 年 11 月 21 日嘅，爐頭同變褐縮時片係 11 月 22 日嘅，個瓶就係 9 月第二批。兩幅圖都係由 Beast 2 嘅紀錄畫出嚟，紀錄同網站一齊放咗喺 GitHub。
 contact_text: 有問題，有錯要指正，或者你自己都砌過一部。
+review_text: 評下呢樽
+footer_links: [手上有樽？話我知點樣](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [私隱](privacy.html) · [條款](terms.html)
+follow_text: 追蹤 Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: الصور من المطبخ. الخض والزبدة ومقطع الخض من 21 نوفمبر 2026، والموقد والتصوير المتسارع للتحمير من 22 نوفمبر، والبرطمان من الدفعة الثانية في سبتمبر. والرسمان البيانيان كلاهما مرسومان من سجلات الوحش 2، وهي منشورة على GitHub مع الموقع.
 contact_text: أسئلة، أو تصحيحات، أو أنك بنيت واحدة مثلها بنفسك.
+review_text: قيّم برطمانًا
+footer_links: [معك برطمان؟ أخبرني كيف كان](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [الخصوصية](privacy.html) · [الشروط](terms.html)
+follow_text: تابع الوحش 3
 ---
 
 ::: section.how aria-labelledby=h-how

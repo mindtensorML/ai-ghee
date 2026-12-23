@@ -21,6 +21,9 @@ nav_href: beasts-ar.html
 main_id: parts
 credit: رسم التوصيلات أنتجه برنامج المخططات الخاص بهذا الموقع من القطع التي استُعملت فعلا، بعد أن أُزيلت منه صور القطع.
 contact_text: أسئلة، أو تصحيحات، أو أنك بنيت واحدة مثلها بنفسك.
+review_text: قيّم برطمانًا
+footer_links: [معك برطمان؟ أخبرني كيف كان](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [الخصوصية](privacy.html) · [الشروط](terms.html)
+follow_text: تابع الوحش 3
 ---
 
 ::: div.opening

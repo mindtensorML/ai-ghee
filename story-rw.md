@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Amafoto yo mu gikoni yafatiwe aho ibi byose byabereye, kuva muri Kanama kugeza mu Gushyingo 2026. Andi ni ayo muri Nepal no mu misozi ya Himalaya. Amafoto ya caméra y'inkono, videwo yihuta n'ibishushanyo bibiri bya nyuma ni ibyo ku wa 22 Ugushyingo. Buri gishushanyo cyakuwe mu log uko zanditswe.
 contact_text: Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi.
+review_text: Tanga igitekerezo ku icupa
+footer_links: [Ufite icupa? Mbwira uko ryari rimeze](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Ibanga](privacy.html) · [Amabwiriza](terms.html)
+follow_text: Kurikira Beast 3
 ---
 ::: header.cover
 ![Igikorwa cya mbere muri Kanama, hafi kurangira. Hari [filime y'amasegonda 30](https://www.youtube.com/watch?v=TG5p3M-Eg6Q) yacyo kuri YouTube.](images/ghee.jpg "Inkono y'icyuma irimo ghee yarangiye, umuhondo wijimye ubonerana, hasigaye ifuro rike ku ruhande rumwe"){.eager}

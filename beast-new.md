@@ -21,6 +21,9 @@ nav_href: beasts-new.html
 main_id: parts
 credit: तारया किपा थ्व साइटया थःगु हे स्केमेटिक स्क्रिप्टं धात्थें छ्यलागु ब्वतपाखें च्वयागु खः, ब्वतय्गु किपा लिकयाः।
 contact_text: न्ह्यसः, गल्ती क्यनेगु, वा छिं नं थथे छगू दय्कागु दु धाःसा।
+review_text: सिसीया समीक्षा
+footer_links: [ल्हातय् सिसी दु? गथे जुल धयादिसँ](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [सर्तत](terms.html)
+follow_text: बिस्ट 3 यात लिउ वनादिसँ
 ---
 
 ::: div.opening

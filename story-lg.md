@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Ebifaananyi by'omu ffumbiro byakubibwa omwabeerera byonna bino, okuva mu Agusito okutuuka mu Novemba 2026. Ebirala byakubibwa mu Nepal ne mu Himalaya. Ebifaananyi bya kamera y'entamu, vidiyo eyanguyiddwa ne chart ebbiri ezisembayo bya nga 22 Novemba. Buli chart yakubibwa okuva mu log nga bwe zaawandiikibwa.
 contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga kino.
+review_text: Wa endowooza ku ccupa
+footer_links: [Olina eccupa? Mbuulira bwe gyali](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Ebyekyama](privacy.html) · [Obukwakkulizo](terms.html)
+follow_text: Goberera Beast 3
 ---
 ::: header.cover
 ![Omulundi ogusooka mu Agusito, nga gunaatera okuggya. Waliwo [firimu ya ssekonda 30](https://www.youtube.com/watch?v=UG-S1qJc5ig) ku YouTube eraga bwe gwakolebwa.](images/ghee.jpg "Entamu y'ekyuma erimu omuzigo omutangaavu ogwa langi ya zzaabu, nga ku ludda lumu kusigaddeko ejjovu ttono"){.eager}

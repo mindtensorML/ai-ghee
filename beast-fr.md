@@ -21,6 +21,9 @@ nav_href: beasts-fr.html
 main_id: parts
 credit: Le schéma de câblage a été produit par le script de schémas du site, à partir des pièces réellement utilisées et sans les illustrations des pièces.
 contact_text: Des questions, des corrections, ou vous en avez construit un vous aussi.
+review_text: Donner un avis
+footer_links: [Vous avez un bocal ? Dites-moi comment il était](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Confidentialité](privacy.html) · [Conditions](terms.html)
+follow_text: Suivre Beast 3
 ---
 
 ::: div.opening

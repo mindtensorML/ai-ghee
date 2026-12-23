@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: صور المطبخ من المكان الذي جرى فيه كل هذا، بين أغسطس ونوفمبر 2026. والصور الأخرى من نيبال والهيمالايا. لقطات كاميرا القدر والتصوير المتسارع والرسمان البيانيان الأخيران كلها من يوم 22 نوفمبر. وكل رسم بياني مرسوم من السجلات كما سُجلت.
 contact_text: أسئلة، أو تصحيحات، أو أنك بنيت واحدة مثلها بنفسك.
+review_text: قيّم برطمانًا
+footer_links: [معك برطمان؟ أخبرني كيف كان](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [الخصوصية](privacy.html) · [الشروط](terms.html)
+follow_text: تابع الوحش 3
 ---
 ::: header.cover
 ![الدفعة الأولى في أغسطس، وقد قاربت النهاية. وعلى يوتيوب [فيلم مدته 30 ثانية](https://www.youtube.com/watch?v=UG-S1qJc5ig) عنها.](images/ghee.jpg "قدر فولاذي فيه سمن جاهز، كهرماني غامق صاف، وبقي قليل من الرغوة عند إحدى حافتيه"){.eager}

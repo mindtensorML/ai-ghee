@@ -21,6 +21,9 @@ nav_href: beasts-es.html
 main_id: parts
 credit: El esquema eléctrico lo dibujó el propio script de esquemas del sitio a partir de las piezas que se usaron de verdad, quitando las fotos de las piezas.
 contact_text: Preguntas, correcciones, o si tú también has construido uno.
+review_text: Opinar sobre un bote
+footer_links: [¿Tienes un bote? Cuéntame qué tal](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacidad](privacy.html) · [Condiciones](terms.html)
+follow_text: Seguir a Beast 3
 ---
 
 ::: div.opening

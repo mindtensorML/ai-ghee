@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: रसोई वाली तस्वीरें उसी जगह की हैं जहाँ यह सब हुआ, अगस्त से नवंबर 2026 तक। बाकी तस्वीरें नेपाल और हिमालय की हैं। बर्तन वाले कैमरे के फ़्रेम, टाइम लैप्स और आख़िरी दो चार्ट 22 नवंबर के हैं। हर चार्ट लॉग में दर्ज रीडिंग से ही खींचा गया है।
 contact_text: सवाल, सुधार, या आपने भी ऐसा कुछ बनाया हो तो।
+review_text: जार की समीक्षा करें
+footer_links: [हाथ में जार है? बताइए कैसा लगा](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [शर्तें](terms.html)
+follow_text: बीस्ट 3 को फ़ॉलो करें
 ---
 ::: header.cover
 ![अगस्त का पहला बैच, लगभग तैयार। इसकी [30 सेकंड की एक फ़िल्म](https://www.youtube.com/watch?v=UG-S1qJc5ig) यूट्यूब पर है।](images/ghee.jpg "तैयार घी से भरा स्टील का बर्तन, गहरा साफ़ सुनहरा, एक किनारे पर थोड़ा झाग बचा हुआ"){.eager}

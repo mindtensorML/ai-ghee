@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Fotoğraflar mutfaktan. Yayık, tereyağı ve yayık videosu 21 Kasım 2026'da, ocak ve kızarmanın hızlandırılmış videosu 22 Kasım'da çekildi. Kavanoz Eylül'deki ikinci partiden. İki grafik de Beast 2'nin kayıtlarından çizildi. O kayıtlar sitenin yanında GitHub'da duruyor.
 contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız.
+review_text: Kavanozu değerlendir
+footer_links: [Elinizde bir kavanoz mu var? Nasıl olduğunu anlatın](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Gizlilik](privacy.html) · [Koşullar](terms.html)
+follow_text: Beast 3'ü takip et
 ---
 
 ::: section.how aria-labelledby=h-how

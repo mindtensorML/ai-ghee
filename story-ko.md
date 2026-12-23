@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: 주방 사진은 모두 이 일이 실제로 있었던 곳에서 2026년 8월부터 11월 사이에 찍었다. 나머지 사진은 네팔과 히말라야에서 찍은 것이다. 냄비 카메라 프레임과 타임랩스, 마지막 두 그래프는 11월 22일의 것이다. 그래프는 모두 기록된 로그를 그대로 그렸다.
 contact_text: 질문, 정정, 또는 직접 이런 걸 만들어 봤다는 이야기.
+review_text: 병 후기 남기기
+footer_links: [병을 들고 계신가요? 어땠는지 알려 주세요](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [개인정보](privacy.html) · [약관](terms.html)
+follow_text: Beast 3 팔로우
 ---
 ::: header.cover
 ![8월에 만든 첫 배치, 거의 다 됐을 때. 이 과정을 담은 [30초 영상](https://www.youtube.com/watch?v=UG-S1qJc5ig)이 YouTube에 있다.](images/ghee.jpg "완성된 기가 담긴 스테인리스 냄비. 깊고 맑은 호박색이고 한쪽 가장자리에 거품이 조금 남아 있다"){.eager}

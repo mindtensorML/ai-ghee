@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Фотографії зроблені на кухні. Збивання, масло і відео збивання зняті 21 листопада 2026 року, плита і таймлапс рум’янення 22 листопада, а банка походить з другої партії у вересні. Обидва графіки побудовані за логами Beast 2, які лежать на GitHub разом із сайтом.
 contact_text: Питання, виправлення, або ви теж зібрали щось подібне.
+review_text: Оцінити банку
+footer_links: [Тримаєте банку? Розкажіть, як вам](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Конфіденційність](privacy.html) · [Умови](terms.html)
+follow_text: Стежити за Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

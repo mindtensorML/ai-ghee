@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Ang mga larawan sa kusina ay mula sa mismong pinangyarihan ng lahat ng ito, Agosto hanggang Nobyembre 2026. Ang iba ay mula sa Nepal at sa Himalaya. Ang mga frame ng kamera sa kaldero, ang time-lapse at ang huling dalawang chart ay mula 22 Nobyembre. Bawat chart ay iginuhit mula sa mga log ayon sa pagkakatala.
 contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
+review_text: Mag-review ng garapon
+footer_links: [May hawak kang garapon? Sabihin mo kung kumusta](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacy](privacy.html) · [Mga Tuntunin](terms.html)
+follow_text: Sundan ang Beast 3
 ---
 ::: header.cover
 ![Ang unang batch noong Agosto, halos tapos na. May [30 segundong video](https://www.youtube.com/watch?v=UG-S1qJc5ig) nito sa YouTube.](images/ghee.jpg "Isang kalderong stainless ng tapos nang ghee, malalim at malinaw na ambar, may kaunting bulang natira sa isang gilid"){.eager}

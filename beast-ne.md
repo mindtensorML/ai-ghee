@@ -21,6 +21,9 @@ nav_href: beasts-ne.html
 main_id: parts
 credit: वायरिङको चित्र साइटकै स्किम्याटिक स्क्रिप्टले साँच्चै प्रयोग भएका पार्ट्सबाट कोरेको हो, पार्ट्सका तस्बिर हटाएर।
 contact_text: प्रश्न, सुधार, या तपाईंले पनि यस्तै एउटा बनाउनुभएको छ भने।
+review_text: सिसीको समीक्षा
+footer_links: [हातमा घ्यूको सिसी छ? कस्तो लाग्यो भन्नुहोस्](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [सर्तहरू](terms.html)
+follow_text: बिस्ट ३ लाई पछ्याउनुहोस्
 ---
 
 ::: div.opening

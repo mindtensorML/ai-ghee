@@ -21,6 +21,9 @@ nav_href: beasts-rw.html
 main_id: parts
 credit: Igishushanyo cy'insinga cyakozwe na script y'uru rubuga ubwayo, gihereye ku bice byakoreshejwe koko, amafoto y'ibice akurwamo.
 contact_text: Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi.
+review_text: Tanga igitekerezo ku icupa
+footer_links: [Ufite icupa? Mbwira uko ryari rimeze](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Ibanga](privacy.html) · [Amabwiriza](terms.html)
+follow_text: Kurikira Beast 3
 ---
 
 ::: div.opening

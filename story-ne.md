@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: भान्साका तस्बिरहरू त्यहीँका हुन् जहाँ यो सबै भयो, अगस्टदेखि नोभेम्बर २०२६ सम्म। बाँकी तस्बिर नेपाल र हिमालका हुन्। भाँडोमाथिको क्यामेराका फ्रेम, टाइम-ल्याप्स र अन्तिम दुई चार्ट २२ नोभेम्बरका हुन्। हरेक चार्ट लगमा जस्तो रेकर्ड भयो त्यस्तै कोरिएको हो।
 contact_text: प्रश्न, सुधार, या तपाईंले पनि यस्तै एउटा बनाउनुभएको छ भने।
+review_text: सिसीको समीक्षा
+footer_links: [हातमा घ्यूको सिसी छ? कस्तो लाग्यो भन्नुहोस्](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [सर्तहरू](terms.html)
+follow_text: बिस्ट ३ लाई पछ्याउनुहोस्
 ---
 ::: header.cover
 ![अगस्टको पहिलो ब्याच, झन्डै तयार। यसको [३० सेकेन्डको फिल्म](https://www.youtube.com/watch?v=UG-S1qJc5ig) युट्युबमा छ।](images/ghee.jpg "स्टिलको भाँडोमा तयार भएको घ्यू, गाढा र सङ्लो सुनौलो, एक छेउमा अलिकति फिँज बाँकी"){.eager}

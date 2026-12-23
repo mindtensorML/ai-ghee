@@ -21,6 +21,9 @@ nav_href: beasts-de.html
 main_id: parts
 credit: Die Verdrahtungszeichnung hat das Schaltplan-Skript der Website aus den tatsächlich verbauten Teilen erstellt, ohne die Fotos der Teile.
 contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
+review_text: Glas bewerten
+footer_links: [Sie haben ein Glas? Sagen Sie mir, wie es war](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Datenschutz](privacy.html) · [Nutzungsbedingungen](terms.html)
+follow_text: Beast 3 folgen
 ---
 
 ::: div.opening

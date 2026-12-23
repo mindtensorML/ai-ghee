@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Les photos ont été prises dans la cuisine. La baratte, le beurre et la vidéo du barattage datent du 21 novembre 2026, le fourneau et la vidéo du brunissement en accéléré du 22 novembre, et le bocal de la deuxième fournée, en septembre. Les deux graphiques sont tracés à partir des logs de Beast 2, publiés sur GitHub avec le site.
 contact_text: Des questions, des corrections, ou vous en avez construit un vous aussi.
+review_text: Donner un avis
+footer_links: [Vous avez un bocal ? Dites-moi comment il était](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Confidentialité](privacy.html) · [Conditions](terms.html)
+follow_text: Suivre Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

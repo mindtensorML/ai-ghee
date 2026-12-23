@@ -21,6 +21,9 @@ nav_href: beasts-bn.html
 main_id: parts
 credit: ওয়্যারিংয়ের ছবিটা এঁকেছে সাইটের নিজের স্কিম্যাটিক স্ক্রিপ্ট, আসলে যে যন্ত্রাংশগুলো ব্যবহার হয়েছিল সেগুলো থেকে। যন্ত্রাংশের ছবিগুলো তাতে বাদ দেওয়া হয়েছে।
 contact_text: প্রশ্ন, সংশোধন, বা আপনিও এমন একটা বানিয়ে থাকলে।
+review_text: জারের মতামত দিন
+footer_links: [হাতে একটা জার? কেমন লাগল জানান](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [গোপনীয়তা](privacy.html) · [শর্তাবলি](terms.html)
+follow_text: বিস্ট 3-কে ফলো করুন
 ---
 
 ::: div.opening

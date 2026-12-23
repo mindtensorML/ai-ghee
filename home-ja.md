@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: 写真はすべて台所で撮ったもの。撹拌、バター、撹拌の動画は2026年11月21日、コンロと色づけのタイムラプスは11月22日、瓶は9月の二回目の分。グラフは二つとも Beast 2 のログから描いた。ログはサイトと一緒に GitHub に置いてある。
 contact_text: 質問、間違いの指摘、あるいは自分でも作ってみたという話。
+review_text: 瓶のレビュー
+footer_links: [瓶をお持ちですか？感想を聞かせてください](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [プライバシー](privacy.html) · [利用規約](terms.html)
+follow_text: Beast 3 をフォロー
 ---
 
 ::: section.how aria-labelledby=h-how

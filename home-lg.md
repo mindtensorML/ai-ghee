@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Ebifaananyi byakubibwa mu ffumbiro. Eky'okusunda, eky'omuzigo omubisi ne vidiyo y'okusunda bya nga 21 Novemba 2026, ekya sitoovu ne vidiyo eyanguyiddwa ey'okufuuka bbulawuni bya nga 22 Novemba, ate eky'eccupa kya mulundi ogwokubiri mu Sebutemba. Chart zombi zaakubibwa okuva mu log za Beast 2, eziri ku GitHub awamu n'omukutu guno.
 contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga kino.
+review_text: Wa endowooza ku ccupa
+footer_links: [Olina eccupa? Mbuulira bwe gyali](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Ebyekyama](privacy.html) · [Obukwakkulizo](terms.html)
+follow_text: Goberera Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

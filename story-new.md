@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: भुतूया किपात थ्व फुक्क जूगु थासय् हे कयागु खः, अगस्टनिसें नोभेम्बर २०२६ तक। मेगु किपात नेपाल व हिमालयया खः। थलया किपासायागु फ्रेम, टाइम-ल्याप्स व लिपांगु निगू चार्ट २२ नोभेम्बरया खः। फुक्क चार्ट लगय् च्वयातःगु थें हे च्वयागु खः।
 contact_text: न्ह्यसः, गल्ती क्यनेगु, वा छिं नं थथे छगू दय्कागु दु धाःसा।
+review_text: सिसीया समीक्षा
+footer_links: [ल्हातय् सिसी दु? गथे जुल धयादिसँ](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [सर्तत](terms.html)
+follow_text: बिस्ट 3 यात लिउ वनादिसँ
 ---
 ::: header.cover
 ![न्हापांगु ब्याच, अगस्टय्, क्वचाये त्यंगु। थ्वया [३० सेकेन्डया फिल्म](https://www.youtube.com/watch?v=UG-S1qJc5ig) युट्युबय् दु।](images/ghee.jpg "क्वचायेधुंकूगु घ्यःया स्टिलया थल, तसकं लुँम्हासु व यचुगु, छखे भचा पीजा ल्यंगु"){.eager}

@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: ছবিগুলো রান্নাঘরের। মন্থন, মাখন আর মন্থনের ক্লিপ 21 নভেম্বর 2026-এর, চুলা আর বাদামি করার টাইম-ল্যাপস 22 নভেম্বরের, আর জারটা সেপ্টেম্বরের দ্বিতীয় ব্যাচের। দুটো চার্টই বিস্ট 2-এর লগ থেকে আঁকা, আর সেই লগ সাইটের সঙ্গেই গিটহাবে রাখা আছে।
 contact_text: প্রশ্ন, সংশোধন, বা আপনিও এমন একটা বানিয়ে থাকলে।
+review_text: জারের মতামত দিন
+footer_links: [হাতে একটা জার? কেমন লাগল জানান](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [গোপনীয়তা](privacy.html) · [শর্তাবলি](terms.html)
+follow_text: বিস্ট 3-কে ফলো করুন
 ---
 
 ::: section.how aria-labelledby=h-how

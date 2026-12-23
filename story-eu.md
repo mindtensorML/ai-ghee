@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Sukaldeko argazkiak hau guztia gertatu zen tokikoak dira, 2026ko abuztutik azarora. Besteak Nepalekoak eta Himalaiakoak dira. Lapikoko kameraren irudiak, bideo bizkortua eta azken bi grafikoak azaroaren 22koak dira. Grafiko guztiak erregistroetatik marraztuta daude, jaso ziren bezala.
 contact_text: Galderak, zuzenketak, edo zuk zeuk horrelako bat eraiki duzu.
+review_text: Baloratu potoa
+footer_links: [Potoa duzu eskuan? Esadazu nolakoa zen](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Pribatutasuna](privacy.html) · [Baldintzak](terms.html)
+follow_text: Jarraitu Beast 3
 ---
 ::: header.cover
 ![Lehen sorta abuztuan, ia eginda. YouTuben haren [30 segundoko film bat](https://www.youtube.com/watch?v=UG-S1qJc5ig) dago.](images/ghee.jpg "Ghee egindako altzairuzko lapikoa, anbar kolore sakon eta garbikoa, apar pixka bat ertz batean"){.eager}

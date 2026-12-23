@@ -21,6 +21,9 @@ nav_href: beasts-fil.html
 main_id: parts
 credit: Ang wiring diagram ay iginuhit ng sariling schematic script ng site mula sa mga piyesang talagang ginamit, at inalis dito ang mga larawan ng mga piyesa.
 contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
+review_text: Mag-review ng garapon
+footer_links: [May hawak kang garapon? Sabihin mo kung kumusta](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacy](privacy.html) · [Mga Tuntunin](terms.html)
+follow_text: Sundan ang Beast 3
 ---
 
 ::: div.opening

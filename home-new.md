@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: किपात भुतूया खः। थायेगु, मख्खन व थायेगु क्लिप २१ नोभेम्बर २०२६ या खः, हटप्लेट व सियु जुइगु टाइम-ल्याप्स २२ नोभेम्बरया, अले सिसी सेप्टेम्बरया निगूगु ब्याचया। निगुलिं चार्ट बिस्ट 2 या लगं च्वयागु खः, व लग साइट नापं गिटहबय् दु।
 contact_text: न्ह्यसः, गल्ती क्यनेगु, वा छिं नं थथे छगू दय्कागु दु धाःसा।
+review_text: सिसीया समीक्षा
+footer_links: [ल्हातय् सिसी दु? गथे जुल धयादिसँ](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [सर्तत](terms.html)
+follow_text: बिस्ट 3 यात लिउ वनादिसँ
 ---
 ::: section.how aria-labelledby=h-how
 ::: div.how-text

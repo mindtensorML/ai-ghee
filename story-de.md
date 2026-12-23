@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Die Fotos aus der Küche stammen von dort, wo das alles passiert ist, August bis November 2026. Die übrigen sind aus Nepal und dem Himalaya. Die Bilder der Topfkamera, der Zeitraffer und die letzten beiden Diagramme sind vom 22. November. Jedes Diagramm ist aus den Logs gezeichnet, so wie sie aufgezeichnet wurden.
 contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
+review_text: Glas bewerten
+footer_links: [Sie haben ein Glas? Sagen Sie mir, wie es war](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Datenschutz](privacy.html) · [Nutzungsbedingungen](terms.html)
+follow_text: Beast 3 folgen
 ---
 ::: header.cover
 ![Die erste Charge im August, fast fertig. Auf YouTube gibt es einen [Film von 30 Sekunden](https://www.youtube.com/watch?v=UG-S1qJc5ig) davon.](images/ghee.jpg "Ein Stahltopf mit fertigem Ghee, tief und klar bernsteinfarben, mit etwas Schaum an einem Rand"){.eager}

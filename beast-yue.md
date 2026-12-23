@@ -21,6 +21,9 @@ nav_href: beasts-yue.html
 main_id: parts
 credit: 接線圖係由本網站自己嘅電路圖 script 按實際用咗嘅零件畫出嚟，零件嘅相就拎走咗。
 contact_text: 有問題，有錯要指正，或者你自己都砌過一部。
+review_text: 評下呢樽
+footer_links: [手上有樽？話我知點樣](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [私隱](privacy.html) · [條款](terms.html)
+follow_text: 追蹤 Beast 3
 ---
 
 ::: div.opening

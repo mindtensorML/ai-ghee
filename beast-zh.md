@@ -21,6 +21,9 @@ nav_href: beasts-zh.html
 main_id: parts
 credit: 这张接线图由网站自己的电路图脚本根据实际用到的零件画出，零件的照片已经去掉。
 contact_text: 有问题，有指正，或者你自己也做了一台。
+review_text: 评价一罐
+footer_links: [手里有一罐？告诉我味道如何](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [隐私](privacy.html) · [条款](terms.html)
+follow_text: 关注 Beast 3
 ---
 
 ::: div.opening

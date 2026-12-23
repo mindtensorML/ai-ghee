@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: 사진은 모두 주방에서 찍었습니다. 교반 장면과 버터, 교반 영상은 2026년 11월 21일, 레인지와 갈변 타임랩스는 11월 22일에 찍었고, 병은 9월에 만든 두 번째 배치입니다. 두 그래프 모두 Beast 2의 로그를 그대로 그렸습니다. 로그는 사이트와 함께 GitHub에 있습니다.
 contact_text: 질문, 정정, 또는 직접 이런 걸 만들어 봤다는 이야기.
+review_text: 병 후기 남기기
+footer_links: [병을 들고 계신가요? 어땠는지 알려 주세요](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [개인정보](privacy.html) · [약관](terms.html)
+follow_text: Beast 3 팔로우
 ---
 
 ::: section.how aria-labelledby=h-how

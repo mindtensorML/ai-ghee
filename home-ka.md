@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: ფოტოები სამზარეულოშია გადაღებული. მიქსერი, კარაქი და დღვების ვიდეო 2026 წლის 21 ნოემბრისაა, ქურა და შეყავისფრების დაჩქარებული ვიდეო 22 ნოემბრის, ქილა კი სექტემბრის, მეორე პარტიიდან. ორივე გრაფიკი Beast 2-ის ჩანაწერებიდანაა აგებული. ჩანაწერები საიტთან ერთად GitHub-ზე დევს.
 contact_text: კითხვები, შესწორებები, ან თუ თქვენც ააწყვეთ ასეთი რამ.
+review_text: შეაფასეთ ქილა
+footer_links: [ქილა გაქვთ? მითხარით, როგორი იყო](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [კონფიდენციალურობა](privacy.html) · [პირობები](terms.html)
+follow_text: გამოიწერეთ Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

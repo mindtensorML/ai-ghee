@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: 台所の写真はすべて、2026年8月から11月にかけてこの話が起きた場所で撮ったもの。ほかはネパールとヒマラヤの写真。鍋カメラのコマ、タイムラプス、最後の二つのグラフは11月22日のもの。グラフはどれも、記録したログをそのまま描いている。
 contact_text: 質問、間違いの指摘、あるいは自分でも作ってみたという話。
+review_text: 瓶のレビュー
+footer_links: [瓶をお持ちですか？感想を聞かせてください](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [プライバシー](privacy.html) · [利用規約](terms.html)
+follow_text: Beast 3 をフォロー
 ---
 ::: header.cover
 ![8月の最初の分、ほぼできあがったところ。YouTube にこの[30秒の動画](https://www.youtube.com/watch?v=UG-S1qJc5ig)がある。](images/ghee.jpg "できあがったギーのステンレス鍋。深く澄んだ琥珀色で、片側に少し泡が残っている"){.eager}

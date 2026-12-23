@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: 廚房啲相全部喺呢一切發生嘅地方影，2026 年 8 月至 11 月。其餘嘅喺尼泊爾同喜馬拉雅山影。鍋上鏡頭嘅畫面、縮時片同最後兩幅圖係 11 月 22 日嘅。每幅圖都係照紀錄原樣畫出嚟。
 contact_text: 有問題，有錯要指正，或者你自己都砌過一部。
+review_text: 評下呢樽
+footer_links: [手上有樽？話我知點樣](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [私隱](privacy.html) · [條款](terms.html)
+follow_text: 追蹤 Beast 3
 ---
 ::: header.cover
 ![8 月第一批，就快煮好。YouTube 上面有段佢嘅 [30 秒短片](https://www.youtube.com/watch?v=UG-S1qJc5ig)。](images/ghee.jpg "一個鋼鍋裝住做好嘅印度酥油，深而清嘅琥珀色，一邊仲剩少少泡"){.eager}

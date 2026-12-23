@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Las fotos de la cocina son del sitio donde pasó todo esto, de agosto a noviembre de 2026. Las demás son de Nepal y del Himalaya. Los fotogramas de la cámara de la olla, el timelapse y los dos últimos gráficos son del 22 de noviembre. Todos los gráficos están dibujados a partir de los registros tal como se grabaron.
 contact_text: Preguntas, correcciones, o si tú también has construido uno.
+review_text: Opinar sobre un bote
+footer_links: [¿Tienes un bote? Cuéntame qué tal](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacidad](privacy.html) · [Condiciones](terms.html)
+follow_text: Seguir a Beast 3
 ---
 ::: header.cover
 ![La primera tanda, en agosto, casi lista. Hay un [vídeo de 30 segundos](https://www.youtube.com/watch?v=UG-S1qJc5ig) en YouTube.](images/ghee.jpg "Una olla de acero con ghee terminado, de un ámbar intenso y limpio, con un poco de espuma en un borde"){.eager}

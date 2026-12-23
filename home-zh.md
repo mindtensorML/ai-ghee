@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: 照片都拍于厨房。搅奶油、黄油和那段搅拌短片拍于 2026 年 11 月 21 日，灶台和变褐的延时视频拍于 11 月 22 日，那罐酥油来自 9 月的第二批。两张图都按 Beast 2 的日志画出，日志和网站一起放在 GitHub 上。
 contact_text: 有问题，有指正，或者你自己也做了一台。
+review_text: 评价一罐
+footer_links: [手里有一罐？告诉我味道如何](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [隐私](privacy.html) · [条款](terms.html)
+follow_text: 关注 Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

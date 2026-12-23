@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: तस्बिरहरू भान्साकै हुन्। मथाइ, नौनी र मथाइको क्लिप २१ नोभेम्बर २०२६ का हुन्, चुलो र खैरिँदै गरेको टाइम-ल्याप्स २२ नोभेम्बरका, र सिसी सेप्टेम्बरको दोस्रो ब्याचको। दुवै चार्ट बिस्ट २ का लगबाट कोरिएका हुन्, र ती लग यो साइटसँगै GitHub मा छन्।
 contact_text: प्रश्न, सुधार, या तपाईंले पनि यस्तै एउटा बनाउनुभएको छ भने।
+review_text: सिसीको समीक्षा
+footer_links: [हातमा घ्यूको सिसी छ? कस्तो लाग्यो भन्नुहोस्](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [गोपनीयता](privacy.html) · [सर्तहरू](terms.html)
+follow_text: बिस्ट ३ लाई पछ्याउनुहोस्
 ---
 
 ::: section.how aria-labelledby=h-how

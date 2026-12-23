@@ -583,15 +583,15 @@ def render_nav(meta):
     # embed, 1.4 screens down, which nobody holding a jar was ever going to
     # find. Measured: the footer alone put it 18.8 screens down.
     #
-    # The label stays English on all twenty one languages, exactly as the
-    # footer links do, because the form behind it is English only. Translating
-    # the label would promise a form in the reader's language that they are
-    # not going to get, which is worse than an honest English word. `lang`
-    # says so out loud so a screen reader does not read it in the wrong voice.
+    # Q47 step 8, 23 Dec 2026. The label was English on every language from
+    # 20 Oct, because the form behind it is English only. The ED's order now
+    # is that it reads in the page's language. A page that sets its own
+    # `review_text` gets it in its own voice. The site.md default is English
+    # and keeps `lang="en"` so a screen reader does not read it wrongly.
     if meta.get("review_text"):
         links.append(
             f'<a class="page want" href="{html.escape(meta.get("review_href", ""), quote=True)}"'
-            f' lang="en">{html.escape(meta["review_text"])}</a>')
+            f'{en_attr("review_text")}>{html.escape(meta["review_text"])}</a>')
 
     switcher = render_switcher(meta)
     if switcher:
@@ -673,8 +673,11 @@ def render_footer(meta):
         # These two labels stay English on every page, because the pages
         # they lead to are English only. Saying so is what stops a Japanese or
         # an Arabic screen reader pronouncing them in its own voice.
+        # Q47 step 8. A page that sets its own `footer_links` has the labels
+        # in its own language. The pages and the form behind them are still
+        # English, so hreflang stays and only `lang` goes.
         legal = inline(meta["footer_links"]).replace(
-            "<a href=", '<a lang="en" hreflang="en" href=')
+            "<a href=", f'<a{en_attr("footer_links")} hreflang="en" href=')
         lines.append(f'  <p class="legal">{legal}</p>')
     return "\n".join(lines)
 
@@ -1036,7 +1039,7 @@ def render_nav_v3(meta):
                      f'{html.escape(meta["follow_text"])}</a>')
     if meta.get("nav_review") and meta.get("review_text"):
         links.append(f'<a class="want" href="{html.escape(meta["nav_review"], quote=True)}"'
-                     f' lang="en">{html.escape(meta["review_text"])}</a>')
+                     f'{en_attr("review_text")}>{html.escape(meta["review_text"])}</a>')
     switcher = render_switcher(meta)
     if switcher:
         links.append(switcher)
@@ -1045,10 +1048,21 @@ def render_nav_v3(meta):
             f"{mark}</a>{nav}")
 
 
+def en_attr(key):
+    """` lang="en"` for a string that came from site.md, nothing for one the
+    page set itself (Q47 step 8, site wide strings per language)."""
+    return "" if key in OWN_KEYS else ' lang="en"'
+
+
+OWN_KEYS = set()
+
+
 def build(md_path, template, site=None):
     meta, body = split_front_matter(open(md_path, encoding="utf-8").read())
     if meta is None or "output" not in meta:
         return None
+    OWN_KEYS.clear()
+    OWN_KEYS.update(k for k in meta if meta.get("lang", "en") != "en")
     meta = {**(site or {}), **meta}
     meta.setdefault("lang", "en")
     meta.setdefault("dir", direction(meta["lang"]))

@@ -21,6 +21,9 @@ nav_href: beasts-ko.html
 main_id: parts
 credit: 배선도는 실제로 쓴 부품을 바탕으로 이 사이트의 회로도 스크립트가 그렸고, 부품 그림은 뺐다.
 contact_text: 질문, 정정, 또는 직접 이런 걸 만들어 봤다는 이야기.
+review_text: 병 후기 남기기
+footer_links: [병을 들고 계신가요? 어땠는지 알려 주세요](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [개인정보](privacy.html) · [약관](terms.html)
+follow_text: Beast 3 팔로우
 ---
 
 ::: div.opening

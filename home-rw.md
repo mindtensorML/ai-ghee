@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Amafoto yafatiwe mu gikoni. Ifoto yo gucunda, iy'amavuta n'agace ka videwo ko gucunda ni ibyo ku wa 21 Ugushyingo 2026. Iya réchaud na videwo yihuta yo guhindura ikigina ni ibyo ku wa 22 Ugushyingo. Icupa ni iryo mu gikorwa cya kabiri, muri Nzeri. Ibishushanyo byombi byakuwe mu log za Beast 2, ziri kuri GitHub hamwe n'urubuga.
 contact_text: Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi.
+review_text: Tanga igitekerezo ku icupa
+footer_links: [Ufite icupa? Mbwira uko ryari rimeze](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Ibanga](privacy.html) · [Amabwiriza](terms.html)
+follow_text: Kurikira Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

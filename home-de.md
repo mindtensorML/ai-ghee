@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Die Fotos stammen aus der Küche. Das Buttern, die Butter und der kurze Film vom Buttern sind vom 21. November 2026, der Herd und der Zeitraffer vom Bräunen vom 22. November, das Glas von der zweiten Charge im September. Beide Diagramme sind aus den Logs von Beast 2 gezeichnet, die zusammen mit der Website auf GitHub liegen.
 contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
+review_text: Glas bewerten
+footer_links: [Sie haben ein Glas? Sagen Sie mir, wie es war](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Datenschutz](privacy.html) · [Nutzungsbedingungen](terms.html)
+follow_text: Beast 3 folgen
 ---
 
 ::: section.how aria-labelledby=h-how

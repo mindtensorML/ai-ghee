@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: রান্নাঘরের ছবিগুলো সেই জায়গার, যেখানে এর সবকিছু ঘটেছে, 2026 সালের আগস্ট থেকে নভেম্বরের মধ্যে। বাকি ছবিগুলো নেপাল আর হিমালয়ের। হাঁড়ির ক্যামেরার ফ্রেম, টাইম-ল্যাপস আর শেষের দুটো চার্ট 22 নভেম্বরের। প্রতিটা চার্ট লগে যেমন রেকর্ড হয়েছিল ঠিক তেমন করে আঁকা।
 contact_text: প্রশ্ন, সংশোধন, বা আপনিও এমন একটা বানিয়ে থাকলে।
+review_text: জারের মতামত দিন
+footer_links: [হাতে একটা জার? কেমন লাগল জানান](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [গোপনীয়তা](privacy.html) · [শর্তাবলি](terms.html)
+follow_text: বিস্ট 3-কে ফলো করুন
 ---
 ::: header.cover
 ![আগস্টের প্রথম ব্যাচ, প্রায় তৈরি। ইউটিউবে এর একটা [30 সেকেন্ডের ভিডিও](https://www.youtube.com/watch?v=UG-S1qJc5ig) আছে।](images/ghee.jpg "তৈরি ঘিয়ের একটা স্টিলের হাঁড়ি, গাঢ় স্বচ্ছ সোনালি, এক কিনারায় অল্প ফেনা রয়ে গেছে"){.eager}

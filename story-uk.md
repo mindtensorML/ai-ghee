@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Фотографії з кухні зроблені там, де все це відбувалося, з серпня по листопад 2026 року. Решта походить з Непалу і Гімалаїв. Кадри з камери над каструлею, таймлапс і два останні графіки зняті 22 листопада. Кожен графік побудовано за логами саме так, як їх записано.
 contact_text: Питання, виправлення, або ви теж зібрали щось подібне.
+review_text: Оцінити банку
+footer_links: [Тримаєте банку? Розкажіть, як вам](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Конфіденційність](privacy.html) · [Умови](terms.html)
+follow_text: Стежити за Beast 3
 ---
 ::: header.cover
 ![Перша партія в серпні, майже готова. На YouTube є [30-секундне відео](https://www.youtube.com/watch?v=UG-S1qJc5ig) про неї.](images/ghee.jpg "Сталева каструля готового гхі, глибокий прозорий бурштин, з одного краю ще трохи піни"){.eager}

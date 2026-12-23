@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Las fotos son de la cocina. La batidora, la mantequilla y el clip del batido son del 21 de noviembre de 2026, la placa y el timelapse del tostado son del 22 de noviembre, y el bote es de la segunda tanda, la de septiembre. Los dos gráficos salen de los registros de Beast 2, que están en GitHub junto con la web.
 contact_text: Preguntas, correcciones, o si tú también has construido uno.
+review_text: Opinar sobre un bote
+footer_links: [¿Tienes un bote? Cuéntame qué tal](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacidad](privacy.html) · [Condiciones](terms.html)
+follow_text: Seguir a Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

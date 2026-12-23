@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: 厨房里的照片都拍于发生这一切的地方，时间是 2026 年 8 月到 11 月。其余的照片来自尼泊尔和喜马拉雅。锅上摄像头拍的画面、延时视频和最后两张图来自 11 月 22 日。每张图都按日志原样画出。
 contact_text: 有问题，有指正，或者你自己也做了一台。
+review_text: 评价一罐
+footer_links: [手里有一罐？告诉我味道如何](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [隐私](privacy.html) · [条款](terms.html)
+follow_text: 关注 Beast 3
 ---
 ::: header.cover
 ![第一批，8 月，快熬好了。YouTube 上有一段 [30 秒的短片](https://www.youtube.com/watch?v=UG-S1qJc5ig)。](images/ghee.jpg "一只钢锅里装着做好的酥油，深而清亮的琥珀色，一边留着一点泡沫"){.eager}

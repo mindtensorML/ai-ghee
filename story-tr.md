@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: Mutfak fotoğrafları, bütün bunların yaşandığı yerde Ağustos ile Kasım 2026 arasında çekildi. Diğerleri Nepal'den ve Himalayalar'dan. Tencere kamerasının kareleri, hızlandırılmış video ve son iki grafik 22 Kasım'dan. Her grafik kayıtlardan, kaydedildiği haliyle çizildi.
 contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız.
+review_text: Kavanozu değerlendir
+footer_links: [Elinizde bir kavanoz mu var? Nasıl olduğunu anlatın](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Gizlilik](privacy.html) · [Koşullar](terms.html)
+follow_text: Beast 3'ü takip et
 ---
 ::: header.cover
 ![Ağustos'taki ilk parti, bitmek üzere. YouTube'da bunun [30 saniyelik bir filmi](https://www.youtube.com/watch?v=UG-S1qJc5ig) var.](images/ghee.jpg "Bitmiş ghee dolu çelik bir tencere, koyu ve berrak kehribar rengi, bir kenarında biraz köpük kalmış"){.eager}

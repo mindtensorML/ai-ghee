@@ -23,6 +23,9 @@ nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep
 main_id: made
 credit: Mula sa kusina ang mga larawan. Ang pagbati, ang mantekilya at ang maikling video ng pagbati ay mula 21 Nobyembre 2026, ang kalan at ang time-lapse ng pagkakayumanggi ay mula 22 Nobyembre, at ang garapon ay mula sa ikalawang batch noong Setyembre. Parehong iginuhit ang dalawang chart mula sa mga log ng Beast 2, na nasa GitHub kasama ng site.
 contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
+review_text: Mag-review ng garapon
+footer_links: [May hawak kang garapon? Sabihin mo kung kumusta](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [Privacy](privacy.html) · [Mga Tuntunin](terms.html)
+follow_text: Sundan ang Beast 3
 ---
 
 ::: section.how aria-labelledby=h-how

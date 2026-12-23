@@ -22,6 +22,9 @@ main_id: story
 extra_stylesheet: beasts.css
 credit: სამზარეულოს ფოტოები იქაა გადაღებული, სადაც ეს ყველაფერი მოხდა, 2026 წლის აგვისტოდან ნოემბრამდე. დანარჩენი ნეპალსა და ჰიმალაიშია გადაღებული. ქვაბის კამერის კადრები, დაჩქარებული ვიდეო და ბოლო ორი გრაფიკი 22 ნოემბრისაა. ყველა გრაფიკი ჩანაწერებიდანაა აგებული, ზუსტად ისე, როგორც ჩაიწერა.
 contact_text: კითხვები, შესწორებები, ან თუ თქვენც ააწყვეთ ასეთი რამ.
+review_text: შეაფასეთ ქილა
+footer_links: [ქილა გაქვთ? მითხარით, როგორი იყო](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1) · [კონფიდენციალურობა](privacy.html) · [პირობები](terms.html)
+follow_text: გამოიწერეთ Beast 3
 ---
 ::: header.cover
 ![პირველი პარტია აგვისტოში, თითქმის მზად. YouTube-ზე მისი [30 წამიანი ფილმი](https://www.youtube.com/watch?v=UG-S1qJc5ig) დევს.](images/ghee.jpg "ფოლადის ქვაბი მზა ერბოთი, ღრმა გამჭვირვალე ქარვისფერი, ერთ კიდეზე ცოტა ქაფია დარჩენილი"){.eager}
