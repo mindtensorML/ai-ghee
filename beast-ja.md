@@ -17,7 +17,7 @@ locale: ja_JP
 lang_label: 言語
 mark: AIギー
 nav_text: この話
-nav_href: index-ja.html
+nav_href: beasts-ja.html
 main_id: parts
 credit: 配線図は、実際に使った部品をもとに、このサイト自身の回路図スクリプトが描いたもの。部品の写真は外してある。
 contact_text: 質問、間違いの指摘、あるいは自分でも作ってみたという話。
