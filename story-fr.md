@@ -1,5 +1,5 @@
 ---
-output: index-fr.html
+output: beasts-fr.html
 layout: v3
 title: La machine qui savait quand s'arrêter · Ghee IA
 description: J'ai grandi avec le ghee des villages sans jamais en avoir fait. En 2026, j'ai appris en posant mes questions à une IA, puis j'ai construit des machines qui prenaient chaque fois un peu plus la cuisine en main. Beast 1, Beast 1.5 et Beast 2, d'août à novembre 2026.
@@ -9,24 +9,31 @@ og_description: Une baratte à perceuse sur une planche à découper, puis deux 
 schema_image: images/ghee.jpg
 og_image: images/card-fr.jpg
 og_image_alt: La première machine à ghee, une perceuse serrée sur une planche en bois à côté d'une boîte d'électronique, avec les mots Fait par l'IA Ghee
-og_url: https://mindtensorml.github.io/ai-ghee/index-fr.html
+og_url: https://mindtensorml.github.io/ai-ghee/beasts-fr.html
 skip_text: Aller au récit
 lang: fr
-stem: index
+stem: beasts
 locale: fr_FR
 lang_label: Langue
 mark: Ghee IA
 nav_text: Pièces et câblage
 nav_href: beast-fr.html
 main_id: story
-credit: Les photos ont été prises dans la cuisine où tout s'est passé, d'août à novembre 2026. Les images de la caméra au-dessus de la casserole et le deuxième graphique datent du 22 novembre. Les deux graphiques sont tracés à partir des logs, tels qu'ils ont été enregistrés.
+extra_stylesheet: beasts.css
+credit: Les photos de cuisine ont été prises là où tout s'est passé, d'août à novembre 2026. Les autres viennent du Népal et de l'Himalaya. Les images de la caméra au-dessus de la casserole, la vidéo en accéléré et les deux derniers graphiques datent du 22 novembre. Chaque graphique est tracé à partir des logs, tels qu'ils ont été enregistrés.
 contact_text: Des questions, des corrections, ou vous en avez construit un vous aussi.
 ---
+::: header.cover
+![La première fournée, en août, presque terminée. Il y en a un [film de 30 secondes](https://www.youtube.com/watch?v=cHTi6nzLn_g) sur YouTube.](images/ghee.jpg "Une casserole en inox pleine de ghee terminé, d'un ambre profond et limpide, avec un reste de mousse sur un bord"){.eager}
+::: div.cover-title
+{.kicker} Beast 1, Beast 1.5 et Beast 2. D'août à novembre 2026.
+
+# La machine qui savait quand s'arrêter
+:::
+:::
 
 ::: div.opening
 ::: div.intro
-# La machine qui savait quand s'arrêter
-
 J'ai grandi avec le ghee des villages et je n'en avais jamais fait une seule fournée. En 2026, j'ai commencé à demander à une IA comment on s'y prend. Combien de temps faut-il laisser prendre le lait, et quel bruit fait la casserole vers la fin ? Chaque réponse amenait trois nouvelles questions. Puis j'ai posé celle que j'avais en tête depuis le début. Est-ce qu'elle pouvait faire la cuisine à ma place ?
 
 Voici ce qui en est sorti entre août et novembre. Trois machines ont été construites.
@@ -41,14 +48,48 @@ Si vous avez une question à son sujet, écrivez-moi à [aighee@proton.me](mailt
 :::
 :::
 
-![La première fournée, en août, presque terminée. Il y en a un [film de 30 secondes](https://www.youtube.com/watch?v=cHTi6nzLn_g) sur YouTube.](images/ghee.jpg "Une casserole en inox pleine de ghee terminé, d'un ambre profond et limpide, avec un reste de mousse sur un bord"){.full.crop-pan.eager}
+::: nav.beasts "aria-label=Les trois Beasts"
+::: a.card href=#h-b1
+![](images/beasts/beast1.jpg ""){.bare}
+### Beast 1 {#c-b1}
+
+Une perceuse sans fil sur une planche, qui sentait le beurre lâcher.
+
+{.when} À partir du 16 août 2026
+:::
+::: a.card href=#h-b15
+![](images/beasts/beast15.jpg ""){.bare}
+### Beast 1.5 {#c-b15}
+
+L'électronique dans un bocal transparent, à côté de la plaque et du robot.
+
+{.when} Du 28 octobre au 17 novembre 2026
+:::
+::: a.card href=#h-b2
+![](images/beasts/beast2.jpg ""){.bare}
+### Beast 2 {#c-b2}
+
+Les mêmes pièces, relogées dans un grand bac en plastique. Elle a baratté, puis elle a tenu les fourneaux.
+
+{.when} À partir du 17 novembre 2026
+:::
+:::
 
 ::: section.tradition aria-labelledby=h-old
+::: header.plate
+![Un village dans les collines du Népal. C'est une terre aussi verte qui nourrit les vaches.](images/village/terraces.jpg "Des maisons en pierre aux toits de tôle sur un versant vert, avec des rizières en terrasses qui descendent en contrebas"){.wide}
+::: div.plate-title
+## Ça commence par du yaourt, pas directement par de la crème {#h-old}
+:::
+:::
 ![La baratte entre dans le yaourt. Il ne s'est encore rien passé, et pendant une demi-heure environ il ne se passera pas grand-chose.](images/bilona.jpg "Une tête de baratte en bois à quatre bras posée dans une casserole de yaourt blanc et ferme"){.tall-photo}
 ::: div.text
-## Ça commence par du yaourt, pas directement par de la crème {#h-old}
-
 Le ghee que je connais venait des villages, dans des bocaux récupérés. Il était fait par des gens qui procèdent de la même façon depuis si longtemps que personne là-bas n'appelle ça une technique. Il n'a pas le goût de celui qu'on achète en boîte.
+
+::: div.village
+![D'où vient le lait. Un buffle à côté d'un tronc couché.](images/village/buffalo.jpg "Un buffle d'eau noir attaché sur une berge herbeuse à côté d'un tronc d'arbre tombé, avec un petit animal blanc couché sur le tronc")
+![Bhratang, dans le Manang. Pour moi, certains des meilleurs ghees semblent avoir le goût de ces montagnes.](images/village/river.jpg "Une rivière bleu pâle qui coule entre des pentes couvertes de pins, sous des montagnes grises et nues"){.wide}
+:::
 
 Le ghee industriel part le plus souvent de la crème. La méthode des villages commence un jour ou deux plus tôt. On fait bouillir le lait, on le laisse refroidir, puis on l'ensemence avec une cuillerée du yaourt de la fois précédente. En Inde, ce yaourt s'appelle dahi. Le mien, je l'ai laissé reposer deux jours sur le plan de travail. Ensuite on baratte toute la casserole de yaourt avec un batteur en bois jusqu'à ce que le beurre se sépare du babeurre, et c'est ce barattage que j'appelle bilona. Dans beaucoup de foyers, on met le beurre de côté pendant plusieurs jours avant de le faire fondre.[^1]
 
@@ -60,11 +101,17 @@ En ayurveda, le ghee s'appelle ghrita. La Charaka Samhita, l'un de ses textes cl
 
 Les textes préfèrent le ghee de vache. Ils traitent aussi le ghee conservé pendant des années comme un ingrédient à part, qui porte son propre nom, purana ghrita.[^4]
 
+![Une vache parée de guirlandes, dans un petit sanctuaire.](images/village/shrine.jpg "La statue peinte d'une vache, un tissu rouge sur le dos et une guirlande de fleurs au cou, dans un petit sanctuaire décoré de guirlandes brillantes"){.shrine}
+
 Il a aussi sa place dans le culte. Pendant les rites védiques, on le versait dans le feu sacré, et les textes anciens appellent le dieu du feu, Agni, « au visage de beurre ».[^5] S'il comptait autant, c'était en partie pour une raison pratique. L'ébullition chasse presque toute l'eau, si bien que dans la chaleur, sans réfrigérateur, le ghee se gardait bien plus longtemps que le beurre.[^6]
 
 ### Pourquoi il faut aller lentement {#h-slow}
 
-Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 110 à 120 °C, soit 230 à 248 °F, et c'est de là que vient le goût du ghee.[^6] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 2 avait pour consigne de compter, plus bas sur cette page.
+Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 110 à 120 °C, soit 230 à 248 °F, et c'est de là que vient le goût du ghee.[^6] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 2 avait pour consigne de compter, plus bas sur cette page.
+:::
+::: div.mirror "aria-label=Le brunissement, autrefois et avec Beast 2"
+![Le brunissement à l'ancienne, dans un grand kadhai en fer sur un feu de bois.](images/village/kadhai.jpg "Une femme remue avec une longue louche un large récipient en fer rempli d'un liquide blanc, posé sur un foyer en terre au-dessus d'un feu de bois, dans une cour ensoleillée")
+!loop[La même étape le 22 novembre, avec Beast 2 aux commandes de la chaleur. Toute sa cuisson, en onze secondes.](images/howmade/browning-timelapse "Vue plongeante dans la casserole de Beast 2 le 22 novembre. Le beurre fond, mousse en blanc, devient doré et limpide puis brunit, pendant qu'un agitateur rouge tourne à la surface" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Sources
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. La méthode des villages et la comparaison des saveurs.
@@ -75,6 +122,8 @@ Une fois l'eau évaporée, les particules de lait tombent au fond et commencent 
 - [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). La conservation et la température de brunissement.
 :::
 :::
+
+![L'Annapurna Sud et le Machhapuchhre, vus d'un village.](images/village/mountains.jpg "Des sommets enneigés au-dessus d'une longue crête bleue, avec les bâtiments bas d'un village au premier plan"){.full}
 
 ::: section.churn-made aria-labelledby=h-churn
 ::: div.text
@@ -89,20 +138,26 @@ Les barattes que je trouvais à acheter étaient collées avec quelque chose que
 :::
 
 ::: section.beast1 aria-labelledby=h-b1
+::: div.split
+![Beast 1 sur le plan de travail en août, avant de passer au-dessus de l'évier.](images/beast.jpg "Beast 1 sur un plan de travail de cuisine. Une perceuse serrée contre une planche en bois verticale, une boîte en plastique rouge et transparent remplie d'électronique, et un bouton d'arrêt d'urgence jaune"){.stick}
 ::: div.text
 {.dateline} Beast 1, 16 août 2026
 
 ## Une perceuse sans fil qui sentait le beurre lâcher {#h-b1}
 
-![Beast 1 sur le plan de travail en août, avant de passer au-dessus de l'évier.](images/beast.jpg "Beast 1 sur un plan de travail de cuisine. Une perceuse serrée contre une planche en bois verticale, une boîte en plastique rouge et transparent remplie d'électronique, et un bouton d'arrêt d'urgence jaune"){.fig-r}
-
 Beast 1, c'était une perceuse sans fil dans un serre-joint, boulonnée sur une planche à découper qui garde tout aligné au-dessus de la casserole. L'électronique habite dans une boîte alimentaire transparente, surtout pour que je puisse voir si quelque chose a pris feu. Il y a aussi un gros bouton d'arrêt jaune, parce que tout ce qui a un moteur devrait en avoir un.
 
 Un cuisinier arrête le barattage à l'oreille. Le bruit dans la casserole passe d'un remous à un claquement, et si on continue au-delà, on refouette le beurre dans le babeurre. Beast 1 n'avait ni oreille ni caméra. Pendant qu'elle barattait, la seule chose qu'elle pouvait sentir, c'était l'effort du moteur, en milliampères, mesuré par un Raspberry Pi.
 
-Je l'ai lancée à 9 h 27. Pendant les vingt premières minutes, le courant a oscillé entre 2300 et 3000 mA environ. Vers 9 h 47, la matière grasse a commencé à se rassembler et la perceuse a dû pousser dans quelque chose de plus épais. À 9 h 52, le courant a dépassé 4600 mA, puis il est retombé au moment où le beurre lâchait, et le Pi a coupé le moteur.
+Je l'ai lancée à 9 h 27. Pendant les vingt premières minutes, le courant a oscillé entre 2300 et 3000 mA environ. Vers 9 h 47, la matière grasse a commencé à se rassembler et la perceuse a dû pousser dans quelque chose de plus épais. À 9 h 52, le courant a dépassé 4600 mA, puis il est retombé au moment où le beurre lâchait, et le Pi a coupé le moteur.
 :::
-![Le courant du moteur le 16 août. La ligne sombre est une médiane glissante sur une minute, et la bande dorée contient la moitié centrale des relevés. Le [log brut](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) est sur GitHub.](images/churn.svg "Graphique du courant du moteur pendant le barattage du 16 août. Il reste plat pendant vingt minutes, monte à partir de 9 h 47 environ jusqu'à un pic à 9 h 52, puis retombe à zéro"){.chart}
+:::
+::: div.stat
+{.num} 09:52
+
+{.what} Au-delà de 4600 mA, puis la cassure. Le Pi a coupé la perceuse.
+:::
+![Le courant du moteur le 16 août. La ligne sombre est une médiane glissante sur une minute, et la bande dorée contient la moitié centrale des relevés. Le [log brut](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) est sur GitHub.](images/churn.svg "Graphique du courant du moteur pendant le barattage du 16 août. Il reste plat pendant vingt minutes, monte à partir de 9 h 47 environ jusqu'à un pic à 9 h 52, puis retombe à zéro"){.chart.draw}
 ::: div.sink
 ![En pleine fournée. La casserole est dans l'évier sous un couvercle percé pour l'axe, donc tout ce qui s'échappe tombe là où ça n'a pas d'importance.](images/rig-sink.jpg "Le montage serré au-dessus de l'évier de cuisine, avec un ordinateur portable en dessous qui affiche des courbes en direct")
 ![La cassure. Du beurre pâle dans du babeurre trouble.](images/break.jpg "Une casserole de beurre séparé, des grains jaune pâle qui flottent dans du babeurre trouble")
@@ -115,7 +170,7 @@ Je l'ai lancée à 9 h 27. Pendant les vingt premières minutes, le courant a os
 
 Après la cassure, on repasse aux mains. Je presse le beurre en boule et je le rince à l'eau froide jusqu'à ce qu'elle ressorte claire, parce que tout le babeurre qui reste dans le beurre va brûler plus tard. Cette partie, je ne l'ai jamais automatisée, et je n'en avais pas envie.
 
-Le beurre va dans une casserole en inox, sur une plaque chauffante réglée sur 250 °F, soit 121 °C. Il fond, puis il mousse, blanc et bruyant, pendant que l'eau s'évapore, et pendant un moment on n'entend plus que ça. Puis le bruit retombe. Les particules tombent au fond et brunissent, et l'odeur passe du beurre à quelque chose de plus proche du pain grillé. Quand la casserole devient silencieuse et que la matière grasse est limpide, c'est prêt, environ une heure après le début.
+Le beurre va dans une casserole en inox, sur une plaque chauffante réglée sur 250 °F, soit 121 °C. Il fond, puis il mousse, blanc et bruyant, pendant que l'eau s'évapore, et pendant un moment on n'entend plus que ça. Puis le bruit retombe. Les particules tombent au fond et brunissent, et l'odeur passe du beurre à quelque chose de plus proche du pain grillé. Quand la casserole devient silencieuse et que la matière grasse est limpide, c'est prêt, environ une heure après le début.
 :::
 ::: div.strip
 ![On presse pour chasser le babeurre](images/press.jpg "Une main qui presse du beurre lavé en boule au-dessus d'un bol d'eau")
@@ -131,14 +186,17 @@ Le beurre va dans une casserole en inox, sur une plaque chauffante réglée sur 
 :::
 
 ::: section.paper aria-labelledby=h-b2
+::: div.split.flip
+![Beast 2 sur le plan de travail le 21 novembre, le soir où elle a baratté.](images/beasts/beast2-counter.jpg "Un grand bac en plastique transparent rempli d'électronique sur une planche en bois, avec une petite caméra sur trépied au-dessus, sur un plan de travail en granit"){.stick}
 ::: div.text.short
 {.dateline} Beast 2, octobre 2026
 
 ## Celle du grand bac en plastique {#h-b2}
 
-En octobre, la perceuse avait fait ce que j'attendais d'elle, et je voulais une machine capable de sentir plus d'une chose. Ce devait être Beast 2. Un robot pâtissier KitchenAid de 690 W branché sur un relais que le Pi pouvait commander, un wattmètre sur le secteur à la place du courant du moteur, une sonde de température dans la casserole, une caméra pour regarder la mousse et un micro pour l'entendre.
+En octobre, la perceuse avait fait ce que j'attendais d'elle, et je voulais une machine capable de sentir plus d'une chose. Ce devait être Beast 2. Un robot pâtissier KitchenAid de 690 W branché sur un relais que le Pi pouvait commander, un wattmètre sur le secteur à la place du courant du moteur, une sonde de température dans la casserole, une caméra pour regarder la mousse et un micro pour l'entendre.
 
 Je l'ai dessinée et j'ai commandé les pièces, et le plan de montage est daté du 22 octobre. Tout recâbler d'un coup, c'était plus que ce dont la cuisine avait besoin. Les pièces sont donc allées une par une sur le robot qui était déjà sur le plan de travail. Beast 2 a fini par être construite le 17 novembre, sous la forme du montage logé dans un grand bac en plastique, avec la caméra et le capteur infrarouge sur un même support. La liste est sur la [page des pièces](beast-fr.html#beast-2).
+:::
 :::
 :::
 
@@ -154,32 +212,42 @@ Ce robot, avec les pièces de Beast 2 ajoutées une à une, c'était Beast 1.5. 
 ![](images/beast15-oct28.jpg "Une casserole en inox de ghee bien bruni sur une plaque chauffante noire posée sur une planche à découper, avec un agitateur à clipser rouge et blanc en travers du bord")
 ![{28 oct.} Le premier jour où elle a tourné en tant que Beast 1.5, avec l'électronique entassée dans un bocal transparent à côté de la plaque. La fournée de ce jour-là est sortie un peu brûlée.](images/beast15-oct28-jar.jpg "Un bocal en plastique transparent bourré de fils rouges et blancs et de petites cartes électroniques, avec des câbles qui sortent sur un plan de travail sombre")
 :::
+::: div.scrolly
 ::: div.lead
 ![{10:58} Le 22 novembre, pris avec mon téléphone. L'électronique avait alors déménagé dans une boîte transparente marquée relay et bypass, et la caméra et le capteur infrarouge étaient sur un petit trépied, tournés vers la casserole.](images/beast15-nov22.jpg "Une casserole en inox de beurre fondu sur une plaque chauffante noire, sur une planche à découper à côté de la cuisinière, avec un agitateur à clipser rouge en travers du bord. Devant, une boîte en plastique transparent pleine de câblage, annotée au feutre rouge, et un petit trépied qui tient une caméra et un capteur au-dessus de la casserole")
+:::
+::: div.text
 ::: ol.log "aria-label=Le déroulé de la cuisson"
 - {10:31} le programme de mousse démarre, chaleur à 30 pour cent
 - {10:46} plaque à fond
 - {11:05} une dernière bouffée de mousse
 - {11:10} plus d'eau, le compte de brunissement démarre
-- {11:48:28} plaque coupée, sonde à 229,6 °F (109,8 °C)
+- {11:48:28} plaque coupée, sonde à 229,6 °F (109,8 °C)
 :::
-:::
-::: div.text
+
 Le 22 novembre, je lui ai laissé le fourneau. Claude, un modèle d'IA conçu par Anthropic, a mené la cuisson en lançant et en modifiant des programmes sur le Pi, et moi je me suis assis sur un tabouret pour regarder. Au bout d'une vingtaine de minutes, la mousse est montée vers le bord et j'ai coupé le bouton moi-même.
 
 Pendant que la casserole reposait, Claude a écrit un petit programme. Toutes les 30 secondes, il prenait une image de la caméra au-dessus de la casserole. Il mesurait quelle part de la surface était de la mousse blanche et quelle part du beurre limpide, puis il réglait la chaleur en fonction. Il a commencé à 30 pour cent et il y est resté. À mesure que la mousse retombait, il a monté la puissance de cinq points à la fois, et à 10 h 46 la plaque était à fond. Rien n'a débordé. À 11 h 05, une dernière bouffée de mousse a couvert 13 pour cent de la casserole, et le programme a laissé la puissance là où elle était.
+:::
 :::
 ::: div.frames
 ![{10:31} De la mousse sur 74 pour cent de la casserole. Chaleur à 30 pour cent.](images/foam-1.jpg "Ce que voit la caméra de la casserole, la surface presque entièrement couverte de mousse pâle, un agitateur à clipser en travers du bord")
 ![{10:40} La mousse ne couvre plus qu'un quart. Chaleur à 60.](images/foam-3.jpg "La même vue, avec du beurre jaune et limpide sur une bonne partie de la surface")
 ![{10:50} Ébullition limpide, à pleine puissance.](images/foam-5.jpg "La même vue, toute la surface en beurre doré et limpide, à gros bouillons")
 :::
-![Les 75 images prises par le programme, de 10 h 31 à 11 h 08. Le pâle, c'est la mousse. La ligne dorée est le beurre limpide, et les marches sombres sont la chaleur.](images/foam.svg "Graphique de la cuisson du 22 novembre, de 10 h 31 à 11 h 08. La mousse passe de 74 pour cent de la surface à moins de 5 pour cent vers 10 h 48, pendant que la chaleur monte par paliers, de 30 pour cent jusqu'à pleine puissance à 10 h 46"){.chart}
+![Les 75 images prises par le programme, de 10 h 31 à 11 h 08. Le pâle, c'est la mousse. La ligne dorée est le beurre limpide, et les marches sombres sont la chaleur.](images/foam.svg "Graphique de la cuisson du 22 novembre, de 10 h 31 à 11 h 08. La mousse passe de 74 pour cent de la surface à moins de 5 pour cent vers 10 h 48, pendant que la chaleur monte par paliers, de 30 pour cent jusqu'à pleine puissance à 10 h 46"){.chart.draw}
 ::: div.text
 C'est Claude qui a écrit ce programme, et le programme a tourné tout seul sur le Raspberry Pi à côté du fourneau. Il n'a fait aucun appel à internet.
 
-Une fois l'eau partie, à 11 h 10, un second programme a pris le relais et a tenu un compte continu du brunissement. Il compte en minutes à 248 °F (120 °C), si bien qu'une minute passée plus froid compte pour moins. Il avait pour consigne de s'arrêter à 7,5, et il a coupé la plaque tout seul à 11 h 48 min 28 s. La sonde plongée dans le ghee indiquait alors 229,6 °F, soit environ 110 °C.
+Une fois l'eau partie, à 11 h 10, un second programme a pris le relais et a tenu un compte continu du brunissement. Il compte en minutes à 248 °F (120 °C), si bien qu'une minute passée plus froid compte pour moins. Il avait pour consigne de s'arrêter à 7,5, et il a coupé la plaque tout seul à 11 h 48 min 28 s. La sonde plongée dans le ghee indiquait alors 229,6 °F, soit environ 110 °C.
+:::
+::: div.stat
+{.num} 11:48:28
 
+{.what} Plaque coupée. Beast 2 l'a fait toute seule, avec le ghee à 229,6 °F.
+:::
+![La température de la casserole pendant que le beurre brunissait, le 22 novembre, avec la plaque qui chauffe par à-coups en dessous. Beast 2 a coupé la plaque à 11:48, avec la sonde à 229,6 °F.](images/howmade/brown-temp.svg "Graphique de la température de la casserole de 11:09 à 11:48 le 22 novembre. Elle monte de 215 à environ 232 °F et se stabilise vers 230 pendant que la plaque s'allume et s'éteint, puis la plaque s'arrête à 11:48, avec la sonde à 229,6 °F"){.chart.draw}
+::: div.text
 Ma femme l'a adoré. Un ami qui s'y connaît vraiment en ghee, et qui n'est pas facile à contenter, aussi. Je pense quand même qu'il aurait pu être meilleur.
 :::
 :::

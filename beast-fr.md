@@ -17,7 +17,7 @@ locale: fr_FR
 lang_label: Langue
 mark: Ghee IA
 nav_text: Le récit
-nav_href: index-fr.html
+nav_href: beasts-fr.html
 main_id: parts
 credit: Le schéma de câblage a été produit par le script de schémas du site, à partir des pièces réellement utilisées et sans les illustrations des pièces.
 contact_text: Des questions, des corrections, ou vous en avez construit un vous aussi.
