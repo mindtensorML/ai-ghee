@@ -17,7 +17,7 @@ stem: beast
 locale: rw_RW
 mark: AI Ghee
 nav_text: Inkuru
-nav_href: index-rw.html
+nav_href: beasts-rw.html
 main_id: parts
 credit: Igishushanyo cy'insinga cyakozwe na script y'uru rubuga ubwayo, gihereye ku bice byakoreshejwe koko, amafoto y'ibice akurwamo.
 contact_text: Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi.
