@@ -17,7 +17,7 @@ stem: beast
 locale: de_DE
 mark: KI-Ghee
 nav_text: Die Geschichte
-nav_href: index-de.html
+nav_href: beasts-de.html
 main_id: parts
 credit: Die Verdrahtungszeichnung hat das Schaltplan-Skript der Website aus den tatsächlich verbauten Teilen erstellt, ohne die Fotos der Teile.
 contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
