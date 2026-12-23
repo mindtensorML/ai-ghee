@@ -249,3 +249,13 @@ footer > * { margin-left: 0; }
 [dir="rtl"] .next { background: radial-gradient(120% 140% at 15% 0%, #5a3a22 0%, #221a13 60%); }
 @media (prefers-reduced-motion: reduce) { [dir="rtl"] .film figcaption { left: auto; right: 0.6rem; } }
 [dir="rtl"] .more h2 a::after { content: " \2190"; }
+
+/* Q47, twenty languages (Willa, 23 Dec 2026). German, Russian, Georgian and
+   the rest carry longer words than English. At 200 per cent text on a phone
+   they pushed the jar button, the film captions and the cards sideways. Let
+   any word wrap when it cannot fit, and let the jar button wrap at every
+   width. English never reaches the break, so it renders as before. */
+.jar h2, .jar p, .film figcaption, .how .kicker, .proof .local, .steps li, .next { overflow-wrap: anywhere; hyphens: auto; }
+.jar p:last-child a { white-space: normal; }
+.film figcaption { max-width: calc(100% - 2rem); }
+@media (min-width: 641px) { .jar { grid-template-columns: minmax(0, 1fr) fit-content(45%); } }

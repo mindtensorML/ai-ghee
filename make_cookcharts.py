@@ -78,8 +78,8 @@ def event(x, y, label, value, anchor="end"):
             f'stroke-width="2" stroke-dasharray="4 4"/>'
             f'<circle class="pulse" cx="{x:.1f}" cy="{y:.1f}" r="7" fill="{BROWN}"/>'
             f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="{BROWN}" stroke="#fff" stroke-width="2"/>'
-            f'<text class="ev" x="{x + dx:.1f}" y="{T + 16}" text-anchor="{anchor}">{label}</text>'
-            f'<text class="big" x="{x + dx:.1f}" y="{T + 54}" text-anchor="{anchor}">{value}</text>')
+            f'<text class="ev" x="{x + dx:.1f}" y="{T + 22}" text-anchor="{anchor}">{label}</text>'
+            f'<text class="big" x="{x + dx:.1f}" y="{T + 60}" text-anchor="{anchor}">{value}</text>')
 
 
 def churn():
