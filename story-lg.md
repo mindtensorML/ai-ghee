@@ -1,5 +1,5 @@
 ---
-output: index-lg.html
+output: beasts-lg.html
 layout: v3
 title: Ekyuma ekyamanya akadde k'okuyimirira · AI Ghee
 description: Nnakula ndya omuzigo ogw'omu byalo, naye nga sigukolangako. Mu 2026 nnayiga okugukola nga mbuuza AI, ne nzimba ebyuma ebyagenda bikwata ekitundu ekinene ku kufumba buli mulundi. Beast 1, Beast 1.5 ne Beast 2, okuva mu Agusito okutuuka mu Novemba 2026.
@@ -9,24 +9,31 @@ og_description: Drill esunda ng'enywezeddwa ku lubaawo olusalirako, oluvannyuma 
 schema_image: images/ghee.jpg
 og_image: images/card-lg.jpg
 og_image_alt: Entamu y'omuzigo omutangaavu ogwa langi ya zzaabu, nga ku ludda lumu kuliko ejjovu ttono
-og_url: https://mindtensorml.github.io/ai-ghee/index-lg.html
+og_url: https://mindtensorml.github.io/ai-ghee/beasts-lg.html
 skip_text: Genda ku lugero
 lang: lg
-stem: index
+stem: beasts
 locale: lg_UG
 lang_label: Olulimi
 mark: AI Ghee
 nav_text: Ebitundu n'okuyunga waya
 nav_href: beast-lg.html
 main_id: story
-credit: Ebifaananyi byakubibwa mu ffumbiro omwabeerera byonna bino, okuva mu Agusito okutuuka mu Novemba 2026. Ebifaananyi bya kamera y'entamu ne chart eyookubiri bya nga 22 Novemba. Chart zombi zaakubibwa okuva mu log nga bwe zaawandiikibwa.
+extra_stylesheet: beasts.css
+credit: Ebifaananyi by'omu ffumbiro byakubibwa omwabeerera byonna bino, okuva mu Agusito okutuuka mu Novemba 2026. Ebirala byakubibwa mu Nepal ne mu Himalaya. Ebifaananyi bya kamera y'entamu, vidiyo eyanguyiddwa ne chart ebbiri ezisembayo bya nga 22 Novemba. Buli chart yakubibwa okuva mu log nga bwe zaawandiikibwa.
 contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga kino.
 ---
+::: header.cover
+![Omulundi ogusooka mu Agusito, nga gunaatera okuggya. Waliwo [firimu ya ssekonda 30](https://www.youtube.com/watch?v=UG-S1qJc5ig) ku YouTube eraga bwe gwakolebwa.](images/ghee.jpg "Entamu y'ekyuma erimu omuzigo omutangaavu ogwa langi ya zzaabu, nga ku ludda lumu kusigaddeko ejjovu ttono"){.eager}
+::: div.cover-title
+{.kicker} Beast 1, Beast 1.5 ne Beast 2. Okuva mu Agusito okutuuka mu Novemba 2026.
+
+# Ekyuma ekyamanya akadde k'okuyimirira
+:::
+:::
 
 ::: div.opening
 ::: div.intro
-# Ekyuma ekyamanya akadde k'okuyimirira
-
 Nnakula ndya omuzigo ogwava mu byalo, naye nga sigukolangako wadde omulundi gumu. Mu 2026 ne ntandika okubuuza AI engeri y'okugukola. Amata galekebwa bbanga ki okukwata? Entamu ewuuma etya ng'omuzigo gunaatera okuggya? Buli ky'okuddamu kyazaala ebibuuzo ebirala bisatu. Ku nkomerero ne mbuuza ekyo kye nnali njagala okumanya okuva ku lubereberye. Osobola okumfumbira ggwe?
 
 Bino bye byavaamu wakati wa Agusito ne Novemba. Ebyuma bisatu byazimbibwa.
@@ -41,14 +48,48 @@ Bw'oba olina ekibuuzo ku gwo, mpandiikira ku [aighee@proton.me](mailto:aighee@pr
 :::
 :::
 
-![Omulundi ogusooka mu Agusito, nga gunaatera okuggya. Waliwo [firimu ya ssekonda 30](https://www.youtube.com/watch?v=UG-S1qJc5ig) ku YouTube eraga bwe gwakolebwa.](images/ghee.jpg "Entamu y'ekyuma erimu omuzigo omutangaavu ogwa langi ya zzaabu, nga ku ludda lumu kusigaddeko ejjovu ttono"){.full.crop-pan.eager}
+::: nav.beasts "aria-label=Ebyuma bya Beast ebisatu"
+::: a.card href=#h-b1
+![](images/beasts/beast1.jpg ""){.bare}
+### Beast 1 {#c-b1}
+
+Drill ya bbaatule ku lubaawo, eyawulira omuzigo nga guvaayo.
+
+{.when} Okuva nga 16 Agusito 2026
+:::
+::: a.card href=#h-b15
+![](images/beasts/beast15.jpg ""){.bare}
+### Beast 1.5 {#c-b15}
+
+Electronics mu ccupa entangaavu, okumpi ne hotplate ne mixer.
+
+{.when} 28 Okitobba okutuuka 17 Novemba 2026
+:::
+::: a.card href=#h-b2
+![](images/beasts/beast2.jpg ""){.bare}
+### Beast 2 {#c-b2}
+
+Ebitundu bye bimu nga bizziddwa mu ssanduuko ennene eya pulasitiika. Yasooka kusunda, oluvannyuma n'efuga sitoovu.
+
+{.when} Okuva nga 17 Novemba 2026
+:::
+:::
 
 ::: section.tradition aria-labelledby=h-old
+::: header.plate
+![Ekyalo mu nsozi z'e Nepal. Ettaka eribisi bwe lityo lye liriisa ente.](images/village/terraces.jpg "Ennyumba z'amayinja ez'amabaati ku lusozi olubisi, ennimiro z'omuceere nga zikka wansi waazo mu madaala"){.wide}
+::: div.plate-title
+## Gutandikira ku mata agakutte, si ku kiriimu {#h-old}
+:::
+:::
 ![Ekisundo kiyingira mu mata agakutte. Tewali kibaddewo, era okumala ng'ekitundu ky'essaawa tewajja kubaawo kinene.](images/bilona.jpg "Omutwe gw'ekisundo eky'omuti ogw'emikono ena nga gutudde mu ntamu y'amata agakutte ameeru"){.tall-photo}
 ::: div.text
-## Gutandikira ku mata agakutte, si ku kiriimu {#h-old}
-
 Omuzigo gwe mmanyi gwava mu byalo by'e Nepal, mu ccupa ezaakozesebwako edda, nga gukolebwa abantu abaakola mu ngeri y'emu okumala ebbanga eddene ennyo ne kiba nti tewali n'omu eyo agiyita bukodyo. Teguwooma ng'ogw'omu mukebe ogugulwa mu dduuka.
+
+::: div.village
+![Amata gye gava. Embogo okumpi n'omuti ogwagwa.](images/village/buffalo.jpg "Embogo enzirugavu esibiddwa ku lubalama oluliko omuddo okumpi n'enduli y'omuti eyagwa, akasolo akatono akeeru nga kagalamidde ku muti")
+![Bhratang, mu Manang. Nze ndaba ng'omuzigo ogumu ku gusinga obulungi gulimu obuwoomi bw'ensozi zino.](images/village/river.jpg "Omugga ogwa bbululu omutangaavu nga gukulukuta wakati w'ensozi eziriko emiti gya payini, wansi w'ensozi enzirugavu ez'amayinja amakalu"){.wide}
+:::
 
 Omuzigo ogusinga ogw'amakolero gusookera ku kiriimu. Ogw'omu byalo gutandika olunaku lumu oba bbiri emabega, era kino okimanyi, kubanga abalunzi b'ente mu Uganda nabo basunda amata agakutte mu nsimbo. Amata gafumbibwa, ne gannyogoga, ne gateekebwamu ekijiiko ky'amata agakutte ag'omulundi oguyise, ne gakwata. Agange nnagaleka ebweru ennaku bbiri. Oluvannyuma entamu yonna ey'amata agakutte esundibwa n'omuti okutuusa omuzigo lwe gweyawula ku mata agasigaddewo, era okusunda okwo kwe mpita bilona, nga bwe bakuyita e Nepal ne mu India. Mu maka mangi omuzigo gukuŋŋaanyizibwa okumala ennaku eziwerako, olwo ne lwe gusaanuusibwa.[^1]
 
@@ -60,11 +101,17 @@ Mu Ayurveda omuzigo guyitibwa ghrita. Charaka Samhita, kimu ku biwandiiko byayo 
 
 Ebiwandiiko bino bisinga kwagala muzigo gw'ente. Era omuzigo ogumaze emyaka egiwerako nga guterekeddwa bagutwala ng'ekirungo ekyetongodde, ekirina n'erinnya lyakyo, purana ghrita.[^4]
 
+![Ente eyambaziddwa omuge gw'ebimuli mu kiggwa.](images/village/shrine.jpg "Ekifaananyi ky'ente ekisiigiddwa langi, ekitambaala ekimyufu nga kiri ku mugongo gwayo n'omuge gw'ebimuli mu bulago, mu kiggwa ekitono ekiwanikiddwamu ebimasamasa"){.shrine}
+
 Gulina n'ekifo mu kusinza. Mu mikolo gya Veda gwayiibwanga mu muliro omutukuvu, era mu biwandiiko eby'edda Agni, katonda w'omuliro, ayitibwa “alina obwenyi bw'omuzigo”.[^5] Ensonga emu eyagufuula ogw'omuwendo ennyo yali ya mugaso gwa buli lunaku. Okufumba kuggyamu kumpi amazzi gonna, kale mu bbugumu, awatali firiigi, omuzigo ogufumbiddwa gwaterekebwanga ebbanga ddene okusinga omuzigo omubisi.[^6]
 
 ### Lwaki kiteekwa kukolebwa mpola {#h-slow}
 
-Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufuuka bbulawuni. Ekyo kibaawo ku bbugumu nga 110 okutuuka ku 120 °C, oba 230 okutuuka ku 248 °F, era awo obuwoomi bw'omuzigo we buva.[^6] Ebbugumu bwe libeera lingi nnyo ku ntandikwa, ejjovu lirinnya ne liyiika ku mugo, ekintu ekyabulako katono okubaawo nga 22 Novemba. Okufuuka bbulawuni kuno era kye kintu Beast 2 kye yalagirwa okubala, nga bw'onoosoma wansi ku lupapula luno.
+Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufuuka bbulawuni. Ekyo kibaawo ku bbugumu nga 110 okutuuka ku 120 °C, oba 230 okutuuka ku 248 °F, era awo obuwoomi bw'omuzigo we buva.[^6] Ebbugumu bwe libeera lingi nnyo ku ntandikwa, ejjovu lirinnya ne liyiika ku mugo, ekintu ekyabulako katono okubaawo nga 22 Novemba. Okufuuka bbulawuni kuno era kye kintu Beast 2 kye yalagirwa okubala, nga bw'onoosoma wansi ku lupapula luno.
+:::
+::: div.mirror "aria-label=Okufuuka bbulawuni, mu ngeri ey'edda ne mu ngeri ya Beast 2"
+![Okufuuka bbulawuni mu ngeri ey'edda, mu kadhai ennene ey'ekyuma ku muliro gw'enku.](images/village/kadhai.jpg "Omukazi atabula n'ekijiiko ekiwanvu mu kikalango ekigazi eky'ekyuma ekirimu ekyeru ekisaanuuse, ekikalango nga kiri ku kyoto ky'ebbumba ng'omuliro gw'enku gwaka wansi waakyo, mu luggya olw'omusana")
+!loop[Omutendera gwe gumu nga 22 Novemba, Beast 2 ng'efuga ebbugumu. Okufumba kwayo kwonna mu ssekonda kkumi n'emu.](images/howmade/browning-timelapse "Nga otunuulira wansi mu ntamu ya Beast 2 nga 22 Novemba, omuzigo omubisi nga gusaanuuka, ne guyimusa ejjovu eryeru, ne gutangaala ne gufuuka ogwa zzaabu, oluvannyuma ne gufuuka bbulawuni, ekitabuzi ekimyufu nga kyetooloola mu gwo" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Ensibuko
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Enkola ey'omu byalo n'okugeraageranya obuwoomi.
@@ -75,6 +122,8 @@ Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufu
 - [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Okuterekebwa kw'omuzigo n'ebbugumu ly'okufuuka bbulawuni.
 :::
 :::
+
+![Annapurna South ne Machhapuchhre, nga birabibwa okuva mu kyalo.](images/village/mountains.jpg "Entikko z'ensozi eziriko omuzira waggulu w'olusozi oluwanvu olwa bbululu, ennyumba z'ekyalo ennyimpi nga ziri mu maaso"){.full}
 
 ::: section.churn-made aria-labelledby=h-churn
 ::: div.text
@@ -89,20 +138,26 @@ Ebisundo bye nnali nsobola okugula byali bigattiddwa na gaamu nga tewali ayagala
 :::
 
 ::: section.beast1 aria-labelledby=h-b1
+::: div.split
+![Beast 1 ku kaawunta mu Agusito, nga tennaba kuteekebwa waggulu wa sinki.](images/beast.jpg "Beast 1 ku kaawunta y'omu ffumbiro. Drill enywezeddwa ku lubaawo olw'omuti oluyimiridde, essanduuko ya pulasitiika emmyufu n'entangaavu erimu electronics, n'ebbatani erya kyenvu ery'okuyimiriza mu kabenje"){.stick}
 ::: div.text
 {.dateline} Beast 1, 16 Agusito 2026
 
 ## Drill ya bbaatule eyasobola okuwulira omuzigo nga guvaayo {#h-b1}
 
-![Beast 1 ku kaawunta mu Agusito, nga tennaba kuteekebwa waggulu wa sinki.](images/beast.jpg "Beast 1 ku kaawunta y'omu ffumbiro. Drill enywezeddwa ku lubaawo olw'omuti oluyimiridde, essanduuko ya pulasitiika emmyufu n'entangaavu erimu electronics, n'ebbatani erya kyenvu ery'okuyimiriza mu kabenje"){.fig-r}
-
 Beast 1 yali drill ya bbaatule enywezeddwa mu clamp, ng'eriko olubaawo olusalirako olukuuma buli kimu nga kyenkanankana waggulu w'entamu. Electronics ziri mu ssanduuko ya pulasitiika entangaavu ey'emmere, okusinga olw'okusobola okulaba oba waliwo ekikutte omuliro. Era waliwo ebbatani eddene erya kyenvu ery'okuyimiriza, kubanga buli kintu ekirina motor kisaana okubeera nalyo.
 
 Asunda amanya ddi lw'anaayimiriza ng'awuliriza. Eddoboozi ly'amata mu ntamu likyuka okuva ku kuwuuma ne lidda ku kukuba, era bw'oyitirira awo, omuzigo gudda mu mata agasigaddewo. Beast 1 teyalina matu wadde kamera. Ekintu kyokka kye yasobola okuwulira nga esunda gwe maanyi motor ge yali esika, agapimibwa mu mA, nga Raspberry Pi y'egasoma.
 
-Nnagitandika ku 09:27. Mu ddakiika abiri ezaasooka current yatambulatambula wakati wa 2,300 ne 3,000 mA. Awo nga 09:47 amasavu ne gatandika okukuŋŋaana, drill n'eteekwa okusindika mu kintu ekikwafu. Ku 09:52 yasukka 4,600 mA, oluvannyuma n'ekka ng'omuzigo guvaayo, Pi n'ezikiza motor.
+Nnagitandika ku 09:27. Mu ddakiika abiri ezaasooka current yatambulatambula wakati wa 2,300 ne 3,000 mA. Awo nga 09:47 amasavu ne gatandika okukuŋŋaana, drill n'eteekwa okusindika mu kintu ekikwafu. Ku 09:52 yasukka 4,600 mA, oluvannyuma n'ekka ng'omuzigo guvaayo, Pi n'ezikiza motor.
 :::
-![Current ya motor nga 16 Agusito. Olunyiriri oluddugavu ye median etambula ey'eddakiika emu, ate olukoba lwa zzaabu lulimu ekitundu eky'omu makkati eky'ebipimo, kimu kya kubiri ku byonna. [Log yennyini](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) eri ku GitHub.](images/churn.svg "Chart ya current ya motor mu kusunda kwonna nga 16 Agusito, nga terina kigenda mu maaso okumala eddakiika abiri, erinnya okuva nga 09:47 okutuuka ku ntikko ku 09:52, oluvannyuma n'egwa okutuuka ku zero"){.chart}
+:::
+::: div.stat
+{.num} 09:52
+
+{.what} Yasukka 4,600 mA, oluvannyuma omuzigo ne guvaayo. Pi n'ezikiza drill.
+:::
+![Current ya motor nga 16 Agusito. Olunyiriri oluddugavu ye median etambula ey'eddakiika emu, ate olukoba lwa zzaabu lulimu ekitundu eky'omu makkati eky'ebipimo, kimu kya kubiri ku byonna. [Log yennyini](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) eri ku GitHub.](images/churn.svg "Chart ya current ya motor mu kusunda kwonna nga 16 Agusito, nga terina kigenda mu maaso okumala eddakiika abiri, erinnya okuva nga 09:47 okutuuka ku ntikko ku 09:52, oluvannyuma n'egwa okutuuka ku zero"){.chart.draw}
 ::: div.sink
 ![Wakati mu kusunda. Entamu eri mu sinki wansi w'ekisaanikira ekirina ekituli ky'omuggo, kale buli ekiyiika kigwa wantu awatali buzibu.](images/rig-sink.jpg "Ekyuma nga kinywezeddwa waggulu wa sinki y'omu ffumbiro, nga wansi waakyo waliwo laptop eraga plots eziri mu kukola")
 ![Omuzigo guvuddeyo. Omuzigo ogwa kyenvu okumpi n'omweru mu mata agasigaddewo agatali matangaavu.](images/break.jpg "Entamu y'omuzigo oguvuddeyo, obutundutundu obwa kyenvu okumpi n'omweru nga buseeyeeya mu mata agasigaddewo agatali matangaavu")
@@ -115,7 +170,7 @@ Nnagitandika ku 09:27. Mu ddakiika abiri ezaasooka current yatambulatambula waka
 
 Omuzigo bwe gumala okuvaayo, emikono ne gikomawo ku mulimu. Nnyiga omuzigo ne gufuuka ekitole kimu, ne ngunaaza mu mazzi amannyogovu okutuusa lwe gavaamu nga matangaavu, kubanga amata gonna agasigala mu muzigo gajja kusiriira oluvannyuma. Ekitundu ekyo saakiwa kyuma, era saayagala kukiwa kyuma.
 
-Omuzigo guteekebwa mu ntamu y'ekyuma ku hotplate eteereddwa ku 250 °F, kwe kugamba 121 °C. Gusaanuuka, ne guyimusa ejjovu eryeru eriwuuma ennyo ng'amazzi gakalira, era okumala akaseera eddoboozi eryo lye lyokka ly'owulira. Oluvannyuma ne lisirika. Ebisigalira bikka wansi ne bifuuka bbulawuni, n'akawoowo k'omuzigo omubisi ne kakyuka ne kafaanana ak'omugaati ogusiikiddwa. Entamu bw'esirika n'omuzigo ne gutangaala, guba guyidde, nga wayiseewo essaawa nga emu okuva lwe gwateekebwa ku muliro.
+Omuzigo guteekebwa mu ntamu y'ekyuma ku hotplate eteereddwa ku 250 °F, kwe kugamba 121 °C. Gusaanuuka, ne guyimusa ejjovu eryeru eriwuuma ennyo ng'amazzi gakalira, era okumala akaseera eddoboozi eryo lye lyokka ly'owulira. Oluvannyuma ne lisirika. Ebisigalira bikka wansi ne bifuuka bbulawuni, n'akawoowo k'omuzigo omubisi ne kakyuka ne kafaanana ak'omugaati ogusiikiddwa. Entamu bw'esirika n'omuzigo ne gutangaala, guba guyidde, nga wayiseewo essaawa nga emu okuva lwe gwateekebwa ku muliro.
 :::
 ::: div.strip
 ![Okunyigamu amata agasigaddewo](images/press.jpg "Omukono nga gunyiga omuzigo ogunaaziddwa ne gufuuka ekitole waggulu w'ebbakuli y'amazzi")
@@ -131,14 +186,17 @@ Akawoowo kaagwo kaali ng'ak'eccupa ze nnalyangamu nga nkyali muto, era ekyo kye 
 :::
 
 ::: section.paper aria-labelledby=h-b2
+::: div.split.flip
+![Beast 2 ku kaawunta nga 21 Novemba, ekiro kye yasunda.](images/beasts/beast2-counter.jpg "Essanduuko ennene ya pulasitiika entangaavu erimu electronics ku lubaawo lw'omuti, kamera entono ku kantu ak'amagulu asatu waggulu waayo, byonna ku kaawunta ya granite"){.stick}
 ::: div.text.short
 {.dateline} Beast 2, Okitobba 2026
 
 ## Ekyali mu ssanduuko ennene eya pulasitiika {#h-b2}
 
-Mu Okitobba drill yali emaze okukola kye nnali nkyetaaga, ne njagala ekyuma ekisobola okuwulira ebintu ebisukka mu kimu. Beast 2 ye yali enteekateeka. Mixer ya KitchenAid ya 690 W ku relay Pi gy'esobola okukoleeza n'okuzikiza, power meter ku masannyalaze ag'ekisenge mu kifo kya current ya motor, probe y'ebbugumu mu ntamu, kamera okulaba ejjovu, ne maayikolofooni okuliwulira.
+Mu Okitobba drill yali emaze okukola kye nnali nkyetaaga, ne njagala ekyuma ekisobola okuwulira ebintu ebisukka mu kimu. Beast 2 ye yali enteekateeka. Mixer ya KitchenAid ya 690 W ku relay Pi gy'esobola okukoleeza n'okuzikiza, power meter ku masannyalaze ag'ekisenge mu kifo kya current ya motor, probe y'ebbugumu mu ntamu, kamera okulaba ejjovu, ne maayikolofooni okuliwulira.
 
 Nnagikuba ku lupapula ne ndagiriza ebitundu, era enteekateeka y'okugizimba eriko olunaku 22 Okitobba. Okuddamu okuyunga buli kimu omulundi gumu kyali kisukkiridde ku ekyo effumbiro kye lyali lyetaaga, kale ebitundu byagattibwa kimu ku kimu ku mixer eyali edda ku kaawunta. Ku nkomerero Beast 2 yazimbibwa nga 17 Novemba, ng'ekyuma ekiri mu ssanduuko ennene eya pulasitiika, kamera ne sensor ya infrared nga biri ku kipande kimu. Olukalala luli ku [lupapula lw'ebitundu](beast-lg.html#beast-2).
+:::
 :::
 :::
 
@@ -154,32 +212,42 @@ Mixer eyo, ng'eyongeddwako ebitundu bya Beast 2 kimu ku kimu, ye yali Beast 1.5.
 ![](images/beast15-oct28.jpg "Entamu y'ekyuma erimu omuzigo ogufuuse bbulawuni ennyo ku hotplate enzirugavu eri ku lubaawo olusalirako, n'ekitabuzi ekimyufu n'ekyeru nga kinywezeddwa ku mugo")
 ![{28 Okitobba} Olunaku olwasooka lwe yakola nga Beast 1.5, electronics nga zisindikiddwa mu ccupa entangaavu okumpi ne hotplate. Omuzigo gw'olunaku olwo gwavaamu nga gusiridde katono.](images/beast15-oct28-jar.jpg "Eccupa ya pulasitiika entangaavu ejjudde waya emmyufu n'enjeru n'obubaawo bwa circuit obutono, waya nga ziva mu yo ne zibuna ku kaawunta enzirugavu")
 :::
+::: div.scrolly
 ::: div.lead
 ![{10:58} Nga 22 Novemba, nga nkozesa essimu yange. Mu kiseera ekyo electronics zaali zivudde mu ccupa ne zigenda mu ssanduuko entangaavu eyawandiikibwako mu kalaamu emmyufu relay ne bypass, ate kamera ne sensor ya infrared nga zituula ku kantu akatono ak'amagulu asatu nga zitunuulira mu ntamu.](images/beast15-nov22.jpg "Entamu y'ekyuma erimu omuzigo ogusaanuuse ku hotplate enzirugavu ku lubaawo olusalirako okumpi ne sitoovu, ekitabuzi ekimyufu nga kinywezeddwa ku mugo. Mu maaso waliwo essanduuko ya pulasitiika entangaavu ey'awaya eyawandiikibwako mu kalaamu emmyufu, n'akantu akatono ak'amagulu asatu akakutte kamera ne sensor waggulu w'entamu")
+:::
+::: div.text
 ::: ol.log "aria-label=Okufumba nga bwe kwagenda essaawa ku ssaawa"
 - {10:31} pulogulaamu y'ejjovu etandika, ebbugumu ku bitundu 30 ku kikumi
 - {10:46} hotplate ku maanyi gaayo gonna
 - {11:05} ejjovu erisembayo lirinnya
 - {11:10} amazzi gaggwaamu, okubala okufuuka bbulawuni kutandika
-- {11:48:28} hotplate ezikizibwa, probe eri ku 229.6 °F, kwe kugamba 109.8 °C
+- {11:48:28} hotplate ezikizibwa, probe eri ku 229.6 °F, kwe kugamba 109.8 °C
 :::
-:::
-::: div.text
+
 Nga 22 Novemba nnagikwasa sitoovu. Claude, model ya AI ekolebwa Anthropic, ye yakulembera okufumba ng'atandika era ng'akyusa pulogulaamu ku Pi, nze ne ntuula ku katebe ne ntunuulira. Nga wayiseewo eddakiika nga abiri, ejjovu ne lirinnya okutuuka okumpi n'omugo, ne nzikiza hotplate nze kennyini nga nkyusa ekikyusa kyayo.
 
 Entamu bwe yali ekyatudde, Claude yawandiika pulogulaamu entono. Buli ssekonda 30 yakubanga ekifaananyi okuva ku kamera y'entamu, n'epima ekitundu ky'engulu ekibikkiddwa ejjovu eryeru n'ekitundu ekiriko omuzigo omutangaavu, n'eteekawo ebbugumu okusinziira ku ekyo. Yatandikira ku bitundu 30 ku kikumi n'esigala awo. Ejjovu bwe lyagenda likka, yayongeranga amaanyi ebitundu bitaano ku kikumi buli mulundi, era ku 10:46 hotplate yali ku maanyi gaayo gonna. Tewali kyayiika. Ku 11:05 ejjovu erisembayo lyabikka ebitundu 13 ku kikumi eby'entamu, pulogulaamu n'erekera amaanyi we gaali.
+:::
 :::
 ::: div.frames
 ![{10:31} Ejjovu liri ku bitundu 74 ku kikumi eby'entamu. Ebbugumu ebitundu 30 ku kikumi.](images/foam-1.jpg "Kamera y'entamu bw'elaba, kumpi engulu yonna ejjovu eryeru, n'ekitabuzi nga kinywezeddwa ku mugo")
 ![{10:40} Ejjovu likendedde okutuuka ku kimu kya kuna. Ebbugumu 60.](images/foam-3.jpg "Ekifo kye kimu, omuzigo omutangaavu ogwa kyenvu nga gulabika ku kitundu ekinene eky'engulu")
 ![{10:50} Gutokota nga mutangaavu ku maanyi gonna.](images/foam-5.jpg "Ekifo kye kimu, engulu yonna omuzigo omutangaavu ogwa zzaabu nga gutokota nnyo")
 :::
-![Ebifaananyi byonna 75 pulogulaamu bye yakuba, okuva 10:31 okutuuka 11:08. Ekitundu ekyeru lye jjovu, olunyiriri lwa zzaabu gwe muzigo omutangaavu, ate amadaala amaddugavu ge bbugumu.](images/foam.svg "Chart y'okufumba kwa nga 22 Novemba okuva 10:31 okutuuka 11:08. Ejjovu likka okuva ku bitundu 74 ku kikumi eby'engulu okutuuka wansi wa bitaano ku 10:48, ate ebbugumu ne lyambuka mu madaala okuva ku bitundu 30 ku kikumi okutuuka ku maanyi gonna ku 10:46"){.chart}
+![Ebifaananyi byonna 75 pulogulaamu bye yakuba, okuva 10:31 okutuuka 11:08. Ekitundu ekyeru lye jjovu, olunyiriri lwa zzaabu gwe muzigo omutangaavu, ate amadaala amaddugavu ge bbugumu.](images/foam.svg "Chart y'okufumba kwa nga 22 Novemba okuva 10:31 okutuuka 11:08. Ejjovu likka okuva ku bitundu 74 ku kikumi eby'engulu okutuuka wansi wa bitaano ku 10:48, ate ebbugumu ne lyambuka mu madaala okuva ku bitundu 30 ku kikumi okutuuka ku maanyi gonna ku 10:46"){.chart.draw}
 ::: div.text
 Claude ye yawandiika pulogulaamu eyo, naye pulogulaamu yennyini yeekolera yokka ku Raspberry Pi eyali okumpi ne sitoovu. Teyakozesa yintaneeti n'akatono.
 
-Amazzi bwe gaggwaamu, ku 11:10, pulogulaamu eyookubiri n'ekwata omulimu, n'etandika okubala okufuuka bbulawuni. Ebala mu ddakiika ku 248 °F, kwe kugamba 120 °C, kale eddakiika emala ku bbugumu eritono okusinga awo ebalibwa ng'entono. Yalagirwa okuyimirira ku 7.5, era yazikiza hotplate yokka ku 11:48:28, nga probe mu muzigo esoma 229.6 °F, kwe kugamba 109.8 °C.
+Amazzi bwe gaggwaamu, ku 11:10, pulogulaamu eyookubiri n'ekwata omulimu, n'etandika okubala okufuuka bbulawuni. Ebala mu ddakiika ku 248 °F, kwe kugamba 120 °C, kale eddakiika emala ku bbugumu eritono okusinga awo ebalibwa ng'entono. Yalagirwa okuyimirira ku 7.5, era yazikiza hotplate yokka ku 11:48:28, nga probe mu muzigo esoma 229.6 °F, kwe kugamba 109.8 °C.
+:::
+::: div.stat
+{.num} 11:48:28
 
+{.what} Hotplate ezikiziddwa. Beast 2 yakikoze yokka, omuzigo nga guli ku 229.6 °F.
+:::
+![Ebbugumu ly'entamu ng'omuzigo gufuuka bbulawuni nga 22 Novemba, hotplate nga ekoleera n'ezikira wansi waagwo. Beast 2 yazikiza hotplate ku 11:48 nga probe eri ku 229.6 °F, kwe kugamba 109.8 °C.](images/howmade/brown-temp.svg "Chart y'ebbugumu ly'entamu okuva 11:09 okutuuka 11:48 nga 22 Novemba. Lirinnya okuva ku 215 okutuuka nga ku 232 °F ne lisigala okumpi ne 230 nga hotplate ekoleera n'ezikira, oluvannyuma hotplate n'ezikizibwa ku 11:48 nga probe eri ku 229.6 °F"){.chart.draw}
+::: div.text
 Mukyala wange yagwagala nnyo. Ne mukwano gwange omu amanyi ennyo omuzigo, ate nga si mwangu kusanyusa, naye yagwagala. Kyokka nkyalowooza nti gwandisinzeeko ku bwe gwali.
 :::
 :::

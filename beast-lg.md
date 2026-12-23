@@ -17,7 +17,7 @@ locale: lg_UG
 lang_label: Olulimi
 mark: AI Ghee
 nav_text: Olugero
-nav_href: index-lg.html
+nav_href: beasts-lg.html
 main_id: parts
 credit: Ekifaananyi ky'okuyunga waya kyakubibwa script ya schematic ey'omukutu guno, okuva ku bitundu ebyakozesebwa ddala, nga ebifaananyi by'ebitundu biggyiddwamu.
 contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga kino.
