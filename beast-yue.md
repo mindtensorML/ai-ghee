@@ -17,7 +17,7 @@ stem: beast
 locale: yue_HK
 mark: AI 印度酥油
 nav_text: 個故事
-nav_href: index-yue.html
+nav_href: beasts-yue.html
 main_id: parts
 credit: 接線圖係由本網站自己嘅電路圖 script 按實際用咗嘅零件畫出嚟，零件嘅相就拎走咗。
 contact_text: 有問題，有錯要指正，或者你自己都砌過一部。

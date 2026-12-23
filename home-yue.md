@@ -1,0 +1,100 @@
+---
+output: index-yue.html
+layout: home
+extra_stylesheet: home.css
+title: 你嘅印度酥油係點做出嚟 · AI 印度酥油
+description: 凍忌廉入，一瓶印度酥油出。一部叫 Beast 2 嘅廚房機負責攪忌廉，再將牛油煮到變褐。其餘全部用手做。
+og_type: website
+og_title: 你嘅印度酥油係點做出嚟
+og_description: 凍忌廉入，一瓶印度酥油出。Beast 2 攪忌廉、煮牛油，其餘用手做。
+schema_image: images/howmade/brown.jpg
+og_image: images/card-yue.jpg
+og_image_alt: 一鍋做好嘅印度酥油，深而清嘅琥珀色，一邊仲有少少泡
+og_url: https://mindtensorml.github.io/ai-ghee/index-yue.html
+skip_text: 跳去製作過程
+lang: yue
+lang_label: 語言
+stem: index
+locale: yue_HK
+mark: AI 印度酥油
+nav_text: Beast 系列
+nav_href: beasts-yue.html
+nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1
+main_id: made
+credit: 相全部喺廚房影。攪拌、牛油同攪拌短片係 2026 年 11 月 21 日嘅，爐頭同變褐縮時片係 11 月 22 日嘅，個瓶就係 9 月第二批。兩幅圖都係由 Beast 2 嘅紀錄畫出嚟，紀錄同網站一齊放咗喺 GitHub。
+contact_text: 有問題，有錯要指正，或者你自己都砌過一部。
+---
+
+::: section.how aria-labelledby=h-how
+::: div.how-text
+{.kicker} 真機器，整真嘢食。下一部係 Beast 3。
+
+# 你嘅印度酥油係點做出嚟 {#h-how}
+
+{.lede} 忌廉入，酥油出。最花時間嘅兩樣工夫，由一部叫 Beast 2 嘅廚房機包辦，而且佢識得幾時要停。
+:::
+::: div.film role=group "aria-label=四張相睇晒成個煮法"
+![攪拌](images/howmade/churn.jpg "一個透明膠盒裝住電子零件，上面一個細鏡頭架喺三腳架上，隔籬係一部紅色座檯攪拌機，個碗滿到瀉出攪好嘅忌廉"){.eager}
+!loop[牛油](images/howmade/churn-loop "攪拌碗入面，黃色牛油一嚿嚿黐住打蛋器，浸喺稀稀嘅牛油奶度" images/howmade/butter.jpg)
+!loop[變褐](images/howmade/browning-timelapse "由上面望落個鍋，牛油溶咗、起白泡、變清變金黃，再變褐，一支紅色攪拌器喺上面轉" images/howmade/brown-done.jpg)
+![入瓶](images/howmade/jar.jpg "木欄杆上一個扣蓋瓶，裝住凝固咗嘅淺黃色酥油，標籤印住一個 QR code 同 घ्यू 呢個字")
+:::
+:::
+
+::: section.steps-wrap "aria-label=五個步驟"
+::: ol.steps
+- **忌廉** 凍嘅，啱啱由雪櫃攞出嚟。
+- **攪拌** 牛油一散開，Beast 2 就自己停攪拌機。
+- **牛油** 用手洗。
+- **變褐** Beast 2 睇住啲泡調火。煮好就自己熄電爐。
+- **入瓶** 用手倒。
+:::
+:::
+
+::: aside.jar aria-labelledby=h-jar
+## 你手上有我一瓶酥油？ {#h-jar}
+
+多謝你。8 月同 9 月嗰啲係 Beast 1 攪嘅，即係嗰把電鑽。之後嘅就嚟自 Beast 2。
+
+[話我知味道點](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1)
+:::
+
+::: section.proof aria-labelledby=h-proof
+## 紀錄入面嘅兩個時刻 {#h-proof}
+
+{.lede} 每秒讀一次，照紀錄原樣畫出嚟。
+
+::: div.proofs
+::: div.card
+### 佢感覺到牛油散開 {#h-break}
+
+![忌廉越嚟越稠，攪拌機就越用力。牛油一散開，條線即刻扯高，Beast 2 喺 11 月 21 日 23:15:16 停咗攪拌機。](images/howmade/churn-watts.svg "11 月 21 日 23:08 至 23:15 嘅攪拌機功率圖。功率喺 200 瓦附近，忌廉打起嗰陣升到大約 320，回落少少，然後跳上 562 瓦嘅高峰，到 23:15:16 Beast 2 熄咗攪拌機，跌返零"){.draw}
+:::
+::: div.card
+### 佢自己熄火 {#h-off}
+
+![11 月 22 日牛油變褐期間個鍋嘅溫度，下面係電爐一開一熄。Beast 2 喺 11:48 熄咗電爐，嗰陣探針讀到 229.6 °F。](images/howmade/brown-temp.svg "11 月 22 日 11:09 至 11:48 嘅鍋溫圖。溫度由 215 升到大約 232 °F，電爐一開一熄期間穩定喺 230 附近，到 11:48 電爐熄，探針讀到 229.6 °F"){.draw}
+:::
+:::
+
+{.local} 變褐程式喺爐邊一部細電腦上面行，冇連過上網。
+:::
+
+::: section.next aria-labelledby=h-next
+## 下一部，Beast 3 {#h-next}
+
+{.lede} 爐頂上面一個鏡頭。佢而家喺同一個廚房砌緊，靠睇住個爐煮嘢，學識個爐。
+
+!follow
+:::
+
+::: section.more aria-labelledby=h-more
+::: a.trio href=beasts.html aria-hidden=true tabindex=-1
+![](images/beasts/beast1.jpg ""){.bare}
+![](images/beasts/beast15.jpg ""){.bare}
+![](images/beasts/beast2.jpg ""){.bare}
+:::
+## [認識 Beast 系列](beasts-yue.html) {#h-more}
+
+由 8 月嘅一把電鑽，到 11 月嘅爐頭。成個故事、零件同接線，全部喺度。
+:::
