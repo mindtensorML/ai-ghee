@@ -17,7 +17,7 @@ locale: uk_UA
 lang_label: Мова
 mark: ШІ-гхі
 nav_text: Історія
-nav_href: index-uk.html
+nav_href: beasts-uk.html
 main_id: parts
 credit: Схему проводки намалював власний скрипт сайту за деталями, які справді використовувались, тільки без малюнків самих деталей.
 contact_text: Питання, виправлення, або ви теж зібрали щось подібне.
