@@ -17,7 +17,7 @@ locale: zh_CN
 lang_label: 语言
 mark: AI 酥油
 nav_text: 这个故事
-nav_href: index-zh.html
+nav_href: beasts-zh.html
 main_id: parts
 credit: 这张接线图由网站自己的电路图脚本根据实际用到的零件画出，零件的照片已经去掉。
 contact_text: 有问题，有指正，或者你自己也做了一台。
