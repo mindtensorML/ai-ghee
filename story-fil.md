@@ -1,5 +1,5 @@
 ---
-output: index-fil.html
+output: beasts-fil.html
 layout: v3
 title: Ang makinang alam kung kailan titigil · Ghee ng AI
 description: Lumaki ako sa ghee ng nayon pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay itinanong ko sa isang AI kung paano, at gumawa ako ng mga makinang mas marami ang inaako sa pagluluto sa bawat bagong bersyon. Beast 1, Beast 1.5 at Beast 2, mula Agosto hanggang Nobyembre 2026.
@@ -9,24 +9,31 @@ og_description: Isang drill na pambati sa ibabaw ng sangkalan, at pagkatapos ay 
 schema_image: images/ghee.jpg
 og_image: images/card-fil.jpg
 og_image_alt: Isang kalderong tapos nang ghee, malalim at malinaw na ambar na may kaunting bula sa isang gilid
-og_url: https://mindtensorml.github.io/ai-ghee/index-fil.html
+og_url: https://mindtensorml.github.io/ai-ghee/beasts-fil.html
 skip_text: Dumiretso sa kuwento
 lang: fil
-stem: index
+stem: beasts
 locale: fil_PH
 lang_label: Wika
 mark: Ghee ng AI
 nav_text: Mga piyesa at wiring
 nav_href: beast-fil.html
 main_id: story
-credit: Ang mga larawan ay mula sa kusinang pinangyarihan ng lahat ng ito, Agosto hanggang Nobyembre 2026. Ang mga frame ng kamera sa kaldero at ang ikalawang chart ay mula 22 Nobyembre. Parehong iginuhit ang dalawang chart mula sa mga log ayon sa pagkakatala.
+extra_stylesheet: beasts.css
+credit: Ang mga larawan sa kusina ay mula sa mismong pinangyarihan ng lahat ng ito, Agosto hanggang Nobyembre 2026. Ang iba ay mula sa Nepal at sa Himalaya. Ang mga frame ng kamera sa kaldero, ang time-lapse at ang huling dalawang chart ay mula 22 Nobyembre. Bawat chart ay iginuhit mula sa mga log ayon sa pagkakatala.
 contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
 ---
+::: header.cover
+![Ang unang batch noong Agosto, halos tapos na. May [30 segundong video](https://www.youtube.com/watch?v=UG-S1qJc5ig) nito sa YouTube.](images/ghee.jpg "Isang kalderong stainless ng tapos nang ghee, malalim at malinaw na ambar, may kaunting bulang natira sa isang gilid"){.eager}
+::: div.cover-title
+{.kicker} Beast 1, Beast 1.5 at Beast 2. Agosto hanggang Nobyembre 2026.
+
+# Ang makinang alam kung kailan titigil
+:::
+:::
 
 ::: div.opening
 ::: div.intro
-# Ang makinang alam kung kailan titigil
-
 Lumaki ako sa ghee ng nayon, pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay sinimulan kong itanong sa isang AI kung paano. Gaano katagal iiwan ang gatas para mamuo, at ano ang tunog ng kaldero kapag malapit na itong matapos? Bawat sagot ay nagbukas ng tatlo pang tanong. Hanggang sa naitanong ko rin ang talagang gusto kong itanong mula pa sa simula. Kaya ba nitong magluto para sa akin?
 
 Ito ang kinalabasan niyon mula Agosto hanggang Nobyembre. Tatlong makina ang nabuo.
@@ -41,14 +48,48 @@ Kung may tanong ka tungkol dito, sumulat ka sa akin sa [aighee@proton.me](mailto
 :::
 :::
 
-![Ang unang batch noong Agosto, halos tapos na. May [30 segundong video](https://www.youtube.com/watch?v=UG-S1qJc5ig) nito sa YouTube.](images/ghee.jpg "Isang kalderong stainless ng tapos nang ghee, malalim at malinaw na ambar, may kaunting bulang natira sa isang gilid"){.full.crop-pan.eager}
+::: nav.beasts "aria-label=Ang tatlong Beast"
+::: a.card href=#h-b1
+![](images/beasts/beast1.jpg ""){.bare}
+### Beast 1 {#c-b1}
+
+Isang cordless drill sa tabla na nakaramdam ng paghiwalay ng mantekilya.
+
+{.when} Mula 16 Agosto 2026
+:::
+::: a.card href=#h-b15
+![](images/beasts/beast15.jpg ""){.bare}
+### Beast 1.5 {#c-b15}
+
+Ang electronics sa isang malinaw na garapon, katabi ng hotplate at ng mixer.
+
+{.when} 28 Oktubre hanggang 17 Nobyembre 2026
+:::
+::: a.card href=#h-b2
+![](images/beasts/beast2.jpg ""){.bare}
+### Beast 2 {#c-b2}
+
+Parehong mga piyesa, inilipat sa isang malaking plastik na kahon. Nagbati muna ito, at pagkatapos ay pinatakbo na ang kalan.
+
+{.when} Mula 17 Nobyembre 2026
+:::
+:::
 
 ::: section.tradition aria-labelledby=h-old
+::: header.plate
+![Isang nayon sa kabundukan ng Nepal. Ang ganito kaluntiang lupa ang bumubuhay sa mga baka.](images/village/terraces.jpg "Mga bahay na bato na may bubong na yero sa luntiang gilid ng burol, at mga hagdan-hagdang palayan sa ibaba nila"){.wide}
+::: div.plate-title
+## Nagsisimula sa yogurt, hindi sa diretsong krema {#h-old}
+:::
+:::
 ![Pumasok na ang pambati sa yogurt. Wala pang nangyayari, at sa mga kalahating oras ay halos wala pang mangyayari.](images/bilona.jpg "Isang kahoy na ulo ng pambating may apat na braso, nakapatong sa kalderong may puti at namuong yogurt"){.tall-photo}
 ::: div.text
-## Nagsisimula sa yogurt, hindi sa diretsong krema {#h-old}
-
 Ang ghee na kilala ko ay galing sa mga nayon. Nakalagay ito sa mga garapong ginamit na muli, gawa ng mga taong ganoon na ang paraan sa napakatagal na panahon kaya wala nang tumatawag dito roon na teknik. Iba ang lasa nito sa de-latang binibili sa tindahan.
+
+::: div.village
+![Dito nanggagaling ang gatas. Isang kalabaw sa tabi ng natumbang troso.](images/village/buffalo.jpg "Isang itim na kalabaw na nakatali sa madamong pampang sa tabi ng natumbang puno, may maliit na puting hayop na nakahiga sa troso")
+![Bhratang, sa Manang. Para sa akin, parang dala ng ilan sa pinakamasasarap na ghee ang lasa ng mga bundok na ito.](images/village/river.jpg "Isang maputlang asul na ilog na dumadaloy sa pagitan ng mga dalisdis na puno ng pino, sa ilalim ng mga hubad at abuhing bundok"){.wide}
+:::
 
 Karamihan ng ghee na gawa sa pabrika ay nagsisimula sa krema. Ang paraan sa nayon ay nagsisimula isa o dalawang araw bago pa niyan. Pinakukuluan ang gatas, pinalalamig, at pinamumuo gamit ang isang kutsarang yogurt mula sa nakaraang batch. Dahi ang tawag dito sa India at Nepal. Dalawang araw kong iniwan sa labas ang akin. Pagkatapos ay binabati ang buong kaldero ng yogurt gamit ang kahoy na pambati hanggang humiwalay ang mantekilya sa buttermilk, at ang pagbating iyon ang tinutukoy ko kapag sinabi kong bilona. Sa maraming bahay, iniipon muna ang mantekilya nang ilang araw bago ito tunawin nang minsanan.[^1]
 
@@ -60,11 +101,17 @@ Ghrita ang tawag ng Ayurveda sa ghee. Ang Charaka Samhita, isa sa mga klasikong 
 
 Mas gusto ng mga teksto ang ghee mula sa baka. Itinuturing din nilang hiwalay na sangkap ang ghee na itinago nang maraming taon, at may sarili pa itong pangalan, purana ghrita.[^4]
 
+![Isang bakang may kuwintas na bulaklak sa isang dambana.](images/village/shrine.jpg "Isang pinintahang estatwa ng baka na may pulang tela sa likod at kuwintas na bulaklak sa leeg, sa isang maliit na dambanang sinabitan ng makikinang na palamuti"){.shrine}
+
 May lugar din ito sa pagsamba. Sa mga ritwal na Vedic ay ibinubuhos ito sa banal na apoy, at tinatawag ng mga lumang teksto ang diyos ng apoy na si Agni na “may mukhang mantekilya”.[^5] Praktikal din ang isang bahagi ng dahilan kung bakit ito naging napakahalaga. Halos lahat ng tubig ay naaalis sa pagpapakulo, kaya sa init at walang ref ay mas matagal na hindi nasisira ang ghee kaysa sa mantekilya.[^6]
 
 ### Kung bakit kailangang dahan-dahan {#h-slow}
 
-Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging kayumanggi. Nangyayari iyon sa mga 110 hanggang 120 °C, o 230 hanggang 248 °F, at doon nanggagaling ang lasa ng ghee.[^6] Kapag sobra ang init sa simula, umaakyat ang bula hanggang lumampas sa labi ng kaldero, at muntik na itong mangyari noong 22 Nobyembre. Ang pagkakayumangging ito rin ang ipinabilang sa Beast 2, na makikita sa ibaba ng pahinang ito.
+Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging kayumanggi. Nangyayari iyon sa mga 110 hanggang 120 °C, o 230 hanggang 248 °F, at doon nanggagaling ang lasa ng ghee.[^6] Kapag sobra ang init sa simula, umaakyat ang bula hanggang lumampas sa labi ng kaldero, at muntik na itong mangyari noong 22 Nobyembre. Ang pagkakayumangging ito rin ang ipinabilang sa Beast 2, na makikita sa ibaba ng pahinang ito.
+:::
+::: div.mirror "aria-label=Pagkakayumanggi, sa lumang paraan at sa paraan ng Beast 2"
+![Pagkakayumanggi sa lumang paraan, sa isang malaking bakal na kadhai, parang kawa, sa ibabaw ng apoy ng kahoy.](images/village/kadhai.jpg "Isang babaeng naghahalo ng puting likido sa malapad na bakal na kawali gamit ang mahabang sandok. Nakapatong ang kawali sa kalang putik na may nagliliyab na kahoy sa ilalim, sa isang maaraw na bakuran")
+!loop[Ang parehong hakbang noong 22 Nobyembre, ang Beast 2 ang may hawak ng init. Ang buo nitong luto, sa labing-isang segundo.](images/howmade/browning-timelapse "Nakatanaw pababa sa kaldero ng Beast 2 noong 22 Nobyembre habang natutunaw ang mantekilya, bumubula nang puti, lumilinaw hanggang maging ginto at nagiging kayumanggi, may pulang panghalo na umiikot sa ibabaw nito" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources "aria-label=Mga sanggunian"
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Ang paraan sa nayon at ang paghahambing ng mga lasa.
@@ -75,6 +122,8 @@ Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging 
 - [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Ang tagal ng pagkakatago at ang temperatura ng pagkakayumanggi.
 :::
 :::
+
+![Ang Annapurna South at ang Machhapuchhre, tanaw mula sa isang nayon.](images/village/mountains.jpg "Mga taluktok na may niyebe sa itaas ng mahabang asul na tagaytay, at mabababang gusali ng nayon sa harapan"){.full}
 
 ::: section.churn-made aria-labelledby=h-churn
 ::: div.text
@@ -89,20 +138,26 @@ Ang mga pambating mabibili ko ay pinandikit ng kung anong ayaw pangalanan ninuma
 :::
 
 ::: section.beast1 aria-labelledby=h-b1
+::: div.split
+![Ang Beast 1 sa counter noong Agosto, bago ito inilipat sa ibabaw ng lababo.](images/beast.jpg "Ang Beast 1 sa counter ng kusina. Isang drill na nakaipit sa nakatayong kahoy na tabla, isang pula at malinaw na plastik na kahon ng electronics, at isang dilaw na emergency stop button"){.stick}
 ::: div.text
 {.dateline} Beast 1, 16 Agosto 2026
 
 ## Isang cordless drill na nakaramdam ng paghiwalay ng mantekilya {#h-b1}
 
-![Ang Beast 1 sa counter noong Agosto, bago ito inilipat sa ibabaw ng lababo.](images/beast.jpg "Ang Beast 1 sa counter ng kusina. Isang drill na nakaipit sa nakatayong kahoy na tabla, isang pula at malinaw na plastik na kahon ng electronics, at isang dilaw na emergency stop button"){.fig-r}
-
 Ang Beast 1 ay isang cordless drill sa clamp, nakabolt sa isang sangkalan na nagpapanatiling nakahanay ang lahat sa ibabaw ng kaldero. Nasa malinaw na plastik na lalagyan ng pagkain ang electronics, pangunahin nang para makita ko kung may nagliyab na. May malaking dilaw na stop button din, dahil dapat may ganoon ang kahit anong may motor.
 
 Sa tainga tumitigil ang taong nagbabati. Ang tunog ng pagsalpok sa kaldero ay nagbabago mula sa pantay na pag-ikot tungo sa pagsampal, at kapag itinuloy mo pa lampas doon ay ibinabalik mo ang mantekilya sa buttermilk. Walang tainga at walang kamera ang Beast 1. Habang nagbabati, ang tanging nararamdaman nito ay kung gaano kalakas humila ang motor, sa milliamp, na binabasa ng isang Raspberry Pi.
 
-Pinaandar ko ito nang 09:27. Sa unang dalawampung minuto ay pagala-gala ang kuryente sa pagitan ng mga 2,300 at 3,000 mA. Bandang 09:47 ay nagsimulang mamuo ang taba at kinailangan nang itulak ng drill ang isang bagay na mas makapal. Nang 09:52 ay lumampas ito sa 4,600 mA, pagkatapos ay bumagsak habang humihiwalay ang mantekilya, at pinatay ng Pi ang motor.
+Pinaandar ko ito nang 09:27. Sa unang dalawampung minuto ay pagala-gala ang kuryente sa pagitan ng mga 2,300 at 3,000 mA. Bandang 09:47 ay nagsimulang mamuo ang taba at kinailangan nang itulak ng drill ang isang bagay na mas makapal. Nang 09:52 ay lumampas ito sa 4,600 mA, pagkatapos ay bumagsak habang humihiwalay ang mantekilya, at pinatay ng Pi ang motor.
 :::
-![Ang kuryente ng motor noong 16 Agosto. Ang madilim na linya ay gumagalaw na median kada isang minuto, at nasa gintong guhit ang gitnang kalahati ng mga reading. Nasa GitHub ang [hilaw na log](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv).](images/churn.svg "Chart ng kuryente ng motor sa buong pagbati noong 16 Agosto. Patag ito nang dalawampung minuto, umaakyat mula bandang 09:47 hanggang sa pinakamataas nang 09:52, at pagkatapos ay bumabagsak sa zero"){.chart}
+:::
+::: div.stat
+{.num} 09:52
+
+{.what} Lumampas sa 4,600 mA, saka humiwalay ang mantekilya. Pinatay ng Pi ang drill.
+:::
+![Ang kuryente ng motor noong 16 Agosto. Ang madilim na linya ay gumagalaw na median kada isang minuto, at nasa gintong guhit ang gitnang kalahati ng mga reading. Nasa GitHub ang [hilaw na log](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv).](images/churn.svg "Chart ng kuryente ng motor sa buong pagbati noong 16 Agosto. Patag ito nang dalawampung minuto, umaakyat mula bandang 09:47 hanggang sa pinakamataas nang 09:52, at pagkatapos ay bumabagsak sa zero"){.chart.draw}
 ::: div.sink
 ![Gitna ng takbo. Nasa lababo ang kaldero, may takip na may butas para sa shaft, kaya kung may tumalsik man ay babagsak ito sa lugar na hindi mahalaga.](images/rig-sink.jpg "Ang rig na nakaipit sa ibabaw ng lababo ng kusina, may laptop sa ilalim nito na nagpapakita ng mga live na plot")
 ![Ang paghiwalay. Maputlang mantekilya sa malabong buttermilk.](images/break.jpg "Isang kalderong humiwalay na mantekilya, maputlang dilaw na mga butil na lumulutang sa malabong buttermilk")
@@ -115,7 +170,7 @@ Pinaandar ko ito nang 09:27. Sa unang dalawampung minuto ay pagala-gala ang kury
 
 Pagkatapos ng paghiwalay ay kamay na muli. Pinipisil ko ang mantekilya hanggang maging isang bola at binabanlawan sa malamig na tubig hanggang luminaw ang tubig na lumalabas. Masusunog kasi mamaya ang anumang buttermilk na maiiwan sa mantekilya. Hindi ko iyon ginawang automatiko, at ayaw ko rin.
 
-Inilalagay ang mantekilya sa kalderong stainless sa hotplate na nakatakda sa 250 °F (121 °C). Natutunaw ito, pagkatapos ay bumubula nang puti at maingay habang kumukulo palabas ang tubig, at sandaling iyon lang ang naririnig mo. Saka ito humuhupa. Lumulubog ang latak at nagiging kayumanggi, at ang amoy ay lumilipat mula sa mantekilya tungo sa parang tinustang tinapay. Kapag tumahimik na ang kaldero at luminaw ang taba, tapos na. Mga isang oras iyon mula nang isalang.
+Inilalagay ang mantekilya sa kalderong stainless sa hotplate na nakatakda sa 250 °F (121 °C). Natutunaw ito, pagkatapos ay bumubula nang puti at maingay habang kumukulo palabas ang tubig, at sandaling iyon lang ang naririnig mo. Saka ito humuhupa. Lumulubog ang latak at nagiging kayumanggi, at ang amoy ay lumilipat mula sa mantekilya tungo sa parang tinustang tinapay. Kapag tumahimik na ang kaldero at luminaw ang taba, tapos na. Mga isang oras iyon mula nang isalang.
 :::
 ::: div.strip
 ![Pinipiga ang buttermilk](images/press.jpg "Isang kamay na pumipisil ng nahugasang mantekilya para maging bola sa ibabaw ng mangkok ng tubig")
@@ -131,14 +186,17 @@ Ang amoy nito ay katulad ng mga garapong pinagkainan ko noong bata ako, at iyon 
 :::
 
 ::: section.paper aria-labelledby=h-b2
+::: div.split.flip
+![Ang Beast 2 sa counter noong 21 Nobyembre, ang gabing nagbati ito.](images/beasts/beast2-counter.jpg "Isang malaking malinaw na plastik na kahon ng electronics sa kahoy na tabla, may maliit na kamera sa tripod sa itaas nito, sa granite na counter"){.stick}
 ::: div.text.short
 {.dateline} Beast 2, Oktubre 2026
 
 ## Ang nasa malaking plastik na kahon {#h-b2}
 
-Pagsapit ng Oktubre ay nagawa na ng drill ang kailangan ko, at gusto ko na ng makinang kayang makaramdam ng higit sa isang bagay. Iyon ang plano para sa Beast 2. Isang 690 W na KitchenAid stand mixer sa relay na kayang sindihan at patayin ng Pi, isang power meter sa saksakan kapalit ng kuryente ng motor, isang probe ng temperatura sa kaldero, isang kamera para bantayan ang bula, at isang mikropono para pakinggan ito.
+Pagsapit ng Oktubre ay nagawa na ng drill ang kailangan ko, at gusto ko na ng makinang kayang makaramdam ng higit sa isang bagay. Iyon ang plano para sa Beast 2. Isang 690 W na KitchenAid stand mixer sa relay na kayang sindihan at patayin ng Pi, isang power meter sa saksakan kapalit ng kuryente ng motor, isang probe ng temperatura sa kaldero, isang kamera para bantayan ang bula, at isang mikropono para pakinggan ito.
 
 Iginuhit ko ito at nag-order ng mga piyesa, at may petsang 22 Oktubre ang plano ng pagbuo. Sobra na para sa kusina ang pagpapalit ng lahat ng wiring nang sabay-sabay, kaya isa-isang ikinabit ang mga piyesa sa mixer na nasa counter na. Nabuo rin ang Beast 2 sa huli noong 17 Nobyembre, bilang rig na nasa malaking plastik na kahon, at magkasama sa iisang plate ang kamera at ang infrared sensor. Nasa [pahina ng mga piyesa](beast-fil.html#beast-2) ang listahan.
+:::
 :::
 :::
 
@@ -154,32 +212,42 @@ Ang mixer na iyon, na isa-isang dinagdagan ng mga piyesa ng Beast 2, ang naging 
 ![](images/beast15-oct28.jpg "Isang kalderong stainless ng ghee na maitim na ang pagkakayumanggi, nasa itim na hotplate sa ibabaw ng sangkalan, may pula at puting clip-on na panghalo sa labi")
 ![{28 Okt} Ang unang araw na umandar ito bilang Beast 1.5, nakasiksik ang electronics sa isang malinaw na garapon sa tabi ng plate. Medyo nasunog ang batch noong araw na iyon.](images/beast15-oct28-jar.jpg "Isang malinaw na plastik na garapong siksik sa pula at puting kable at maliliit na circuit board, may mga kableng lumalabas sa madilim na counter")
 :::
+::: div.scrolly
 ::: div.lead
 ![{10:58} Noong 22 Nobyembre, kuha ng telepono ko. Nailipat na noon ang electronics sa isang malinaw na kahong may markang relay at bypass, at nasa isang maliit na tripod ang kamera at ang infrared sensor, nakatanaw sa kaldero.](images/beast15-nov22.jpg "Isang kalderong stainless ng tunaw na mantekilya sa itim na hotplate sa ibabaw ng sangkalan sa tabi ng kalan, may pulang clip-on na panghalo sa labi. Sa harap ay isang malinaw na plastik na kahon ng wiring na may sulat ng pulang marker, at isang maliit na tripod na may hawak na kamera at sensor sa ibabaw ng kaldero")
+:::
+::: div.text
 ::: ol.log "aria-label=Ang luto ayon sa orasan"
 - {10:31} nagsimula ang program para sa bula, init sa 30 porsiyento
 - {10:46} todo na ang plate
 - {11:05} isang huling buga ng bula
 - {11:10} ubos na ang tubig, nagsimula ang bilang ng pagkakayumanggi
-- {11:48:28} patay na ang plate, 229.6 °F (109.8 °C) sa probe
+- {11:48:28} patay na ang plate, 229.6 °F (109.8 °C) sa probe
 :::
-:::
-::: div.text
+
 Noong 22 Nobyembre ay ipinaubaya ko rito ang kalan. Si Claude, isang AI model na gawa ng Anthropic, ang nagpatakbo ng luto sa pamamagitan ng pagsisimula at pagpapalit ng mga program sa Pi, at nakaupo lang ako sa bangkito at nanonood. Mga dalawampung minuto mula sa simula ay umakyat ang bula papunta sa labi ng kaldero, at ako mismo ang pumatay sa knob.
 
 Habang naghihintay ang kaldero, sumulat si Claude ng isang maikling program. Kada 30 segundo ay kumukuha ito ng isang frame mula sa kamera sa kaldero, sinusukat kung gaano kalaki ng ibabaw ang puting bula at gaano kalaki ang malinaw na mantekilya, at doon ibinabatay ang init. Nagsimula ito sa 30 porsiyento at nanatili roon. Habang humuhupa ang bula ay itinaas nito ang lakas nang limang puntos sa bawat hakbang, at pagsapit ng 10:46 ay todo na ang plate. Walang umapaw. Nang 11:05 ay tinakpan ng isang huling buga ng bula ang 13 porsiyento ng kaldero, at hindi ginalaw ng program ang lakas.
+:::
 :::
 ::: div.frames
 ![{10:31} Bula sa 74 porsiyento ng kaldero. Init sa 30 porsiyento.](images/foam-1.jpg "Ang tanaw ng kamera sa kaldero, halos puro maputlang bula ang ibabaw, may clip-on na panghalo sa labi")
 ![{10:40} Bumaba na sa sangkapat ang bula. Init sa 60.](images/foam-3.jpg "Parehong tanaw, kita na ang malinaw at dilaw na mantekilya sa malaking bahagi ng ibabaw")
 ![{10:50} Kumukulong malinaw sa todong lakas.](images/foam-5.jpg "Parehong tanaw, ang buong ibabaw ay malinaw at ginintuang mantekilyang kumukulo nang malakas")
 :::
-![Lahat ng 75 frame na kinuha ng program, 10:31 hanggang 11:08. Ang maputla ay bula, ang gintong linya ay malinaw na mantekilya, at ang madidilim na baitang ay ang init.](images/foam.svg "Chart ng luto noong 22 Nobyembre mula 10:31 hanggang 11:08. Bumababa ang bula mula 74 porsiyento ng ibabaw hanggang wala pang 5 porsiyento pagsapit ng 10:48, habang itinataas ang init mula 30 porsiyento hanggang todo nang 10:46"){.chart}
+![Lahat ng 75 frame na kinuha ng program, 10:31 hanggang 11:08. Ang maputla ay bula, ang gintong linya ay malinaw na mantekilya, at ang madidilim na baitang ay ang init.](images/foam.svg "Chart ng luto noong 22 Nobyembre mula 10:31 hanggang 11:08. Bumababa ang bula mula 74 porsiyento ng ibabaw hanggang wala pang 5 porsiyento pagsapit ng 10:48, habang itinataas ang init mula 30 porsiyento hanggang todo nang 10:46"){.chart.draw}
 ::: div.text
 Si Claude ang sumulat ng program na iyon, at ang program ay umandar nang mag-isa sa Raspberry Pi sa tabi ng kalan. Hindi ito kumonekta sa internet kahit minsan.
 
-Nang maubos ang tubig nang 11:10, isang ikalawang program ang pumalit at nagbilang nang tuloy-tuloy ng pagkakayumanggi. Binibilang nito iyon sa minuto sa 248 °F (120 °C), kaya mas maliit ang halaga ng isang minutong mas malamig doon. Inutusan itong tumigil sa 7.5, at pinatay nito nang mag-isa ang plate nang 11:48:28, habang 229.6 °F (109.8 °C) ang basa ng probe sa ghee.
+Nang maubos ang tubig nang 11:10, isang ikalawang program ang pumalit at nagbilang nang tuloy-tuloy ng pagkakayumanggi. Binibilang nito iyon sa minuto sa 248 °F (120 °C), kaya mas maliit ang halaga ng isang minutong mas malamig doon. Inutusan itong tumigil sa 7.5, at pinatay nito nang mag-isa ang plate nang 11:48:28, habang 229.6 °F (109.8 °C) ang basa ng probe sa ghee.
+:::
+::: div.stat
+{.num} 11:48:28
 
+{.what} Patay ang plate. Ang Beast 2 mismo ang pumatay, at 229.6 °F (109.8 °C) ang ghee.
+:::
+![Ang temperatura ng kaldero habang nagiging kayumanggi ang mantekilya noong 22 Nobyembre, habang pumipintig ang plate sa ilalim. Pinatay ng Beast 2 ang plate nang 11:48, at 229.6 °F (109.8 °C) ang basa ng probe.](images/howmade/brown-temp.svg "Chart ng temperatura ng kaldero mula 11:09 hanggang 11:48 noong 22 Nobyembre. Umaakyat ito mula 215 hanggang mga 232 °F at pumipirmi malapit sa 230 habang sumisindi at namamatay ang plate, at pagkatapos ay namamatay ang plate nang 11:48, 229.6 °F ang basa ng probe"){.chart.draw}
+::: div.text
 Nagustuhan ito ng asawa ko. Pati ng isang kaibigang talagang marunong sa ghee at hindi madaling pasayahin. Sa tingin ko pa rin ay puwede pa itong naging mas maganda.
 :::
 :::

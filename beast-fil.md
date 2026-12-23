@@ -17,7 +17,7 @@ locale: fil_PH
 lang_label: Wika
 mark: Ghee ng AI
 nav_text: Ang kuwento
-nav_href: index-fil.html
+nav_href: beasts-fil.html
 main_id: parts
 credit: Ang wiring diagram ay iginuhit ng sariling schematic script ng site mula sa mga piyesang talagang ginamit, at inalis dito ang mga larawan ng mga piyesa.
 contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
