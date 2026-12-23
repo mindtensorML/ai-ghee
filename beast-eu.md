@@ -17,7 +17,7 @@ locale: eu_ES
 lang_label: Hizkuntza
 mark: AA-ghee
 nav_text: Istorioa
-nav_href: index-eu.html
+nav_href: beasts-eu.html
 main_id: parts
 credit: Kableatuaren marrazkia webgunearen beraren eskema-scriptak egin zuen, benetan erabilitako piezetatik abiatuta eta piezen irudiak kenduta.
 contact_text: Galderak, zuzenketak, edo zuk zeuk horrelako bat eraiki duzu.
