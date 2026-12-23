@@ -17,7 +17,7 @@ locale: new_NP
 lang_label: भाषा
 mark: एआई घ्यः
 nav_text: खँ
-nav_href: index-new.html
+nav_href: beasts-new.html
 main_id: parts
 credit: तारया किपा थ्व साइटया थःगु हे स्केमेटिक स्क्रिप्टं धात्थें छ्यलागु ब्वतपाखें च्वयागु खः, ब्वतय्गु किपा लिकयाः।
 contact_text: न्ह्यसः, गल्ती क्यनेगु, वा छिं नं थथे छगू दय्कागु दु धाःसा।
