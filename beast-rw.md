@@ -2,7 +2,7 @@
 output: beast-rw.html
 layout: v3
 title: Ibice n'insinga · AI Ghee
-description: Icyo Beast 1, Beast 2 na Beast 1.5 zari zigizwe na cyo, uko iya mbere yari ihujwe n'insinga, n'icyo buri imwe yashoboraga kumva.
+description: Icyo Beast 1, Beast 1.5 na Beast 2 zari zigizwe na cyo, uko iya mbere yari ihujwe n'insinga, n'icyo buri imwe yashoboraga kumva.
 og_type: website
 og_title: Ibice n'insinga
 og_description: Perceuse iri ku rubaho rw'igikoni, hanyuma mixer ifite compteur y'amashanyarazi, relais na caméra. Ibice, insinga n'uburyo bwo guhagarara.
@@ -37,15 +37,14 @@ Ibintu byose biri hano byavuye mu iduka ry'ibikoresho cyangwa mu tiroire y'igiko
 :::
 ::: div.wide-table
 ::: table.senses
-| Ubushobozi | Beast 1 {yubatswe muri Kanama} | Beast 2 {yateganyijwe mu Kwakira} | Beast 1.5 {Ukwakira kugeza Ugushyingo} |
-| Imbaraga moteur ikoresha | courant ya moteur, ku ruhande rwa 12 V | {.drawn} compteur y'amashanyarazi | compteur y'amashanyarazi |
-| Ubushyuhe bw'inkono | sonde, mu guteka | {.drawn} sonde | thermocouple na sonde |
-| Ubushyuhe bw'ubuso | {.no} oya | {.no} oya | capteur ya infrarouge ipima ahantu hamwe |
-| Kubona | {.no} oya | {.drawn} caméra | caméra kuri trépied ntoya |
-| Kumva amajwi | {.no} oya | {.drawn} micro | micro |
+| Ubushobozi | Beast 1 {yubatswe muri Kanama} | Beast 2 {yubatswe ku wa 17 Ugushyingo} | Beast 1.5 {28 Ukwakira kugeza 17 Ugushyingo} |
+| Imbaraga moteur ikoresha | courant ya moteur, ku ruhande rwa 12 V | compteur y'amashanyarazi | compteur y'amashanyarazi |
+| Ubushyuhe bw'inkono | sonde, mu guteka | thermocouple na sonde | sonde, hanyuma thermocouple |
+| Ubushyuhe bw'ubuso | {.no} oya | capteur ya infrarouge ipima ahantu hamwe | capteur ya infrarouge ipima ahantu hamwe |
+| Kubona | {.no} oya | caméra kuri trépied ntoya | caméra |
+| Kumva amajwi | {.no} oya | micro | micro |
 :::
 
-{.small} Inyandiko iberamye isobanura gahunda yo mu Kwakira.
 :::
 :::
 
@@ -78,19 +77,19 @@ Buto ntabwo ihujwe na Pi na gato. Iba mu ruziga rwa moteur kandi ni yo irucamo, 
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, Ukwakira 2026
+{.dateline} Beast 2, Ukwakira kugeza Ugushyingo 2026
 
 ## Gahunda, hanyuma isanduku {#h-b2}
 
 Muri gahunda, perceuse ivaho maze KitchenAid ya 690 W igashyirwa kuri relais y'amashanyarazi yo ku rukuta, Pi ishobora gucana no kuzimya. Courant ya moteur ku ruziga rwa 12 V ni cyo kintu cyonyine Beast 1 yashoboraga kumva, bityo compteur y'amashanyarazi ifata umwanya wayo. Itanga umurongo umwe n'uwa mbere, hamwe na voltage na facteur de puissance iruhande rwawo.
 
-Muri gahunda nta buto y'umutuku yarimo. Prises za relais zihora zitarimo amashanyarazi kugeza Pi izisabye, kandi levier ya mixer ubwayo ni uburyo bwo guhagarika nta logiciel ishobora kugeraho. Gahunda yo kubaka yanditswe ku wa 22 Ukwakira. Amaherezo Beast 2 yarubatswe, igice ku kindi, ari yo mashini iri mu isanduku nini ya plastiki ifite caméra.
+Muri gahunda nta buto y'umutuku yarimo. Prises za relais zihora zitarimo amashanyarazi kugeza Pi izisabye, kandi levier ya mixer ubwayo ni uburyo bwo guhagarika nta logiciel ishobora kugeraho. Gahunda yo kubaka yanditswe ku wa 22 Ukwakira. Amaherezo Beast 2 yarubatswe, igice ku kindi. Ibice byabanje gushyirwa kuri mixer, ari yo Beast 1.5, maze ku wa 17 Ugushyingo nimurira rig mu isanduku nini ya plastiki, nongera kuyihuza n'insinga igikoresho kimwe kimwe. Ku wa 22 Ugushyingo yari ifite compteur y'amashanyarazi, relais, thermocouple na sonde mu nkono, capteur ya infrarouge ipima ahantu hamwe iri ku kibaho kimwe na caméra, na micro.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, Ukwakira kugeza Ugushyingo 2026
+{.dateline} Beast 1.5, 28 Ukwakira kugeza 17 Ugushyingo 2026
 
 ## Mixer, igice kimwe kimwe {#h-b15}
 
@@ -99,7 +98,7 @@ Aho kubaka Beast 2 icyarimwe, nongeye ibice byayo kuri mixer yari isanzwe ku mez
 ::: dl.parts
 Gucunda | KitchenAid ya mbere nyine, kuri relais
 Ubushyuhe | Réchaud ya résistance ya 1100 W, kuri relais
-Kumva | Compteur y'amashanyarazi, thermocouple na sonde mu nkono, capteur ya infrarouge ipima ahantu hamwe, caméra, micro
+Kumva | Compteur y'amashanyarazi, sonde hanyuma thermocouple mu nkono, capteur ya infrarouge ipima ahantu hamwe, caméra, micro
 Ubwonko | Raspberry Pi 3
 Kuvanga | Akuma ko kuvanga gafatirwa ku nkono, kaguzwe mu iduka ry'ibikoresho by'igikoni
 :::
@@ -108,7 +107,7 @@ Watchdog ni yo yashyizweho mbere y'ibindi byose. Kubera ko bouton ya réchaud ub
 
 Guhagarika gucunda bishingiye kuri watts. Porogaramu itegereza ko ingufu zizamuka zikagera aho zidahinduka, hanyuma igahagarika mixer. Igihe nayigereranyaga nyuma n'ibikorwa bine nari narahagaritse nkoresheje ugutwi, yahagararaga hagati y'amasegonda 2 na 11 uvuye aho jye nahagaritse, ku kigereranyo amasegonda 4.8.
 
-Guhagarika ghee bibara uko guhinduka ikigina kugenda, bihereye ku gihe n'ubushyuhe icyarimwe, kandi bizimya réchaud umubare ugeze kuri 7.5. Umubare ubarwa mu minota kuri 248 °F, ni ukuvuga 120 °C, bityo umunota ukonje kurushaho ubarwa nk'aho ari muto. Kandi 7.5 ni ho ibikorwa byanjye byiza kurusha ibindi byarangiriye. Ku wa 22 Ugushyingo yabikoze ubwayo saa 11:48:28.
+Guhagarika ghee bibara uko guhinduka ikigina kugenda, bihereye ku gihe n'ubushyuhe icyarimwe, kandi bizimya réchaud umubare ugeze kuri 7.5. Umubare ubarwa mu minota kuri 248 °F, ni ukuvuga 120 °C, bityo umunota ukonje kurushaho ubarwa nk'aho ari muto. Kandi 7.5 ni ho ibikorwa byanjye byiza kurusha ibindi byarangiriye. Ku wa 22 Ugushyingo, rig imaze kwimurirwa mu isanduku ya Beast 2, yabikoze ubwayo saa 11:48:28.
 
 Ibyo byose bikorera kuri Pi iri mu gikoni, kandi bikomeza gukora n'iyo Wi-Fi ivuyeho. Claude yo ni ukundi. Ikorera kuri serveurs za Anthropic, bityo ku wa 22 Ugushyingo, igice cyo kwandika no gutangiza porogaramu cyari gikeneye internet. Porogaramu yasize kuri Pi ntizikeneye internet, kandi no kumva, guhagarika na watchdog ntibiyikeneye.
 :::

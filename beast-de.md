@@ -2,7 +2,7 @@
 output: beast-de.html
 layout: v3
 title: Teile und Verdrahtung · KI-Ghee
-description: Woraus Beast 1, Beast 2 und Beast 1.5 bestanden, wie das erste verdrahtet war und was jedes wahrnehmen konnte.
+description: Woraus Beast 1, Beast 1.5 und Beast 2 bestanden, wie das erste verdrahtet war und was jedes wahrnehmen konnte.
 og_type: website
 og_title: Teile und Verdrahtung
 og_description: Ein Akkuschrauber auf einem Schneidebrett, dann eine Küchenmaschine mit Leistungsmesser, Relais und Kamera. Die Teile, die Verdrahtung und wie jede anhält.
@@ -37,15 +37,13 @@ Alles hier stammt aus dem Baumarkt oder aus einer Küchenschublade. Unten steht,
 :::
 ::: div.wide-table
 ::: table.senses
-| Sinn | Beast 1 {gebaut Aug.} | Beast 2 {geplant Okt.} | Beast 1.5 {Okt. bis Nov.} |
-| Wie stark der Motor zieht | Motorstrom, auf der 12-V-Seite | {.drawn} Leistungsmesser am Netz | Leistungsmesser am Netz |
-| Temperatur im Topf | ein Fühler, beim Kochen | {.drawn} ein Fühler | Thermoelement und ein Fühler |
-| Temperatur der Oberfläche | {.no} nein | {.no} nein | Infrarot-Punktsensor |
-| Sehen | {.no} nein | {.drawn} Kamera | Kamera auf einem kleinen Stativ |
-| Hören | {.no} nein | {.drawn} Mikrofon | Mikrofon |
+| Sinn | Beast 1 {gebaut Aug.} | Beast 2 {gebaut 17. Nov.} | Beast 1.5 {28. Okt. bis 17. Nov.} |
+| Wie stark der Motor zieht | Motorstrom, auf der 12-V-Seite | Leistungsmesser am Netz | Leistungsmesser am Netz |
+| Temperatur im Topf | ein Fühler, beim Kochen | Thermoelement und ein Fühler | erst ein Fühler, dann ein Thermoelement |
+| Temperatur der Oberfläche | {.no} nein | Infrarot-Punktsensor | Infrarot-Punktsensor |
+| Sehen | {.no} nein | Kamera auf einem kleinen Stativ | Kamera |
+| Hören | {.no} nein | Mikrofon | Mikrofon |
 :::
-
-{.small} Kursiv steht für den Plan vom Oktober.
 :::
 :::
 
@@ -78,19 +76,19 @@ Der Knopf ist überhaupt nicht mit dem Pi verbunden. Er sitzt im Motorkreis und 
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, Oktober 2026
+{.dateline} Beast 2, Oktober bis November 2026
 
 ## Erst der Plan, dann die Box {#h-b2}
 
 Im Plan ist der Akkuschrauber verschwunden. An seiner Stelle steht eine KitchenAid mit 690 W an einem Netzrelais, das der Pi schalten kann. Der Motorstrom in einem Kreis mit 12 V war das Einzige, was Beast 1 spüren konnte. Deshalb tritt ein Leistungsmesser in der Netzleitung an seine Stelle. Er liefert dieselbe Kurve, dazu Spannung und Leistungsfaktor.
 
-Ein roter Knopf kam im Plan nicht vor. Die Steckdosen des Relais bleiben stromlos, bis der Pi sie anfordert, und der Hebel der Küchenmaschine selbst ist ein Stopp, an den keine Software herankommt. Der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 am Ende doch, Teil für Teil, als der Aufbau in einer großen Kunststoffbox mit Kamera.
+Ein roter Knopf kam im Plan nicht vor. Die Steckdosen des Relais bleiben stromlos, bis der Pi sie anfordert, und der Hebel der Küchenmaschine selbst ist ein Stopp, an den keine Software herankommt. Der Bauplan ist auf den 22. Oktober datiert. Gebaut wurde Beast 2 am Ende doch, Teil für Teil. Die Teile kamen zuerst an die Küchenmaschine, als Beast 1.5. Am 17. November habe ich den Aufbau dann in eine große Kunststoffbox gesetzt und Gerät für Gerät neu verdrahtet. Am 22. November hatte er einen Leistungsmesser, ein Relais, ein Thermoelement und einen Fühler im Topf, einen Infrarot-Punktsensor auf einer gemeinsamen Montageplatte mit der Kamera und ein Mikrofon.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, Oktober bis November 2026
+{.dateline} Beast 1.5, 28. Oktober bis 17. November 2026
 
 ## Die Küchenmaschine, ein Teil nach dem anderen {#h-b15}
 
@@ -99,7 +97,7 @@ Statt Beast 2 in einem Zug zu bauen, habe ich seine Teile an die Küchenmaschine
 ::: dl.parts
 Buttern | Dieselbe KitchenAid, am Relais
 Hitze | Eine Spiralkochplatte mit 1100 W, am Relais
-Sinne | Leistungsmesser am Netz, ein Thermoelement und ein Fühler im Topf, ein Infrarot-Punktsensor, eine Kamera, ein Mikrofon
+Sinne | Leistungsmesser am Netz, ein Fühler und später ein Thermoelement im Topf, ein Infrarot-Punktsensor, eine Kamera, ein Mikrofon
 Hirn | Raspberry Pi 3
 Rühren | Ein Clip-on-Rührer aus einem Küchenladen
 :::
@@ -108,7 +106,7 @@ Der Watchdog kam als Allererstes hinein. Steht der eigene Drehknopf der Platte a
 
 Der Stopp beim Buttern arbeitet mit Watt. Er wartet, bis die Leistung steigt und sich einpendelt, und hält dann die Küchenmaschine an. Ich habe das hinterher mit vier Chargen verglichen, die ich nach Gehör gestoppt hatte. Er lag zwischen 2 und 11 Sekunden neben meinem Stopp, im Schnitt 4,8 Sekunden.
 
-Der Stopp für das Ghee führt laufend Buch über das Bräunen, berechnet aus Zeit und Temperatur zusammen, und schaltet die Platte bei 7,5 ab. Gezählt wird in Minuten bei 248 °F, also 120 °C. Eine kühlere Minute zählt deshalb weniger, und bei 7,5 endeten meine besten Chargen. Am 22. November tat er das um 11:48:28 Uhr von selbst.
+Der Stopp für das Ghee führt laufend Buch über das Bräunen, berechnet aus Zeit und Temperatur zusammen, und schaltet die Platte bei 7,5 ab. Gezählt wird in Minuten bei 248 °F, also 120 °C. Eine kühlere Minute zählt deshalb weniger, und bei 7,5 endeten meine besten Chargen. Am 22. November, als der Aufbau schon in der Box von Beast 2 stand, tat er das um 11:48:28 Uhr von selbst.
 
 All das läuft auf dem Pi in der Küche und läuft weiter, wenn das WLAN ausfällt. Bei Claude ist das anders. Es läuft auf den Servern von Anthropic. Für den Teil am 22. November, in dem es Programme schrieb und startete, brauchte es deshalb das Internet. Die Programme, die es auf dem Pi hinterlassen hat, brauchen es nicht, und die Sensoren, die Stopps und der Watchdog auch nicht.
 :::

@@ -2,7 +2,7 @@
 output: index-eu.html
 layout: v3
 title: Noiz gelditu zekien makina · AA-ghee
-description: Herriko gheearekin hazi nintzen, baina ez nuen inoiz egin. 2026an adimen artifizial bati galdetuz ikasi nuen, eta aldi bakoitzean sukaldaritzaren zati handiagoa hartzen zuten makinak eraiki nituen. Beast 1, Beast 2 eta Beast 1.5, 2026ko abuztutik azarora.
+description: Herriko gheearekin hazi nintzen, baina ez nuen inoiz egin. 2026an adimen artifizial bati galdetuz ikasi nuen, eta aldi bakoitzean sukaldaritzaren zati handiagoa hartzen zuten makinak eraiki nituen. Beast 1, Beast 1.5 eta Beast 2, 2026ko abuztutik azarora.
 og_type: website
 og_title: Noiz gelditu zekien makina
 og_description: Ebakitzeko ohol baten gaineko zulagailu-irabiagailu bat, eta gero oragailu-muntaia bi. Haietako batek gobernatu zuen sukaldea 2026ko azaroaren 22an.
@@ -64,7 +64,7 @@ Gurtzan ere badu lekua. Erritu vedikoetan su sakratura isurtzen zen, eta testu z
 
 ### Zergatik behar duen poliki {#h-slow}
 
-Ura irakinda joan ondoren, esne-solidoak hondoratu eta marroitzen hasten dira. Hori 110 eta 120 °C artean gertatzen da gutxi gorabehera, edo 230 eta 248 °F artean, eta hortik dator gheearen zaporea.[^6] Hasieran bero gehiegi emanez gero aparra ertzeraino igotzen da, eta azaroaren 22an ia gainezka egin zuen. Marroitze hori bera da Beast 1.5-i zenbatzeko agindu zitzaiona, orri honetan beherago.
+Ura irakinda joan ondoren, esne-solidoak hondoratu eta marroitzen hasten dira. Hori 110 eta 120 °C artean gertatzen da gutxi gorabehera, edo 230 eta 248 °F artean, eta hortik dator gheearen zaporea.[^6] Hasieran bero gehiegi emanez gero aparra ertzeraino igotzen da, eta azaroaren 22an ia gainezka egin zuen. Marroitze hori bera da Beast 2-ri zenbatzeko agindu zitzaiona, orri honetan beherago.
 :::
 ::: ol.sources aria-label=Iturriak
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Herriko metodoa eta zaporeen alderaketa.
@@ -138,17 +138,17 @@ Txikitan jaten nituen potoen usaina zuen, eta hori zen nuen proba bakarra. Lehen
 
 Urrirako zulagailuak egina zuen behar nuena, eta gauza bat baino gehiago senti zezakeen makina bat nahi nuen. Beast 2 zen plana. 690 W-ko KitchenAid oragailu bat, Pi-ak komuta zezakeen errele batean. Sareko potentzia-neurgailu bat, motorraren korrontearen ordez. Tenperatura-zunda bat lapikoan, kamera bat aparra ikusteko eta mikrofono bat entzuteko.
 
-Marraztu egin nuen eta piezak eskatu nituen, eta eraikuntza-planak urriaren 22ko data du. Dena batera berriro kableatzea sukaldeak behar zuena baino gehiago zen, eta piezak banan-banan joan ziren mahaigainean lehendik zegoen oragailura. Azkenean Beast 2 eraiki egin zen, plastikozko kutxa handi batean kamera batekin zegoen muntaia gisa. Zerrenda [piezen orrian](beast-eu.html#beast-2) dago.
+Marraztu egin nuen eta piezak eskatu nituen, eta eraikuntza-planak urriaren 22ko data du. Dena batera berriro kableatzea sukaldeak behar zuena baino gehiago zen, eta piezak banan-banan joan ziren mahaigainean lehendik zegoen oragailura. Azkenean Beast 2 eraiki egin zen, azaroaren 17an, plastikozko kutxa handi batean zegoen muntaia gisa, kamera eta infragorri-sentsorea euskarri-plaka berean zituela. Zerrenda [piezen orrian](beast-eu.html#beast-2) dago.
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 2026ko azaroaren 22a
+{.dateline} Beast 2, 2026ko azaroaren 22a
 
 ## Sukaldea gobernatu zuen goiza {#h-b15}
 
-Oragailu hori da Beast 1.5, Beast 2-ren piezak banan-banan gehituta. Azaroaren amaierarako potentzia-neurgailu bat zuen, errele bat, termopare bat eta zunda bat lapikoan, infragorri-sentsore puntual bat, kamera bat, mikrofono bat eta sukalde-denda bateko pintzadun eragingailu bat.
+Oragailu hori zen Beast 1.5, Beast 2-ren piezak banan-banan gehituta. Haren elektronika poto batean egon zen azaroaren 17ra arte. Egun hartan kutxara pasa zen, eta makina Beast 2 bihurtu zen. Azaroaren 22rako potentzia-neurgailu bat zuen, errele bat, termopare bat eta zunda bat lapikoan, infragorri-sentsore puntual bat, kamera bat, mikrofono bat eta sukalde-denda bateko pintzadun eragingailu bat.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Ghee oso marroituz betetako altzairuzko lapikoa plaka elektriko beltz baten gainean, ebakitzeko ohol batean, eragingailu gorri-zuri bat ertzean zehar")
@@ -188,7 +188,7 @@ Emazteari asko gustatu zitzaion. Baita gheea benetan ezagutzen duen eta erraz as
 ::: div.text
 ## Nork egin zuen zer {#h-look}
 
-Sukalde honetan pertsonek bakarrik dastatu dute gheea, eta gurina eskuz garbitzen da oraindik. Gainerakoa familiek begiratuz igarotzen dute belaunaldiz belaunaldi. Nik AAri galdetuz ikasi nuen, gatzatze-denborei, irabiatze-abiadurei eta aparra zergatik igotzen den buruz. Beast 1-ek haustura topatu zuen zenbaki bakar baten gaineko arau bakar batekin, eta gurinaz ez zekien ezer. Beast 1.5-ek lapikoa ikus zezakeen, eta azaroaren 22an beroa gobernatu zuen 10:31tik 11:48ra, egosketaren erdian idatzitako programa batekin.
+Sukalde honetan pertsonek bakarrik dastatu dute gheea, eta gurina eskuz garbitzen da oraindik. Gainerakoa familiek begiratuz igarotzen dute belaunaldiz belaunaldi. Nik AAri galdetuz ikasi nuen, gatzatze-denborei, irabiatze-abiadurei eta aparra zergatik igotzen den buruz. Beast 1-ek haustura topatu zuen zenbaki bakar baten gaineko arau bakar batekin, eta gurinaz ez zekien ezer. Beast 2-k lapikoa ikus zezakeen, eta azaroaren 22an beroa gobernatu zuen 10:31tik 11:48ra, egosketaren erdian idatzitako programa batekin.
 
 Muntaia Beast 3 bihurtu zen. Sukalde berean bizi da eta sukalde osoa ikasten ari da, ez gheea bakarrik. Oraindik ez du bere orririk. Honek nola hasi zen jasotzen jarraituko du, eta potoetako kodeak hona ekartzen jarraituko du.
 :::

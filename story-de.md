@@ -2,7 +2,7 @@
 output: index-de.html
 layout: v3
 title: Die Maschine, die wusste, wann Schluss ist · KI-Ghee
-description: Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte es nie selbst gemacht. 2026 habe ich es gelernt, indem ich eine KI gefragt habe, und dabei Maschinen gebaut, die jedes Mal mehr vom Kochen übernahmen. Beast 1, Beast 2 und Beast 1.5, August bis November 2026.
+description: Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte es nie selbst gemacht. 2026 habe ich es gelernt, indem ich eine KI gefragt habe, und dabei Maschinen gebaut, die jedes Mal mehr vom Kochen übernahmen. Beast 1, Beast 1.5 und Beast 2, August bis November 2026.
 og_type: website
 og_title: Die Maschine, die wusste, wann Schluss ist
 og_description: Ein Akkuschrauber auf einem Schneidebrett, dann zwei Aufbauten mit der Küchenmaschine, von denen einer am 22. November 2026 den Herd bediente.
@@ -64,7 +64,7 @@ Auch im Gottesdienst hat es seinen Platz. In den vedischen Riten wurde es ins he
 
 ### Warum es langsam gehen muss {#h-slow}
 
-Ist das Wasser verkocht, sinkt das Milcheiweiß ab und beginnt zu bräunen. Das passiert bei etwa 110 bis 120 °C, also 230 bis 248 °F, und daher kommt der Geschmack von Ghee.[^6] Zu viel Hitze am Anfang, und der Schaum steigt über den Rand. Am 22. November wäre genau das fast passiert. Das Bräunen ist auch das, was Beast 1.5 zählen sollte, weiter unten auf dieser Seite.
+Ist das Wasser verkocht, sinkt das Milcheiweiß ab und beginnt zu bräunen. Das passiert bei etwa 110 bis 120 °C, also 230 bis 248 °F, und daher kommt der Geschmack von Ghee.[^6] Zu viel Hitze am Anfang, und der Schaum steigt über den Rand. Am 22. November wäre genau das fast passiert. Das Bräunen ist auch das, was Beast 2 zählen sollte, weiter unten auf dieser Seite.
 :::
 ::: ol.sources aria-label=Quellen
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Die Methode aus dem Dorf und der Vergleich der Aromen.
@@ -138,17 +138,17 @@ Es roch wie die Gläser, aus denen ich als Kind gegessen habe, und das war der e
 
 Im Oktober hatte der Akkuschrauber getan, was ich von ihm brauchte, und ich wollte eine Maschine, die mehr als eine Sache wahrnehmen kann. Beast 2 war der Plan. Eine KitchenAid-Küchenmaschine mit 690 W an einem Relais, das der Pi schalten kann. Ein Leistungsmesser in der Netzleitung statt der Messung des Motorstroms. Ein Temperaturfühler im Topf, eine Kamera für den Schaum und ein Mikrofon, um ihn zu hören.
 
-Ich habe sie gezeichnet und die Teile bestellt, und der Bauplan ist auf den 22. Oktober datiert. Alles auf einmal neu zu verdrahten war mehr, als die Küche brauchte. Also kamen die Teile eins nach dem anderen an die Küchenmaschine, die ohnehin schon auf der Arbeitsfläche stand. Gebaut wurde Beast 2 am Ende doch, als der Aufbau in einer großen Kunststoffbox mit Kamera. Die Liste steht auf der [Seite mit den Teilen](beast-de.html#beast-2).
+Ich habe sie gezeichnet und die Teile bestellt, und der Bauplan ist auf den 22. Oktober datiert. Alles auf einmal neu zu verdrahten war mehr, als die Küche brauchte. Also kamen die Teile eins nach dem anderen an die Küchenmaschine, die ohnehin schon auf der Arbeitsfläche stand. Gebaut wurde Beast 2 am Ende doch, am 17. November, als der Aufbau in einer großen Kunststoffbox. Kamera und Infrarotsensor sitzen darin auf einer gemeinsamen Montageplatte. Die Liste steht auf der [Seite mit den Teilen](beast-de.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22. November 2026
+{.dateline} Beast 2, 22. November 2026
 
 ## Der Morgen, an dem sie den Herd bediente {#h-b15}
 
-Diese Küchenmaschine, nach und nach um die Teile von Beast 2 ergänzt, ist Beast 1.5. Ende November hatte sie einen Leistungsmesser, ein Relais, ein Thermoelement und einen Fühler im Topf, einen Infrarot-Punktsensor, eine Kamera, ein Mikrofon und einen Clip-on-Rührer aus einem Küchenladen.
+Diese Küchenmaschine, nach und nach um die Teile von Beast 2 ergänzt, war Beast 1.5. Ihre Elektronik steckte bis zum 17. November in einem Glas. Dann zog sie in die Kunststoffbox um, und so wurde daraus Beast 2. Am 22. November hatte der Aufbau einen Leistungsmesser, ein Relais, ein Thermoelement und einen Fühler im Topf, einen Infrarot-Punktsensor, eine Kamera, ein Mikrofon und einen Clip-on-Rührer aus einem Küchenladen.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Ein Stahltopf mit dunkel gebräuntem Ghee auf einer schwarzen Kochplatte auf einem Schneidebrett, über dem Rand ein rot-weißer Clip-on-Rührer")
@@ -188,7 +188,7 @@ Meine Frau war begeistert. Ein Freund, der sich mit Ghee wirklich auskennt und n
 ::: div.text
 ## Wer was gemacht hat {#h-look}
 
-Probiert haben das Ghee in dieser Küche nur Menschen, nie eine Maschine, und die Butter wird immer noch von Hand gewaschen. Den Rest geben Familien weiter, indem man zusieht. Ich habe ihn gelernt, indem ich die KI nach Ansetzzeiten, Quirltempo und dem Grund für den steigenden Schaum gefragt habe. Beast 1 fand den Bruch mit einer einzigen Regel für eine einzige Zahl und wusste nichts über Butter. Beast 1.5 konnte den Topf sehen. Am 22. November steuerte es die Hitze von 10:31 bis 11:48 Uhr, mit einem Programm, das mitten im Kochen geschrieben wurde.
+Probiert haben das Ghee in dieser Küche nur Menschen, nie eine Maschine, und die Butter wird immer noch von Hand gewaschen. Den Rest geben Familien weiter, indem man zusieht. Ich habe ihn gelernt, indem ich die KI nach Ansetzzeiten, Quirltempo und dem Grund für den steigenden Schaum gefragt habe. Beast 1 fand den Bruch mit einer einzigen Regel für eine einzige Zahl und wusste nichts über Butter. Beast 2 konnte den Topf sehen. Am 22. November steuerte es die Hitze von 10:31 bis 11:48 Uhr, mit einem Programm, das mitten im Kochen geschrieben wurde.
 
 Aus dem Aufbau wurde Beast 3. Es steht am selben Herd und lernt die ganze Küche kennen, nicht nur Ghee. Eine eigene Seite hat es noch nicht. Diese hier bleibt als Bericht darüber, wie alles anfing, und der Code auf den Gläsern wird weiter hierher führen.
 :::

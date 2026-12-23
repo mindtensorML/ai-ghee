@@ -2,7 +2,7 @@
 output: beast-tr.html
 layout: v3
 title: Parçalar ve kablolama · Yapay Zekâ Ghee
-description: Beast 1, Beast 2 ve Beast 1.5'un nelerden yapıldığı, ilkinin nasıl kablolandığı ve her birinin neyi algılayabildiği.
+description: Beast 1, Beast 1.5 ve Beast 2'nin nelerden yapıldığı, ilkinin nasıl kablolandığı ve her birinin neyi algılayabildiği.
 og_type: website
 og_title: Parçalar ve kablolama
 og_description: Kesme tahtasında bir matkap, ardından güç ölçerli, röleli ve kameralı bir stand mikser. Parçalar, kablolama ve durdurma düzenleri.
@@ -37,15 +37,13 @@ Buradaki her şey bir hırdavatçıdan ya da bir mutfak çekmecesinden geldi. A�
 :::
 ::: div.wide-table
 ::: table.senses
-| Duyu | Beast 1 {Ağustos'ta yapıldı} | Beast 2 {Ekim'de planlandı} | Beast 1.5 {Ekim'den Kasım'a} |
-| Motor ne kadar zorlanıyor | motor akımı, 12 V tarafı | {.drawn} şebeke güç ölçeri | şebeke güç ölçeri |
-| Tencere sıcaklığı | bir sonda, pişirirken | {.drawn} bir sonda | termokupl ve bir sonda |
-| Yüzey sıcaklığı | {.no} yok | {.no} yok | kızılötesi nokta sensörü |
-| Görme | {.no} yok | {.drawn} kamera | küçük bir tripodda kamera |
-| İşitme | {.no} yok | {.drawn} mikrofon | mikrofon |
+| Duyu | Beast 1 {Ağustos'ta yapıldı} | Beast 2 {17 Kasım'da yapıldı} | Beast 1.5 {28 Ekim'den 17 Kasım'a} |
+| Motor ne kadar zorlanıyor | motor akımı, 12 V tarafı | şebeke güç ölçeri | şebeke güç ölçeri |
+| Tencere sıcaklığı | bir sonda, pişirirken | termokupl ve bir sonda | önce bir sonda, sonra bir termokupl |
+| Yüzey sıcaklığı | {.no} yok | kızılötesi nokta sensörü | kızılötesi nokta sensörü |
+| Görme | {.no} yok | küçük bir tripodda kamera | kamera |
+| İşitme | {.no} yok | mikrofon | mikrofon |
 :::
-
-{.small} İtalik olanlar Ekim planı.
 :::
 :::
 
@@ -78,19 +76,19 @@ Düğme Pi'ye hiç bağlı değil. Motor devresinin üstünde duruyor ve devreyi
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, Ekim 2026
+{.dateline} Beast 2, Ekim ile Kasım 2026 arası
 
 ## Önce plan, sonra kutu {#h-b2}
 
 Planda matkap yok. Yerinde, Pi'nin açıp kapatabildiği bir şebeke rölesine bağlı 690 W'lık bir KitchenAid var. Beast 1'in hissedebildiği tek şey 12 V'luk bir devredeki motor akımıydı, bu yüzden onun yerini şebeke hattındaki bir güç ölçer alıyor. Aynı eğri ondan da geri geliyor, yanında gerilim ve güç katsayısıyla birlikte.
 
-Planda kırmızı bir düğme yoktu. Rölenin prizleri Pi isteyene kadar ölü kalıyor, mikserin kendi kolu da hiçbir yazılımın ulaşamayacağı bir durdurma. Yapım planının tarihi 22 Ekim. Beast 2 sonunda parça parça yapıldı. Büyük plastik bir kutuda duran, kameralı düzenek oydu.
+Planda kırmızı bir düğme yoktu. Rölenin prizleri Pi isteyene kadar ölü kalıyor, mikserin kendi kolu da hiçbir yazılımın ulaşamayacağı bir durdurma. Yapım planının tarihi 22 Ekim. Beast 2 sonunda parça parça yapıldı. Parçalar önce Beast 1.5 olarak miksere eklendi. 17 Kasım'da düzeneği büyük plastik bir kutuya taşıdım ve her seferinde bir cihaz olmak üzere yeniden kabloladım. 22 Kasım'da bir güç ölçeri, bir rölesi, tencerede bir termokupl ve bir sondası, kamerayla aynı plakayı paylaşan bir kızılötesi nokta sensörü ve bir mikrofonu vardı.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, Ekim ile Kasım 2026 arası
+{.dateline} Beast 1.5, 28 Ekim ile 17 Kasım 2026 arası
 
 ## Mikser, her seferinde bir parça {#h-b15}
 
@@ -99,7 +97,7 @@ Beast 2'yi bir seferde yapmak yerine parçalarını tezgâhta zaten duran mikser
 ::: dl.parts
 Yayık | Aynı KitchenAid, röleye bağlı
 Isı | 1100 W'lık rezistanslı bir ocak, röleye bağlı
-Duyular | Şebeke güç ölçeri, tencerede bir termokupl ve bir sonda, kızılötesi nokta sensörü, kamera, mikrofon
+Duyular | Şebeke güç ölçeri, tencerede bir sonda ve sonradan bir termokupl, kızılötesi nokta sensörü, kamera, mikrofon
 Beyin | Raspberry Pi 3
 Karıştırma | Bir mutfak dükkânından alınmış, kenara takılan bir karıştırıcı
 :::
@@ -108,7 +106,7 @@ Her şeyden önce watchdog kuruldu. Ocağın kendi düğmesi tam açıkken, çö
 
 Yayığı durduran mantık vatla çalışıyor. Gücün yükselip düzleşmesini bekliyor, sonra mikseri durduruyor. Sonradan kulakla durdurduğum dört partiyle karşılaştırdım. Benim durdurduğum andan 2 ile 11 saniye uzağa düştü, ortalamada 4,8 saniye.
 
-Ghee'yi durduran mantık, zaman ve sıcaklıktan birlikte hesaplanan sürekli bir kızarma sayımı tutuyor ve 7,5'te ocağı kapatıyor. Sayım 248 °F (120 °C) sıcaklıkta geçen dakika cinsinden, yani daha serin bir dakika daha az sayılıyor. En iyi partilerim 7,5'te bitmişti. 22 Kasım'da bunu 11:48:28'de kendi kendine yaptı.
+Ghee'yi durduran mantık, zaman ve sıcaklıktan birlikte hesaplanan sürekli bir kızarma sayımı tutuyor ve 7,5'te ocağı kapatıyor. Sayım 248 °F (120 °C) sıcaklıkta geçen dakika cinsinden, yani daha serin bir dakika daha az sayılıyor. En iyi partilerim 7,5'te bitmişti. 22 Kasım'da, düzenek Beast 2'nin kutusuna taşınmışken, bunu 11:48:28'de kendi kendine yaptı.
 
 Bunların hepsi mutfaktaki Pi'de çalışıyor ve Wi-Fi gidince de çalışmayı sürdürüyor. Claude farklı. Anthropic'in sunucularında çalışıyor, bu yüzden 22 Kasım'da program yazıp başlattığı kısım internet gerektirdi. Pi'de bıraktığı programların internete ihtiyacı yok. Algılamanın, durdurmaların ve watchdog'un da yok.
 :::

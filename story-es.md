@@ -2,7 +2,7 @@
 output: index-es.html
 layout: v3
 title: La máquina que sabía cuándo parar · Ghee IA
-description: Crecí comiendo ghee de pueblo y nunca lo había hecho. En 2026 aprendí preguntándole a una IA, y construí máquinas que cada vez se encargaban de una parte mayor de la cocina. Beast 1, Beast 2 y Beast 1.5, de agosto a noviembre de 2026.
+description: Crecí comiendo ghee de pueblo y nunca lo había hecho. En 2026 aprendí preguntándole a una IA, y construí máquinas que cada vez se encargaban de una parte mayor de la cocina. Beast 1, Beast 1.5 y Beast 2, de agosto a noviembre de 2026.
 og_type: website
 og_title: La máquina que sabía cuándo parar
 og_description: Un taladro batiendo sobre una tabla de cortar, luego dos montajes con la batidora, y uno de ellos llevó el fuego el 22 de noviembre de 2026.
@@ -64,7 +64,7 @@ También tiene su sitio en el culto. En los ritos védicos se vertía en el fueg
 
 ### Por qué tiene que ir despacio {#h-slow}
 
-Cuando el agua se ha evaporado, los sólidos de la leche se van al fondo y empiezan a tostarse. Eso pasa más o menos entre 110 y 120 °C, que son de 230 a 248 °F, y de ahí sale el sabor del ghee.[^6] Con demasiado calor al principio la espuma sube y se sale por el borde, y eso casi pasó el 22 de noviembre. Ese tostado es también lo que Beast 1.5 tenía orden de contar, como se cuenta más abajo en esta página.
+Cuando el agua se ha evaporado, los sólidos de la leche se van al fondo y empiezan a tostarse. Eso pasa más o menos entre 110 y 120 °C, que son de 230 a 248 °F, y de ahí sale el sabor del ghee.[^6] Con demasiado calor al principio la espuma sube y se sale por el borde, y eso casi pasó el 22 de noviembre. Ese tostado es también lo que Beast 2 tenía orden de contar, como se cuenta más abajo en esta página.
 :::
 ::: ol.sources aria-label=Fuentes
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. El método de los pueblos y la comparación de sabores.
@@ -138,17 +138,17 @@ Olía como los botes de los que comía de pequeño, y esa era la única prueba q
 
 En octubre el taladro ya había hecho lo que yo necesitaba, y quería una máquina capaz de percibir más de una cosa. Beast 2 era el plan. Una batidora amasadora KitchenAid de 690 W enchufada a un relé que la Pi pudiera conmutar, un medidor de potencia en la red en lugar de la corriente del motor, una sonda de temperatura en la olla, una cámara para vigilar la espuma y un micrófono para oírla.
 
-La dibujé y pedí las piezas, y el plan de montaje tiene fecha del 22 de octubre. Recablearlo todo de una vez era más de lo que la cocina necesitaba, así que las piezas fueron entrando de una en una en la batidora que ya estaba en la encimera. Al final Beast 2 sí se construyó, como el montaje metido en una caja de plástico grande con cámara. La lista está en la [página de las piezas](beast-es.html#beast-2).
+La dibujé y pedí las piezas, y el plan de montaje tiene fecha del 22 de octubre. Recablearlo todo de una vez era más de lo que la cocina necesitaba, así que las piezas fueron entrando de una en una en la batidora que ya estaba en la encimera. Al final Beast 2 sí se construyó, el 17 de noviembre, como el montaje metido en una caja de plástico grande con la cámara y el sensor de infrarrojos en un mismo soporte. La lista está en la [página de las piezas](beast-es.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 de noviembre de 2026
+{.dateline} Beast 2, 22 de noviembre de 2026
 
 ## La mañana en que se encargó del fuego {#h-b15}
 
-Esa batidora, con las piezas de Beast 2 añadidas una a una, es Beast 1.5. A finales de noviembre tenía un medidor de potencia, un relé, un termopar y una sonda en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono y un removedor de pinza comprado en una tienda de cocina.
+Esa batidora, con las piezas de Beast 2 añadidas una a una, fue Beast 1.5. Su electrónica estuvo en un bote hasta el 17 de noviembre, cuando pasó a la caja y el montaje se convirtió en Beast 2. El 22 de noviembre tenía un medidor de potencia, un relé, un termopar y una sonda en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono y un removedor de pinza comprado en una tienda de cocina.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Una olla de acero con ghee muy tostado sobre una placa negra encima de una tabla de cortar, con un removedor de pinza rojo y blanco cruzado sobre el borde")
@@ -188,7 +188,7 @@ A mi mujer le encantó. A un amigo que sabe de verdad de ghee y no es fácil de 
 ::: div.text
 ## Quién hizo qué {#h-look}
 
-En esta cocina el ghee solo lo ha probado gente, y la mantequilla se sigue lavando a mano. Lo demás, las familias lo transmiten mirando. Yo lo aprendí preguntándole a la IA por tiempos de fermentación, velocidades de batido y por qué sube la espuma. Beast 1 encontraba el corte con una sola regla sobre un solo número y no sabía nada de mantequilla. Beast 1.5 podía ver la olla, y el 22 de noviembre llevó el calor de 10:31 a 11:48 con un programa escrito a mitad de la cocción.
+En esta cocina el ghee solo lo ha probado gente, y la mantequilla se sigue lavando a mano. Lo demás, las familias lo transmiten mirando. Yo lo aprendí preguntándole a la IA por tiempos de fermentación, velocidades de batido y por qué sube la espuma. Beast 1 encontraba el corte con una sola regla sobre un solo número y no sabía nada de mantequilla. Beast 2 podía ver la olla, y el 22 de noviembre llevó el calor de 10:31 a 11:48 con un programa escrito a mitad de la cocción.
 
 El montaje se convirtió en Beast 3, que vive junto a la misma placa y está aprendiendo toda la cocina, no solo el ghee. Todavía no tiene página. Esta se queda como registro de cómo empezó todo, y el código de los botes seguirá trayendo hasta aquí.
 :::

@@ -2,7 +2,7 @@
 output: index.html
 layout: v3
 title: The machine that knew when to stop · AI Ghee
-description: I grew up on village ghee and had never made it. In 2026 I learned how by asking an AI, and built machines that took on more of the cooking each time. Beast 1, Beast 2 and Beast 1.5, August to November 2026.
+description: I grew up on village ghee and had never made it. In 2026 I learned how by asking an AI, and built machines that took on more of the cooking each time. Beast 1, Beast 1.5 and Beast 2, August to November 2026.
 og_type: website
 og_title: The machine that knew when to stop
 og_description: A drill churn on a chopping board, then two mixer rigs, one of which ran the stove on 22 November 2026.
@@ -63,7 +63,7 @@ It has a place in worship too. In the Vedic rites it was poured into the sacred 
 
 ### Why it has to be slow {#h-slow}
 
-Once the water has boiled off, the milk solids sink and start to brown. That happens at roughly 110 to 120 °C, or 230 to 248 °F, and it's where the flavour of ghee comes from.[^6] Too much heat early on and the foam climbs over the rim, which nearly happened on 22 November. The browning is also what Beast 1.5 was told to count, further down this page.
+Once the water has boiled off, the milk solids sink and start to brown. That happens at roughly 110 to 120 °C, or 230 to 248 °F, and it's where the flavour of ghee comes from.[^6] Too much heat early on and the foam climbs over the rim, which nearly happened on 22 November. The browning is also what Beast 2 was told to count, further down this page.
 :::
 ::: ol.sources aria-label=Sources
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. The village method and the comparison of flavours.
@@ -137,17 +137,17 @@ It smelled like the jars I grew up eating from, which was the only test I had. T
 
 By October the drill had done what I needed, and I wanted a machine that could sense more than one thing. Beast 2 was the plan. A 690 W KitchenAid stand mixer on a relay the Pi could switch, a power meter on the mains in place of the motor current, a temperature probe in the pot, a camera to watch the foam and a microphone to hear it.
 
-I drew it and ordered the parts, and the build plan is dated 22 October. Rewiring everything at once was more than the kitchen needed, so the parts went one at a time onto the mixer that was already on the counter. Beast 2 did get built in the end, as the rig in a big plastic tub with a camera. The list is on the [parts page](beast.html#beast-2).
+I drew it and ordered the parts, and the build plan is dated 22 October. Rewiring everything at once was more than the kitchen needed, so the parts went one at a time onto the mixer that was already on the counter. Beast 2 did get built in the end, on 17 November, as the rig in a big plastic tub with the camera and the infrared sensor on one plate. The list is on the [parts page](beast.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 November 2026
+{.dateline} Beast 2, 22 November 2026
 
 ## The morning it ran the stove {#h-b15}
 
-That mixer, with Beast 2's parts added one by one, is Beast 1.5. By late November it had a power meter, a relay, a thermocouple and a probe in the pot, an infrared spot sensor, a camera, a microphone and a clip-on stirrer from a kitchen shop.
+That mixer, with Beast 2's parts added one by one, was Beast 1.5. Its electronics sat in a jar until 17 November, when they moved into the tub and it became Beast 2. By 22 November it had a power meter, a relay, a thermocouple and a probe in the pot, an infrared spot sensor, a camera, a microphone and a clip-on stirrer from a kitchen shop.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "A steel pot of darkly browned ghee on a black hotplate on a chopping board, a red and white clip-on stirrer across the rim")
@@ -187,7 +187,7 @@ My wife loved it. So did a friend who really knows ghee and isn't easy to please
 ::: div.text
 ## Who did what {#h-look}
 
-Nothing in this kitchen has tasted the ghee except people, and the butter is still washed by hand. Families pass the rest down by watching. I learned it by asking the AI about culture times and churn speeds and why the foam climbs. Beast 1 found the break with one rule on one number and knew nothing about butter. Beast 1.5 could see the pot, and on 22 November it ran the heat from 10:31 to 11:48 with a program written halfway through the cook.
+Nothing in this kitchen has tasted the ghee except people, and the butter is still washed by hand. Families pass the rest down by watching. I learned it by asking the AI about culture times and churn speeds and why the foam climbs. Beast 1 found the break with one rule on one number and knew nothing about butter. Beast 2 could see the pot, and on 22 November it ran the heat from 10:31 to 11:48 with a program written halfway through the cook.
 
 The rig became Beast 3, which lives at the same stove and is learning the whole kitchen, not only ghee. It doesn't have a page yet. This one stays as the record of how it started, and the code on the jars will keep pointing here.
 :::

@@ -2,7 +2,7 @@
 output: index-lg.html
 layout: v3
 title: Ekyuma ekyamanya akadde k'okuyimirira · AI Ghee
-description: Nnakula ndya omuzigo ogw'omu byalo, naye nga sigukolangako. Mu 2026 nnayiga okugukola nga mbuuza AI, ne nzimba ebyuma ebyagenda bikwata ekitundu ekinene ku kufumba buli mulundi. Beast 1, Beast 2 ne Beast 1.5, okuva mu Agusito okutuuka mu Novemba 2026.
+description: Nnakula ndya omuzigo ogw'omu byalo, naye nga sigukolangako. Mu 2026 nnayiga okugukola nga mbuuza AI, ne nzimba ebyuma ebyagenda bikwata ekitundu ekinene ku kufumba buli mulundi. Beast 1, Beast 1.5 ne Beast 2, okuva mu Agusito okutuuka mu Novemba 2026.
 og_type: website
 og_title: Ekyuma ekyamanya akadde k'okuyimirira
 og_description: Drill esunda ng'enywezeddwa ku lubaawo olusalirako, oluvannyuma ebyuma bibiri ebya mixer, ekimu ku byo ne kifuga sitoovu nga 22 Novemba 2026.
@@ -64,7 +64,7 @@ Gulina n'ekifo mu kusinza. Mu mikolo gya Veda gwayiibwanga mu muliro omutukuvu, 
 
 ### Lwaki kiteekwa kukolebwa mpola {#h-slow}
 
-Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufuuka bbulawuni. Ekyo kibaawo ku bbugumu nga 110 okutuuka ku 120 °C, oba 230 okutuuka ku 248 °F, era awo obuwoomi bw'omuzigo we buva.[^6] Ebbugumu bwe libeera lingi nnyo ku ntandikwa, ejjovu lirinnya ne liyiika ku mugo, ekintu ekyabulako katono okubaawo nga 22 Novemba. Okufuuka bbulawuni kuno era kye kintu Beast 1.5 kye yalagirwa okubala, nga bw'onoosoma wansi ku lupapula luno.
+Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufuuka bbulawuni. Ekyo kibaawo ku bbugumu nga 110 okutuuka ku 120 °C, oba 230 okutuuka ku 248 °F, era awo obuwoomi bw'omuzigo we buva.[^6] Ebbugumu bwe libeera lingi nnyo ku ntandikwa, ejjovu lirinnya ne liyiika ku mugo, ekintu ekyabulako katono okubaawo nga 22 Novemba. Okufuuka bbulawuni kuno era kye kintu Beast 2 kye yalagirwa okubala, nga bw'onoosoma wansi ku lupapula luno.
 :::
 ::: ol.sources aria-label=Ensibuko
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Enkola ey'omu byalo n'okugeraageranya obuwoomi.
@@ -138,17 +138,17 @@ Akawoowo kaagwo kaali ng'ak'eccupa ze nnalyangamu nga nkyali muto, era ekyo kye 
 
 Mu Okitobba drill yali emaze okukola kye nnali nkyetaaga, ne njagala ekyuma ekisobola okuwulira ebintu ebisukka mu kimu. Beast 2 ye yali enteekateeka. Mixer ya KitchenAid ya 690 W ku relay Pi gy'esobola okukoleeza n'okuzikiza, power meter ku masannyalaze ag'ekisenge mu kifo kya current ya motor, probe y'ebbugumu mu ntamu, kamera okulaba ejjovu, ne maayikolofooni okuliwulira.
 
-Nnagikuba ku lupapula ne ndagiriza ebitundu, era enteekateeka y'okugizimba eriko olunaku 22 Okitobba. Okuddamu okuyunga buli kimu omulundi gumu kyali kisukkiridde ku ekyo effumbiro kye lyali lyetaaga, kale ebitundu byagattibwa kimu ku kimu ku mixer eyali edda ku kaawunta. Ku nkomerero Beast 2 yazimbibwa, ng'ekyuma ekiri mu ssanduuko ennene eya pulasitiika nga kiriko kamera. Olukalala luli ku [lupapula lw'ebitundu](beast-lg.html#beast-2).
+Nnagikuba ku lupapula ne ndagiriza ebitundu, era enteekateeka y'okugizimba eriko olunaku 22 Okitobba. Okuddamu okuyunga buli kimu omulundi gumu kyali kisukkiridde ku ekyo effumbiro kye lyali lyetaaga, kale ebitundu byagattibwa kimu ku kimu ku mixer eyali edda ku kaawunta. Ku nkomerero Beast 2 yazimbibwa nga 17 Novemba, ng'ekyuma ekiri mu ssanduuko ennene eya pulasitiika, kamera ne sensor ya infrared nga biri ku kipande kimu. Olukalala luli ku [lupapula lw'ebitundu](beast-lg.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 Novemba 2026
+{.dateline} Beast 2, 22 Novemba 2026
 
 ## Enkya lwe yafuga sitoovu {#h-b15}
 
-Mixer eyo, ng'eyongeddwako ebitundu bya Beast 2 kimu ku kimu, ye Beast 1.5. Ku nkomerero ya Novemba yali erina power meter, relay, thermocouple ne probe mu ntamu, sensor ya infrared epima ebbugumu ly'akafo akamu, kamera, maayikolofooni, n'ekitabuzi ekinywezebwa ku mugo gw'entamu kye nnagula mu dduuka ly'ebintu by'omu ffumbiro.
+Mixer eyo, ng'eyongeddwako ebitundu bya Beast 2 kimu ku kimu, ye yali Beast 1.5. Electronics zaayo zaali mu ccupa okutuusa nga 17 Novemba, lwe zaasengulwa ne zissibwa mu ssanduuko, n'efuuka Beast 2. Nga 22 Novemba yali erina power meter, relay, thermocouple ne probe mu ntamu, sensor ya infrared epima ebbugumu ly'akafo akamu, kamera, maayikolofooni, n'ekitabuzi ekinywezebwa ku mugo gw'entamu kye nnagula mu dduuka ly'ebintu by'omu ffumbiro.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Entamu y'ekyuma erimu omuzigo ogufuuse bbulawuni ennyo ku hotplate enzirugavu eri ku lubaawo olusalirako, n'ekitabuzi ekimyufu n'ekyeru nga kinywezeddwa ku mugo")
@@ -188,7 +188,7 @@ Mukyala wange yagwagala nnyo. Ne mukwano gwange omu amanyi ennyo omuzigo, ate ng
 ::: div.text
 ## Ani yakola ki {#h-look}
 
-Mu ffumbiro lino omuzigo tegulegebwangako kintu kyonna okuggyako abantu, era omuzigo omubisi gukyanaazibwa n'emikono. Mu maka, ebirala byonna biyigibwa nga otunuulira abakulu. Nze nnabiyiga nga mbuuza AI ku bbanga amata lye gamala okukwata, ku sipiidi y'okusunda, ne lwaki ejjovu lirinnya. Beast 1 yazuula omuzigo nga guvaayo ng'ekozesa etteeka limu ku namba emu, era teyalina ky'emanyi ku muzigo. Beast 1.5 yasobola okulaba entamu, era nga 22 Novemba yafuga ebbugumu okuva 10:31 okutuuka 11:48 ng'ekozesa pulogulaamu eyawandiikibwa wakati mu kufumba.
+Mu ffumbiro lino omuzigo tegulegebwangako kintu kyonna okuggyako abantu, era omuzigo omubisi gukyanaazibwa n'emikono. Mu maka, ebirala byonna biyigibwa nga otunuulira abakulu. Nze nnabiyiga nga mbuuza AI ku bbanga amata lye gamala okukwata, ku sipiidi y'okusunda, ne lwaki ejjovu lirinnya. Beast 1 yazuula omuzigo nga guvaayo ng'ekozesa etteeka limu ku namba emu, era teyalina ky'emanyi ku muzigo. Beast 2 yasobola okulaba entamu, era nga 22 Novemba yafuga ebbugumu okuva 10:31 okutuuka 11:48 ng'ekozesa pulogulaamu eyawandiikibwa wakati mu kufumba.
 
 Ekyuma kino kyafuuka Beast 3, ebeera ku sitoovu y'emu era eyiga effumbiro lyonna, so si muzigo gwokka. Tennaba kufuna lupapula lwayo. Luno lusigala ng'ekijjukizo ky'engeri byonna gye byatandikamu, era koodi eri ku ccupa ejja kweyongera okuleeta abantu wano.
 :::

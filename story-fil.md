@@ -2,7 +2,7 @@
 output: index-fil.html
 layout: v3
 title: Ang makinang alam kung kailan titigil · Ghee ng AI
-description: Lumaki ako sa ghee ng nayon pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay itinanong ko sa isang AI kung paano, at gumawa ako ng mga makinang mas marami ang inaako sa pagluluto sa bawat bagong bersyon. Beast 1, Beast 2 at Beast 1.5, mula Agosto hanggang Nobyembre 2026.
+description: Lumaki ako sa ghee ng nayon pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay itinanong ko sa isang AI kung paano, at gumawa ako ng mga makinang mas marami ang inaako sa pagluluto sa bawat bagong bersyon. Beast 1, Beast 1.5 at Beast 2, mula Agosto hanggang Nobyembre 2026.
 og_type: website
 og_title: Ang makinang alam kung kailan titigil
 og_description: Isang drill na pambati sa ibabaw ng sangkalan, at pagkatapos ay dalawang mixer rig, na isa sa kanila ang nagpatakbo ng kalan noong 22 Nobyembre 2026.
@@ -64,7 +64,7 @@ May lugar din ito sa pagsamba. Sa mga ritwal na Vedic ay ibinubuhos ito sa banal
 
 ### Kung bakit kailangang dahan-dahan {#h-slow}
 
-Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging kayumanggi. Nangyayari iyon sa mga 110 hanggang 120 °C, o 230 hanggang 248 °F, at doon nanggagaling ang lasa ng ghee.[^6] Kapag sobra ang init sa simula, umaakyat ang bula hanggang lumampas sa labi ng kaldero, at muntik na itong mangyari noong 22 Nobyembre. Ang pagkakayumangging ito rin ang ipinabilang sa Beast 1.5, na makikita sa ibaba ng pahinang ito.
+Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging kayumanggi. Nangyayari iyon sa mga 110 hanggang 120 °C, o 230 hanggang 248 °F, at doon nanggagaling ang lasa ng ghee.[^6] Kapag sobra ang init sa simula, umaakyat ang bula hanggang lumampas sa labi ng kaldero, at muntik na itong mangyari noong 22 Nobyembre. Ang pagkakayumangging ito rin ang ipinabilang sa Beast 2, na makikita sa ibaba ng pahinang ito.
 :::
 ::: ol.sources "aria-label=Mga sanggunian"
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Ang paraan sa nayon at ang paghahambing ng mga lasa.
@@ -138,17 +138,17 @@ Ang amoy nito ay katulad ng mga garapong pinagkainan ko noong bata ako, at iyon 
 
 Pagsapit ng Oktubre ay nagawa na ng drill ang kailangan ko, at gusto ko na ng makinang kayang makaramdam ng higit sa isang bagay. Iyon ang plano para sa Beast 2. Isang 690 W na KitchenAid stand mixer sa relay na kayang sindihan at patayin ng Pi, isang power meter sa saksakan kapalit ng kuryente ng motor, isang probe ng temperatura sa kaldero, isang kamera para bantayan ang bula, at isang mikropono para pakinggan ito.
 
-Iginuhit ko ito at nag-order ng mga piyesa, at may petsang 22 Oktubre ang plano ng pagbuo. Sobra na para sa kusina ang pagpapalit ng lahat ng wiring nang sabay-sabay, kaya isa-isang ikinabit ang mga piyesa sa mixer na nasa counter na. Nabuo rin ang Beast 2 sa huli, bilang rig na nasa malaking plastik na kahon at may kamera. Nasa [pahina ng mga piyesa](beast-fil.html#beast-2) ang listahan.
+Iginuhit ko ito at nag-order ng mga piyesa, at may petsang 22 Oktubre ang plano ng pagbuo. Sobra na para sa kusina ang pagpapalit ng lahat ng wiring nang sabay-sabay, kaya isa-isang ikinabit ang mga piyesa sa mixer na nasa counter na. Nabuo rin ang Beast 2 sa huli noong 17 Nobyembre, bilang rig na nasa malaking plastik na kahon, at magkasama sa iisang plate ang kamera at ang infrared sensor. Nasa [pahina ng mga piyesa](beast-fil.html#beast-2) ang listahan.
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 Nobyembre 2026
+{.dateline} Beast 2, 22 Nobyembre 2026
 
 ## Ang umagang pinatakbo nito ang kalan {#h-b15}
 
-Ang mixer na iyon, na isa-isang dinagdagan ng mga piyesa ng Beast 2, ang Beast 1.5. Pagsapit ng huling bahagi ng Nobyembre ay may power meter na ito, isang relay, isang thermocouple at isang probe sa kaldero, isang infrared spot sensor, isang kamera, isang mikropono, at isang clip-on na panghalo na binili sa tindahan ng gamit sa kusina.
+Ang mixer na iyon, na isa-isang dinagdagan ng mga piyesa ng Beast 2, ang naging Beast 1.5. Nasa isang garapon ang electronics nito hanggang 17 Nobyembre, nang ilipat ang mga ito sa kahon at naging Beast 2 ito. Pagsapit ng 22 Nobyembre ay may power meter na ito, isang relay, isang thermocouple at isang probe sa kaldero, isang infrared spot sensor, isang kamera, isang mikropono, at isang clip-on na panghalo na binili sa tindahan ng gamit sa kusina.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Isang kalderong stainless ng ghee na maitim na ang pagkakayumanggi, nasa itim na hotplate sa ibabaw ng sangkalan, may pula at puting clip-on na panghalo sa labi")
@@ -188,7 +188,7 @@ Nagustuhan ito ng asawa ko. Pati ng isang kaibigang talagang marunong sa ghee at
 ::: div.text
 ## Kung sino ang gumawa ng ano {#h-look}
 
-Walang nakatikim ng ghee sa kusinang ito kundi mga tao, at kamay pa rin ang naghuhugas ng mantekilya. Ang iba ay ipinapasa ng mga pamilya sa pamamagitan ng panonood. Ako, natutunan ko ito sa pagtatanong sa AI kung gaano katagal pabuburuhin ang gatas, gaano kabilis babatihin, at kung bakit umaakyat ang bula. Natagpuan ng Beast 1 ang paghiwalay gamit ang iisang tuntunin sa iisang numero, at wala itong alam tungkol sa mantekilya. Nakikita ng Beast 1.5 ang kaldero, at noong 22 Nobyembre ay ito ang humawak sa init mula 10:31 hanggang 11:48 gamit ang program na isinulat sa kalagitnaan ng luto.
+Walang nakatikim ng ghee sa kusinang ito kundi mga tao, at kamay pa rin ang naghuhugas ng mantekilya. Ang iba ay ipinapasa ng mga pamilya sa pamamagitan ng panonood. Ako, natutunan ko ito sa pagtatanong sa AI kung gaano katagal pabuburuhin ang gatas, gaano kabilis babatihin, at kung bakit umaakyat ang bula. Natagpuan ng Beast 1 ang paghiwalay gamit ang iisang tuntunin sa iisang numero, at wala itong alam tungkol sa mantekilya. Nakikita ng Beast 2 ang kaldero, at noong 22 Nobyembre ay ito ang humawak sa init mula 10:31 hanggang 11:48 gamit ang program na isinulat sa kalagitnaan ng luto.
 
 Naging Beast 3 ang rig. Nakatira ito sa parehong kalan at pinag-aaralan ang buong kusina, hindi lang ang ghee. Wala pa itong sariling pahina. Mananatili ang pahinang ito bilang tala ng kung paano ito nagsimula, at dito pa rin magtuturo ang code sa mga garapon.
 :::

@@ -2,7 +2,7 @@
 output: beast.html
 layout: v3
 title: Parts and wiring · AI Ghee
-description: What Beast 1, Beast 2 and Beast 1.5 were made of, how the first one was wired, and what each could sense.
+description: What Beast 1, Beast 1.5 and Beast 2 were made of, how the first one was wired, and what each could sense.
 og_type: website
 og_title: Parts and wiring
 og_description: A drill on a chopping board, then a stand mixer with a power meter, a relay and a camera. The parts, the wiring and the stops.
@@ -36,15 +36,14 @@ Everything here came from a hardware shop or a kitchen drawer. Below is what eac
 :::
 ::: div.wide-table
 ::: table.senses
-| Sense | Beast 1 {built Aug} | Beast 2 {planned Oct} | Beast 1.5 {Oct to Nov} |
-| How hard the motor pulls | motor current, 12 V side | {.drawn} mains power meter | mains power meter |
-| Pot temperature | a probe, while cooking | {.drawn} a probe | thermocouple and a probe |
-| Surface temperature | {.no} no | {.no} no | infrared spot sensor |
-| Sight | {.no} no | {.drawn} camera | camera on a small tripod |
-| Hearing | {.no} no | {.drawn} microphone | microphone |
+| Sense | Beast 1 {built Aug} | Beast 2 {built 17 Nov} | Beast 1.5 {28 Oct to 17 Nov} |
+| How hard the motor pulls | motor current, 12 V side | mains power meter | mains power meter |
+| Pot temperature | a probe, while cooking | thermocouple and a probe | a probe, then a thermocouple |
+| Surface temperature | {.no} no | infrared spot sensor | infrared spot sensor |
+| Sight | {.no} no | camera on a small tripod | camera |
+| Hearing | {.no} no | microphone | microphone |
 :::
 
-{.small} Italic means the October plan.
 :::
 :::
 
@@ -77,19 +76,19 @@ The button isn't wired to the Pi at all. It sits in the motor loop and breaks it
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, October 2026
+{.dateline} Beast 2, October to November 2026
 
 ## The plan, then the tub {#h-b2}
 
 In the plan the drill is gone and a 690 W KitchenAid sits on a mains relay the Pi can switch. Motor current on a 12 V loop had been the only thing Beast 1 could feel, so a power meter on the mains takes its place. The same curve comes back from it, with voltage and power factor alongside.
 
-There was no red button in the plan. The relay's outlets stay dead until the Pi asks for them, and the mixer's own lever is a stop that no software can reach. The build plan is dated 22 October. Beast 2 did get built in the end, a part at a time, as the rig in a big plastic tub with a camera.
+There was no red button in the plan. The relay's outlets stay dead until the Pi asks for them, and the mixer's own lever is a stop that no software can reach. The build plan is dated 22 October. Beast 2 did get built in the end, a part at a time. The parts went onto the mixer first, as Beast 1.5, and on 17 November I moved the rig into a big plastic tub and rewired it one device at a time. By 22 November it had a power meter, a relay, a thermocouple and a probe in the pot, an infrared spot sensor sharing a plate with the camera, and a microphone.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, October to November 2026
+{.dateline} Beast 1.5, 28 October to 17 November 2026
 
 ## The mixer, one part at a time {#h-b15}
 
@@ -98,7 +97,7 @@ Instead of building Beast 2 in one go, I added its parts to the mixer already on
 ::: dl.parts
 Churn | The same KitchenAid, on the relay
 Heat | An 1100 W coil plate, on the relay
-Senses | Mains power meter, a thermocouple and a probe in the pot, an infrared spot sensor, a camera, a microphone
+Senses | Mains power meter, a probe and later a thermocouple in the pot, an infrared spot sensor, a camera, a microphone
 Brain | Raspberry Pi 3
 Stirring | A clip-on stirrer from a kitchen shop
 :::
@@ -107,7 +106,7 @@ The watchdog went in before anything else. With the plate's own knob at full, a 
 
 The churn stop works from watts. It waits for the power to climb and level off, then stops the mixer. Checked afterwards against four batches I had stopped by ear, it landed between 2 and 11 seconds from my stop, 4.8 seconds out on average.
 
-The ghee stop keeps a running count of browning, worked out from time and temperature together, and switches the plate off at 7.5. The count is in minutes at 248 °F, so a cooler minute counts for less, and 7.5 is where my best batches ended. On 22 November it did that by itself at 11:48:28.
+The ghee stop keeps a running count of browning, worked out from time and temperature together, and switches the plate off at 7.5. The count is in minutes at 248 °F, so a cooler minute counts for less, and 7.5 is where my best batches ended. On 22 November, with the rig moved into Beast 2's tub, it did that by itself at 11:48:28.
 
 All of that runs on the Pi in the kitchen and keeps running when the Wi-Fi drops. Claude is different. It runs on Anthropic's servers, so on 22 November the part where it wrote and started programs needed the internet. The programs it left behind on the Pi don't, and neither do the sensing, the stops or the watchdog.
 :::

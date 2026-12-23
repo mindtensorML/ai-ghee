@@ -2,7 +2,7 @@
 output: beast-eu.html
 layout: v3
 title: Piezak eta kableatua · AA-ghee
-description: Beast 1, Beast 2 eta Beast 1.5 zerez eginda zeuden, lehenengoa nola kableatu zen, eta bakoitzak zer senti zezakeen.
+description: Beast 1, Beast 1.5 eta Beast 2 zerez eginda zeuden, lehenengoa nola kableatu zen, eta bakoitzak zer senti zezakeen.
 og_type: website
 og_title: Piezak eta kableatua
 og_description: Ebakitzeko ohol baten gaineko zulagailu bat, eta gero potentzia-neurgailua, errelea eta kamera dituen oragailu bat. Piezak, kableatua eta gelditzeko moduak.
@@ -37,15 +37,14 @@ Hemengo guztia burdindegi batetik edo sukaldeko tiradera batetik etorri zen. Beh
 :::
 ::: div.wide-table
 ::: table.senses
-| Zentzumena | Beast 1 {eraikia abuztuan} | Beast 2 {planifikatua urrian} | Beast 1.5 {urritik azarora} |
-| Motorrak zenbat tiratzen duen | motorraren korrontea, 12 V-ko aldean | {.drawn} sareko potentzia-neurgailua | sareko potentzia-neurgailua |
-| Lapikoaren tenperatura | zunda bat, egostean | {.drawn} zunda bat | termopare bat eta zunda bat |
-| Azalaren tenperatura | {.no} ez | {.no} ez | infragorri-sentsore puntuala |
-| Ikusmena | {.no} ez | {.drawn} kamera | kamera tripode txiki batean |
-| Entzumena | {.no} ez | {.drawn} mikrofonoa | mikrofonoa |
+| Zentzumena | Beast 1 {eraikia abuztuan} | Beast 2 {eraikia azaroaren 17an} | Beast 1.5 {urriaren 28tik azaroaren 17ra} |
+| Motorrak zenbat tiratzen duen | motorraren korrontea, 12 V-ko aldean | sareko potentzia-neurgailua | sareko potentzia-neurgailua |
+| Lapikoaren tenperatura | zunda bat, egostean | termopare bat eta zunda bat | zunda bat, gero termopare bat |
+| Azalaren tenperatura | {.no} ez | infragorri-sentsore puntuala | infragorri-sentsore puntuala |
+| Ikusmena | {.no} ez | kamera tripode txiki batean | kamera |
+| Entzumena | {.no} ez | mikrofonoa | mikrofonoa |
 :::
 
-{.small} Letra etzanak urriko plana esan nahi du.
 :::
 :::
 
@@ -78,19 +77,19 @@ Botoia ez dago Pi-ari kableatuta inondik ere. Motorraren begiztan dago eta begiz
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, 2026ko urria
+{.dateline} Beast 2, 2026ko urritik azarora
 
 ## Plana, eta gero kutxa {#h-b2}
 
 Planean zulagailua desagertu egiten da, eta 690 W-ko KitchenAid bat Pi-ak komuta dezakeen sareko errele batean jartzen da. 12 V-ko begizta bateko motor-korrontea izan zen Beast 1-ek senti zezakeen gauza bakarra, beraz sareko potentzia-neurgailu batek hartzen du haren lekua. Kurba bera itzultzen da hortik, tentsioa eta potentzia-faktorea ondoan dituela.
 
-Planean ez zegoen botoi gorririk. Errelearen hartuneak hilda daude Pi-ak eskatu arte, eta oragailuaren palanka bera da softwareak iritsi ezin duen etena. Eraikuntza-planak urriaren 22ko data du. Azkenean Beast 2 eraiki egin zen, pieza bat aldi bakoitzean, plastikozko kutxa handi batean kamera batekin zegoen muntaia gisa.
+Planean ez zegoen botoi gorririk. Errelearen hartuneak hilda daude Pi-ak eskatu arte, eta oragailuaren palanka bera da softwareak iritsi ezin duen etena. Eraikuntza-planak urriaren 22ko data du. Azkenean Beast 2 eraiki egin zen, pieza bat aldi bakoitzean. Piezak oragailura joan ziren lehenik, Beast 1.5 gisa, eta azaroaren 17an muntaia plastikozko kutxa handi batera eraman nuen eta berriro kableatu nuen, gailu bat aldi bakoitzean. Azaroaren 22rako potentzia-neurgailu bat zuen, errele bat, termopare bat eta zunda bat lapikoan, kamerarekin euskarri-plaka bera partekatzen zuen infragorri-sentsore puntual bat, eta mikrofono bat.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, 2026ko urritik azarora
+{.dateline} Beast 1.5, 2026ko urriaren 28tik azaroaren 17ra
 
 ## Oragailua, pieza bat aldi bakoitzean {#h-b15}
 
@@ -99,7 +98,7 @@ Beast 2 bat-batean eraiki beharrean, haren piezak mahaigainean lehendik zegoen o
 ::: dl.parts
 Irabiagailua | KitchenAid bera, errelean
 Beroa | 1100 W-ko erresistentzia-plaka, errelean
-Zentzumenak | Sareko potentzia-neurgailua, termopare bat eta zunda bat lapikoan, infragorri-sentsore puntual bat, kamera bat, mikrofono bat
+Zentzumenak | Sareko potentzia-neurgailua, zunda bat eta geroago termopare bat lapikoan, infragorri-sentsore puntual bat, kamera bat, mikrofono bat
 Burmuina | Raspberry Pi 3
 Eragitea | Sukalde-denda bateko pintzadun eragingailu bat
 :::
@@ -108,7 +107,7 @@ Zaintzailea jarri zen lehenik, beste ezer baino lehen. Plakaren kontrol-botoia g
 
 Irabiatzearen gelditzea watt-etan oinarritzen da. Potentzia igo eta egonkortu arte itxaroten du, eta gero oragailua gelditzen du. Gero belarriz gelditutako lau sortarekin alderatu nuen. Nire gelditzetik 2 eta 11 segundo artera geratu zen, batez beste 4,8 segundora.
 
-Gheearen gelditzeak marroitzearen kontaketa jarraitua darama, denboratik eta tenperaturatik batera kalkulatua, eta plaka itzaltzen du 7,5ean. Kontaketa 248 °F-ko minututan egiten da, beraz minutu hotzago batek gutxiago balio du, eta nire sortarik onenak 7,5ean amaitu ziren. Azaroaren 22an bere kabuz egin zuen hori, 11:48:28an.
+Gheearen gelditzeak marroitzearen kontaketa jarraitua darama, denboratik eta tenperaturatik batera kalkulatua, eta plaka itzaltzen du 7,5ean. Kontaketa 248 °F-ko minututan egiten da, beraz minutu hotzago batek gutxiago balio du, eta nire sortarik onenak 7,5ean amaitu ziren. Azaroaren 22an, muntaia Beast 2-ren kutxara eramanda zegoela, bere kabuz egin zuen hori, 11:48:28an.
 
 Hori guztia sukaldeko Pi-an dabil, eta wifia erortzen denean ere jarraitzen du. Claude bestelakoa da. Anthropicen zerbitzarietan dabil, beraz azaroaren 22an programak idatzi eta abiarazteko zatiak internet behar izan zuen. Pi-an utzi zituen programek ez dute behar, ezta sentsoreek, gelditzeek edo zaintzaileak ere.
 :::

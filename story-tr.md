@@ -2,7 +2,7 @@
 output: index-tr.html
 layout: v3
 title: Ne zaman duracağını bilen makine · Yapay Zekâ Ghee
-description: Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da yapay zekâya sorarak nasıl yapıldığını öğrendim ve her seferinde yemeğin biraz daha fazlasını üstlenen makineler yaptım. Ağustos'tan Kasım 2026'ya Beast 1, Beast 2 ve Beast 1.5.
+description: Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da yapay zekâya sorarak nasıl yapıldığını öğrendim ve her seferinde yemeğin biraz daha fazlasını üstlenen makineler yaptım. Ağustos'tan Kasım 2026'ya Beast 1, Beast 1.5 ve Beast 2.
 og_type: website
 og_title: Ne zaman duracağını bilen makine
 og_description: Kesme tahtasına bağlı matkaplı bir yayık, ardından iki mikser düzeneği. Bunlardan biri 22 Kasım 2026'da ocağı yönetti.
@@ -64,7 +64,7 @@ Metinler inek ghee'sini tercih eder. Yıllarca bekletilmiş ghee'yi de ayrı bir
 
 ### Neden yavaş olmalı {#h-slow}
 
-Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya başlar. Bu yaklaşık 110 ile 120 °C arasında, yani 230 ile 248 °F arasında olur ve ghee'nin lezzeti buradan gelir.[^6] Başta ısı fazla olursa köpük tırmanıp kenardan taşar. 22 Kasım'da az kalsın öyle oluyordu. Beast 1.5'a saydırılan şey de bu kızarmaydı, sayfanın aşağısında anlatılıyor.
+Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya başlar. Bu yaklaşık 110 ile 120 °C arasında, yani 230 ile 248 °F arasında olur ve ghee'nin lezzeti buradan gelir.[^6] Başta ısı fazla olursa köpük tırmanıp kenardan taşar. 22 Kasım'da az kalsın öyle oluyordu. Beast 2'ye saydırılan şey de bu kızarmaydı, sayfanın aşağısında anlatılıyor.
 :::
 ::: ol.sources aria-label=Kaynaklar
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Köy yöntemi ve tatların karşılaştırması.
@@ -138,17 +138,17 @@ Kokusu çocukken içinden yediğim kavanozlar gibiydi. Elimdeki tek test buydu. 
 
 Ekim'e gelindiğinde matkap istediğim işi görmüştü. Artık birden fazla şeyi algılayabilen bir makine istiyordum. Beast 2 bunun planıydı. Pi'nin açıp kapatabildiği bir röleye bağlı 690 W'lık bir KitchenAid stand mikser, motor akımı yerine şebeke hattında bir güç ölçer, tencerede bir sıcaklık sondası, köpüğü izleyecek bir kamera ve onu dinleyecek bir mikrofon.
 
-Çizimini yaptım ve parçaları sipariş ettim. Yapım planının tarihi 22 Ekim. Her şeyi bir anda yeniden kablolamak mutfağın ihtiyacından fazlaydı, bu yüzden parçalar tek tek, zaten tezgâhta duran miksere eklendi. Beast 2 sonunda yapıldı. Büyük plastik bir kutuda duran, kameralı düzenek oydu. Liste [parçalar sayfasında](beast-tr.html#beast-2).
+Çizimini yaptım ve parçaları sipariş ettim. Yapım planının tarihi 22 Ekim. Her şeyi bir anda yeniden kablolamak mutfağın ihtiyacından fazlaydı, bu yüzden parçalar tek tek, zaten tezgâhta duran miksere eklendi. Beast 2 sonunda 17 Kasım'da yapıldı. Büyük plastik bir kutuda duran düzenek oydu. Kamerayla kızılötesi sensör aynı plakaya oturuyordu. Liste [parçalar sayfasında](beast-tr.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 Kasım 2026
+{.dateline} Beast 2, 22 Kasım 2026
 
 ## Ocağı yönettiği sabah {#h-b15}
 
-Beast 2'nin parçaları tek tek eklenmiş o mikser, Beast 1.5. Kasım sonunda bir güç ölçeri, bir rölesi, tencerede bir termokupl ve bir sondası, bir kızılötesi nokta sensörü, bir kamerası, bir mikrofonu ve bir mutfak dükkânından alınmış, kenara takılan bir karıştırıcısı vardı.
+Beast 2'nin parçaları tek tek eklenmiş o mikser, Beast 1.5 idi. Elektroniği 17 Kasım'a kadar bir kavanozda durdu. O gün kutuya taşındı ve düzenek Beast 2 oldu. 22 Kasım'da bir güç ölçeri, bir rölesi, tencerede bir termokupl ve bir sondası, bir kızılötesi nokta sensörü, bir kamerası, bir mikrofonu ve bir mutfak dükkânından alınmış, kenara takılan bir karıştırıcısı vardı.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Kesme tahtasındaki siyah bir elektrikli ocakta koyu kızarmış ghee dolu çelik bir tencere, kenarına kırmızı beyaz bir karıştırıcı takılı")
@@ -188,7 +188,7 @@ Karım bayıldı. Ghee'den gerçekten anlayan ve kolay kolay beğenmeyen bir ark
 ::: div.text
 ## Kim ne yaptı {#h-look}
 
-Bu mutfakta ghee'nin tadına insanlardan başka bakan olmadı, tereyağı da hâlâ elle yıkanıyor. Aileler gerisini izleyerek kuşaktan kuşağa aktarır. Ben yapay zekâya mayalanma sürelerini, yayık hızlarını ve köpüğün neden tırmandığını sorarak öğrendim. Beast 1 kopmayı tek bir sayıya bakan tek bir kuralla buldu ve tereyağı hakkında hiçbir şey bilmiyordu. Beast 1.5 tencereyi görebiliyordu. 22 Kasım'da 10:31'den 11:48'e kadar ısıyı, pişirmenin yarısında yazılmış bir programla yönetti.
+Bu mutfakta ghee'nin tadına insanlardan başka bakan olmadı, tereyağı da hâlâ elle yıkanıyor. Aileler gerisini izleyerek kuşaktan kuşağa aktarır. Ben yapay zekâya mayalanma sürelerini, yayık hızlarını ve köpüğün neden tırmandığını sorarak öğrendim. Beast 1 kopmayı tek bir sayıya bakan tek bir kuralla buldu ve tereyağı hakkında hiçbir şey bilmiyordu. Beast 2 tencereyi görebiliyordu. 22 Kasım'da 10:31'den 11:48'e kadar ısıyı, pişirmenin yarısında yazılmış bir programla yönetti.
 
 Düzenek Beast 3 oldu. Aynı ocağın başında yaşıyor ve yalnızca ghee'yi değil bütün mutfağı öğreniyor. Henüz bir sayfası yok. Bu sayfa her şeyin nasıl başladığının kaydı olarak kalıyor ve kavanozlardaki kod buraya işaret etmeye devam edecek.
 :::

@@ -2,7 +2,7 @@
 output: beast-es.html
 layout: v3
 title: Piezas y cableado · Ghee IA
-description: Con qué se hicieron Beast 1, Beast 2 y Beast 1.5, cómo se cableó la primera y qué podía percibir cada una.
+description: Con qué se hicieron Beast 1, Beast 1.5 y Beast 2, cómo se cableó la primera y qué podía percibir cada una.
 og_type: website
 og_title: Piezas y cableado
 og_description: Un taladro sobre una tabla de cortar, y luego una batidora amasadora con medidor de potencia, relé y cámara. Las piezas, el cableado y las paradas.
@@ -37,15 +37,14 @@ Todo lo que hay aquí salió de una ferretería o de un cajón de la cocina. Aba
 :::
 ::: div.wide-table
 ::: table.senses
-| Sentido | Beast 1 {construida en agosto} | Beast 2 {planeada en octubre} | Beast 1.5 {de octubre a noviembre} |
-| Cuánta fuerza hace el motor | corriente del motor, lado de 12 V | {.drawn} medidor de potencia en la red | medidor de potencia en la red |
-| Temperatura de la olla | una sonda, durante la cocción | {.drawn} una sonda | termopar y una sonda |
-| Temperatura de la superficie | {.no} no | {.no} no | sensor de infrarrojos puntual |
-| Vista | {.no} no | {.drawn} cámara | cámara en un trípode pequeño |
-| Oído | {.no} no | {.drawn} micrófono | micrófono |
+| Sentido | Beast 1 {construida en agosto} | Beast 2 {construida el 17 de nov.} | Beast 1.5 {del 28 de oct. al 17 de nov.} |
+| Cuánta fuerza hace el motor | corriente del motor, lado de 12 V | medidor de potencia en la red | medidor de potencia en la red |
+| Temperatura de la olla | una sonda, durante la cocción | termopar y una sonda | una sonda, y luego un termopar |
+| Temperatura de la superficie | {.no} no | sensor de infrarrojos puntual | sensor de infrarrojos puntual |
+| Vista | {.no} no | cámara en un trípode pequeño | cámara |
+| Oído | {.no} no | micrófono | micrófono |
 :::
 
-{.small} La cursiva indica lo que decía el plan de octubre.
 :::
 :::
 
@@ -78,19 +77,19 @@ El botón no está cableado a la Pi en absoluto. Está dentro del circuito del m
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, octubre de 2026
+{.dateline} Beast 2, de octubre a noviembre de 2026
 
 ## Primero el plan, luego la caja {#h-b2}
 
 En el plan el taladro desaparece y una KitchenAid de 690 W va enchufada a un relé de red que la Pi puede conmutar. La corriente del motor en un circuito de 12 V había sido lo único que Beast 1 podía notar, así que su sitio lo ocupa un medidor de potencia en la red. De él sale la misma curva, con la tensión y el factor de potencia al lado.
 
-En el plan no había botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y la propia palanca de la batidora es una parada a la que ningún software llega. El plan de montaje tiene fecha del 22 de octubre. Al final Beast 2 sí se construyó, pieza a pieza, como el montaje metido en una caja de plástico grande con cámara.
+En el plan no había botón rojo. Los enchufes del relé siguen muertos hasta que la Pi los pide, y la propia palanca de la batidora es una parada a la que ningún software llega. El plan de montaje tiene fecha del 22 de octubre. Al final Beast 2 sí se construyó, pieza a pieza. Las piezas fueron primero a la batidora, como Beast 1.5, y el 17 de noviembre pasé el montaje a una caja de plástico grande y lo recableé aparato por aparato. El 22 de noviembre tenía un medidor de potencia, un relé, un termopar y una sonda en la olla, un sensor de infrarrojos puntual que compartía soporte con la cámara, y un micrófono.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, de octubre a noviembre de 2026
+{.dateline} Beast 1.5, del 28 de octubre al 17 de noviembre de 2026
 
 ## La batidora, pieza a pieza {#h-b15}
 
@@ -99,7 +98,7 @@ En lugar de construir Beast 2 de una vez, fui añadiendo sus piezas a la batidor
 ::: dl.parts
 Batido | La misma KitchenAid, en el relé
 Calor | Una placa de resistencia de 1100 W, en el relé
-Sentidos | Medidor de potencia en la red, un termopar y una sonda en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono
+Sentidos | Medidor de potencia en la red, una sonda y después un termopar en la olla, un sensor de infrarrojos puntual, una cámara, un micrófono
 Cerebro | Raspberry Pi 3
 Removido | Un removedor de pinza de una tienda de cocina
 :::
@@ -108,7 +107,7 @@ Lo primero que se montó fue el watchdog. Con el mando de la placa al máximo, u
 
 La parada del batido funciona con los vatios. Espera a que la potencia suba y se estabilice, y entonces para la batidora. Comparada después con cuatro tandas que yo había parado de oído, cayó entre 2 y 11 segundos de mi parada, con un desfase medio de 4,8 segundos.
 
-La parada del ghee lleva una cuenta continua del tostado, calculada a partir del tiempo y la temperatura juntos, y apaga la placa al llegar a 7,5. La cuenta va en minutos a 248 °F, que son 120 °C, así que un minuto más frío cuenta menos, y 7,5 es donde terminaron mis mejores tandas. El 22 de noviembre lo hizo por sí sola a las 11:48:28.
+La parada del ghee lleva una cuenta continua del tostado, calculada a partir del tiempo y la temperatura juntos, y apaga la placa al llegar a 7,5. La cuenta va en minutos a 248 °F, que son 120 °C, así que un minuto más frío cuenta menos, y 7,5 es donde terminaron mis mejores tandas. El 22 de noviembre, con el montaje ya en la caja de Beast 2, lo hizo por sí sola a las 11:48:28.
 
 Todo eso funciona en la Pi de la cocina y sigue funcionando cuando se cae la wifi. Claude es otra cosa. Funciona en los servidores de Anthropic, así que el 22 de noviembre la parte en la que escribía y arrancaba programas necesitaba internet. Los programas que dejó en la Pi no la necesitan, y tampoco la detección, las paradas ni el watchdog.
 :::

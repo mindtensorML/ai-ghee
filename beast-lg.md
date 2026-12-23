@@ -2,7 +2,7 @@
 output: beast-lg.html
 layout: v3
 title: Ebitundu n'okuyunga waya · AI Ghee
-description: Beast 1, Beast 2 ne Beast 1.5 zaakolebwa mu ki, engeri esooka gye yayungibwamu waya, ne buli emu kye yasobola okuwulira.
+description: Beast 1, Beast 1.5 ne Beast 2 zaakolebwa mu ki, engeri esooka gye yayungibwamu waya, ne buli emu kye yasobola okuwulira.
 og_type: website
 og_title: Ebitundu n'okuyunga waya
 og_description: Drill ku lubaawo olusalirako, oluvannyuma mixer eriko power meter, relay ne kamera. Ebitundu, waya, n'engeri buli kimu gye kyayimirizibwanga.
@@ -37,15 +37,13 @@ Buli kimu wano kyava mu dduuka ly'ebyuma oba mu kabada k'omu ffumbiro. Wansi wal
 :::
 ::: div.wide-table
 ::: table.senses
-| Okuwulira | Beast 1 {yazimbibwa Agusito} | Beast 2 {yateekebwateekebwa Okitobba} | Beast 1.5 {Okitobba okutuuka Novemba} |
-| Motor bw'esika ennyo | current ya motor, ku ludda lwa 12 V | {.drawn} power meter ku masannyalaze ag'ekisenge | power meter ku masannyalaze ag'ekisenge |
-| Ebbugumu mu ntamu | probe, nga efumba | {.drawn} probe | thermocouple ne probe |
-| Ebbugumu ku ngulu | {.no} nedda | {.no} nedda | sensor ya infrared |
-| Amaaso | {.no} nedda | {.drawn} kamera | kamera ku kantu ak'amagulu asatu |
-| Amatu | {.no} nedda | {.drawn} maayikolofooni | maayikolofooni |
+| Okuwulira | Beast 1 {yazimbibwa Agusito} | Beast 2 {yazimbibwa 17 Novemba} | Beast 1.5 {28 Okitobba okutuuka 17 Novemba} |
+| Motor bw'esika ennyo | current ya motor, ku ludda lwa 12 V | power meter ku masannyalaze ag'ekisenge | power meter ku masannyalaze ag'ekisenge |
+| Ebbugumu mu ntamu | probe, nga efumba | thermocouple ne probe | probe, oluvannyuma thermocouple |
+| Ebbugumu ku ngulu | {.no} nedda | sensor ya infrared | sensor ya infrared |
+| Amaaso | {.no} nedda | kamera ku kantu ak'amagulu asatu | kamera |
+| Amatu | {.no} nedda | maayikolofooni | maayikolofooni |
 :::
-
-{.small} Ebiri mu nnukuta ezeesulise ye nteekateeka ya Okitobba.
 :::
 :::
 
@@ -78,19 +76,19 @@ Ebbatani teriyungiddwa ku Pi n'akatono. Liri mu loop ya motor era likutula loop 
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, Okitobba 2026
+{.dateline} Beast 2, Okitobba okutuuka Novemba 2026
 
 ## Enteekateeka, n'oluvannyuma essanduuko {#h-b2}
 
 Mu nteekateeka drill evaawo, mixer ya KitchenAid ya 690 W n'etuula ku relay y'amasannyalaze ag'ekisenge Pi gy'esobola okukoleeza n'okuzikiza. Current ya motor ku loop ya 12 V ye yali ekintu kyokka Beast 1 kye yasobola okuwulira, kale power meter ku masannyalaze ag'ekisenge y'etwala ekifo kyayo. Enkula y'emu ekomawo okuva mu yo, nga voltage ne power factor bigattiddwako.
 
-Mu nteekateeka temwali bbatani erya kimyufu. Outlets za relay zisigala nga tezirina masannyalaze okutuusa Pi lw'ezisaba, ate lever ya mixer yennyini kye kiyimiriza software yonna ky'etasobola kutuukako. Enteekateeka y'okuzimba eriko olunaku 22 Okitobba. Ku nkomerero Beast 2 yazimbibwa, ekitundu ku kitundu, ng'ekyuma ekiri mu ssanduuko ennene eya pulasitiika nga kiriko kamera.
+Mu nteekateeka temwali bbatani erya kimyufu. Outlets za relay zisigala nga tezirina masannyalaze okutuusa Pi lw'ezisaba, ate lever ya mixer yennyini kye kiyimiriza software yonna ky'etasobola kutuukako. Enteekateeka y'okuzimba eriko olunaku 22 Okitobba. Ku nkomerero Beast 2 yazimbibwa, ekitundu ku kitundu. Ebitundu byasooka kugattibwa ku mixer, nga eno ye Beast 1.5. Nga 17 Novemba ne nsengula ekyuma ne nkissa mu ssanduuko ennene eya pulasitiika, ne nddamu okuyunga waya ku buli kyuma kimu ku kimu. Nga 22 Novemba kyali kirina power meter, relay, thermocouple ne probe mu ntamu, sensor ya infrared ng'egabana ekipande ne kamera, ne maayikolofooni.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, Okitobba okutuuka Novemba 2026
+{.dateline} Beast 1.5, 28 Okitobba okutuuka 17 Novemba 2026
 
 ## Mixer, ekitundu kimu kimu {#h-b15}
 
@@ -99,7 +97,7 @@ Mu kifo ky'okuzimba Beast 2 omulundi gumu, ebitundu byayo nnabigattanga ku mixer
 ::: dl.parts
 Okusunda | KitchenAid y'emu, ku relay
 Ebbugumu | Hotplate ya koyilo ya 1100 W, ku relay
-Okuwulira | Power meter ku masannyalaze ag'ekisenge, thermocouple ne probe mu ntamu, sensor ya infrared, kamera, maayikolofooni
+Okuwulira | Power meter ku masannyalaze ag'ekisenge, probe era oluvannyuma thermocouple mu ntamu, sensor ya infrared, kamera, maayikolofooni
 Obwongo | Raspberry Pi 3
 Okutabula | Ekitabuzi ekinywezebwa ku mugo, okuva mu dduuka ly'ebintu by'omu ffumbiro
 :::
@@ -108,7 +106,7 @@ Watchdog ye yasooka okuteekebwamu nga tewannaba kirala kyonna. Ng'ekikyusa kya h
 
 Okuyimiriza okusunda kukola ku watts. Kulindirira amaanyi galinnye ne gatereera, olwo ne kuyimiriza mixer. Bwe nnakugeraageranya oluvannyuma ku mirundi ena gye nnali nnayimiriza nga mpuliriza, kwayimiriza wakati wa ssekonda 2 ne 11 okuva ku we nnayimiriza nze, nga ku kigero ssekonda 4.8.
 
-Okuyimiriza omuzigo kubala okufuuka bbulawuni, nga kukozesa obudde n'ebbugumu awamu, era kuzikiza hotplate ku 7.5. Okubala kuli mu ddakiika ku 248 °F, kwe kugamba 120 °C, kale eddakiika ey'ebbugumu eritono ebalibwa ng'entono, era 7.5 we waakoma emirundi gyange egyasinga obulungi. Nga 22 Novemba kwakikola kwokka ku 11:48:28.
+Okuyimiriza omuzigo kubala okufuuka bbulawuni, nga kukozesa obudde n'ebbugumu awamu, era kuzikiza hotplate ku 7.5. Okubala kuli mu ddakiika ku 248 °F, kwe kugamba 120 °C, kale eddakiika ey'ebbugumu eritono ebalibwa ng'entono, era 7.5 we waakoma emirundi gyange egyasinga obulungi. Nga 22 Novemba, ng'ekyuma kimaze okusengulwa mu ssanduuko ya Beast 2, kwakikola kwokka ku 11:48:28.
 
 Ebyo byonna bikola ku Pi eri mu ffumbiro, era bigenda mu maaso n'okukola ne Wi-Fi bw'evaako. Claude wa njawulo. Akolera ku servers za Anthropic, kale nga 22 Novemba ekitundu mwe yawandiikira n'atandika pulogulaamu kyali kyetaaga yintaneeti. Pulogulaamu ze yaleka ku Pi tezigyetaaga, era bwe kityo bwe kiri n'okuwulira, okuyimiriza ne watchdog.
 :::

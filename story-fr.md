@@ -2,7 +2,7 @@
 output: index-fr.html
 layout: v3
 title: La machine qui savait quand s'arrêter · Ghee IA
-description: J'ai grandi avec le ghee des villages sans jamais en avoir fait. En 2026, j'ai appris en posant mes questions à une IA, puis j'ai construit des machines qui prenaient chaque fois un peu plus la cuisine en main. Beast 1, Beast 2 et Beast 1.5, d'août à novembre 2026.
+description: J'ai grandi avec le ghee des villages sans jamais en avoir fait. En 2026, j'ai appris en posant mes questions à une IA, puis j'ai construit des machines qui prenaient chaque fois un peu plus la cuisine en main. Beast 1, Beast 1.5 et Beast 2, d'août à novembre 2026.
 og_type: website
 og_title: La machine qui savait quand s'arrêter
 og_description: Une baratte à perceuse sur une planche à découper, puis deux montages autour d'un robot, dont l'un a tenu les fourneaux le 22 novembre 2026.
@@ -64,7 +64,7 @@ Il a aussi sa place dans le culte. Pendant les rites védiques, on le versait da
 
 ### Pourquoi il faut aller lentement {#h-slow}
 
-Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 110 à 120 °C, soit 230 à 248 °F, et c'est de là que vient le goût du ghee.[^6] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 1.5 avait pour consigne de compter, plus bas sur cette page.
+Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 110 à 120 °C, soit 230 à 248 °F, et c'est de là que vient le goût du ghee.[^6] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 2 avait pour consigne de compter, plus bas sur cette page.
 :::
 ::: ol.sources aria-label=Sources
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. La méthode des villages et la comparaison des saveurs.
@@ -138,17 +138,17 @@ Le beurre va dans une casserole en inox, sur une plaque chauffante réglée sur 
 
 En octobre, la perceuse avait fait ce que j'attendais d'elle, et je voulais une machine capable de sentir plus d'une chose. Ce devait être Beast 2. Un robot pâtissier KitchenAid de 690 W branché sur un relais que le Pi pouvait commander, un wattmètre sur le secteur à la place du courant du moteur, une sonde de température dans la casserole, une caméra pour regarder la mousse et un micro pour l'entendre.
 
-Je l'ai dessinée et j'ai commandé les pièces, et le plan de montage est daté du 22 octobre. Tout recâbler d'un coup, c'était plus que ce dont la cuisine avait besoin. Les pièces sont donc allées une par une sur le robot qui était déjà sur le plan de travail. Beast 2 a fini par être construite, sous la forme du montage logé dans un grand bac en plastique, avec une caméra. La liste est sur la [page des pièces](beast-fr.html#beast-2).
+Je l'ai dessinée et j'ai commandé les pièces, et le plan de montage est daté du 22 octobre. Tout recâbler d'un coup, c'était plus que ce dont la cuisine avait besoin. Les pièces sont donc allées une par une sur le robot qui était déjà sur le plan de travail. Beast 2 a fini par être construite le 17 novembre, sous la forme du montage logé dans un grand bac en plastique, avec la caméra et le capteur infrarouge sur un même support. La liste est sur la [page des pièces](beast-fr.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 novembre 2026
+{.dateline} Beast 2, 22 novembre 2026
 
 ## Le matin où elle a tenu les fourneaux {#h-b15}
 
-Ce robot, avec les pièces de Beast 2 ajoutées une à une, c'est Beast 1.5. Fin novembre, elle avait un wattmètre, un relais, un thermocouple et une sonde dans la casserole, un capteur infrarouge sans contact, une caméra, un micro et un agitateur à clipser acheté dans un magasin d'articles de cuisine.
+Ce robot, avec les pièces de Beast 2 ajoutées une à une, c'était Beast 1.5. Son électronique est restée dans un bocal jusqu'au 17 novembre. Elle a alors déménagé dans le bac, et la machine est devenue Beast 2. Le 22 novembre, elle avait un wattmètre, un relais, un thermocouple et une sonde dans la casserole, un capteur infrarouge sans contact, une caméra, un micro et un agitateur à clipser acheté dans un magasin d'articles de cuisine.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Une casserole en inox de ghee bien bruni sur une plaque chauffante noire posée sur une planche à découper, avec un agitateur à clipser rouge et blanc en travers du bord")
@@ -188,7 +188,7 @@ Ma femme l'a adoré. Un ami qui s'y connaît vraiment en ghee, et qui n'est pas 
 ::: div.text
 ## Qui a fait quoi {#h-look}
 
-Dans cette cuisine, seuls des humains ont goûté le ghee, et le beurre est toujours lavé à la main. Le reste, les familles le transmettent en regardant faire. Moi, je l'ai appris en interrogeant l'IA sur les temps de fermentation, les vitesses de barattage et les raisons pour lesquelles la mousse monte. Beast 1 a trouvé la cassure avec une seule règle appliquée à un seul nombre, sans rien savoir du beurre. Beast 1.5 pouvait voir la casserole, et le 22 novembre elle a mené la chaleur de 10 h 31 à 11 h 48 avec un programme écrit en pleine cuisson.
+Dans cette cuisine, seuls des humains ont goûté le ghee, et le beurre est toujours lavé à la main. Le reste, les familles le transmettent en regardant faire. Moi, je l'ai appris en interrogeant l'IA sur les temps de fermentation, les vitesses de barattage et les raisons pour lesquelles la mousse monte. Beast 1 a trouvé la cassure avec une seule règle appliquée à un seul nombre, sans rien savoir du beurre. Beast 2 pouvait voir la casserole, et le 22 novembre elle a mené la chaleur de 10 h 31 à 11 h 48 avec un programme écrit en pleine cuisson.
 
 Le montage est devenu Beast 3, qui vit au même fourneau et apprend toute la cuisine, pas seulement le ghee. Elle n'a pas encore de page. Celle-ci reste la trace de la façon dont tout a commencé, et le code sur les bocaux continuera de mener ici.
 :::

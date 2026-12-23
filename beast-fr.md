@@ -2,7 +2,7 @@
 output: beast-fr.html
 layout: v3
 title: Pièces et câblage · Ghee IA
-description: De quoi étaient faites Beast 1, Beast 2 et Beast 1.5, comment la première était câblée, et ce que chacune pouvait sentir.
+description: De quoi étaient faites Beast 1, Beast 1.5 et Beast 2, comment la première était câblée, et ce que chacune pouvait sentir.
 og_type: website
 og_title: Pièces et câblage
 og_description: Une perceuse sur une planche à découper, puis un robot pâtissier avec un wattmètre, un relais et une caméra. Les pièces, le câblage et les arrêts.
@@ -37,15 +37,13 @@ Tout ce qui est ici vient d'un magasin de bricolage ou d'un tiroir de cuisine. V
 :::
 ::: div.wide-table
 ::: table.senses
-| Sens | Beast 1 {construite en août} | Beast 2 {prévue en oct.} | Beast 1.5 {d'oct. à nov.} |
-| L'effort du moteur | courant du moteur, côté 12 V | {.drawn} wattmètre sur le secteur | wattmètre sur le secteur |
-| Température de la casserole | une sonde, pendant la cuisson | {.drawn} une sonde | thermocouple et sonde |
-| Température de surface | {.no} non | {.no} non | capteur infrarouge sans contact |
-| Vue | {.no} non | {.drawn} caméra | caméra sur un petit trépied |
-| Ouïe | {.no} non | {.drawn} micro | micro |
+| Sens | Beast 1 {construite en août} | Beast 2 {construite le 17 nov.} | Beast 1.5 {du 28 oct. au 17 nov.} |
+| L'effort du moteur | courant du moteur, côté 12 V | wattmètre sur le secteur | wattmètre sur le secteur |
+| Température de la casserole | une sonde, pendant la cuisson | thermocouple et sonde | une sonde, puis un thermocouple |
+| Température de surface | {.no} non | capteur infrarouge sans contact | capteur infrarouge sans contact |
+| Vue | {.no} non | caméra sur un petit trépied | caméra |
+| Ouïe | {.no} non | micro | micro |
 :::
-
-{.small} L'italique signale le plan d'octobre.
 :::
 :::
 
@@ -78,19 +76,19 @@ Le bouton n'est pas relié au Pi du tout. Il est dans la boucle du moteur et il 
 
 ::: section.sec#beast-2 aria-labelledby=h-b2
 ::: div.text.short
-{.dateline} Beast 2, octobre 2026
+{.dateline} Beast 2, octobre à novembre 2026
 
 ## Le plan, puis le bac {#h-b2}
 
 Dans le plan, la perceuse disparaît et un KitchenAid de 690 W est branché derrière un relais secteur que le Pi peut commander. Le courant du moteur sur une boucle de 12 V avait été la seule chose que Beast 1 pouvait sentir. C'est donc un wattmètre sur le secteur qui prend sa place. La même courbe en ressort, avec la tension et le facteur de puissance à côté.
 
-Il n'y avait pas de bouton rouge dans le plan. Les prises du relais restent sans courant tant que le Pi ne les demande pas, et le levier du robot lui-même est un arrêt qu'aucun logiciel ne peut atteindre. Le plan de montage est daté du 22 octobre. Beast 2 a fini par être construite, une pièce à la fois, sous la forme du montage logé dans un grand bac en plastique, avec une caméra.
+Il n'y avait pas de bouton rouge dans le plan. Les prises du relais restent sans courant tant que le Pi ne les demande pas, et le levier du robot lui-même est un arrêt qu'aucun logiciel ne peut atteindre. Le plan de montage est daté du 22 octobre. Beast 2 a fini par être construite, une pièce à la fois. Les pièces sont d'abord allées sur le robot, sous le nom de Beast 1.5. Le 17 novembre, j'ai installé le montage dans un grand bac en plastique et je l'ai recâblé appareil par appareil. Le 22 novembre, elle avait un wattmètre, un relais, un thermocouple et une sonde dans la casserole, un capteur infrarouge sans contact qui partageait un support avec la caméra, et un micro.
 :::
 :::
 
 ::: section.sec#beast-1-5 aria-labelledby=h-b15
 ::: div.text
-{.dateline} Beast 1.5, octobre à novembre 2026
+{.dateline} Beast 1.5, du 28 octobre au 17 novembre 2026
 
 ## Le robot, une pièce à la fois {#h-b15}
 
@@ -99,7 +97,7 @@ Au lieu de construire Beast 2 d'un seul coup, j'ai ajouté ses pièces au robot 
 ::: dl.parts
 Baratte | Le même KitchenAid, sur le relais
 Chaleur | Une plaque à résistance de 1100 W, sur le relais
-Sens | Wattmètre sur le secteur, un thermocouple et une sonde dans la casserole, un capteur infrarouge sans contact, une caméra, un micro
+Sens | Wattmètre sur le secteur, une sonde puis un thermocouple dans la casserole, un capteur infrarouge sans contact, une caméra, un micro
 Cerveau | Raspberry Pi 3
 Brassage | Un agitateur à clipser acheté dans un magasin d'articles de cuisine
 :::
@@ -108,7 +106,7 @@ Le chien de garde a été installé avant tout le reste. Avec le bouton de la pl
 
 L'arrêt du barattage se fait aux watts. Il attend que la puissance monte puis se stabilise, et il arrête le robot. Comparé après coup à quatre fournées que j'avais arrêtées à l'oreille, il est tombé entre 2 et 11 secondes de mon propre arrêt, à 4,8 secondes en moyenne.
 
-L'arrêt du ghee tient un compte continu du brunissement, calculé à partir du temps et de la température ensemble, et coupe la plaque à 7,5. Le compte est en minutes à 248 °F (120 °C), donc une minute plus froide compte pour moins. Et 7,5, c'est là où mes meilleures fournées s'étaient terminées. Le 22 novembre, il l'a fait tout seul à 11 h 48 min 28 s.
+L'arrêt du ghee tient un compte continu du brunissement, calculé à partir du temps et de la température ensemble, et coupe la plaque à 7,5. Le compte est en minutes à 248 °F (120 °C), donc une minute plus froide compte pour moins. Et 7,5, c'est là où mes meilleures fournées s'étaient terminées. Le 22 novembre, avec le montage installé dans le bac de Beast 2, il l'a fait tout seul à 11 h 48 min 28 s.
 
 Tout ça tourne sur le Pi dans la cuisine et continue de tourner quand le Wi-Fi tombe. Pour Claude, c'est différent. Il tourne sur les serveurs d'Anthropic, donc le 22 novembre, la partie où il écrivait et lançait des programmes avait besoin d'internet. Les programmes qu'il a laissés sur le Pi n'en ont pas besoin, pas plus que les capteurs, les arrêts ou le chien de garde.
 :::

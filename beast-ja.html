@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>部品と配線 · AIギー</title>
-<meta name="description" content="Beast 1、Beast 2、Beast 1.5 がそれぞれ何でできていたか。最初の一台がどう配線されていたか。それぞれが何を感じ取れたか。">
+<meta name="description" content="Beast 1、Beast 1.5、Beast 2 がそれぞれ何でできていたか。最初の一台がどう配線されていたか。それぞれが何を感じ取れたか。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="部品と配線">
 <meta property="og:description" content="まな板に据えたドリル、それから電力計とリレーとカメラのついたスタンドミキサー。部品と配線と、止めるための仕組み。">
@@ -89,17 +89,16 @@
 <div class="wide-table">
 <table class="senses">
 <thead>
-<tr><th scope="col">感覚</th><th scope="col">Beast 1<span>8月に製作</span></th><th scope="col">Beast 2<span>10月に計画</span></th><th scope="col">Beast 1.5<span>10月から11月</span></th></tr>
+<tr><th scope="col">感覚</th><th scope="col">Beast 1<span>8月に製作</span></th><th scope="col">Beast 2<span>11月17日に製作</span></th><th scope="col">Beast 1.5<span>10月28日から11月17日</span></th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">モーターがどれだけ強く引いているか</th><td>モーター電流、12 V 側</td><td class="drawn">商用電源の電力計</td><td>商用電源の電力計</td></tr>
-<tr><th scope="row">鍋の温度</th><td>プローブ、加熱中のみ</td><td class="drawn">プローブ</td><td>熱電対とプローブ</td></tr>
-<tr><th scope="row">表面の温度</th><td class="no">なし</td><td class="no">なし</td><td>赤外線スポット温度センサー</td></tr>
-<tr><th scope="row">視覚</th><td class="no">なし</td><td class="drawn">カメラ</td><td>小さな三脚に乗せたカメラ</td></tr>
-<tr><th scope="row">聴覚</th><td class="no">なし</td><td class="drawn">マイク</td><td>マイク</td></tr>
+<tr><th scope="row">モーターがどれだけ強く引いているか</th><td>モーター電流、12 V 側</td><td>商用電源の電力計</td><td>商用電源の電力計</td></tr>
+<tr><th scope="row">鍋の温度</th><td>プローブ、加熱中のみ</td><td>熱電対とプローブ</td><td>プローブ、のちに熱電対</td></tr>
+<tr><th scope="row">表面の温度</th><td class="no">なし</td><td>赤外線スポット温度センサー</td><td>赤外線スポット温度センサー</td></tr>
+<tr><th scope="row">視覚</th><td class="no">なし</td><td>小さな三脚に乗せたカメラ</td><td>カメラ</td></tr>
+<tr><th scope="row">聴覚</th><td class="no">なし</td><td>マイク</td><td>マイク</td></tr>
 </tbody>
 </table>
-<p class="small">斜体は10月の計画。</p>
 </div>
 </section>
 
@@ -136,28 +135,28 @@
 
 <section class="sec" id="beast-2" aria-labelledby="h-b2">
 <div class="text short">
-<p class="dateline">Beast 2、2026年10月</p>
+<p class="dateline">Beast 2、2026年10月から11月</p>
 <h2 id="h-b2">計画、そして箱</h2>
 <p>計画ではドリルはいなくなり、Pi で入り切りできる商用電源のリレーに 690 W の KitchenAid がつながる。Beast 1 が感じ取れたのは、12 V のループを流れるモーター電流だけだった。だからその代わりに、商用電源側に電力計をつける。そこから同じ曲線が戻ってきて、電圧と力率も横に並ぶ。</p>
-<p>図面に赤いボタンはなかった。リレーのコンセントは Pi が頼むまで死んだままで、ミキサー自身のレバーが、ソフトウェアの手の届かない停止になる。製作計画の日付は10月22日。Beast 2 は最後にはちゃんと組み上がった。部品を一つずつ足して、カメラのついた、大きなプラスチックの箱の装置として。</p>
+<p>図面に赤いボタンはなかった。リレーのコンセントは Pi が頼むまで死んだままで、ミキサー自身のレバーが、ソフトウェアの手の届かない停止になる。製作計画の日付は10月22日。Beast 2 は最後にはちゃんと組み上がった。部品を一つずつ足していく形で。まずは Beast 1.5 としてミキサーに足していき、11月17日に装置を大きなプラスチックの箱に移して、機器を一つずつ配線し直した。11月22日には、電力計、リレー、熱電対と鍋のプローブ、カメラと一枚の板を分け合う赤外線スポット温度センサー、それにマイクがついていた。</p>
 </div>
 </section>
 
 <section class="sec" id="beast-1-5" aria-labelledby="h-b15">
 <div class="text">
-<p class="dateline">Beast 1.5、2026年10月から11月</p>
+<p class="dateline">Beast 1.5、2026年10月28日から11月17日</p>
 <h2 id="h-b15">ミキサーに、部品を一つずつ</h2>
 <p>Beast 2 を一気に作る代わりに、その部品を、もう調理台に乗っていたミキサーに一つずつ足していった。</p>
 <dl class="parts">
 <dt>撹拌</dt><dd>同じ KitchenAid、リレーにつないで</dd>
 <dt>加熱</dt><dd>1100 W のコイル式電熱プレート、リレーにつないで</dd>
-<dt>感覚</dt><dd>商用電源の電力計、熱電対と鍋のプローブ、赤外線スポット温度センサー、カメラ、マイク</dd>
+<dt>感覚</dt><dd>商用電源の電力計、鍋のプローブとのちに熱電対、赤外線スポット温度センサー、カメラ、マイク</dd>
 <dt>頭脳</dt><dd>Raspberry Pi 3</dd>
 <dt>かき混ぜ</dt><dd>台所用品店で買ったクリップ式のかき混ぜ器</dd>
 </dl>
 <p>最初に入れたのはウォッチドッグだった。プレート本体のつまみは全開にしてあるので、プログラムが落ちれば火が入ったままになりかねない。そこでバーナーのプログラムはハートビートのファイルを常に書き換え続け、同じ Pi の上の二つめのプログラムが、そのハートビートが10秒途絶えたらリレーを強制的に切ってバーナーを止める。試験では毎回、十一秒以内にリレーが切れた。Pi そのものが再起動した場合は、起動設定の一行が最初の瞬間からリレーのピンをローに保つ。だから何かが求めるまで、プレートは切れたままだ。</p>
 <p>撹拌の停止はワット数で動く。電力が上がって横ばいになるのを待ち、そこでミキサーを止める。僕が耳で止めた四回分と後から照らし合わせると、僕が止めた時点から2秒から11秒の範囲に収まり、ずれは平均4.8秒だった。</p>
-<p>ギーの停止は、時間と温度の両方から割り出した色づきの積算を取り続け、7.5になったらプレートを切る。単位は248 °F、つまり120 °C での一分で、それより低い温度の一分は少なく数えられる。7.5は、僕のいちばんうまくいった分が終わったところだ。11月22日には、これを11:48:28に自分でやった。</p>
+<p>ギーの停止は、時間と温度の両方から割り出した色づきの積算を取り続け、7.5になったらプレートを切る。単位は248 °F、つまり120 °C での一分で、それより低い温度の一分は少なく数えられる。7.5は、僕のいちばんうまくいった分が終わったところだ。11月22日には、装置を Beast 2 の箱に移したあとで、これを11:48:28に自分でやった。</p>
 <p>こうしたことは全部台所の Pi の上で動いていて、Wi-Fi が切れても動き続ける。Claude は違う。Anthropic のサーバーの上で動いているので、11月22日にプログラムを書いて起動した部分にはインターネットが必要だった。Pi に残していったプログラムには必要ない。センサーも、停止の仕組みも、ウォッチドッグも同じだ。</p>
 </div>
 </section>

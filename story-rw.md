@@ -2,7 +2,7 @@
 output: index-rw.html
 layout: v3
 title: Imashini yamenye igihe cyo guhagarara · AI Ghee
-description: Nakuze ndya ghee yo mu byaro bya Nepal, ariko sinari narigeze nyikora. Muri 2026 niga kuyikora mbaza AI, nubaka imashini zagiye zifata igice kinini cyo guteka uko zakurikiranaga. Beast 1, Beast 2 na Beast 1.5, kuva muri Kanama kugeza mu Gushyingo 2026.
+description: Nakuze ndya ghee yo mu byaro bya Nepal, ariko sinari narigeze nyikora. Muri 2026 niga kuyikora mbaza AI, nubaka imashini zagiye zifata igice kinini cyo guteka uko zakurikiranaga. Beast 1, Beast 1.5 na Beast 2, kuva muri Kanama kugeza mu Gushyingo 2026.
 og_type: website
 og_title: Imashini yamenye igihe cyo guhagarara
 og_description: Perceuse icunda iri ku rubaho rw'igikoni, hanyuma imashini ebyiri zubakiye kuri mixer, imwe muri zo ikaba yaragenzuye umuriro ku wa 22 Ugushyingo 2026.
@@ -64,7 +64,7 @@ Ifite n'umwanya mu gusenga. Mu mihango ya Veda yasukwaga mu muriro mutagatifu, k
 
 ### Impamvu bigomba kugenda buhoro {#h-slow}
 
-Amazi amaze gushiramo, ibisigazwa by'amata birarohama, bigatangira guhinduka ikigina. Ibyo biba hafi ya 110 kugeza 120 °C, ni ukuvuga 230 kugeza 248 °F, kandi ni ho uburyohe bwa ghee buturuka.[^6] Ushyizeho umuriro mwinshi kare, ifuro rirazamuka rikarenga umunwa w'inkono. Ibyo byenda kuba ku wa 22 Ugushyingo. Uko guhinduka ikigina ni na byo Beast 1.5 yasabwe kubara, nk'uko biri hepfo kuri uru rupapuro.
+Amazi amaze gushiramo, ibisigazwa by'amata birarohama, bigatangira guhinduka ikigina. Ibyo biba hafi ya 110 kugeza 120 °C, ni ukuvuga 230 kugeza 248 °F, kandi ni ho uburyohe bwa ghee buturuka.[^6] Ushyizeho umuriro mwinshi kare, ifuro rirazamuka rikarenga umunwa w'inkono. Ibyo byenda kuba ku wa 22 Ugushyingo. Uko guhinduka ikigina ni na byo Beast 2 yasabwe kubara, nk'uko biri hepfo kuri uru rupapuro.
 :::
 ::: ol.sources aria-label=Inkomoko
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Uburyo bwo mu cyaro n'igereranya ry'uburyohe.
@@ -138,17 +138,17 @@ Yanukaga nk'amacupa nakuriyeho ndya, kandi icyo ni cyo kizamini cyonyine nari mf
 
 Mu Kwakira perceuse yari imaze gukora icyo nari nyikeneyeho, kandi nashakaga imashini ishobora kumva ibintu birenze kimwe. Beast 2 yari umugambi. Mixer ya KitchenAid ya 690 W iri kuri relais Pi ishobora gucana no kuzimya, compteur y'amashanyarazi ku muriro wo ku rukuta mu mwanya wa courant ya moteur, sonde y'ubushyuhe mu nkono, caméra yo kureba ifuro na micro yo kuryumva.
 
-Narayishushanyije ntumiza n'ibikoresho, kandi gahunda yo kuyubaka yanditswe ku wa 22 Ukwakira. Guhindura insinga zose icyarimwe byari birenze ibyo igikoni cyari gikeneye, nuko ibikoresho bishyirwa kuri mixer yari isanzwe ku meza, kimwe kimwe. Amaherezo Beast 2 yarubatswe, ari yo mashini iri mu isanduku nini ya plastiki ifite caméra. Urutonde ruri ku [rupapuro rw'ibice](beast-rw.html#beast-2).
+Narayishushanyije ntumiza n'ibikoresho, kandi gahunda yo kuyubaka yanditswe ku wa 22 Ukwakira. Guhindura insinga zose icyarimwe byari birenze ibyo igikoni cyari gikeneye, nuko ibikoresho bishyirwa kuri mixer yari isanzwe ku meza, kimwe kimwe. Amaherezo Beast 2 yarubatswe ku wa 17 Ugushyingo, ari yo mashini iri mu isanduku nini ya plastiki, caméra na capteur ya infrarouge bifatiye ku kibaho kimwe. Urutonde ruri ku [rupapuro rw'ibice](beast-rw.html#beast-2).
 :::
 :::
 
 ::: section.nov22 aria-labelledby=h-b15
 ::: div.text.long
-{.dateline} Beast 1.5, 22 Ugushyingo 2026
+{.dateline} Beast 2, 22 Ugushyingo 2026
 
 ## Igitondo yagenzuyemo umuriro {#h-b15}
 
-Iyo mixer, imaze kongerwaho ibice bya Beast 2 kimwe kimwe, ni yo Beast 1.5. Mu mpera z'Ugushyingo yari ifite compteur y'amashanyarazi, relais, thermocouple na sonde mu nkono, capteur ya infrarouge ipima ahantu hamwe, caméra, micro, n'akuma ko kuvanga gafatirwa ku nkono, kaguzwe mu iduka ry'ibikoresho by'igikoni.
+Iyo mixer, imaze kongerwaho ibice bya Beast 2 kimwe kimwe, ni yo yari Beast 1.5. Électronique yayo yari mu icupa kugeza ku wa 17 Ugushyingo, ubwo yimurirwaga mu isanduku, mixer igahinduka Beast 2. Ku wa 22 Ugushyingo yari ifite compteur y'amashanyarazi, relais, thermocouple na sonde mu nkono, capteur ya infrarouge ipima ahantu hamwe, caméra, micro, n'akuma ko kuvanga gafatirwa ku nkono, kaguzwe mu iduka ry'ibikoresho by'igikoni.
 :::
 ::: div.oct28
 ![](images/beast15-oct28.jpg "Inkono y'icyuma irimo ghee yahindutse ikigina cyijimye, iri kuri réchaud y'umukara ku rubaho rw'igikoni, akuma ko kuvanga k'umutuku n'umweru gatambitse ku munwa wayo")
@@ -188,7 +188,7 @@ Umugore wanjye yarayikunze cyane. N'inshuti yanjye izi ghee koko, kandi itoroher
 ::: div.text
 ## Uwakoze iki {#h-look}
 
-Muri iki gikoni, nta kindi cyasogongeye ghee uretse abantu, kandi amavuta aracyozwa n'intoki. Ibindi, imiryango ibihererekanya ireba. Jye nabyize mbaza AI ibijyanye n'igihe amata amara ngo abe ikivuguto, umuvuduko wo gucunda, n'impamvu ifuro rizamuka. Beast 1 yabonye igihe amavuta avamo ikoresheje itegeko rimwe ku mubare umwe, kandi nta kintu yari izi ku mavuta. Beast 1.5 yashoboraga kubona inkono, kandi ku wa 22 Ugushyingo yagenzuye umuriro kuva saa 10:31 kugeza 11:48 ikoresheje porogaramu yanditswe guteka kugeze hagati.
+Muri iki gikoni, nta kindi cyasogongeye ghee uretse abantu, kandi amavuta aracyozwa n'intoki. Ibindi, imiryango ibihererekanya ireba. Jye nabyize mbaza AI ibijyanye n'igihe amata amara ngo abe ikivuguto, umuvuduko wo gucunda, n'impamvu ifuro rizamuka. Beast 1 yabonye igihe amavuta avamo ikoresheje itegeko rimwe ku mubare umwe, kandi nta kintu yari izi ku mavuta. Beast 2 yashoboraga kubona inkono, kandi ku wa 22 Ugushyingo yagenzuye umuriro kuva saa 10:31 kugeza 11:48 ikoresheje porogaramu yanditswe guteka kugeze hagati.
 
 Iyo rig yabaye Beast 3, iba ku muriro umwe kandi irimo kwiga igikoni cyose, si ghee gusa. Ntiragira urupapuro rwayo. Uru rusigaye ari urwibutso rw'uko byatangiye, kandi code iri ku macupa izakomeza kugarura hano.
 :::
