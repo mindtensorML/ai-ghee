@@ -17,7 +17,7 @@ locale: hi_IN
 lang_label: भाषा
 mark: एआई घी
 nav_text: कहानी
-nav_href: index-hi.html
+nav_href: beasts-hi.html
 main_id: parts
 credit: वायरिंग का चित्र साइट की अपनी स्कीमैटिक स्क्रिप्ट ने उन्हीं पुर्ज़ों से बनाया जो सच में लगे थे, बस पुर्ज़ों की तस्वीरें उसमें से हटा दी गईं।
 contact_text: सवाल, सुधार, या आपने भी ऐसा कुछ बनाया हो तो।
