@@ -21,7 +21,7 @@ nav_text: The Beasts
 nav_href: beasts.html
 nav_review: https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1
 main_id: made
-credit: Photographs are from the kitchen. The churn and the butter are from 21 November 2026, the stove from 22 November, and the jar from the second batch in September.
+credit: Photographs are from the kitchen. The churn, the butter and the moving clip are from 21 November 2026, the stove from 22 November, and the jar from the second batch in September.
 contact_text: Questions, corrections, or you've built one of these yourself.
 ---
 
@@ -33,8 +33,8 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 :::
 ::: div.film role=group "aria-label=The cook in four photographs"
 ![Churn](images/howmade/churn.jpg "A clear plastic tub of electronics with a small camera on a tripod, beside a red stand mixer whose bowl is overflowing with churned cream"){.eager}
-![Butter](images/howmade/butter.jpg "Close up inside the mixer bowl, yellow butter clumped round the whisk in thin buttermilk")
-![Brown](images/howmade/brown.jpg "A steel pot of melted butter on a hotplate by the stove, a red stirrer across the rim, the tub of electronics and a camera tripod in front")
+!loop[Butter](images/howmade/churn-loop "Inside the mixer bowl, yellow butter clumped round the whisk in thin buttermilk" images/howmade/butter.jpg)
+!loop[Brown](images/howmade/browning-timelapse "A steel pot of melted butter on a hotplate by the stove, a red stirrer across the rim, the tub of electronics and a camera tripod in front" images/howmade/brown.jpg)
 ![Jar](images/howmade/jar.jpg "A clip top jar of pale yellow set ghee on a wooden rail, its label printed with a QR code and the word घ्यू")
 :::
 :::
@@ -52,7 +52,7 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 ::: aside.jar aria-labelledby=h-jar
 ## Holding one of my jars? {#h-jar}
 
-Thank you. August and September jars were churned by Beast 1, a drill.
+Thank you. The August and September jars were churned by Beast 1, a drill. Later jars came from Beast 2.
 
 [Tell me how it tasted](https://docs.google.com/forms/d/e/1FAIpQLSdcgkIxBf4SphYhROrMSaR606ep_5Ee2nLSgbfvpMmV0YLC-Q/viewform?usp=pp_url&entry.1407966721=B1)
 :::
@@ -60,5 +60,5 @@ Thank you. August and September jars were churned by Beast 1, a drill.
 ::: section.more aria-labelledby=h-more
 ## [Meet the Beasts](beasts.html) {#h-more}
 
-From a drill in August to the stove in November.
+From a drill in August to the stove in November. Beast 3 is being built now.
 :::

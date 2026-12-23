@@ -1,0 +1,75 @@
+/* THE BEASTS, the archive page (Q45 preview, 23 Dec 2026). Loaded after
+   style.css on beasts.html only, through `extra_stylesheet`. The ED's note
+   was that most people only want the photographs, so the page opens on the
+   three machines as three big photo cards. Each card is one link to that
+   machine's part of the story, which carries on below word for word. */
+
+.beasts {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem;
+  padding: 0.5rem 0 3.5rem;
+}
+.beasts .card {
+  display: flex; flex-direction: column; text-decoration: none; color: var(--ink);
+  border-radius: 18px; overflow: hidden; background: #fbfaf6; border: 1px solid var(--rule);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.beasts .card:hover { background: #fbfaf6; transform: translateY(-4px); box-shadow: 0 24px 48px -28px rgba(34, 26, 19, 0.5); }
+.beasts .card:focus-visible { outline: 3px solid var(--brown); outline-offset: 3px; }
+.beasts img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: #2b231c; }
+.beasts h2 {
+  font: 700 1.5rem/1.15 var(--sans); letter-spacing: -0.015em; margin: 1.1rem 1.3rem 0.35rem;
+}
+.beasts h2::after { content: " \2192"; color: var(--brown); }
+.beasts p { font: 400 1rem/1.45 var(--sans); color: var(--muted); margin: 0 1.3rem; }
+.beasts p.when {
+  margin: auto 1.3rem 1.2rem; padding-top: 0.8rem; font-size: 0.875rem; font-weight: 600;
+  color: var(--brown); letter-spacing: 0.01em;
+}
+
+/* the village, from the ED's own photographs (23 Dec). Under the paragraph
+   about the villages, reaching into the empty right column the margin notes
+   use, so the pictures read at a decent size. A wide frame, a pair, a wide. */
+.village {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.75rem;
+  margin: 2rem 0 2.2rem;
+}
+.village:not(:has(figure)) { display: none; }
+.village figure { margin: 0; }
+.village .wide { grid-column: 1 / -1; }
+.village img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.village figure:not(.wide) img { aspect-ratio: 4 / 5; object-fit: cover; }
+@media (min-width: 1360px) {
+  .village { margin-right: -16rem; }
+  [dir="rtl"] .village { margin-right: 0; margin-left: -16rem; }
+  @container page (max-width: 80rem) {
+    .village, [dir="rtl"] .village { margin-left: 0; margin-right: 0; }
+  }
+}
+.shrine { float: right; width: 11rem; margin: 0.3rem 0 1rem 1.4rem; }
+.shrine img { display: block; width: 100%; height: auto; border-radius: 10px; }
+[dir="rtl"] .shrine { float: left; margin: 0.3rem 1.4rem 1rem 0; }
+@media (max-width: 520px) { .shrine, [dir="rtl"] .shrine { float: none; width: auto; margin: 1rem 0; } }
+
+@media (max-width: 900px) {
+  .beasts { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .beasts .card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; }
+  .beasts img { grid-row: 1 / span 3; aspect-ratio: 4 / 5; height: 100%; }
+  .beasts h2 { margin-top: 1rem; }
+  .beasts p.when { margin-top: 0.6rem; }
+}
+@media (max-width: 420px) {
+  .beasts .card { display: flex; }
+  .beasts img { aspect-ratio: 4 / 3; height: auto; }
+}
+
+/* 200 per cent text on a wide screen, the same rem query style.css uses */
+@media (min-width: 901px) {
+  @container page (max-width: 52rem) {
+    .beasts { grid-template-columns: minmax(0, 1fr); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .beasts .card { transition: none; }
+  .beasts .card:hover { transform: none; }
+}

@@ -711,6 +711,10 @@ def render_schema(meta):
 #   ![caption](images/x.jpg "alt"){.full crop-pan}    a figure. `eager` drops
 #                                                     lazy loading, `bare` is
 #                                                     an img with no figure
+#   ![cap](x.jpg "alt"){.slot}   renders only once x.jpg exists
+#   !loop[cap](images/x "alt" y.jpg)   silent loop from x.mp4, x.webm,
+#                     x-poster.jpg, with y.jpg as the still for reduced
+#                     motion and until the clip exists
 #   [^2]                                              superscript to source 2
 #   inside ::: ol   - [1] text  (a source)   - {10:31} text  (a timed line)
 #   inside ::: dl   Key | Value
@@ -756,9 +760,61 @@ def v3_open(spec):
     return tag, attrs
 
 
+V3_LOOP = re.compile(r'^!loop\[(?P<cap>.*)\]\((?P<stem>\S+?)(?:\s+"(?P<alt>[^"]*)")?'
+                     r'(?:\s+(?P<still>\S+))?\)\s*$')
+
+
+def v3_loop(m):
+    """A silent looping clip, 23 Dec 2026 (Q45).
+
+    `!loop[Churn](images/howmade/churn-loop "alt")` names a stem. It renders
+    only when `stem.mp4` and `stem-poster.jpg` exist beside build.py, so a
+    slot can wait in the markdown for Media's files and cost nothing until
+    they land. WebM first, MP4 second, both gated on the reader not having
+    asked for less motion, so those readers get no download and the stills
+    the stylesheet shows them instead.
+    """
+    stem, cap = m.group("stem"), m.group("cap")
+    alt = m.group("alt") or cap
+    mp4, poster, webm = f"{stem}.mp4", f"{stem}-poster.jpg", f"{stem}.webm"
+    still = m.group("still")
+    sdims = ""
+    if still:
+        ssize = image_size(still)
+        sdims = f' width="{ssize[0]}" height="{ssize[1]}"' if ssize else ""
+    if not (os.path.exists(os.path.join(HERE, mp4)) and os.path.exists(os.path.join(HERE, poster))):
+        # No clip yet. The still stands in as an ordinary frame, so the film
+        # keeps its count and order either way.
+        if not still:
+            return ""
+        fc = f"\n    <figcaption>{v3_inline(cap)}</figcaption>" if cap else ""
+        return (f'<figure>\n    <img src="{still}" alt="{html.escape(alt, quote=True)}"{sdims}'
+                f' loading="lazy">{fc}\n  </figure>')
+    size = image_size(poster)
+    dims = f' width="{size[0]}" height="{size[1]}"' if size else ""
+    motion = ' media="(prefers-reduced-motion: no-preference)"'
+    srcs = []
+    if os.path.exists(os.path.join(HERE, webm)):
+        srcs.append(f'      <source src="{webm}" type="video/webm"{motion}>')
+    srcs.append(f'      <source src="{mp4}" type="video/mp4"{motion}>')
+    fc = f"\n    <figcaption>{v3_inline(cap)}</figcaption>" if cap else ""
+    return (f'<figure class="loop">\n'
+            f'    <video muted autoplay loop playsinline preload="metadata" poster="{poster}"{dims}'
+            f' aria-label="{html.escape(alt, quote=True)}">\n' + "\n".join(srcs) +
+            f"\n    </video>" +
+            (f'\n    <img class="still" src="{still}" alt="{html.escape(alt, quote=True)}"{sdims} loading="lazy">'
+             if still else "") + f"{fc}\n  </figure>")
+
+
 def v3_figure(m):
     src, cap, alt = m.group("src"), m.group("cap"), m.group("alt") or m.group("cap")
     cls = (m.group("cls") or "").replace(".", " ").split()
+    # `slot` marks a photograph that is promised but not yet here (the ED's
+    # Nepal village pictures, 23 Dec). It renders once the file exists.
+    if "slot" in cls:
+        if not os.path.exists(os.path.join(HERE, src)):
+            return ""
+        cls = [c for c in cls if c != "slot"]
     eager = "eager" in cls or "bare" in cls
     bare = "bare" in cls
     cls = [c for c in cls if c not in ("eager", "bare")]
@@ -835,10 +891,19 @@ def render_v3(body):
             attrs = (f' id="{hid}"' if hid else "") + (' class="sub-h"' if level == 3 else "")
             out.append(f"<{tag}{attrs}>{v3_inline(text)}</{tag}>")
             continue
+        m = V3_LOOP.match(line)
+        if m:
+            flush()
+            fig = v3_loop(m)
+            if fig:
+                out.append(fig)
+            continue
         m = V3_IMAGE.match(line)
         if m:
             flush()
-            out.append(v3_figure(m))
+            fig = v3_figure(m)
+            if fig:
+                out.append(fig)
             continue
         if top == "ol" and line.startswith("- "):
             item = line[2:].strip()

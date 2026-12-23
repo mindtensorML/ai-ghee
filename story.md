@@ -19,7 +19,8 @@ mark: AI Ghee
 nav_text: Parts and wiring
 nav_href: beast.html
 main_id: story
-credit: Photographs are from the kitchen where all of this happened, August to November 2026. The pot camera frames and the second chart are from 22 November. Both charts are drawn from the logs as recorded.
+extra_stylesheet: beasts.css
+credit: The kitchen photographs are from where all of this happened, August to November 2026. The others are from Nepal and the Himalaya. The pot camera frames and the second chart are from 22 November. Both charts are drawn from the logs as recorded.
 contact_text: Questions, corrections, or you've built one of these yourself.
 ---
 
@@ -41,6 +42,33 @@ If you have a question about it, write to me at [aighee@proton.me](mailto:aighee
 :::
 :::
 
+::: nav.beasts "aria-label=The three Beasts"
+::: a.card href=#h-b1
+![](images/beasts/beast1.jpg ""){.bare}
+### Beast 1 {#c-b1}
+
+A cordless drill on a board that felt the butter break.
+
+{.when} From 16 August 2026
+:::
+::: a.card href=#h-b15
+![](images/beasts/beast15.jpg ""){.bare}
+### Beast 1.5 {#c-b15}
+
+The electronics in a clear jar, beside the hotplate and the mixer.
+
+{.when} 28 October to 17 November 2026
+:::
+::: a.card href=#h-b2
+![](images/beasts/beast2.jpg ""){.bare}
+### Beast 2 {#c-b2}
+
+The same parts rehoused in a big plastic tub. It churned, then ran the stove.
+
+{.when} From 17 November 2026
+:::
+:::
+
 ![The first batch in August, nearly done. There's a [30 second film](https://www.youtube.com/watch?v=UG-S1qJc5ig) of it on YouTube.](images/ghee.jpg "A steel pot of finished ghee, deep clear amber, with a little foam left at one edge"){.full.crop-pan.eager}
 
 ::: section.tradition aria-labelledby=h-old
@@ -49,6 +77,13 @@ If you have a question about it, write to me at [aighee@proton.me](mailto:aighee
 ## It starts with curd, not straight cream {#h-old}
 
 The ghee I know came from villages, in reused jars, made by people who have done it the same way for so long that nobody there calls it a technique. It doesn't taste like the tin from the shop.
+
+::: div.village
+![A village in the hills of Nepal.](images/village/terraces.jpg "Stone houses with tin roofs on a green hillside, rice terraces stepping down below them"){.wide}
+![A big iron kadhai on a wood fire.](images/village/kadhai.jpg "A woman stirs a wide iron pan of white liquid with a long ladle, the pan set on a mud stove with a wood fire burning underneath, in a sunny yard")
+![A buffalo by a fallen log.](images/village/buffalo.jpg "A black water buffalo tethered on a grassy bank beside a fallen tree trunk, a small white animal lying on the log")
+![A river valley in the Himalaya.](images/village/river.jpg "A pale blue river running between pine covered slopes under bare grey mountains"){.wide}
+:::
 
 Most factory ghee begins with cream. The village way begins a day or two earlier. Milk is boiled, cooled and set with a spoonful of the last batch of curd (yogurt, if you didn't grow up with the word). I let mine sit out for two days. Then the whole pot of curd is churned with a wooden beater until the butter lets go of the buttermilk, and that churning is what I mean by bilona. In a lot of homes the butter is saved up over several days and only then melted down.[^1]
 
@@ -59,6 +94,8 @@ That souring is the step I care about most. Skip it and you get clarified butter
 Ayurveda's word for ghee is ghrita. The Charaka Samhita, one of its classical texts, lists four fats (ghee, oil, animal fat and marrow) and puts ghee first, on the grounds that it takes on whatever is cooked into it and keeps its own character.[^2] Its physicians made use of that by boiling herbs slowly into ghee, and Ayurvedic pharmacies in India still make medicated ghees the same way.[^3]
 
 The texts prefer cow's ghee. They also treat ghee that has been kept for years as its own ingredient, with its own name, purana ghrita.[^4]
+
+![A garlanded cow at a shrine.](images/village/shrine.jpg "A painted statue of a cow with a red cloth over its back and a flower garland round its neck, in a small shrine hung with tinsel"){.shrine}
 
 It has a place in worship too. In the Vedic rites it was poured into the sacred fire, and the old texts call the fire god Agni “butter faced”.[^5] Part of the reason it mattered so much was practical. Boiling drives off nearly all the water, so in the heat, with no fridge, ghee kept far longer than butter.[^6]
 
@@ -75,6 +112,8 @@ Once the water has boiled off, the milk solids sink and start to brown. That hap
 - [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Keeping quality and the browning temperature.
 :::
 :::
+
+![Annapurna South and Machhapuchhre, from a village.](images/village/mountains.jpg "Snow peaks above a long blue ridge, with low village buildings along the foreground"){.full}
 
 ::: section.churn-made aria-labelledby=h-churn
 ::: div.text
@@ -135,6 +174,8 @@ It smelled like the jars I grew up eating from, which was the only test I had. T
 {.dateline} Beast 2, October 2026
 
 ## The one in the big plastic tub {#h-b2}
+
+![Beast 2 on the counter on 21 November, the night it churned.](images/beasts/beast2-counter.jpg "A big clear plastic tub of electronics on a wooden board, a small camera on a tripod above it, on a granite counter"){.note}
 
 By October the drill had done what I needed, and I wanted a machine that could sense more than one thing. Beast 2 was the plan. A 690 W KitchenAid stand mixer on a relay the Pi could switch, a power meter on the mains in place of the motor current, a temperature probe in the pot, a camera to watch the foam and a microphone to hear it.
 
