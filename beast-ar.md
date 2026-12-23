@@ -17,7 +17,7 @@ locale: ar_AR
 lang_label: اللغة
 mark: سمن AI
 nav_text: الحكاية
-nav_href: index-ar.html
+nav_href: beasts-ar.html
 main_id: parts
 credit: رسم التوصيلات أنتجه برنامج المخططات الخاص بهذا الموقع من القطع التي استُعملت فعلا، بعد أن أُزيلت منه صور القطع.
 contact_text: أسئلة، أو تصحيحات، أو أنك بنيت واحدة مثلها بنفسك.
