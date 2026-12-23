@@ -34,7 +34,7 @@ contact_text: 질문, 정정, 또는 직접 이런 걸 만들어 봤다는 이�
 {.lede} 크림을 넣으면 기가 나옵니다. 오래 걸리는 두 가지 일은 주방 기계 Beast 2가 맡습니다. 언제 멈춰야 하는지도 스스로 압니다.
 :::
 ::: div.film role=group "aria-label=사진 네 장으로 보는 조리 과정"
-![교반](images/howmade/churn.jpg "작은 카메라를 삼각대에 올린, 전자부품이 든 투명 플라스틱 상자. 그 옆 빨간 스탠드 믹서의 볼에서 교반된 크림이 넘쳐흐르고 있다"){.eager}
+!loop[교반](images/howmade/churn-fly "크림이 분리되는 순간, 최고 속도로 돌아가는 빨간 스탠드 믹서. 튐 방지 링 아래로 크림이 줄줄이 튀어나와 믹서 헤드에 흩뿌려진다" images/howmade/churn.jpg)
 !loop[버터](images/howmade/churn-loop "믹서 볼 안, 묽은 버터밀크 속에서 거품기에 뭉쳐 붙은 노란 버터" images/howmade/butter.jpg)
 !loop[갈변](images/howmade/browning-timelapse "냄비를 위에서 내려다본 모습. 버터가 녹고, 하얗게 거품이 일었다가, 맑은 금빛이 되고, 갈색으로 변한다. 빨간 젓개가 그 위를 가로질러 돈다" images/howmade/brown-done.jpg)
 ![병](images/howmade/jar.jpg "나무 난간 위, 연노랗게 굳은 기가 담긴 클립 뚜껑 병. 라벨에 QR 코드와 घ्यू라는 글자가 인쇄되어 있다")

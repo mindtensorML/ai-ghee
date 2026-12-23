@@ -34,7 +34,7 @@ contact_text: 質問、間違いの指摘、あるいは自分でも作ってみ
 {.lede} 入れるのは生クリーム、出てくるのはギー。時間のかかる二つの工程は、台所の機械 Beast 2 が受け持つ。止めどきも、自分でわかっている。
 :::
 ::: div.film role=group "aria-label=四枚の写真で見る仕込み"
-![撹拌](images/howmade/churn.jpg "電子部品の入った透明なプラスチックの箱と、三脚に乗った小さなカメラ。その横に赤いスタンドミキサーがあり、ボウルから撹拌した生クリームがあふれている"){.eager}
+!loop[撹拌](images/howmade/churn-fly "クリームが分離する瞬間、全速で回る赤いスタンドミキサー。はね防止リングの下からクリームが筋になって飛び出し、ミキサーのヘッドに飛び散る" images/howmade/churn.jpg)
 !loop[バター](images/howmade/churn-loop "ミキサーのボウルの中。薄いバターミルクの中で、泡立て器のまわりに黄色いバターが固まっている" images/howmade/butter.jpg)
 !loop[色づけ](images/howmade/browning-timelapse "鍋を真上からのぞいたところ。バターが溶け、白く泡立ち、澄んだ金色になってから茶色く色づいていく。赤いかき混ぜ器がその上を回っている" images/howmade/brown-done.jpg)
 ![瓶詰め](images/howmade/jar.jpg "木の手すりに置いた、淡い黄色に固まったギーのクリップ蓋の瓶。ラベルには QR コードと घ्यू という文字")

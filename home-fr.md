@@ -34,7 +34,7 @@ contact_text: Des questions, des corrections, ou vous en avez construit un vous 
 {.lede} De la crème au départ, du ghee à l'arrivée. Une machine de cuisine baptisée Beast 2 se charge des deux longues étapes, et elle sait quand s'arrêter.
 :::
 ::: div.film role=group "aria-label=La cuisson en quatre photos"
-![Barattage](images/howmade/churn.jpg "Un bac en plastique transparent rempli d'électronique, avec une petite caméra sur trépied, à côté d'un robot pâtissier rouge dont le bol déborde de crème barattée"){.eager}
+!loop[Barattage](images/howmade/churn-fly "Le robot pâtissier rouge à pleine vitesse au moment où la crème tranche. Des traînées de crème jaillissent sous l'anneau anti-éclaboussures et aspergent la tête du robot" images/howmade/churn.jpg)
 !loop[Beurre](images/howmade/churn-loop "Dans le bol du robot, du beurre jaune aggloméré autour du fouet, dans un babeurre léger" images/howmade/butter.jpg)
 !loop[Brunissement](images/howmade/browning-timelapse "Vue plongeante dans la casserole. Le beurre fond, mousse en blanc, devient doré et limpide puis brunit, pendant qu'un agitateur rouge tourne à la surface" images/howmade/brown-done.jpg)
 ![Bocal](images/howmade/jar.jpg "Un bocal à clip rempli de ghee figé jaune pâle sur une rambarde en bois, avec une étiquette imprimée d'un QR code et du mot घ्यू")

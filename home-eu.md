@@ -34,7 +34,7 @@ contact_text: Galderak, zuzenketak, edo zuk zeuk horrelako bat eraiki duzu.
 {.lede} Esnegaina sartu, gheea atera. Beast 2 izeneko sukaldeko makina batek egiten ditu bi lan luzeak, eta badaki noiz gelditu.
 :::
 ::: div.film role=group "aria-label=Egosketa, lau argazkitan"
-![Irabiatzea](images/howmade/churn.jpg "Elektronikaz betetako plastikozko kutxa garden bat, kamera txiki bat tripode batean gainean, eta ondoan oragailu gorri bat, ontzia irabiatutako esnegainez gainezka"){.eager}
+!loop[Irabiatzea](images/howmade/churn-fly "Oragailu gorria abiadura betean, esnegaina mamitzen den unean. Esnegain zirrinda zipriztin-babesaren azpitik ateratzen dira eta oragailuaren burua zipriztintzen dute" images/howmade/churn.jpg)
 !loop[Gurina](images/howmade/churn-loop "Oragailuaren ontziaren barruan, gurin horia hari-irabiagailuaren inguruan pilatuta, gazur mehearen artean" images/howmade/butter.jpg)
 !loop[Marroitzea](images/howmade/browning-timelapse "Lapikoaren barrura goitik begira. Gurina urtu egiten da, apar zuria egiten du, urre kolorera argitzen da eta marroitzen da, eragingailu gorri bat gainetik biraka" images/howmade/brown-done.jpg)
 ![Potoa](images/howmade/jar.jpg "Klip-itxieradun poto bat ghee hori zurbil eta gatzatuarekin egurrezko eskudel batean, etiketan QR kode bat eta घ्यू hitza inprimatuta")

@@ -34,7 +34,7 @@ contact_text: Mga tanong, mga pagwawasto, o kung may ganito ka na ring naitayo.
 {.lede} Krema ang pasok, ghee ang labas. Isang makina sa kusina na tinatawag na Beast 2 ang gumagawa ng dalawang mahahabang trabaho, at alam nito kung kailan titigil.
 :::
 ::: div.film role=group "aria-label=Ang luto sa apat na larawan"
-![Pagbati](images/howmade/churn.jpg "Isang malinaw na plastik na kahon ng electronics na may maliit na kamera sa tripod, katabi ng pulang stand mixer na umaapaw ang mangkok sa binating krema"){.eager}
+!loop[Pagbati](images/howmade/churn-fly "Ang pulang stand mixer sa pinakamabilis na takbo habang naghihiwalay ang krema. Tumatalsik ang krema mula sa ilalim ng splash ring at tumatama sa ulo ng mixer" images/howmade/churn.jpg)
 !loop[Mantekilya](images/howmade/churn-loop "Sa loob ng mangkok ng mixer, dilaw na mantekilyang nagkumpol sa palibot ng whisk sa manipis na buttermilk" images/howmade/butter.jpg)
 !loop[Kayumanggi](images/howmade/browning-timelapse "Nakatanaw pababa sa kaldero habang natutunaw ang mantekilya, bumubula nang puti, lumilinaw hanggang maging ginto at nagiging kayumanggi, may pulang panghalo na umiikot sa ibabaw nito" images/howmade/brown-done.jpg)
 ![Garapon](images/howmade/jar.jpg "Isang de-klip na garapon ng maputlang dilaw at namuong ghee sa kahoy na barandilya, may QR code sa etiketa at ang salitang घ्यू")

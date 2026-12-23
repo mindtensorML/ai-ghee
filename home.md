@@ -33,7 +33,7 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 {.lede} Cream in, ghee out. A kitchen machine called Beast 2 does the two long jobs, and it knows when to stop.
 :::
 ::: div.film role=group "aria-label=The cook in four photographs"
-![Churn](images/howmade/churn.jpg "A clear plastic tub of electronics with a small camera on a tripod, beside a red stand mixer whose bowl is overflowing with churned cream"){.eager}
+!loop[Churn](images/howmade/churn-fly "The red stand mixer at full speed as the cream breaks, streaks of cream flying out from under the splash ring and spattering the mixer head" images/howmade/churn.jpg)
 !loop[Butter](images/howmade/churn-loop "Inside the mixer bowl, yellow butter clumped round the whisk in thin buttermilk" images/howmade/butter.jpg)
 !loop[Brown](images/howmade/browning-timelapse "Looking down into the pot as the butter melts, foams white, clears to gold and browns, a red stirrer turning across it" images/howmade/brown-done.jpg)
 ![Jar](images/howmade/jar.jpg "A clip top jar of pale yellow set ghee on a wooden rail, its label printed with a QR code and the word घ्यू")

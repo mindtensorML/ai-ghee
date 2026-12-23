@@ -34,7 +34,7 @@ contact_text: 有问题，有指正，或者你自己也做了一台。
 {.lede} 奶油进去，酥油出来。一台叫 Beast 2 的厨房机器包下了最费时的两道活，而且它知道什么时候该停。
 :::
 ::: div.film role=group "aria-label=四张照片，看完一锅"
-![搅拌](images/howmade/churn.jpg "一个装着电子件的透明塑料大盒子，旁边一个小三脚架架着摄像头，再旁边是一台红色厨师机，碗里搅好的奶油都漫出来了"){.eager}
+!loop[搅拌](images/howmade/churn-fly "奶油油水分离的那一刻，红色厨师机开到最大挡，奶油从防溅罩下面一道道飞出来，溅满了机头" images/howmade/churn.jpg)
 !loop[黄油](images/howmade/churn-loop "厨师机的碗里，黄色的黄油团裹在打蛋头周围，泡在稀稀的酪乳里" images/howmade/butter.jpg)
 !loop[变褐](images/howmade/browning-timelapse "从上往下看锅里，黄油化开，冒出白沫，再清成金色，然后变褐，一个红色搅拌器在锅面上转着" images/howmade/brown-done.jpg)
 ![装罐](images/howmade/jar.jpg "木栏杆上一个卡扣盖玻璃罐，装着凝固的淡黄色酥油，标签上印着二维码和 घ्यू 这个词")

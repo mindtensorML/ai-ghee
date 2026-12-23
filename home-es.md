@@ -34,7 +34,7 @@ contact_text: Preguntas, correcciones, o si tú también has construido uno.
 {.lede} Entra nata y sale ghee. Una máquina de cocina llamada Beast 2 se encarga de los dos trabajos largos, y sabe cuándo parar.
 :::
 ::: div.film role=group "aria-label=La cocción en cuatro fotos"
-![Batido](images/howmade/churn.jpg "Una caja de plástico transparente con electrónica y una cámara pequeña en un trípode, junto a una batidora amasadora roja con el bol rebosando de nata batida"){.eager}
+!loop[Batido](images/howmade/churn-fly "La batidora amasadora roja a toda velocidad cuando la nata se corta. Salen chorros de nata por debajo del protector antisalpicaduras y salpican el cabezal" images/howmade/churn.jpg)
 !loop[Mantequilla](images/howmade/churn-loop "Dentro del bol de la batidora, mantequilla amarilla apelotonada alrededor de las varillas, en un suero muy aguado" images/howmade/butter.jpg)
 !loop[Tostado](images/howmade/browning-timelapse "Vista desde arriba de la olla mientras la mantequilla se funde, hace una espuma blanca, se aclara hasta quedar dorada y se tuesta, con un removedor rojo girando por encima" images/howmade/brown-done.jpg)
 ![Bote](images/howmade/jar.jpg "Un bote de cierre de clip con ghee cuajado de un amarillo pálido sobre una barandilla de madera, con una etiqueta que lleva un código QR y la palabra घ्यू")

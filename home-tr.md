@@ -34,7 +34,7 @@ contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız
 {.lede} Krema girer, ghee çıkar. Beast 2 adında bir mutfak makinesi iki uzun işi üstleniyor ve ne zaman duracağını biliyor.
 :::
 ::: div.film role=group "aria-label=Dört fotoğrafta pişirme"
-![Yayık](images/howmade/churn.jpg "Şeffaf plastik bir kutuda elektronik ve tripodda küçük bir kamera. Yanında, kasesi yayıklanmış kremayla taşan kırmızı bir stand mikser"){.eager}
+!loop[Yayık](images/howmade/churn-fly "Krema kesildiği anda tam hızda çalışan kırmızı stand mikser. Sıçrama halkasının altından krema şeritler halinde fışkırıp mikserin başına sıçrıyor" images/howmade/churn.jpg)
 !loop[Tereyağı](images/howmade/churn-loop "Mikser kasesinin içinde, sulu ayranda çırpıcının çevresine toplanmış sarı tereyağı" images/howmade/butter.jpg)
 !loop[Kızarma](images/howmade/browning-timelapse "Tencereye yukarıdan bakış. Tereyağı eriyor, beyaz köpürüyor, berraklaşıp altın rengine dönüyor ve kızarıyor. Üstünde kırmızı bir karıştırıcı dönüyor" images/howmade/brown-done.jpg)
 ![Kavanoz](images/howmade/jar.jpg "Ahşap bir korkulukta, soluk sarı donmuş ghee dolu mandal kapaklı bir kavanoz. Etiketinde bir QR kodu ve घ्यू kelimesi var")

@@ -34,7 +34,7 @@ contact_text: Fragen, Korrekturen, oder Sie haben selbst so etwas gebaut.
 {.lede} Sahne rein, Ghee raus. Eine Maschine namens Beast 2 übernimmt die zwei langen Arbeitsgänge, und sie weiß, wann Schluss ist.
 :::
 ::: div.film role=group "aria-label=Das Kochen in vier Fotos"
-![Buttern](images/howmade/churn.jpg "Eine durchsichtige Kunststoffbox mit Elektronik und eine kleine Kamera auf einem Stativ, daneben eine rote Küchenmaschine, deren Schüssel von geschlagener Sahne überquillt"){.eager}
+!loop[Buttern](images/howmade/churn-fly "Die rote Küchenmaschine auf voller Stufe, als die Sahne bricht. Unter dem Spritzschutz fliegen Sahnestreifen heraus und bespritzen den Maschinenkopf" images/howmade/churn.jpg)
 !loop[Butter](images/howmade/churn-loop "In der Rührschüssel hängt gelbe Butter in Klumpen am Schneebesen, rundherum dünne Buttermilch" images/howmade/butter.jpg)
 !loop[Bräunen](images/howmade/browning-timelapse "Blick von oben in den Topf, während die Butter schmilzt, weiß aufschäumt, golden klar wird und bräunt, ein roter Rührer dreht sich darüber" images/howmade/brown-done.jpg)
 ![Glas](images/howmade/jar.jpg "Ein Bügelglas mit hellgelbem, festem Ghee auf einem Holzgeländer, auf dem Etikett ein QR-Code und das Wort घ्यू")

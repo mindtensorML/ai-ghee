@@ -34,7 +34,7 @@ contact_text: Ibibazo, amakosa, cyangwa niba na we wubatse imwe nk'iyi.
 {.lede} Crème irinjira, ghee igasohoka. Imashini y'igikoni yitwa Beast 2 ikora imirimo ibiri ifata igihe kirekire, kandi izi igihe cyo guhagarara.
 :::
 ::: div.film role=group "aria-label=Guteka mu mafoto ane"
-![Gucunda](images/howmade/churn.jpg "Isanduku ya plastiki ibonerana irimo électronique, na caméra ntoya kuri trépied, iruhande rwa mixer itukura ifite ibakuri ryuzuye crème icunzwe ikarenga"){.eager}
+!loop[Gucunda](images/howmade/churn-fly "Mixer itukura ikora ku muvuduko wose igihe crème icika, imirongo ya crème iguruka munsi y'umupfundikizo wayo ikamisha ku mutwe wa mixer" images/howmade/churn.jpg)
 !loop[Amavuta](images/howmade/churn-loop "Mu bakuri rya mixer, amavuta y'umuhondo ateraniye ku fouet mu macunda yoroshye" images/howmade/butter.jpg)
 !loop[Ikigina](images/howmade/browning-timelapse "Ureba mu nkono uko amavuta ashonga, azamura ifuro ryera, akabonerana akaba nk'izahabu, hanyuma agahinduka ikigina, akuma ko kuvanga gatukura kazenguruka hejuru yayo" images/howmade/brown-done.jpg)
 ![Icupa](images/howmade/jar.jpg "Icupa rifunga clip ririmo ghee yafashe y'umuhondo woroheje, riri ku rubaho rw'ibiti, kuri étiquette yaryo hari code ya QR n'ijambo घ्यू")

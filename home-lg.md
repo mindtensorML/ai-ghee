@@ -34,7 +34,7 @@ contact_text: Ebibuuzo, ensobi ze wasanze, oba nga naawe wazimba ekifaanana nga 
 {.lede} Kiriimu eyingira, omuzigo ne guvaamu. Ekyuma ky'omu ffumbiro ekiyitibwa Beast 2 kikola emirimu ebiri egitwala ebbanga eddene, era kimanyi ddi lwe kiteekwa okuyimirira.
 :::
 ::: div.film role=group "aria-label=Okufumba mu bifaananyi bina"
-![Okusunda](images/howmade/churn.jpg "Essanduuko ya pulasitiika entangaavu erimu electronics, kamera entono ku kantu ak'amagulu asatu, okumpi ne mixer emmyufu ng'ebbakuli yaayo ejjudde kiriimu esundiddwa nga yeeyiwa"){.eager}
+!loop[Okusunda](images/howmade/churn-fly "Mixer emmyufu ng'etambula ku sipiidi yaayo yonna kiriimu bwe kyawukana, kiriimu ng'ebuuka okuva wansi w'ekisaanikira kyayo ne yeeyiwa ku mutwe gwa mixer" images/howmade/churn.jpg)
 !loop[Omuzigo omubisi](images/howmade/churn-loop "Munda mu bbakuli ya mixer, omuzigo omubisi ogwa kyenvu nga gukuŋŋaanidde ku kitabuzi, mu mata agasigaddewo agatali makwafu" images/howmade/butter.jpg)
 !loop[Okufumba](images/howmade/browning-timelapse "Nga otunuulira wansi mu ntamu, omuzigo omubisi nga gusaanuuka, ne guyimusa ejjovu eryeru, ne gutangaala ne gufuuka ogwa zzaabu, oluvannyuma ne gufuuka bbulawuni, ekitabuzi ekimyufu nga kyetooloola mu gwo" images/howmade/brown-done.jpg)
 ![Eccupa](images/howmade/jar.jpg "Eccupa ey'ekisaanikira ekikwata erimu omuzigo ogukutte ogwa kyenvu okumpi n'omweru, ku lubaawo lw'omuti, ng'ekipande kyayo kiriko koodi ya QR n'ekigambo घ्यू")

@@ -34,7 +34,7 @@ contact_text: 有問題，有錯要指正，或者你自己都砌過一部。
 {.lede} 忌廉入，酥油出。最花時間嘅兩樣工夫，由一部叫 Beast 2 嘅廚房機包辦，而且佢識得幾時要停。
 :::
 ::: div.film role=group "aria-label=四張相睇晒成個煮法"
-![攪拌](images/howmade/churn.jpg "一個透明膠盒裝住電子零件，上面一個細鏡頭架喺三腳架上，隔籬係一部紅色座檯攪拌機，個碗滿到瀉出攪好嘅忌廉"){.eager}
+!loop[攪拌](images/howmade/churn-fly "忌廉油水分離嗰下，紅色座檯攪拌機開到最盡，忌廉由防濺圈底一條條飛出嚟，濺到成個機頭都係" images/howmade/churn.jpg)
 !loop[牛油](images/howmade/churn-loop "攪拌碗入面，黃色牛油一嚿嚿黐住打蛋器，浸喺稀稀嘅牛油奶度" images/howmade/butter.jpg)
 !loop[變褐](images/howmade/browning-timelapse "由上面望落個鍋，牛油溶咗、起白泡、變清變金黃，再變褐，一支紅色攪拌器喺上面轉" images/howmade/brown-done.jpg)
 ![入瓶](images/howmade/jar.jpg "木欄杆上一個扣蓋瓶，裝住凝固咗嘅淺黃色酥油，標籤印住一個 QR code 同 घ्यू 呢個字")
