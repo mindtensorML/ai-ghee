@@ -17,7 +17,7 @@ stem: beast
 locale: ka_GE
 mark: AI ერბო
 nav_text: ამბავი
-nav_href: index-ka.html
+nav_href: beasts-ka.html
 main_id: parts
 credit: გაყვანილობის ნახაზი საიტის საკუთარმა სქემის სკრიპტმა დახატა იმ ნაწილებიდან, რომლებიც ნამდვილად გამოვიყენე, ოღონდ ნაწილების სურათების გარეშე.
 contact_text: კითხვები, შესწორებები, ან თუ თქვენც ააწყვეთ ასეთი რამ.
