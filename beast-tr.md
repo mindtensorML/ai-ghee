@@ -17,7 +17,7 @@ stem: beast
 locale: tr_TR
 mark: Yapay Zekâ Ghee
 nav_text: Hikâye
-nav_href: index-tr.html
+nav_href: beasts-tr.html
 main_id: parts
 credit: Kablolama çizimini sitenin kendi şema betiği, gerçekte kullanılan parçalardan çizdi. Parçaların fotoğrafları çizimden çıkarıldı.
 contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız.

@@ -1,5 +1,5 @@
 ---
-output: index-tr.html
+output: beasts-tr.html
 layout: v3
 title: Ne zaman duracağını bilen makine · Yapay Zekâ Ghee
 description: Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da yapay zekâya sorarak nasıl yapıldığını öğrendim ve her seferinde yemeğin biraz daha fazlasını üstlenen makineler yaptım. Ağustos'tan Kasım 2026'ya Beast 1, Beast 1.5 ve Beast 2.
@@ -9,24 +9,31 @@ og_description: Kesme tahtasına bağlı matkaplı bir yayık, ardından iki mik
 schema_image: images/ghee.jpg
 og_image: images/card-tr.jpg
 og_image_alt: Bitmiş ghee dolu bir tencere, koyu ve berrak kehribar rengi, bir kenarında biraz köpük
-og_url: https://mindtensorml.github.io/ai-ghee/index-tr.html
+og_url: https://mindtensorml.github.io/ai-ghee/beasts-tr.html
 skip_text: Hikâyeye geç
 lang_label: Dil
 lang: tr
-stem: index
+stem: beasts
 locale: tr_TR
 mark: Yapay Zekâ Ghee
 nav_text: Parçalar ve kablolama
 nav_href: beast-tr.html
 main_id: story
-credit: Fotoğraflar, bütün bunların olduğu mutfakta Ağustos ile Kasım 2026 arasında çekildi. Tencere kamerasının kareleri ve ikinci grafik 22 Kasım'dan. İki grafik de kayıtlardan, kaydedildikleri haliyle çizildi.
+extra_stylesheet: beasts.css
+credit: Mutfak fotoğrafları, bütün bunların yaşandığı yerde Ağustos ile Kasım 2026 arasında çekildi. Diğerleri Nepal'den ve Himalayalar'dan. Tencere kamerasının kareleri, hızlandırılmış video ve son iki grafik 22 Kasım'dan. Her grafik kayıtlardan, kaydedildiği haliyle çizildi.
 contact_text: Sorular, düzeltmeler, ya da siz de bunlardan birini yaptıysanız.
 ---
+::: header.cover
+![Ağustos'taki ilk parti, bitmek üzere. YouTube'da bunun [30 saniyelik bir filmi](https://www.youtube.com/watch?v=UG-S1qJc5ig) var.](images/ghee.jpg "Bitmiş ghee dolu çelik bir tencere, koyu ve berrak kehribar rengi, bir kenarında biraz köpük kalmış"){.eager}
+::: div.cover-title
+{.kicker} Beast 1, Beast 1.5 ve Beast 2. Ağustos'tan Kasım 2026'ya.
+
+# Ne zaman duracağını bilen makine
+:::
+:::
 
 ::: div.opening
 ::: div.intro
-# Ne zaman duracağını bilen makine
-
 Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da bir yapay zekâya nasıl yapıldığını sormaya başladım. Süt mayalanmaya ne kadar bırakılır, sona yaklaşırken tencerenin sesi nasıl değişir? Her cevap üç yeni soru getirdi. Sonunda baştan beri sormak istediğim soruya geldim. Bu işi benim yerime yapabilir miydi?
 
 Ağustos ile Kasım arasında bundan çıkanlar burada. Üç makine yapıldı.
@@ -41,14 +48,48 @@ Bir sorunuz olursa bana [aighee@proton.me](mailto:aighee@proton.me) adresinden y
 :::
 :::
 
-![Ağustos'taki ilk parti, bitmek üzere. YouTube'da bunun [30 saniyelik bir filmi](https://www.youtube.com/watch?v=UG-S1qJc5ig) var.](images/ghee.jpg "Bitmiş ghee dolu çelik bir tencere, koyu ve berrak kehribar rengi, bir kenarında biraz köpük kalmış"){.full.crop-pan.eager}
+::: nav.beasts "aria-label=Üç Beast"
+::: a.card href=#h-b1
+![](images/beasts/beast1.jpg ""){.bare}
+### Beast 1 {#c-b1}
+
+Bir tahtaya bağlı, tereyağının koptuğunu hisseden akülü bir matkap.
+
+{.when} 16 Ağustos 2026'dan beri
+:::
+::: a.card href=#h-b15
+![](images/beasts/beast15.jpg ""){.bare}
+### Beast 1.5 {#c-b15}
+
+Şeffaf bir kavanoza doldurulmuş elektronik, elektrikli ocakla mikserin yanında.
+
+{.when} 28 Ekim'den 17 Kasım 2026'ya
+:::
+::: a.card href=#h-b2
+![](images/beasts/beast2.jpg ""){.bare}
+### Beast 2 {#c-b2}
+
+Aynı parçalar, bu kez büyük plastik bir kutuda. Önce yayıkladı, sonra ocağı yönetti.
+
+{.when} 17 Kasım 2026'dan beri
+:::
+:::
 
 ::: section.tradition aria-labelledby=h-old
+::: header.plate
+![Nepal'in tepelerinde bir köy. İnekleri böyle yemyeşil topraklar besliyor.](images/village/terraces.jpg "Yeşil bir yamaçta teneke çatılı taş evler, altlarında basamak basamak inen pirinç terasları"){.wide}
+::: div.plate-title
+## Kremayla değil, yoğurtla başlıyor {#h-old}
+:::
+:::
 ![Yayık yoğurda giriyor. Henüz hiçbir şey olmadı ve yarım saat kadar pek bir şey olmayacak.](images/bilona.jpg "Koyulaşmış beyaz yoğurt dolu bir tencerede duran dört kollu ahşap yayık başlığı"){.tall-photo}
 ::: div.text
-## Kremayla değil, yoğurtla başlıyor {#h-old}
-
 Benim bildiğim ghee köylerden gelirdi. Yeniden kullanılmış kavanozlarda, onu o kadar uzun zamandır aynı şekilde yapan insanların elinden. Orada kimse buna teknik demez. Tadı da dükkândaki tenekeye hiç benzemez.
+
+::: div.village
+![Sütün geldiği yer. Devrilmiş bir kütüğün yanında bir manda.](images/village/buffalo.jpg "Çimenli bir kıyıda, devrilmiş bir ağaç gövdesinin yanına bağlanmış siyah bir manda. Kütüğün üstünde küçük beyaz bir hayvan yatıyor")
+![Manang'da Bhratang. Bana öyle geliyor ki en iyi ghee'lerin bazıları bu dağların tadını taşıyor.](images/village/river.jpg "Çam kaplı yamaçların arasından, çıplak gri dağların altında akan açık mavi bir nehir"){.wide}
+:::
 
 Fabrika ghee'sinin çoğu kremayla başlar. Köy usulü bir iki gün önce başlar. Süt kaynatılır, soğutulur ve bir önceki partiden kalan bir kaşık yoğurtla mayalanır. Benimki iki gün tezgâhta durdu. Sonra bütün tencere yoğurt, tereyağı ayrandan ayrılana kadar ahşap bir yayıkla çalkalanır. Bilona derken kastettiğim bu çalkalama, yayık yağını bilen birine tanıdık gelecektir. Birçok evde tereyağı birkaç gün biriktirilir ve ancak ondan sonra eritilir.[^1]
 
@@ -60,11 +101,17 @@ Ayurveda'da ghee'nin adı ghrita. Klasik metinlerinden biri olan Charaka Samhita
 
 Metinler inek ghee'sini tercih eder. Yıllarca bekletilmiş ghee'yi de ayrı bir malzeme sayıp ona kendi adını verirler, purana ghrita.[^4]
 
+![Bir sunakta çiçeklerle süslenmiş bir inek.](images/village/shrine.jpg "Sırtında kırmızı bir örtü, boynunda çiçek çelengi olan boyalı bir inek heykeli. Simli süslerle donatılmış küçük bir sunakta duruyor"){.shrine}
+
 İbadette de yeri var. Vedik ayinlerde kutsal ateşe dökülürdü ve eski metinler ateş tanrısı Agni'ye “yüzü tereyağlı” der.[^5] Bu kadar önemli olmasının bir sebebi de pratikti. Kaynatma suyun neredeyse tamamını uçurur. Sıcakta, buzdolabı yokken ghee tereyağından çok daha uzun dayanırdı.[^6]
 
 ### Neden yavaş olmalı {#h-slow}
 
-Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya başlar. Bu yaklaşık 110 ile 120 °C arasında, yani 230 ile 248 °F arasında olur ve ghee'nin lezzeti buradan gelir.[^6] Başta ısı fazla olursa köpük tırmanıp kenardan taşar. 22 Kasım'da az kalsın öyle oluyordu. Beast 2'ye saydırılan şey de bu kızarmaydı, sayfanın aşağısında anlatılıyor.
+Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya başlar. Bu yaklaşık 110 ile 120 °C arasında, yani 230 ile 248 °F arasında olur ve ghee'nin lezzeti buradan gelir.[^6] Başta ısı fazla olursa köpük tırmanıp kenardan taşar. 22 Kasım'da az kalsın öyle oluyordu. Beast 2'ye saydırılan şey de bu kızarmaydı, sayfanın aşağısında anlatılıyor.
+:::
+::: div.mirror "aria-label=Kızarma, eski usulle ve Beast 2'nin usulüyle"
+![Eski usul kızarma, odun ateşinin üstünde büyük bir demir kadhai içinde.](images/village/kadhai.jpg "Güneşli bir avluda bir kadın, uzun bir kepçeyle beyaz bir sıvı dolu geniş bir demir tavayı karıştırıyor. Tava çamurdan bir ocağın üstünde, altında odun ateşi yanıyor")
+!loop[Aynı adım 22 Kasım'da, ısının başında Beast 2. Bütün pişirme on bir saniyede.](images/howmade/browning-timelapse "22 Kasım'da Beast 2'nin tenceresine yukarıdan bakış. Tereyağı eriyor, beyaz köpürüyor, berraklaşıp altın rengine dönüyor ve kızarıyor. Üstünde kırmızı bir karıştırıcı dönüyor" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Kaynaklar
 - [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Köy yöntemi ve tatların karşılaştırması.
@@ -75,6 +122,8 @@ Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya baş
 - [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Saklanma süresi ve kızarma sıcaklığı.
 :::
 :::
+
+![Bir köyden Güney Annapurna ve Machhapuchhre.](images/village/mountains.jpg "Uzun mavi bir sırtın üstünde karlı zirveler, önde boydan boya alçak köy yapıları"){.full}
 
 ::: section.churn-made aria-labelledby=h-churn
 ::: div.text
@@ -89,20 +138,26 @@ Satın alabileceğim yayıklar, kimsenin adını söylemediği bir tutkalla yap�
 :::
 
 ::: section.beast1 aria-labelledby=h-b1
+::: div.split
+![Ağustos'ta tezgâhta Beast 1, lavabonun üstüne geçmeden önce.](images/beast.jpg "Mutfak tezgâhında Beast 1. Dik bir ahşap tahtaya kelepçelenmiş bir matkap, kırmızı ve şeffaf plastikten bir elektronik kutusu ve sarı bir acil durdurma düğmesi"){.stick}
 ::: div.text
 {.dateline} Beast 1, 16 Ağustos 2026
 
 ## Tereyağının koptuğunu hissedebilen akülü matkap {#h-b1}
 
-![Ağustos'ta tezgâhta Beast 1, lavabonun üstüne geçmeden önce.](images/beast.jpg "Mutfak tezgâhında Beast 1. Dik bir ahşap tahtaya kelepçelenmiş bir matkap, kırmızı ve şeffaf plastikten bir elektronik kutusu ve sarı bir acil durdurma düğmesi"){.fig-r}
-
 Beast 1, bir mengeneye sıkıştırılmış akülü bir matkaptı. Mengene, her şeyi tencerenin üstünde hizada tutan bir kesme tahtasına vidalıydı. Elektronik şeffaf bir saklama kabında duruyor, çoğunlukla bir şeyin alev alıp almadığını görebileyim diye. Bir de büyük sarı bir durdurma düğmesi var, çünkü motoru olan her şeyde bir tane olmalı.
 
 Bir aşçı yayığı kulağıyla durdurur. Tencerenin içindeki çalkalanma düzgün bir burgaçtan şaplamaya döner. Ondan sonra devam ederseniz tereyağını yeniden ayranın içine dövmüş olursunuz. Beast 1'in ne kulağı vardı ne kamerası. Çalkalarken hissedebildiği tek şey motorun ne kadar zorlandığıydı. Bunu miliamper cinsinden bir Raspberry Pi okuyordu.
 
-Saat 09:27'de çalıştırdım. İlk yirmi dakika akım 2.300 ile 3.000 mA arasında gezindi. 09:47 civarında yağ toplanmaya başladı ve matkap daha koyu bir şeyin içinden geçmek zorunda kaldı. 09:52'de akım 4.600 mA sınırını geçti, tereyağı koparken düştü ve Pi motoru kapattı.
+Saat 09:27'de çalıştırdım. İlk yirmi dakika akım 2.300 ile 3.000 mA arasında gezindi. 09:47 civarında yağ toplanmaya başladı ve matkap daha koyu bir şeyin içinden geçmek zorunda kaldı. 09:52'de akım 4.600 mA sınırını geçti, tereyağı koparken düştü ve Pi motoru kapattı.
 :::
-![16 Ağustos'ta motor akımı. Koyu çizgi bir dakikalık kayan medyan, altın rengi şerit de ölçümlerin orta yarısını kapsıyor. [Ham kayıt](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) GitHub'da.](images/churn.svg "16 Ağustos'taki yayıklama boyunca motor akımının grafiği. Yirmi dakika düz gidiyor, 09:47 civarında yükselmeye başlayıp 09:52'de zirve yapıyor, sonra sıfıra düşüyor"){.chart}
+:::
+::: div.stat
+{.num} 09:52
+
+{.what} Akım 4.600 mA sınırını aştı, ardından kopma geldi. Pi matkabı kapattı.
+:::
+![16 Ağustos'ta motor akımı. Koyu çizgi bir dakikalık kayan medyan, altın rengi şerit de ölçümlerin orta yarısını kapsıyor. [Ham kayıt](https://github.com/mindtensorML/ai-ghee/blob/main/data/churn_20260816.csv) GitHub'da.](images/churn.svg "16 Ağustos'taki yayıklama boyunca motor akımının grafiği. Yirmi dakika düz gidiyor, 09:47 civarında yükselmeye başlayıp 09:52'de zirve yapıyor, sonra sıfıra düşüyor"){.chart.draw}
 ::: div.sink
 ![Çalışmanın ortası. Tencere lavabonun içinde, üstünde mil için delik açılmış bir kapak var. Kaçan her şey önemsiz bir yere düşüyor.](images/rig-sink.jpg "Mutfak lavabosunun üstüne kelepçelenmiş düzenek, altında canlı grafikler gösteren bir dizüstü bilgisayar")
 ![Kopma. Bulanık ayranın içinde soluk tereyağı.](images/break.jpg "Kopmuş tereyağı dolu bir tencere, bulanık ayranın içinde yüzen soluk sarı taneler")
@@ -115,7 +170,7 @@ Saat 09:27'de çalıştırdım. İlk yirmi dakika akım 2.300 ile 3.000 mA aras�
 
 Kopmadan sonra iş yine ellere kalıyor. Tereyağını bastırıp top yapıyorum ve su berrak akana kadar soğuk suyun altında yıkıyorum, çünkü tereyağında kalan her ayran damlası sonra yanar. Bu kısmı hiç otomatikleştirmedim, istemedim de.
 
-Tereyağı çelik bir tencereye girip 250 °F (yaklaşık 121 °C) ayarındaki bir elektrikli ocağa konuyor. Eriyor, sonra su kaynayıp giderken beyaz ve gürültülü köpürüyor. Bir süre duyduğunuz tek şey o ses. Sonra ses azalıyor. Kuru maddeler dibe çöküp kızarıyor, koku tereyağından kızarmış ekmeğe yakın bir şeye dönüyor. Tencere sessizleşip yağ berrak aktığında iş bitmiştir. Ocağa konduktan aşağı yukarı bir saat sonra.
+Tereyağı çelik bir tencereye girip 250 °F (yaklaşık 121 °C) ayarındaki bir elektrikli ocağa konuyor. Eriyor, sonra su kaynayıp giderken beyaz ve gürültülü köpürüyor. Bir süre duyduğunuz tek şey o ses. Sonra ses azalıyor. Kuru maddeler dibe çöküp kızarıyor, koku tereyağından kızarmış ekmeğe yakın bir şeye dönüyor. Tencere sessizleşip yağ berrak aktığında iş bitmiştir. Ocağa konduktan aşağı yukarı bir saat sonra.
 :::
 ::: div.strip
 ![Ayranı sıkıp çıkarmak](images/press.jpg "Bir el, yıkanmış tereyağını bir kase suyun üstünde bastırarak top yapıyor")
@@ -131,6 +186,8 @@ Kokusu çocukken içinden yediğim kavanozlar gibiydi. Elimdeki tek test buydu. 
 :::
 
 ::: section.paper aria-labelledby=h-b2
+::: div.split.flip
+![21 Kasım'da, yayıkladığı gece tezgâhta Beast 2.](images/beasts/beast2-counter.jpg "Ahşap bir tahtanın üstünde elektronik dolu büyük şeffaf plastik bir kutu, üstünde tripodda küçük bir kamera, granit bir tezgâhta"){.stick}
 ::: div.text.short
 {.dateline} Beast 2, Ekim 2026
 
@@ -139,6 +196,7 @@ Kokusu çocukken içinden yediğim kavanozlar gibiydi. Elimdeki tek test buydu. 
 Ekim'e gelindiğinde matkap istediğim işi görmüştü. Artık birden fazla şeyi algılayabilen bir makine istiyordum. Beast 2 bunun planıydı. Pi'nin açıp kapatabildiği bir röleye bağlı 690 W'lık bir KitchenAid stand mikser, motor akımı yerine şebeke hattında bir güç ölçer, tencerede bir sıcaklık sondası, köpüğü izleyecek bir kamera ve onu dinleyecek bir mikrofon.
 
 Çizimini yaptım ve parçaları sipariş ettim. Yapım planının tarihi 22 Ekim. Her şeyi bir anda yeniden kablolamak mutfağın ihtiyacından fazlaydı, bu yüzden parçalar tek tek, zaten tezgâhta duran miksere eklendi. Beast 2 sonunda 17 Kasım'da yapıldı. Büyük plastik bir kutuda duran düzenek oydu. Kamerayla kızılötesi sensör aynı plakaya oturuyordu. Liste [parçalar sayfasında](beast-tr.html#beast-2).
+:::
 :::
 :::
 
@@ -154,32 +212,42 @@ Beast 2'nin parçaları tek tek eklenmiş o mikser, Beast 1.5 idi. Elektroniği 
 ![](images/beast15-oct28.jpg "Kesme tahtasındaki siyah bir elektrikli ocakta koyu kızarmış ghee dolu çelik bir tencere, kenarına kırmızı beyaz bir karıştırıcı takılı")
 ![{28 Ekim} Beast 1.5 olarak çalıştığı ilk gün. Elektronik, ocağın yanındaki şeffaf bir kavanoza tıkıştırılmıştı. O günkü parti biraz yanık çıktı.](images/beast15-oct28-jar.jpg "Kırmızı beyaz kablolar ve küçük devre kartlarıyla tıka basa dolu şeffaf plastik bir kavanoz, kablolar koyu renk bir tezgâh boyunca uzanıyor")
 :::
+::: div.scrolly
 ::: div.lead
 ![{10:58} 22 Kasım'da, telefonumla. Elektronik o zamana kadar röle ve bypass diye işaretlenmiş şeffaf bir kutuya taşınmıştı. Kamera ve kızılötesi sensör de küçük bir tripodun üstünden tencereye bakıyordu.](images/beast15-nov22.jpg "Gazlı ocağın yanında, kesme tahtasındaki siyah bir elektrikli ocakta erimiş tereyağı dolu çelik bir tencere, kenarına kırmızı bir karıştırıcı takılı. Önde kırmızı kalemle etiketlenmiş kablolarla dolu şeffaf plastik bir kutu ve tencerenin üstünde bir kamerayla bir sensörü tutan küçük bir tripod")
+:::
+::: div.text
 ::: ol.log "aria-label=Saat saat pişirme"
 - {10:31} köpük programı başlıyor, ısı yüzde 30
 - {10:46} ocak tam güçte
 - {11:05} son bir köpük kabarması
 - {11:10} su bitti, kızarma sayımı başlıyor
-- {11:48:28} ocak kapandı, sonda 229,6 °F (109,8 °C) gösteriyor
+- {11:48:28} ocak kapandı, sonda 229,6 °F (109,8 °C) gösteriyor
 :::
-:::
-::: div.text
+
 22 Kasım'da ocağı ona devrettim. Anthropic'in yaptığı bir yapay zekâ modeli olan Claude, Pi'de programları başlatıp değiştirerek pişirmeyi yönetti, ben de bir tabureye oturup izledim. Yirmi dakika kadar sonra köpük kenara doğru tırmandı ve düğmeyi kendim kapattım.
 
 Tencere beklerken Claude kısa bir program yazdı. Program her 30 saniyede tencere kamerasından bir kare alıyor, yüzeyin ne kadarının beyaz köpük, ne kadarının berrak tereyağı olduğunu ölçüyor ve ısıyı buna göre ayarlıyordu. Yüzde 30'dan başladı ve orada kaldı. Köpük çekildikçe gücü beşer puan artırdı ve 10:46'da ocak tam güçteydi. Kenardan hiçbir şey taşmadı. 11:05'te son bir köpük kabarması tencerenin yüzde 13'ünü kapladı ve program gücü olduğu yerde bıraktı.
+:::
 :::
 ::: div.frames
 ![{10:31} Tencerenin yüzde 74'ü köpük. Isı yüzde 30.](images/foam-1.jpg "Tencere kamerasının görüntüsü, yüzeyin neredeyse tamamı soluk köpük, kenara bir karıştırıcı takılı")
 ![{10:40} Köpük dörtte bire indi. Isı 60.](images/foam-3.jpg "Aynı görüntü, yüzeyin büyük kısmında berrak sarı tereyağı görünüyor")
 ![{10:50} Tam güçte, berrak kaynıyor.](images/foam-5.jpg "Aynı görüntü, bütün yüzey fokur fokur kaynayan berrak altın rengi tereyağı")
 :::
-![Programın 10:31 ile 11:08 arasında aldığı 75 karenin hepsi. Soluk alan köpük, altın çizgi berrak tereyağı, koyu basamaklar da ısı.](images/foam.svg "22 Kasım pişirmesinin 10:31'den 11:08'e grafiği. Köpük yüzeyin yüzde 74'ünden 10:48'e kadar yüzde 5'in altına iniyor, ısı da yüzde 30'dan basamak basamak çıkıp 10:46'da tam güce ulaşıyor"){.chart}
+![Programın 10:31 ile 11:08 arasında aldığı 75 karenin hepsi. Soluk alan köpük, altın çizgi berrak tereyağı, koyu basamaklar da ısı.](images/foam.svg "22 Kasım pişirmesinin 10:31'den 11:08'e grafiği. Köpük yüzeyin yüzde 74'ünden 10:48'e kadar yüzde 5'in altına iniyor, ısı da yüzde 30'dan basamak basamak çıkıp 10:46'da tam güce ulaşıyor"){.chart.draw}
 ::: div.text
 O programı Claude yazdı ve program ocağın yanındaki Raspberry Pi'de kendi başına çalıştı. İnternete hiçbir çağrı yapmadı.
 
-Su 11:10'da bittiğinde ikinci bir program devraldı ve kızarmanın sürekli bir sayımını tuttu. Sayım, 248 °F (120 °C) sıcaklıkta geçen dakika cinsinden. Daha serin geçen bir dakika daha az sayılıyor. Ona 7,5'te durması söylenmişti. 11:48:28'de ocağı kendi kendine kapattı ve o an ghee'nin içindeki sonda 229,6 °F (109,8 °C) gösteriyordu.
+Su 11:10'da bittiğinde ikinci bir program devraldı ve kızarmanın sürekli bir sayımını tuttu. Sayım, 248 °F (120 °C) sıcaklıkta geçen dakika cinsinden. Daha serin geçen bir dakika daha az sayılıyor. Ona 7,5'te durması söylenmişti. 11:48:28'de ocağı kendi kendine kapattı ve o an ghee'nin içindeki sonda 229,6 °F (109,8 °C) gösteriyordu.
+:::
+::: div.stat
+{.num} 11:48:28
 
+{.what} Ocak kapandı. Beast 2 bunu kendi başına yaptı, ghee o an 229,6 °F (109,8 °C) sıcaklıktaydı.
+:::
+![22 Kasım'da tereyağı kızarırken tencerenin sıcaklığı. Altta ocak kesik kesik açılıp kapanıyor. Beast 2 ocağı 11:48'de kapattı, sonda o an 229,6 °F (109,8 °C) gösteriyordu.](images/howmade/brown-temp.svg "22 Kasım'da 11:09 ile 11:48 arasında tencere sıcaklığının grafiği. 215'ten yaklaşık 232 °F'a çıkıyor, ocak açılıp kapanırken 230 civarında duruyor. Sonra 11:48'de ocak kapanıyor, sonda 229,6 °F gösteriyor"){.chart.draw}
+::: div.text
 Karım bayıldı. Ghee'den gerçekten anlayan ve kolay kolay beğenmeyen bir arkadaşım da öyle. Ben hâlâ daha iyi olabileceğini düşünüyorum.
 :::
 :::
