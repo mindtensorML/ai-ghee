@@ -17,7 +17,7 @@ locale: ne_NP
 lang_label: भाषा
 mark: एआई घ्यू
 nav_text: कथा
-nav_href: index-ne.html
+nav_href: beasts-ne.html
 main_id: parts
 credit: वायरिङको चित्र साइटकै स्किम्याटिक स्क्रिप्टले साँच्चै प्रयोग भएका पार्ट्सबाट कोरेको हो, पार्ट्सका तस्बिर हटाएर।
 contact_text: प्रश्न, सुधार, या तपाईंले पनि यस्तै एउटा बनाउनुभएको छ भने।
