@@ -108,7 +108,7 @@ Removido | Un removedor de pinza de una tienda de cocina
 
 Lo primero que se montó fue el watchdog. Con el mando de la placa al máximo, un programa que se colgara podía dejar el calor encendido. Así que el programa del fuego mantiene al día un fichero de latido, y un segundo programa en la misma Pi fuerza el relé a apagado y detiene el programa del fuego si ese latido pasa 10 segundos sin renovarse. En las pruebas cortó el relé en once segundos o menos todas las veces. Si la propia Pi se reinicia, una línea de su configuración de arranque mantiene el pin del relé a nivel bajo desde el primer instante, así que la placa sigue apagada hasta que algo la pida.
 
-La parada del batido funciona con los vatios. Espera a que la potencia suba y se estabilice, y entonces para la batidora. Comparada después con cuatro tandas que yo había parado de oído, cayó entre 2 y 11 segundos de mi parada, con un desfase medio de 4,8 segundos.
+La parada del batido funciona con los vatios. La batidora hace más fuerza a medida que el yogur espesa, así que la parada espera a que la potencia suba y se estabilice, y entonces apaga la batidora. Comparada después con cuatro tandas que yo había parado de oído, cayó entre 2 y 11 segundos de mi parada, con un desfase medio de 4,8 segundos.
 
 La parada del ghee lleva una cuenta continua del tostado, calculada a partir del tiempo y la temperatura juntos, y apaga la placa al llegar a 7,5. La cuenta va en minutos a 248 °F, que son 120 °C, así que un minuto más frío cuenta menos, y 7,5 es donde terminaron mis mejores tandas. El 22 de noviembre, con el montaje ya en la caja de Beast 2, lo hizo por sí sola a las 11:48:28.
 

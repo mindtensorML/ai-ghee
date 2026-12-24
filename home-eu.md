@@ -3,10 +3,10 @@ output: index-eu.html
 layout: home
 extra_stylesheet: home.css
 title: Nola egiten den zure gheea · AA-ghee
-description: Esnegain hotza sartu, eta ghee poto bat atera. Beast 2 sukaldeko makina bat da. Esnegaina irabiatu eta gurina marroitzen du, eta gainerako guztia eskuz egiten da.
+description: Esnegainetik jogurta, eta jogurtetik ghee poto bat. Beast 2 sukaldeko makina bat da. Jogurta irabiatu eta gurina marroitzen du, eta gainerako guztia eskuz egiten da.
 og_type: website
 og_title: Nola egiten den zure gheea
-og_description: Esnegain hotza sartu, eta ghee poto bat atera. Beast 2-k esnegaina irabiatu eta gurina marroitzen du, eta gainerakoa eskuz egiten da.
+og_description: Esnegainez gatzatutako jogurtarekin hasten da. Beast 2-k irabiatu eta gurina marroitzen du, eta gainerakoa eskuz egiten da.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-eu.jpg
 og_image_alt: Ghee egindako lapiko bat, anbar kolore sakon eta garbikoa, apar pixka bat ertz batean
@@ -34,10 +34,10 @@ follow_text: Jarraitu Beast 3
 
 # Nola egiten den zure gheea {#h-how}
 
-{.lede} Esnegaina sartu, gheea atera. Beast 2 izeneko sukaldeko makina batek egiten ditu bi lan luzeak, eta badaki noiz gelditu.
+{.lede} Jogurtarekin hasten da. Esnegainez gatzatzen dut, lapiko bakoitzean gantz gehiago egon dadin. Beast 2 izeneko sukaldeko makina batek egiten ditu bi lan luzeak, eta badaki noiz gelditu.
 :::
 ::: div.film role=group "aria-label=Egosketa, lau argazkitan"
-!loop[Irabiatzea](images/howmade/churn-fly "Oragailu gorria abiadura betean, esnegaina mamitzen den unean. Esnegain zirrinda zipriztin-babesaren azpitik ateratzen dira eta oragailuaren burua zipriztintzen dute" images/howmade/churn.jpg)
+!loop[Irabiatzea](images/howmade/churn-fly "Oragailu gorria abiadura betean, jogurta mamitzen den unean. Jogurt zirrinda zuriak zipriztin-babesaren azpitik ateratzen dira eta oragailuaren burua zipriztintzen dute" images/howmade/churn.jpg)
 !loop[Gurina](images/howmade/churn-loop "Oragailuaren ontziaren barruan, gurin horia hari-irabiagailuaren inguruan pilatuta, gazur mehearen artean" images/howmade/butter.jpg)
 !loop[Marroitzea](images/howmade/browning-timelapse "Lapikoaren barrura goitik begira. Gurina urtu egiten da, apar zuria egiten du, urre kolorera argitzen da eta marroitzen da, eragingailu gorri bat gainetik biraka" images/howmade/brown-done.jpg)
 ![Potoa](images/howmade/jar.jpg "Klip-itxieradun poto bat ghee hori zurbil eta gatzatuarekin egurrezko eskudel batean, etiketan QR kode bat eta घ्यू hitza inprimatuta")
@@ -46,8 +46,8 @@ follow_text: Jarraitu Beast 3
 
 ::: section.steps-wrap "aria-label=Bost urratsak"
 ::: ol.steps
-- **Esnegaina** Hotza, hozkailutik.
-- **Irabiatzea** Beast 2-k bere kabuz gelditzen du oragailua gurina hausten denean.
+- **Jogurta** Esnegaina, jogurt bihurtua. Gantz gehiago, gurin gehiago.
+- **Irabiatzea** Beast 2-k bere kabuz gelditzen du oragailua gurina gazuratik bereizten denean.
 - **Gurina** Eskuz garbitua.
 - **Marroitzea** Beast 2-k aparra zaintzen du eta beroa doitzen du. Gero plaka itzaltzen du.
 - **Potoa** Eskuz betea.
@@ -71,7 +71,7 @@ Eskerrik asko. Abuztuko eta iraileko potoetako gurina Beast 1-ek irabiatu zuen, 
 ::: div.card
 ### Gurina hausten zela sentitu zuen {#h-break}
 
-![Oragailuak gogorrago lan egiten du esnegaina loditu ahala. Gurina hautsi zenean lerroak jauzi egin zuen, eta Beast 2-k oragailua gelditu zuen azaroaren 21ean, 23:15:16an.](images/howmade/churn-watts.svg "Oragailuaren potentziaren grafikoa, azaroaren 21eko 23:08tik 23:15era. 200 watt inguruan dabil, eta 320 ingurura igotzen da esnegaina harrotzen den bitartean. Gero apur bat jaisten da, 562 watteko gailurrera jauzi egiten du, eta zerora erortzen da 23:15:16an, Beast 2-k oragailua itzaltzen duenean"){.draw}
+![Oragailuak gogorrago lan egiten du jogurta loditu ahala. Gurina hautsi zenean lerroak jauzi egin zuen, eta Beast 2-k oragailua gelditu zuen azaroaren 21ean, 23:15:16an.](images/howmade/churn-watts.svg "Oragailuaren potentziaren grafikoa, azaroaren 21eko 23:08tik 23:15era. 200 watt inguruan dabil, eta 320 ingurura igotzen da jogurta loditzen den bitartean. Gero apur bat jaisten da, 562 watteko gailurrera jauzi egiten du, eta zerora erortzen da 23:15:16an, Beast 2-k oragailua itzaltzen duenean"){.draw}
 :::
 ::: div.card
 ### Beroa bere kabuz itzali zuen {#h-off}

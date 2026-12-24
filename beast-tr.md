@@ -107,7 +107,7 @@ Karıştırma | Bir mutfak dükkânından alınmış, kenara takılan bir karı�
 
 Her şeyden önce watchdog kuruldu. Ocağın kendi düğmesi tam açıkken, çöken bir program ısıyı açık bırakabilirdi. Bu yüzden ocak programı bir nabız dosyasını sürekli tazeliyor. Aynı Pi'deki ikinci bir program, o nabız 10 saniye boyunca tazelenmezse röleyi zorla kapatıyor ve ocak programını durduruyor. Denemelerde röleyi her seferinde on bir saniye içinde kesti. Pi'nin kendisi yeniden başlarsa, açılış ayarlarındaki bir satır röle pinini ilk andan itibaren düşük tutuyor. Böylece bir şey istenene kadar ocak kapalı kalıyor.
 
-Yayığı durduran mantık vatla çalışıyor. Gücün yükselip düzleşmesini bekliyor, sonra mikseri durduruyor. Sonradan kulakla durdurduğum dört partiyle karşılaştırdım. Benim durdurduğum andan 2 ile 11 saniye uzağa düştü, ortalamada 4,8 saniye.
+Yayığı durduran mantık vatla çalışıyor. Yoğurt koyulaştıkça mikser daha çok zorlanır. Bu yüzden durdurma mantığı gücün yükselip düzleşmesini bekliyor, sonra mikseri kesiyor. Sonradan kulakla durdurduğum dört partiyle karşılaştırdım. Benim durdurduğum andan 2 ile 11 saniye uzağa düştü, ortalamada 4,8 saniye.
 
 Ghee'yi durduran mantık, zaman ve sıcaklıktan birlikte hesaplanan sürekli bir kızarma sayımı tutuyor ve 7,5'te ocağı kapatıyor. Sayım 248 °F (120 °C) sıcaklıkta geçen dakika cinsinden, yani daha serin bir dakika daha az sayılıyor. En iyi partilerim 7,5'te bitmişti. 22 Kasım'da, düzenek Beast 2'nin kutusuna taşınmışken, bunu 11:48:28'de kendi kendine yaptı.
 

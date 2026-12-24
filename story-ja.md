@@ -37,7 +37,7 @@ follow_text: Beast 3 をフォロー
 
 ::: div.opening
 ::: div.intro
-村のギーを食べて育ったのに、自分で作ったことは一度もなかった。2026年、その作り方をAIに聞き始めた。牛乳はどれくらい置いて固めるのか。終わり近くの鍋はどんな音がするのか。答えが一つ返ってくるたびに、聞きたいことが三つ増えた。そしてとうとう、最初から聞きたかったことを聞いた。料理ごと、そっちでやってもらえないか。
+村のギーを食べて育ったのに、自分で作ったことは一度もなかった。2026年、その作り方をAIに聞き始めた。生クリームはどれくらい置いて固めるのか。終わり近くの鍋はどんな音がするのか。答えが一つ返ってくるたびに、聞きたいことが三つ増えた。そしてとうとう、最初から聞きたかったことを聞いた。料理ごと、そっちでやってもらえないか。
 
 これは、8月から11月のあいだにそこから生まれたものの記録だ。機械は三台できあがった。
 :::
@@ -85,7 +85,7 @@ follow_text: Beast 3 をフォロー
 ## 生クリームではなく、ヨーグルトから始まる {#h-old}
 :::
 :::
-![撹拌ヘッドをヨーグルトに沈めたところ。まだ何も起きていないし、この先三十分ほどはたいして何も起きない。](images/bilona.jpg "白く固まったヨーグルトの鍋に沈めた、四本腕の木の撹拌ヘッド"){.tall-photo}
+![撹拌ヘッドをヨーグルトに沈めたところ。まだ何も起きていないし、しばらくはたいして何も起きない。](images/bilona.jpg "白く固まったヨーグルトの鍋に沈めた、四本腕の木の撹拌ヘッド"){.tall-photo}
 ::: div.text
 僕の知っているギーは村から来た。使い回しの瓶に詰められて、ずっと同じやり方で作ってきた人たちの手から届く。あまりに長く同じなので、そこでは誰もそれを技術とは呼ばない。店の缶に入っているものとは味が違う。
 
@@ -94,35 +94,76 @@ follow_text: Beast 3 をフォロー
 ![マナンのブラタン。とびきりのギーには、この山々の味が移っているように僕には思える。](images/village/river.jpg "松に覆われた斜面のあいだを流れる淡い青の川。その奥に、木のない灰色の山々"){.wide}
 :::
 
-工場のギーはたいてい生クリームから始まる。村のやり方は一日か二日早く始まる。牛乳を沸かして冷まし、前の回のヨーグルトをひとさじ入れて固める。僕のは二日、台の上に置いておいた。それから鍋いっぱいのヨーグルトを木の撹拌棒で、バターがバターミルクから離れるまでかき回す。僕がビローナと言っているのは、この撹拌のことだ。多くの家ではバターを何日かかけて貯めておき、それからまとめて溶かす[^1]。
+工場のギーはたいてい生クリームから始まる。昔ながらのやり方はヨーグルトから始まる。南アジアの多くの地域でカード、あるいはダヒと呼ばれているものだ。全乳を固めてヨーグルトにし、バターがバターミルクから離れるまで撹拌する。火にかけるのはそのあとだ。FAO の見積もりでは、インドのギーのおよそ十分の九が、こうして作ったバターから始まっている。生クリームから直接作るギーは、伝統的な製法としては数えてさえいない[^1]。多くの家ではバターを何日かかけて貯めておき、それからまとめて溶かす[^2]。
 
-この酸っぱくする工程が、僕にとってはいちばん大事だ。ここを飛ばすとできるのは澄ましバターで、あれも悪くはないけれど、僕が食べて育ったギーではない。インドの国家酪農開発委員会は二つを並べて比べていて、ヨーグルトから作ったギーのほうが風味が強く、少し酸味があり、ナッツのような香りがすると書いている[^1]。こんな手間をかける理由は、ほとんどその香りにある。
+僕が変えたのは一つだけだ。村では牛乳を固めるが、僕は生クリームを固める。できあがるヨーグルトは濃く、こってりしている。だから一鍋あたりの脂肪が多く、牛乳のヨーグルトよりたくさんのバターがとれる[^2]。それを冷蔵庫から出して、冷たいまま撹拌にかける。僕がビローナと言っているのは、この撹拌のことだ。
 
-### アーユルヴェーダはギーをどう見てきたか {#h-ayur}
+### ヨーグルトにする意味 {#h-sour}
 
-アーユルヴェーダではギーをグリタと呼ぶ。古典の一つ『チャラカ・サンヒター』は四つの油脂を挙げている。ギー、植物油、獣脂、骨髄の四つで、その筆頭がギーだ。一緒に煮込んだものの性質を取り込みながら、自分の性格は失わない、というのがその理由になっている[^2]。昔の医師たちはこの性質を使って、薬草をギーでゆっくり煮出した。インドのアーユルヴェーダの薬局は、今も同じやり方で薬用のギーを作っている[^3]。
+この酸っぱくする工程が、僕にとってはいちばん大事だ。ここを飛ばすとできるのは澄ましバターで、あれも悪くはないけれど、僕が食べて育ったギーではない。インドの国家酪農開発委員会は二つを並べて比べている。ヨーグルトから作ったギーは風味が強く、ナッツのようで、かすかな酸味がある。生クリームから作ったギーは穏やかだという[^2]。
 
-文献は牛のギーを好む。何年も寝かせたギーは別の材料として扱われていて、プラーナ・グリタという名前まである[^4]。
+その理由は、乳業の研究者が説明してくれる。ヨーグルトを酸っぱくする菌は、それ自体で香りの成分を作る。その一つがバターの味のもとになるジアセチルで、一部は鍋で煮たあとまで残る。熟成させていない生クリームから作る工場のギーには、それがない[^3]。1985年、ある研究室が生クリームを86 °F(約30 °C)で18時間熟成させてから、ギーにしてみた。試食した人たちは、村のギーに並ぶ味だと評価した。ただし酸っぱくしすぎると、かえって味は落ちた[^4]。
+
+### 撹拌のことば {#h-words}
+
+ネパール語では、この作業のどの部分にもそれぞれ名前がある。そのいくつかは、サンスクリット語からそのまま受け継がれたものだ[^5]。
+
+::: dl.words
+दही dahi | ヨーグルト。固めた乳のこと。サンスクリット語の dadhi から。
+ठेकी theki | ヨーグルトを撹拌する、丸い木の壺。
+मदानी madani | 撹拌棒。
+नेति neti | 撹拌棒に巻きつけて、交互に引いて回すひも。
+नौनी nauni | できたてのバター。サンスクリット語の navanita から。
+मोही mohi | バターミルク。バターをすくい取ったあとに残るもの。
+घिउ ghiu | ギー。僕の瓶には घ्यू と書いてある。サンスクリット語の ghrita から。
+:::
+
+### 古い文献が語ること {#h-ayur}
+
+アーユルヴェーダではギーをグリタと呼ぶ。古典の一つ『チャラカ・サンヒター』は四つの油脂を挙げている。ギー、植物油、獣脂、骨髄の四つで、その筆頭がギーだ。一緒に煮込んだものの性質を取り込みながら、自分の性格は失わない、というのがその理由になっている[^6]。飲食を扱う章は、撹拌と同じ道を同じ順番でたどる。まずヨーグルト、次にバターミルク、それからバター、最後にギー。そしてギーを、人が口にするあらゆるものの中で最も油気に富むものと呼んでいる[^7]。
+
+::: div.ghrita
+{.num} घृत
+
+{.what} グリタ。『リグ・ヴェーダ』のある讃歌は、神々がそれを牛の中に三重に隠されているのを見つけた、と歌う。古い注釈者は、その三つを牛乳、ヨーグルト、バターと読んだ[^8]。
+:::
+
+祭式の文献には、その扱いについての決まりがあった。溶かしたバターは神々のもの、ギーは人のもの、できたてのバターは子どものもの。そしてギーは牛からとったものでなければならなかった[^9]。
+
+### 大いなる撹拌 {#h-myth}
 
 ![花輪をかけられた、祠の牛。](images/village/shrine.jpg "赤い布を背にかけ、首に花輪をかけた牛の彩色像。きらきらしたモールを吊るした小さな祠の中にある"){.shrine}
 
-祭祀の中にも居場所がある。ヴェーダの儀式ではギーが聖火に注がれ、古い文献は火の神アグニを「バターの顔を持つ者」と呼んでいる[^5]。これほど大事にされた理由の一部は、ごく実用的なものだった。煮ることで水分がほとんど飛ぶので、冷蔵庫のない暑さの中でも、ギーはバターよりずっと長くもった[^6]。
+撹拌は、天地創造の物語になるほど古い。乳海撹拌、サムドラ・マンタンの神話では、神々とアスラたちが乳の海をかき回す。大蛇ヴァースキを両側から交互に引き合うさまは、料理人がマダニのひもを引くのとそっくりだ[^10]。クリシュナにも、これにちなんだ名前がある。ナヴァニータチョーラ、ヒンディー語ではマッカン・チョール、つまり「バター泥棒」。母親や近所の家の撹拌壺から、バターをくすねていたからだ[^11]。
+
+ヴェーダの儀式ではギーが聖火に注がれ、古い文献は火の神アグニを「バターの顔を持つ者」と呼んでいる[^9]。ネパールでは、カトマンズ盆地のネワールの人々が、1月のマゲ・サンクランティの祭りをギョ・チャク・サンヌと呼ぶ。ギョはギー、チャクは糖蜜のことで、チャクにギーをのせたものを神々と祖先に供える[^12]。これほど大事にされた理由の一部は、ごく実用的なものだった。煮ることで水分がほとんど飛ぶので、冷蔵庫のない暑さの中でも、ギーはバターよりずっと長くもった[^1]。
+
+### いまのビローナ {#h-now}
+
+ビローナは、いまでは一つの売り文句になった。2026年のインドでは、その名で売られるギーが1キロ2,000から2,500ルピーで取引されていた。同じ年のあるレシピは、ヨーグルトをまったく使わず、甘い生クリームを撹拌しただけのものにこの言葉を使っていた[^13]。僕がビローナと言うとき、それは昔ながらの順番のことだ。固めて、撹拌して、それからゆっくり火を通す。
 
 ### なぜゆっくりでなければならないか {#h-slow}
 
-水分が飛びきると乳固形分が沈み、茶色くなり始める。だいたい110から120 °C、華氏なら230から248 °F のあたりで起きることで、ギーの風味はここから来る[^6]。最初から火が強すぎると、泡が鍋の縁を越える。11月22日には、もう少しでそうなるところだった。この茶色くなる変化は、このページの後半で Beast 2 が数えるよう指示されたものでもある。
+水分が飛びきると乳固形分が沈み、茶色くなり始める。だいたい230から248 °F(約110から120 °C)のあたりで起きることで、ギーの風味はここから来る[^1]。最初から火が強すぎると、泡が鍋の縁を越える。11月22日には、もう少しでそうなるところだった。この茶色くなる変化は、このページの後半で Beast 2 が数えるよう指示されたものでもある。
 :::
 ::: div.mirror "aria-label=色づけ、昔のやり方と Beast 2 のやり方"
 ![昔ながらの色づけ。薪の火にかけた、大きな鉄のカダイで。](images/village/kadhai.jpg "日の当たる庭で、女性が白い液体の入った広い鉄鍋を長いお玉でかき混ぜている。鍋は土のかまどに据えられ、下で薪が燃えている")
 !loop[11月22日、同じ工程。火の番は Beast 2。加熱の一部始終を11秒で。](images/howmade/browning-timelapse "11月22日、Beast 2 の鍋を真上からのぞいたところ。バターが溶け、白く泡立ち、澄んだ金色になってから茶色く色づいていく。赤いかき混ぜ器がその上を回っている" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=出典
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. 村のやり方と、風味の比較。
-- [2] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya) で読める。
-- [3] Savrikar and Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria and Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024、および Charaka Samhita, Chikitsasthana 10.25, [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa)。文献が何を好み、どう名づけたかの出典としてのみ挙げている。
-- [5] Macdonell and Keith, Vedic Index, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita) での引用、および Monier-Williams のサンスクリット辞典、[ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1)。
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm)。保存性と、茶色くなる温度。
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. マッカンと、そこから作られるギーの割合、保存性、茶色くなる温度。
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. 村のやり方、脂肪と収量、風味の比較。
+- [3] Saikia and others, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav and Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931、および [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia。
+- [6] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya) で読める。
+- [7] Charaka Samhita, Sutrasthana 27, 225から232節, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya) で読める。
+- [8] Rig Veda 4.58.4, H. H. Wilson 訳, 1866, [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html) で読める。
+- [9] Macdonell and Keith, Vedic Index、および Grihya Sutras, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita) での引用、および Monier-Williams のサンスクリット辞典、[ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1)。
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), タミル・ナードゥ、16世紀。
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 2025年1月14日。
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 2026年7月30日。ヒンディー語の記事。
 :::
 :::
 

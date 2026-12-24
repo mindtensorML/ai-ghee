@@ -3,10 +3,10 @@ output: index-lg.html
 layout: home
 extra_stylesheet: home.css
 title: Omuzigo gwo bwe gukolebwa · AI Ghee
-description: Kiriimu ennyogovu eyingira, eccupa y'omuzigo n'evaamu. Beast 2, ekyuma ky'omu ffumbiro, esunda kiriimu era n'efumba omuzigo omubisi okutuusa lwe gufuuka bbulawuni. Ebirala byonna bikolebwa n'emikono.
+description: Kiriimu ekwasibwa n'efuuka yogati, oluvannyuma ne kuvaamu eccupa y'omuzigo. Beast 2, ekyuma ky'omu ffumbiro, esunda yogati era n'efumba omuzigo omubisi okutuusa lwe gufuuka bbulawuni. Ebirala byonna bikolebwa n'emikono.
 og_type: website
 og_title: Omuzigo gwo bwe gukolebwa
-og_description: Kiriimu ennyogovu eyingira, eccupa y'omuzigo n'evaamu. Beast 2 esunda kiriimu era n'efumba omuzigo omubisi okutuusa lwe gufuuka bbulawuni. Ebisigadde bikolebwa n'emikono.
+og_description: Gutandika nga yogati ekwasiddwa okuva mu kiriimu. Beast 2 egisunda era n'efumba omuzigo omubisi okutuusa lwe gufuuka bbulawuni. Ebisigadde bikolebwa n'emikono.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-lg.jpg
 og_image_alt: Entamu y'omuzigo omutangaavu ogwa langi ya zzaabu, nga ku ludda lumu kuliko ejjovu ttono
@@ -34,10 +34,10 @@ follow_text: Goberera Beast 3
 
 # Omuzigo gwo bwe gukolebwa {#h-how}
 
-{.lede} Kiriimu eyingira, omuzigo ne guvaamu. Ekyuma ky'omu ffumbiro ekiyitibwa Beast 2 kikola emirimu ebiri egitwala ebbanga eddene, era kimanyi ddi lwe kiteekwa okuyimirira.
+{.lede} Gutandika nga yogati, ekwasiddwa okuva mu kiriimu buli ntamu esobole okubaamu amasavu amangi. Ekyuma ky'omu ffumbiro ekiyitibwa Beast 2 kikola emirimu ebiri egitwala ebbanga eddene, era kimanyi ddi lwe kiteekwa okuyimirira.
 :::
 ::: div.film role=group "aria-label=Okufumba mu bifaananyi bina"
-!loop[Okusunda](images/howmade/churn-fly "Mixer emmyufu ng'etambula ku sipiidi yaayo yonna kiriimu bwe kyawukana, kiriimu ng'ebuuka okuva wansi w'ekisaanikira kyayo ne yeeyiwa ku mutwe gwa mixer" images/howmade/churn.jpg)
+!loop[Okusunda](images/howmade/churn-fly "Mixer emmyufu ng'etambula ku sipiidi yaayo yonna yogati bw'eyawukana, amatondo amaweru aga yogati nga gabuuka okuva wansi w'ekisaanikira kyayo ne geeyiwa ku mutwe gwa mixer" images/howmade/churn.jpg)
 !loop[Omuzigo omubisi](images/howmade/churn-loop "Munda mu bbakuli ya mixer, omuzigo omubisi ogwa kyenvu nga gukuŋŋaanidde ku kitabuzi, mu mata agasigaddewo agatali makwafu" images/howmade/butter.jpg)
 !loop[Okufumba](images/howmade/browning-timelapse "Nga otunuulira wansi mu ntamu, omuzigo omubisi nga gusaanuuka, ne guyimusa ejjovu eryeru, ne gutangaala ne gufuuka ogwa zzaabu, oluvannyuma ne gufuuka bbulawuni, ekitabuzi ekimyufu nga kyetooloola mu gwo" images/howmade/brown-done.jpg)
 ![Eccupa](images/howmade/jar.jpg "Eccupa ey'ekisaanikira ekikwata erimu omuzigo ogukutte ogwa kyenvu okumpi n'omweru, ku lubaawo lw'omuti, ng'ekipande kyayo kiriko koodi ya QR n'ekigambo घ्यू")
@@ -46,8 +46,8 @@ follow_text: Goberera Beast 3
 
 ::: section.steps-wrap "aria-label=Emitendera etaano"
 ::: ol.steps
-- **Kiriimu** Ennyogovu, nga eva mu firiigi.
-- **Okusunda** Beast 2 eyimiriza mixer yokka, omuzigo bwe guvaayo.
+- **Yogati** Kiriimu ekwasiddwa n'efuuka yogati. Amasavu mangi, omuzigo omubisi mungi.
+- **Okusunda** Beast 2 eyimiriza mixer yokka, omuzigo omubisi bwe gweyawula ku mata agasigaddewo.
 - **Omuzigo omubisi** Gunaazibwa n'emikono.
 - **Okufumba** Beast 2 etunuulira ejjovu n'eteekawo ebbugumu. Oluvannyuma ezikiza hotplate.
 - **Eccupa** Omuzigo guyiibwa mu ccupa n'emikono.
@@ -71,7 +71,7 @@ Weebale nnyo. Omuzigo gw'eccupa za Agusito ne Sebutemba gwasundibwa Beast 1, eya
 ::: div.card
 ### Yawulira omuzigo nga guvaayo {#h-break}
 
-![Mixer ekola n'amaanyi mangi nga kiriimu bw'egenda ekwata. Omuzigo bwe gwavaayo olunyiriri ne lubuuka, Beast 2 n'ezikiza mixer ku 23:15:16 nga 21 Novemba.](images/howmade/churn-watts.svg "Chart y'amaanyi ga mixer okuva 23:08 okutuuka 23:15 nga 21 Novemba. Gabeera nga watts 200, ne galinnya okutuuka nga ku 320 nga kiriimu esundibwa, ne gakkakkana katono, oluvannyuma ne gabuukira ku ntikko ya watts 562, ne gagwa okutuuka ku zero ku 23:15:16 Beast 2 bw'ezikiza mixer"){.draw}
+![Mixer ekola n'amaanyi mangi nga yogati bw'egenda ekwafuwala. Omuzigo bwe gwavaayo olunyiriri ne lubuuka, Beast 2 n'ezikiza mixer ku 23:15:16 nga 21 Novemba.](images/howmade/churn-watts.svg "Chart y'amaanyi ga mixer okuva 23:08 okutuuka 23:15 nga 21 Novemba. Gabeera nga watts 200, ne galinnya okutuuka nga ku 320 nga yogati ekwafuwala, ne gakkakkana katono, oluvannyuma ne gabuukira ku ntikko ya watts 562, ne gagwa okutuuka ku zero ku 23:15:16 Beast 2 bw'ezikiza mixer"){.draw}
 :::
 ::: div.card
 ### Yazikiza ebbugumu yokka {#h-off}

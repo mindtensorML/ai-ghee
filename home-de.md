@@ -3,10 +3,10 @@ output: index-de.html
 layout: home
 extra_stylesheet: home.css
 title: So entsteht Ihr Ghee · KI-Ghee
-description: Kalte Sahne rein, ein Glas Ghee raus. Beast 2, eine Maschine in meiner Küche, buttert die Sahne und bräunt die Butter. Alles andere ist Handarbeit.
+description: Aus Sahne wird Joghurt, daraus ein Glas Ghee. Beast 2, eine Maschine in meiner Küche, buttert den Joghurt und bräunt die Butter. Alles andere ist Handarbeit.
 og_type: website
 og_title: So entsteht Ihr Ghee
-og_description: Kalte Sahne rein, ein Glas Ghee raus. Beast 2 buttert die Sahne und bräunt die Butter, den Rest erledigen meine Hände.
+og_description: Am Anfang steht Joghurt, angesetzt aus Sahne. Beast 2 buttert ihn und bräunt die Butter, den Rest erledigen meine Hände.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-de.jpg
 og_image_alt: Ein Topf fertiges Ghee, tief und klar bernsteinfarben, mit etwas Schaum an einem Rand
@@ -34,10 +34,10 @@ follow_text: Beast 3 folgen
 
 # So entsteht Ihr Ghee {#h-how}
 
-{.lede} Sahne rein, Ghee raus. Eine Maschine namens Beast 2 übernimmt die zwei langen Arbeitsgänge, und sie weiß, wann Schluss ist.
+{.lede} Am Anfang steht Joghurt. Ich setze ihn aus Sahne an, damit in jedem Topf mehr Fett steckt. Eine Maschine namens Beast 2 übernimmt die zwei langen Arbeitsgänge, und sie weiß, wann Schluss ist.
 :::
 ::: div.film role=group "aria-label=Das Kochen in vier Fotos"
-!loop[Buttern](images/howmade/churn-fly "Die rote Küchenmaschine auf voller Stufe, als die Sahne bricht. Unter dem Spritzschutz fliegen Sahnestreifen heraus und bespritzen den Maschinenkopf" images/howmade/churn.jpg)
+!loop[Buttern](images/howmade/churn-fly "Die rote Küchenmaschine auf voller Stufe, als der Joghurt bricht. Unter dem Spritzschutz fliegen weiße Joghurtspritzer heraus und bespritzen den Maschinenkopf" images/howmade/churn.jpg)
 !loop[Butter](images/howmade/churn-loop "In der Rührschüssel hängt gelbe Butter in Klumpen am Schneebesen, rundherum dünne Buttermilch" images/howmade/butter.jpg)
 !loop[Bräunen](images/howmade/browning-timelapse "Blick von oben in den Topf, während die Butter schmilzt, weiß aufschäumt, golden klar wird und bräunt, ein roter Rührer dreht sich darüber" images/howmade/brown-done.jpg)
 ![Glas](images/howmade/jar.jpg "Ein Bügelglas mit hellgelbem, festem Ghee auf einem Holzgeländer, auf dem Etikett ein QR-Code und das Wort घ्यू")
@@ -46,8 +46,8 @@ follow_text: Beast 3 folgen
 
 ::: section.steps-wrap "aria-label=Die fünf Schritte"
 ::: ol.steps
-- **Sahne** Kalt, direkt aus dem Kühlschrank.
-- **Buttern** Beast 2 stoppt die Küchenmaschine von selbst, sobald die Butter bricht.
+- **Joghurt** Aus Sahne angesetzt. Mehr Fett, mehr Butter.
+- **Buttern** Beast 2 stoppt die Küchenmaschine von selbst, sobald sich die Butter von der Buttermilch trennt.
 - **Butter** Von Hand gewaschen.
 - **Bräunen** Beast 2 beobachtet den Schaum und regelt die Hitze. Am Ende schaltet es die Platte ab.
 - **Glas** Von Hand abgefüllt.
@@ -71,7 +71,7 @@ Danke. Die Gläser aus August und September hat Beast 1 gebuttert, ein Akkuschra
 ::: div.card
 ### Es spürte, wie die Butter brach {#h-break}
 
-![Je dicker die Sahne wird, desto schwerer arbeitet die Küchenmaschine. Als die Butter brach, schnellte die Linie nach oben, und Beast 2 schaltete die Küchenmaschine am 21. November um 23:15:16 Uhr ab.](images/howmade/churn-watts.svg "Diagramm der Leistung der Küchenmaschine am 21. November von 23:08 bis 23:15 Uhr. Sie liegt bei etwa 200 Watt, steigt auf rund 320, während die Sahne steif wird, lässt wieder etwas nach, springt dann auf einen Höchstwert von 562 Watt und fällt um 23:15:16 Uhr auf null, als Beast 2 die Küchenmaschine abschaltet"){.draw}
+![Je dicker der Joghurt wird, desto schwerer arbeitet die Küchenmaschine. Als die Butter brach, schnellte die Linie nach oben, und Beast 2 schaltete die Küchenmaschine am 21. November um 23:15:16 Uhr ab.](images/howmade/churn-watts.svg "Diagramm der Leistung der Küchenmaschine am 21. November von 23:08 bis 23:15 Uhr. Sie liegt bei etwa 200 Watt, steigt auf rund 320, während der Joghurt eindickt, lässt wieder etwas nach, springt dann auf einen Höchstwert von 562 Watt und fällt um 23:15:16 Uhr auf null, als Beast 2 die Küchenmaschine abschaltet"){.draw}
 :::
 ::: div.card
 ### Es schaltete die Hitze von selbst ab {#h-off}

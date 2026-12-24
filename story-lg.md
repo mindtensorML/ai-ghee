@@ -37,7 +37,7 @@ follow_text: Goberera Beast 3
 
 ::: div.opening
 ::: div.intro
-Nnakula ndya omuzigo ogwava mu byalo, naye nga sigukolangako wadde omulundi gumu. Mu 2026 ne ntandika okubuuza AI engeri y'okugukola. Amata galekebwa bbanga ki okukwata? Entamu ewuuma etya ng'omuzigo gunaatera okuggya? Buli ky'okuddamu kyazaala ebibuuzo ebirala bisatu. Ku nkomerero ne mbuuza ekyo kye nnali njagala okumanya okuva ku lubereberye. Osobola okumfumbira ggwe?
+Nnakula ndya omuzigo ogwava mu byalo, naye nga sigukolangako wadde omulundi gumu. Mu 2026 ne ntandika okubuuza AI engeri y'okugukola. Kiriimu erekebwa bbanga ki okukwata? Entamu ewuuma etya ng'omuzigo gunaatera okuggya? Buli ky'okuddamu kyazaala ebibuuzo ebirala bisatu. Ku nkomerero ne mbuuza ekyo kye nnali njagala okumanya okuva ku lubereberye. Osobola okumfumbira ggwe?
 
 Bino bye byavaamu wakati wa Agusito ne Novemba. Ebyuma bisatu byazimbibwa.
 :::
@@ -82,10 +82,10 @@ Ebitundu bye bimu nga bizziddwa mu ssanduuko ennene eya pulasitiika. Yasooka kus
 ::: header.plate
 ![Ekyalo mu nsozi z'e Nepal. Ettaka eribisi bwe lityo lye liriisa ente.](images/village/terraces.jpg "Ennyumba z'amayinja ez'amabaati ku lusozi olubisi, ennimiro z'omuceere nga zikka wansi waazo mu madaala"){.wide}
 ::: div.plate-title
-## Gutandikira ku mata agakutte, si ku kiriimu {#h-old}
+## Gutandikira ku yogati, si ku kiriimu butereevu {#h-old}
 :::
 :::
-![Ekisundo kiyingira mu mata agakutte. Tewali kibaddewo, era okumala ng'ekitundu ky'essaawa tewajja kubaawo kinene.](images/bilona.jpg "Omutwe gw'ekisundo eky'omuti ogw'emikono ena nga gutudde mu ntamu y'amata agakutte ameeru"){.tall-photo}
+![Ekisundo kiyingira mu yogati. Tewali kibaddewo, era okumala akaseera tewajja kubaawo kinene.](images/bilona.jpg "Omutwe gw'ekisundo eky'omuti ogw'emikono ena nga gutudde mu ntamu ya yogati enjeru ekutte"){.tall-photo}
 ::: div.text
 Omuzigo gwe mmanyi gwava mu byalo by'e Nepal, mu ccupa ezaakozesebwako edda, nga gukolebwa abantu abaakola mu ngeri y'emu okumala ebbanga eddene ennyo ne kiba nti tewali n'omu eyo agiyita bukodyo. Teguwooma ng'ogw'omu mukebe ogugulwa mu dduuka.
 
@@ -94,35 +94,76 @@ Omuzigo gwe mmanyi gwava mu byalo by'e Nepal, mu ccupa ezaakozesebwako edda, nga
 ![Bhratang, mu Manang. Nze ndaba ng'omuzigo ogumu ku gusinga obulungi gulimu obuwoomi bw'ensozi zino.](images/village/river.jpg "Omugga ogwa bbululu omutangaavu nga gukulukuta wakati w'ensozi eziriko emiti gya payini, wansi w'ensozi enzirugavu ez'amayinja amakalu"){.wide}
 :::
 
-Omuzigo ogusinga ogw'amakolero gusookera ku kiriimu. Ogw'omu byalo gutandika olunaku lumu oba bbiri emabega, era kino okimanyi, kubanga abalunzi b'ente mu Uganda nabo basunda amata agakutte mu nsimbo. Amata gafumbibwa, ne gannyogoga, ne gateekebwamu ekijiiko ky'amata agakutte ag'omulundi oguyise, ne gakwata. Agange nnagaleka ebweru ennaku bbiri. Oluvannyuma entamu yonna ey'amata agakutte esundibwa n'omuti okutuusa omuzigo lwe gweyawula ku mata agasigaddewo, era okusunda okwo kwe mpita bilona, nga bwe bakuyita e Nepal ne mu India. Mu maka mangi omuzigo gukuŋŋaanyizibwa okumala ennaku eziwerako, olwo ne lwe gusaanuusibwa.[^1]
+Omuzigo ogusinga ogw'amakolero gusookera ku kiriimu. Engeri ey'edda etandikira ku yogati, gye bayita curd oba dahi mu bitundu bingi eby'Asia ey'Obukiikaddyo. Amata amalamba galekebwa ne gakwata, yogati n'esundibwa okutuusa omuzigo omubisi lwe gweyawula ku mata agasigaddewo. Ebyo byonna bwe biggwa, olwo lwokka ne wabaawo ekiteekebwa ku muliro. FAO ebalirira nti mu India, omuzigo ebitundu mwenda ku buli kkumi gusookera ku muzigo omubisi ogukolebwa mu ngeri eno. Omuzigo ogukolebwa butereevu okuva mu kiriimu tegugutwala n'akatono ng'enkola ey'ennono.[^1] Mu maka mangi omuzigo omubisi gukuŋŋaanyizibwa okumala ennaku eziwerako, olwo ne lwe gusaanuusibwa.[^2]
 
-Okulula okwo kye kitundu kye nsinga okufaako. Bw'okubuuka, ofuna omuzigo ogusengejjeddwa obusengejja okuva mu kiriimu. Guwooma, naye si gwe muzigo gwe nnakulira. Ekitongole kya India ekya National Dairy Development Board kigeraageranya byombi, ne kigamba nti omuzigo ogw'amata agakutte gusinga amaanyi mu buwoomi, gululamu katono, era gulina akawoowo akafaanana ak'ebinyeebwa ebisiike.[^1] Akawoowo ako ke kansinga okunsikiriza okugukola.
+Nze nkyusaamu ekintu kimu. Mu byalo bakwasa amata, nze nkwasa kiriimu. Yogati evaamu nkwafu ennyo, kale buli ntamu erimu amasavu mangi era evaamu omuzigo omubisi mungi okusinga yogati ekoleddwa mu mata.[^2] Egenda okusundibwa ng'ennyogovu okuva mu firiigi, era okusunda okwo kwe mpita bilona.
 
-### Ayurveda ky'egamba ku muzigo {#h-ayur}
+### Lwaki yogati yeetaagisa {#h-sour}
 
-Mu Ayurveda omuzigo guyitibwa ghrita. Charaka Samhita, kimu ku biwandiiko byayo eby'edda, kirambika amasavu ana (omuzigo, butto, amasavu g'ensolo n'obusomyo) era omuzigo kigussa mu kifo ekisooka, olw'okuba gukwata ku buli kye bagufumbiramu ate ne gusigaza obubwe.[^2] Abasawo baayo baakozesa ekyo nga bafumbira emiddo mpola mu muzigo, era n'amakolero g'eddagala erya Ayurveda mu India gakyakola omuzigo ogutabuddwamu emiddo mu ngeri y'emu.[^3]
+Okulula okwo kye kitundu kye nsinga okufaako. Bw'okubuuka, ofuna omuzigo ogusengejjeddwa obusengejja. Guwooma, naye si gwe muzigo gwe nnakulira. Ekitongole kya India ekya National Dairy Development Board kigeraageranya byombi. Kigamba nti omuzigo ogwa yogati guba n'obuwoomi obw'amaanyi n'akawoowo k'ebinyeebwa ebisiike, era gululamu katono. Ogwa kiriimu gwo obuwoomi bwagwo bukkakkamu.[^2]
 
-Ebiwandiiko bino bisinga kwagala muzigo gw'ente. Era omuzigo ogumaze emyaka egiwerako nga guterekeddwa bagutwala ng'ekirungo ekyetongodde, ekirina n'erinnya lyakyo, purana ghrita.[^4]
+Bannassaayansi b'amata basobola okunnyonnyola ensonga. Obuwuka obululuza yogati bukola obuwoomi n'akawoowo byabwo, nga mu byo mulimu diacetyl, ekirungo ekiwooma ng'omuzigo omubisi, era ekitundu ku byo kisigala ne mu ntamu. Omuzigo ogw'amakolero ogukolebwa mu kiriimu ekitalulisiddwa tegulina bwe butyo.[^3] Mu 1985 laabu emu yaleka kiriimu okululira essaawa 18 ku 86 °F nga tennagikolamu muzigo, era abaagulega ne bagwenkanya n'omuzigo ogw'omu byalo. Naye kiriimu bwe yalekebwanga n'ekulula ekisukkiridde, omuzigo ne guwooma bubi okusingawo.[^4]
+
+### Ebigambo eby'okusunda {#h-words}
+
+Mu Lunepali buli kitundu ku mulimu guno kirina ekigambo kyakyo, era ebimu bivudde butereevu mu Sanskrit.[^5]
+
+::: dl.words
+दही dahi | Yogati, amata agakutte. Kiva mu kigambo kya Sanskrit dadhi.
+ठेकी theki | Entamu ey'omuti eyeetooloovu, yogati mw'esundibwa.
+मदानी madani | Omuti ogusunda.
+नेति neti | Omuguwa ogwezingiriddwa ku muti ogusunda, ogusikibwa eno n'eri.
+नौनी nauni | Omuzigo omubisi ogwakasundibwa. Kiva mu Sanskrit navanita.
+मोही mohi | Amata agasigaddewo, ebisigala ng'omuzigo omubisi guggiddwamu.
+घिउ ghiu | Omuzigo ogufumbiddwa. Eccupa zange zikiwandiika घ्यू. Kiva mu Sanskrit ghrita.
+:::
+
+### Ebiwandiiko eby'edda kye byogera {#h-ayur}
+
+Mu Ayurveda omuzigo guyitibwa ghrita. Charaka Samhita, kimu ku biwandiiko byayo eby'edda, kirambika amasavu ana (omuzigo, butto, amasavu g'ensolo n'obusomyo) era omuzigo kigussa mu kifo ekisooka, olw'okuba gukwata ku buli kye bagufumbiramu ate ne gusigaza obubwe.[^6] Essuula yaakyo ku mmere n'ebyokunywa etambulira mu kkubo lye limu ng'okusunda, era mu nsengeka y'emu. Yogati y'esooka, olwo amata agasigaddewo, olwo omuzigo omubisi, olwo omuzigo ogufumbiddwa, gwe kigamba nti gwe gusinga amasavu mu byonna abantu bye balya.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Oluyimba lumu mu Rig Veda lugamba nti bakatonda baagusanga nga gukwekeddwa emirundi esatu mu nte. Omunnyonnyozi omu ow'edda yagamba nti ebisatu ebyo ge mata, yogati n'omuzigo omubisi.[^8]
+:::
+
+Ebiwandiiko by'emikolo byalina amateeka agagukwatako. Omuzigo omubisi ogusaanuuse gwali gwa bakatonda, omuzigo ogufumbiddwa gwa bantu, ate omuzigo omubisi ogwakasundibwa gwa baana. Era omuzigo ogufumbiddwa gwalina okuva ku nte.[^9]
+
+### Okusunda okukulu {#h-myth}
 
 ![Ente eyambaziddwa omuge gw'ebimuli mu kiggwa.](images/village/shrine.jpg "Ekifaananyi ky'ente ekisiigiddwa langi, ekitambaala ekimyufu nga kiri ku mugongo gwayo n'omuge gw'ebimuli mu bulago, mu kiggwa ekitono ekiwanikiddwamu ebimasamasa"){.shrine}
 
-Gulina n'ekifo mu kusinza. Mu mikolo gya Veda gwayiibwanga mu muliro omutukuvu, era mu biwandiiko eby'edda Agni, katonda w'omuliro, ayitibwa “alina obwenyi bw'omuzigo”.[^5] Ensonga emu eyagufuula ogw'omuwendo ennyo yali ya mugaso gwa buli lunaku. Okufumba kuggyamu kumpi amazzi gonna, kale mu bbugumu, awatali firiigi, omuzigo ogufumbiddwa gwaterekebwanga ebbanga ddene okusinga omuzigo omubisi.[^6]
+Okusunda kwa dda nnyo, ne kiba nti kuli ne mu lugero lw'okutondebwa kw'ensi. Mu Samudra Manthan, bakatonda n'aba asura basunda ennyanja ey'amata. Basika omusota Vasuki eno n'eri, ng'omufumbi bw'asika omuguwa ku madani.[^10] Ne Krishna alina erinnya erikwatagana n'okusunda. Ayitibwa Navanitachora, mu Luhindi Makhan Chor, omubbi w'omuzigo omubisi, kubanga yabbanga mu bisundo bya maama we n'eby'abaliraanwa.[^11]
+
+Mu mikolo gya Veda omuzigo gwayiibwanga mu muliro omutukuvu, era mu biwandiiko eby'edda Agni, katonda w'omuliro, ayitibwa “alina obwenyi bw'omuzigo”.[^9] E Nepal, Abanewa ab'omu kiwonvu kya Kathmandu embaga ya Maghe Sankranti eya Janwali bagiyita Ghyo Chaku Sannu. Ghyo kitegeeza omuzigo ate chaku gwe mubisi gw'ebikajjo omukwafu. Chaku ng'eteereddwako omuzigo eweebwayo eri bakatonda n'abajjajja.[^12] Ensonga emu eyagufuula ogw'omuwendo ennyo yali ya mugaso gwa buli lunaku. Okufumba kuggyamu kumpi amazzi gonna, kale mu bbugumu, awatali firiigi, omuzigo ogufumbiddwa gwaterekebwanga ebbanga ddene okusinga omuzigo omubisi.[^1]
+
+### Bilona leero {#h-now}
+
+Bilona kati efuuse kabonero ka katale. Mu 2026 omuzigo ogwatundibwanga ku linnya eryo gwagula rupiya 2,000 okutuuka ku 2,500 buli kilo mu India. Mu mwaka ogwo gwe gumu, enkola emu ey'okufumba yakozesa ekigambo kino ku kiriimu etannalula eyasundibwa awatali yogati n'akatono.[^13] Nze bwe njogera ku bilona, ntegeeza ensengeka ey'edda. Kwasa, sunda, olwo ofumbe mpola.
 
 ### Lwaki kiteekwa kukolebwa mpola {#h-slow}
 
-Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufuuka bbulawuni. Ekyo kibaawo ku bbugumu nga 110 okutuuka ku 120 °C, oba 230 okutuuka ku 248 °F, era awo obuwoomi bw'omuzigo we buva.[^6] Ebbugumu bwe libeera lingi nnyo ku ntandikwa, ejjovu lirinnya ne liyiika ku mugo, ekintu ekyabulako katono okubaawo nga 22 Novemba. Okufuuka bbulawuni kuno era kye kintu Beast 2 kye yalagirwa okubala, nga bw'onoosoma wansi ku lupapula luno.
+Amazzi bwe gamala okukalira, ebisigalira by'amata bikka wansi ne bitandika okufuuka bbulawuni. Ekyo kibaawo ku bbugumu nga 230 okutuuka ku 248 °F, era awo obuwoomi bw'omuzigo we buva.[^1] Ebbugumu bwe libeera lingi nnyo ku ntandikwa, ejjovu lirinnya ne liyiika ku mugo, ekintu ekyabulako katono okubaawo nga 22 Novemba. Okufuuka bbulawuni kuno era kye kintu Beast 2 kye yalagirwa okubala, nga bw'onoosoma wansi ku lupapula luno.
 :::
 ::: div.mirror "aria-label=Okufuuka bbulawuni, mu ngeri ey'edda ne mu ngeri ya Beast 2"
 ![Okufuuka bbulawuni mu ngeri ey'edda, mu kadhai ennene ey'ekyuma ku muliro gw'enku.](images/village/kadhai.jpg "Omukazi atabula n'ekijiiko ekiwanvu mu kikalango ekigazi eky'ekyuma ekirimu ekyeru ekisaanuuse, ekikalango nga kiri ku kyoto ky'ebbumba ng'omuliro gw'enku gwaka wansi waakyo, mu luggya olw'omusana")
 !loop[Omutendera gwe gumu nga 22 Novemba, Beast 2 ng'efuga ebbugumu. Okufumba kwayo kwonna mu ssekonda kkumi n'emu.](images/howmade/browning-timelapse "Nga otunuulira wansi mu ntamu ya Beast 2 nga 22 Novemba, omuzigo omubisi nga gusaanuuka, ne guyimusa ejjovu eryeru, ne gutangaala ne gufuuka ogwa zzaabu, oluvannyuma ne gufuuka bbulawuni, ekitabuzi ekimyufu nga kyetooloola mu gwo" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Ensibuko
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Enkola ey'omu byalo n'okugeraageranya obuwoomi.
-- [2] Charaka Samhita, Sutrasthana 13.13, ku [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar ne Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria ne Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, ne Charaka Samhita, Chikitsasthana 10.25, ku [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Kijuliziddwa ku ebyo ebiwandiiko bye bisinga okwagala ne ku mannya gokka.
-- [5] Macdonell ne Keith, Vedic Index, nga kijuliziddwa ku [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), ne nkuluze ya Sanskrit eya Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Okuterekebwa kw'omuzigo n'ebbugumu ly'okufuuka bbulawuni.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Makkhan n'omuzigo ogukolebwa mu gwo bwe guli omungi, okuterekebwa kw'omuzigo n'ebbugumu ly'okufuuka bbulawuni.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Enkola ey'omu byalo, amasavu n'omuzigo ogufunibwa, n'okugeraageranya obuwoomi.
+- [3] Saikia n'abalala, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav ne Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, ne [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, ku [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, ennyiriri 225 okutuuka ku 232, ku [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, nga yavvuunulwa H. H. Wilson, 1866, ku [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell ne Keith, Vedic Index, ne Grihya Sutras, nga bijuliziddwa ku [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), ne nkuluze ya Sanskrit eya Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, mu kyasa eky'ekkumi n'omukaaga.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 Janwali 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 Julaayi 2026. Mu Luhindi.
 :::
 :::
 

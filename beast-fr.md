@@ -107,7 +107,7 @@ Brassage | Un agitateur à clipser acheté dans un magasin d'articles de cuisine
 
 Le chien de garde a été installé avant tout le reste. Avec le bouton de la plaque elle-même réglé à fond, un programme planté pouvait laisser la chaleur allumée. Le programme de chauffe tient donc à jour un fichier de battement de cœur. Un second programme, sur le même Pi, force le relais à couper et arrête le programme de chauffe si ce battement n'a pas été rafraîchi depuis 10 secondes. Aux essais, il a coupé le relais en moins de onze secondes à chaque fois. Si le Pi lui-même redémarre, une ligne de ses réglages de démarrage maintient la broche du relais à l'état bas dès le premier instant. La plaque reste alors éteinte jusqu'à ce que quelque chose la demande.
 
-L'arrêt du barattage se fait aux watts. Il attend que la puissance monte puis se stabilise, et il arrête le robot. Comparé après coup à quatre fournées que j'avais arrêtées à l'oreille, il est tombé entre 2 et 11 secondes de mon propre arrêt, à 4,8 secondes en moyenne.
+L'arrêt du barattage se fait aux watts. Le robot force davantage à mesure que le yaourt épaissit, alors l'arrêt attend que la puissance monte puis se stabilise, et il coupe le robot. Comparé après coup à quatre fournées que j'avais arrêtées à l'oreille, il est tombé entre 2 et 11 secondes de mon propre arrêt, à 4,8 secondes en moyenne.
 
 L'arrêt du ghee tient un compte continu du brunissement, calculé à partir du temps et de la température ensemble, et coupe la plaque à 7,5. Le compte est en minutes à 248 °F (120 °C), donc une minute plus froide compte pour moins. Et 7,5, c'est là où mes meilleures fournées s'étaient terminées. Le 22 novembre, avec le montage installé dans le bac de Beast 2, il l'a fait tout seul à 11 h 48 min 28 s.
 

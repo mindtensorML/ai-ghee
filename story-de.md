@@ -37,7 +37,7 @@ follow_text: Beast 3 folgen
 
 ::: div.opening
 ::: div.intro
-Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte nie selbst eine Charge gemacht. 2026 fing ich an, eine KI zu fragen, wie das geht. Wie lange lässt man die Milch stehen, und wie klingt der Topf kurz vor dem Ende? Jede Antwort führte zu drei neuen Fragen. Irgendwann stellte ich die, um die es mir die ganze Zeit gegangen war. Könnte sie das Kochen für mich übernehmen?
+Ich bin mit Ghee aus dem Dorf aufgewachsen und hatte nie selbst eine Charge gemacht. 2026 fing ich an, eine KI zu fragen, wie das geht. Wie lange lässt man die Sahne stehen, und wie klingt der Topf kurz vor dem Ende? Jede Antwort führte zu drei neuen Fragen. Irgendwann stellte ich die, um die es mir die ganze Zeit gegangen war. Könnte sie das Kochen für mich übernehmen?
 
 Hier steht, was zwischen August und November daraus wurde. Drei Maschinen wurden gebaut.
 :::
@@ -85,7 +85,7 @@ Dieselben Teile, umgezogen in eine große Kunststoffbox. Erst butterte es, dann 
 ## Es fängt mit Joghurt an, nicht direkt mit Sahne {#h-old}
 :::
 :::
-![Der Quirl geht in den Joghurt. Noch ist nichts passiert, und eine halbe Stunde lang wird auch nicht viel passieren.](images/bilona.jpg "Ein vierarmiger hölzerner Quirlkopf in einem Topf mit weißem, festem Joghurt"){.tall-photo}
+![Der Quirl geht in den Joghurt. Noch ist nichts passiert, und eine Weile wird auch nicht viel passieren.](images/bilona.jpg "Ein vierarmiger hölzerner Quirlkopf in einem Topf mit weißem, festem Joghurt"){.tall-photo}
 ::: div.text
 Das Ghee, das ich kenne, kam aus Dörfern, in wiederverwendeten Gläsern. Gemacht haben es Leute, die es schon so lange auf dieselbe Weise tun, dass dort niemand von einer Technik spricht. Es schmeckt nicht wie die Dose aus dem Laden.
 
@@ -94,35 +94,76 @@ Das Ghee, das ich kenne, kam aus Dörfern, in wiederverwendeten Gläsern. Gemach
 ![Bhratang in Manang. Mir scheint, manches vom besten Ghee trägt den Geschmack dieser Berge in sich.](images/village/river.jpg "Ein hellblauer Fluss zwischen Hängen voller Kiefern, darüber kahle graue Berge"){.wide}
 :::
 
-Das meiste Ghee aus der Fabrik fängt mit Sahne an. Im Dorf beginnt es einen oder zwei Tage früher. Die Milch wird aufgekocht, abgekühlt und mit einem Löffel Joghurt von der letzten Charge angesetzt. In Indien heißt dieser Joghurt Dahi. Meinen habe ich zwei Tage draußen stehen lassen. Dann wird der ganze Topf mit einem hölzernen Quirl geschlagen, bis sich die Butter von der Buttermilch löst. Dieses Buttern meine ich, wenn ich Bilona sage. In vielen Haushalten sammelt man die Butter über mehrere Tage und schmilzt sie erst dann ein.[^1]
+Das meiste Ghee aus der Fabrik fängt mit Sahne an. Die alte Art fängt mit Joghurt an, den man in weiten Teilen Südasiens Curd oder Dahi nennt. Vollmilch wird angesetzt, der Joghurt wird geschlagen, bis sich die Butter von der Buttermilch löst, und erst dann kommt überhaupt etwas aufs Feuer. Nach Schätzung der FAO beginnt etwa neun Zehntel des indischen Ghee als Butter, die so gemacht wurde. Ghee direkt aus Sahne zählt sie gar nicht zu den traditionellen Verfahren.[^1] In vielen Haushalten sammelt man die Butter über mehrere Tage und schmilzt sie erst dann ein.[^2]
 
-Das Säuern ist mir der wichtigste Schritt. Lässt man ihn weg, bekommt man Butterschmalz. Das ist wunderbar, aber es ist nicht das Ghee, mit dem ich aufgewachsen bin. Das National Dairy Development Board in Indien stellt beides nebeneinander. Ghee aus Joghurt nennt es kräftiger und etwas säuerlich, mit einem nussigen Duft.[^1] Wegen dieses Dufts mache ich mir überhaupt die Mühe.
+Eines mache ich anders. Im Dorf setzt man Milch an, ich setze Sahne an. Der Joghurt wird dick und reichhaltig. So steckt in jedem Topf mehr Fett, und er gibt mehr Butter, als Joghurt aus Milch es täte.[^2] Er kommt kalt aus dem Kühlschrank ins Butterfass. Dieses Buttern meine ich, wenn ich Bilona sage.
 
-### Was der Ayurveda darüber sagt {#h-ayur}
+### Warum es auf den Joghurt ankommt {#h-sour}
 
-Im Ayurveda heißt Ghee Ghrita. Die Charaka Samhita, einer seiner klassischen Texte, zählt vier Fette auf, nämlich Ghee, Öl, tierisches Fett und Mark. Ghee steht an erster Stelle, weil es annimmt, was man darin kocht, und dabei seinen eigenen Charakter behält.[^2] Die Ärzte der Tradition nutzten das und kochten Kräuter langsam in Ghee ein. Ayurvedische Apotheken in Indien stellen Arzneighee bis heute auf diese Weise her.[^3]
+Das Säuern ist mir der wichtigste Schritt. Lässt man ihn weg, bekommt man Butterschmalz. Das ist wunderbar, aber es ist nicht das Ghee, mit dem ich aufgewachsen bin. Das National Dairy Development Board in Indien stellt beides nebeneinander. Ghee aus Joghurt sei kräftig und nussig, mit einer leicht säuerlichen Note. Ghee aus Sahne sei mild.[^2]
 
-Die Texte bevorzugen Ghee von der Kuh. Ghee, das jahrelang gelagert wurde, behandeln sie als eigene Zutat mit eigenem Namen, Purana Ghrita.[^4]
+Milchwissenschaftler können erklären, woran das liegt. Die Kulturen, die den Joghurt säuern, bilden eigene Aromastoffe. Einer davon ist Diacetyl, der Stoff, der nach Butter schmeckt, und etwas davon übersteht den Topf. Dem Fabrikghee aus ungesäuerter Sahne fehlt er.[^3] Schon 1985 ließ ein Labor Sahne 18 Stunden bei 86 °F reifen und machte daraus Ghee. Die Verkoster stellten es neben Ghee aus dem Dorf. Ließ man die Sahne zu lange säuern, wurde es schlechter.[^4]
+
+### Wörter rund ums Butterfass {#h-words}
+
+Im Nepali hat jeder Teil davon sein eigenes Wort, und einige stammen direkt aus dem Sanskrit.[^5]
+
+::: dl.words
+दही dahi | Joghurt, fest gewordene Dickmilch. Vom Sanskrit dadhi.
+ठेकी theki | Das runde Holzgefäß, in dem der Joghurt gebuttert wird.
+मदानी madani | Der Butterstab.
+नेति neti | Die Schnur, die um den Stab gewickelt und hin und her gezogen wird.
+नौनी nauni | Frische Butter. Vom Sanskrit navanita.
+मोही mohi | Buttermilch, also das, was übrig bleibt, wenn die Butter herausgehoben ist.
+घिउ ghiu | Ghee. Auf meinen Gläsern steht घ्यू. Vom Sanskrit ghrita.
+:::
+
+### Was die alten Texte sagen {#h-ayur}
+
+Im Ayurveda heißt Ghee Ghrita. Die Charaka Samhita, einer seiner klassischen Texte, zählt vier Fette auf, nämlich Ghee, Öl, tierisches Fett und Mark. Ghee steht an erster Stelle, weil es annimmt, was man darin kocht, und dabei seinen eigenen Charakter behält.[^6] Ihr Kapitel über Speisen und Getränke geht denselben Weg wie das Butterfass, und zwar in derselben Reihenfolge. Zuerst kommt Joghurt, dann Buttermilch, dann Butter, dann Ghee. Das nennt sie das fetteste von allem, was Menschen essen.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Ein Hymnus im Rigveda erzählt, die Götter hätten es dreifach verborgen in der Kuh gefunden. Ein alter Kommentator las die drei als Milch, Joghurt und Butter.[^8]
+:::
+
+Die Ritualtexte hatten Regeln dafür. Geschmolzene Butter war für die Götter, Ghee für die Menschen und frische Butter für die Kinder. Und das Ghee sollte von einer Kuh stammen.[^9]
+
+### Das große Quirlen {#h-myth}
 
 ![Eine bekränzte Kuh in einem Schrein.](images/village/shrine.jpg "Die bemalte Statue einer Kuh mit einem roten Tuch über dem Rücken und einer Blumengirlande um den Hals, in einem kleinen, mit Lametta behängten Schrein"){.shrine}
 
-Auch im Gottesdienst hat es seinen Platz. In den vedischen Riten wurde es ins heilige Feuer gegossen, und die alten Texte nennen den Feuergott Agni „butterantlitzig“.[^5] Dass es so viel galt, hatte auch einen praktischen Grund. Beim Kochen verdampft fast das ganze Wasser. In der Hitze und ohne Kühlschrank hielt sich Ghee deshalb weit länger als Butter.[^6]
+Das Buttern ist so alt, dass es in einer Schöpfungsgeschichte vorkommt. Im Samudra Manthan quirlen die Götter und die Asuras den Milchozean. Sie ziehen die Schlange Vasuki hin und her, so wie eine Köchin die Schnur an einer Madani zieht.[^10] Auch Krishna hat einen Namen, der davon kommt. Er ist Navanitachora, auf Hindi Makhan Chor, der Butterdieb, weil er die Butterfässer seiner Mutter und der Nachbarn plünderte.[^11]
+
+In den vedischen Riten wurde Ghee ins heilige Feuer gegossen, und die alten Texte nennen den Feuergott Agni „butterantlitzig“.[^9] In Nepal nennen die Newa im Kathmandutal das Januarfest Maghe Sankranti Ghyo Chaku Sannu. Ghyo heißt Ghee und Chaku ist Melasse. Chaku mit Ghee obendrauf wird den Göttern und den Ahnen dargebracht.[^12] Dass Ghee so viel galt, hatte auch einen praktischen Grund. Beim Kochen verdampft fast das ganze Wasser. In der Hitze und ohne Kühlschrank hielt sich Ghee deshalb weit länger als Butter.[^1]
+
+### Bilona heute {#h-now}
+
+Bilona ist zum Etikett geworden. 2026 kostete Ghee unter diesem Namen in Indien 2.000 bis 2.500 Rupien das Kilo. Ein Rezept aus demselben Jahr verwendete das Wort sogar für süße Sahne, die ganz ohne Joghurt gebuttert wurde.[^13] Wenn ich Bilona sage, meine ich die alte Reihenfolge. Ansetzen, buttern, dann langsam einkochen.
 
 ### Warum es langsam gehen muss {#h-slow}
 
-Ist das Wasser verkocht, sinkt das Milcheiweiß ab und beginnt zu bräunen. Das passiert bei etwa 110 bis 120 °C, also 230 bis 248 °F, und daher kommt der Geschmack von Ghee.[^6] Zu viel Hitze am Anfang, und der Schaum steigt über den Rand. Am 22. November wäre genau das fast passiert. Das Bräunen ist auch das, was Beast 2 zählen sollte, weiter unten auf dieser Seite.
+Ist das Wasser verkocht, sinkt das Milcheiweiß ab und beginnt zu bräunen. Das passiert bei etwa 230 bis 248 °F, und daher kommt der Geschmack von Ghee.[^1] Zu viel Hitze am Anfang, und der Schaum steigt über den Rand. Am 22. November wäre genau das fast passiert. Das Bräunen ist auch das, was Beast 2 zählen sollte, weiter unten auf dieser Seite.
 :::
 ::: div.mirror "aria-label=Bräunen, auf die alte Art und auf die Art von Beast 2"
 ![Bräunen auf die alte Art, in einer großen eisernen Kadhai über einem Holzfeuer.](images/village/kadhai.jpg "Eine Frau rührt mit einer langen Kelle in einer weiten Eisenpfanne voll weißer Flüssigkeit, die Pfanne steht auf einem Lehmofen, darunter brennt ein Holzfeuer, ringsum ein sonniger Hof")
 !loop[Derselbe Schritt am 22. November, mit Beast 2 an der Hitze. Das ganze Kochen in elf Sekunden.](images/howmade/browning-timelapse "Blick von oben in den Topf von Beast 2 am 22. November, während die Butter schmilzt, weiß aufschäumt, golden klar wird und bräunt, ein roter Rührer dreht sich darüber" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Quellen
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Die Methode aus dem Dorf und der Vergleich der Aromen.
-- [2] Charaka Samhita, Sutrasthana 13.13, auf [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar und Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria und Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, sowie Charaka Samhita, Chikitsasthana 10.25, auf [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Nur zitiert dafür, was die Texte bevorzugen und wie sie es nennen.
-- [5] Macdonell und Keith, Vedic Index, zitiert auf [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), sowie das Sanskrit-Wörterbuch von Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Haltbarkeit und die Temperatur, bei der das Bräunen einsetzt.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Makkhan und der Anteil des Ghee, der daraus entsteht, Haltbarkeit und die Temperatur, bei der das Bräunen einsetzt.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Die Methode aus dem Dorf, Fett und Ausbeute und der Vergleich der Aromen.
+- [3] Saikia und andere, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav und Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, sowie [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, auf [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, Verse 225 bis 232, auf [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rigveda 4.58.4, übersetzt von H. H. Wilson, 1866, auf [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell und Keith, Vedic Index, und die Grihya Sutras, zitiert auf [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), sowie das Sanskrit-Wörterbuch von Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, 16. Jahrhundert.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14. Januar 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30. Juli 2026. Auf Hindi.
 :::
 :::
 

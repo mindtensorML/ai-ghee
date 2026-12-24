@@ -37,7 +37,7 @@ follow_text: Beast 3 팔로우
 
 ::: div.opening
 ::: div.intro
-나는 시골에서 만든 기(ghee)를 먹고 자랐지만 한 번도 직접 만들어 본 적이 없었다. 2026년에 AI에게 만드는 법을 묻기 시작했다. 우유는 얼마나 두어야 굳는지, 다 되어 갈 무렵 냄비는 어떤 소리를 내는지. 답을 하나 들을 때마다 질문이 세 개씩 늘었다. 그러다 처음부터 묻고 싶었던 걸 물었다. 요리를 나 대신 해 줄 수 있느냐고.
+나는 시골에서 만든 기(ghee)를 먹고 자랐지만 한 번도 직접 만들어 본 적이 없었다. 2026년에 AI에게 만드는 법을 묻기 시작했다. 크림은 얼마나 두어야 굳는지, 다 되어 갈 무렵 냄비는 어떤 소리를 내는지. 답을 하나 들을 때마다 질문이 세 개씩 늘었다. 그러다 처음부터 묻고 싶었던 걸 물었다. 요리를 나 대신 해 줄 수 있느냐고.
 
 이 글은 그 질문에서 8월부터 11월 사이에 나온 것들의 기록이다. 기계 세 대를 실제로 만들었다.
 :::
@@ -85,7 +85,7 @@ follow_text: Beast 3 팔로우
 ## 생크림이 아니라 요구르트에서 시작한다 {#h-old}
 :::
 :::
-![교반기가 요구르트 속으로 들어간다. 아직 아무 일도 없고, 삼십 분쯤은 별일이 없을 것이다.](images/bilona.jpg "흰 요구르트가 담긴 냄비 속에 들어가 있는 날개 네 개짜리 나무 교반기 머리"){.tall-photo}
+![교반기가 요구르트 속으로 들어간다. 아직 아무 일도 없고, 한동안은 별일이 없을 것이다.](images/bilona.jpg "흰 요구르트가 담긴 냄비 속에 들어가 있는 날개 네 개짜리 나무 교반기 머리"){.tall-photo}
 ::: div.text
 내가 아는 기는 시골에서 왔다. 다 쓴 병에 담겨서, 아주 오랫동안 같은 방식으로 만들어 온 사람들의 손에서 왔다. 너무 오래 그래 왔기 때문에 그곳에서는 아무도 그걸 기술이라고 부르지 않는다. 가게에서 파는 깡통에 든 기와는 맛이 다르다.
 
@@ -94,35 +94,76 @@ follow_text: Beast 3 팔로우
 ![마낭의 브라탕. 내게는 가장 좋은 기 가운데 몇몇이 이 산의 맛을 품고 있는 것만 같다.](images/village/river.jpg "헐벗은 회색 산 아래, 소나무로 덮인 비탈 사이를 흐르는 연푸른 강"){.wide}
 :::
 
-공장에서 나오는 기는 대부분 크림에서 시작한다. 시골 방식은 하루나 이틀 먼저 시작한다. 우유를 끓여 식힌 다음, 지난번에 만든 요구르트를 한 숟가락 넣어 굳힌다. 나는 이틀 동안 밖에 두었다. 그다음 냄비 가득한 요구르트를 나무 교반기로 교반해서 버터가 버터밀크에서 떨어져 나오게 한다. 내가 빌로나라고 부르는 것이 바로 이 교반이다. 많은 집에서는 버터를 며칠 동안 모아 두었다가 그때 한꺼번에 녹인다.[^1]
+공장에서 나오는 기는 대부분 크림에서 시작한다. 옛 방식은 요구르트에서 시작한다. 남아시아의 많은 곳에서 커드, 또는 다히라고 부르는 바로 그것이다. 전유를 굳혀 요구르트를 만들고, 버터가 버터밀크에서 떨어져 나올 때까지 교반한다. 불 근처에 가는 건 그다음이다. FAO는 인도에서 나오는 기의 약 10분의 9가 이렇게 만든 버터에서 시작한다고 본다. 크림으로 바로 만드는 기는 아예 전통 방식으로 치지도 않는다.[^1] 많은 집에서는 버터를 며칠 동안 모아 두었다가 그때 한꺼번에 녹인다.[^2]
 
-내게 가장 중요한 건 그 시어지는 단계다. 건너뛰면 정제 버터가 된다. 그것도 맛있지만 내가 먹고 자란 기는 아니다. 인도 국립낙농개발위원회는 두 가지를 나란히 놓고, 요구르트로 만든 기가 맛이 더 진하고 살짝 시큼하며 고소한 냄새가 난다고 설명한다.[^1] 내가 이 수고를 하는 이유의 대부분이 그 냄새다.
+내가 바꾼 건 하나다. 시골에서는 우유를 굳히고, 나는 크림을 굳힌다. 그렇게 만든 요구르트는 걸쭉하고 진하다. 그래서 냄비마다 지방이 더 많이 들어 있고, 우유 요구르트보다 버터가 더 많이 나온다.[^2] 이 요구르트를 냉장고에서 꺼내 차가운 그대로 교반기에 넣는다. 내가 빌로나라고 부르는 것이 바로 이 교반이다.
 
-### 아유르베다가 말하는 기 {#h-ayur}
+### 왜 요구르트인가 {#h-sour}
 
-아유르베다에서는 기를 그리타라고 부른다. 고전 문헌 가운데 하나인 차라카 상히타는 기, 식물성 기름, 동물 지방, 골수의 네 가지 기름을 꼽으면서 기를 맨 앞에 둔다. 함께 끓인 것의 성질은 받아들이면서도 자기 성질은 잃지 않는다는 이유에서다.[^2] 옛 의사들은 이 성질을 이용해 약초를 기에 넣고 오래 달였다. 인도의 아유르베다 약국들은 지금도 같은 방식으로 약용 기를 만든다.[^3]
+내게 가장 중요한 건 그 시어지는 단계다. 건너뛰면 정제 버터가 된다. 그것도 맛있지만 내가 먹고 자란 기는 아니다. 인도 국립낙농개발위원회는 두 가지를 나란히 놓고 비교한다. 요구르트로 만든 기는 맛이 진하고 고소하며 살짝 시큼한 기운이 있다고 한다. 크림으로 만든 기는 순하다.[^2]
 
-문헌은 소에서 얻은 기를 더 높이 친다. 여러 해 묵힌 기는 아예 따로 다루어서 푸라나 그리타라는 이름까지 붙였다.[^4]
+낙농 과학자들은 그 이유를 설명할 수 있다. 요구르트를 시게 만드는 균은 저마다 풍미 성분을 만들어 낸다. 버터 맛을 내는 디아세틸도 그중 하나인데, 그 일부는 냄비에서 끓인 뒤에도 남는다. 숙성하지 않은 크림으로 만든 공장 기에는 그게 없다.[^3] 1985년에 한 연구실이 크림을 86 °F(약 30 °C)에서 18시간 숙성한 뒤 기를 만들어 보았다. 맛을 본 사람들은 그 결과물을 시골 기와 나란히 놓았다. 너무 오래 시게 두었더니 오히려 맛이 떨어졌다.[^4]
+
+### 교반에 얽힌 말들 {#h-words}
+
+네팔어에서는 이 과정의 하나하나에 저마다 이름이 있고, 그중 몇은 산스크리트어에서 곧장 내려온 말이다.[^5]
+
+::: dl.words
+दही dahi | 요구르트, 굳힌 커드. 산스크리트어 dadhi에서 왔다.
+ठेकी theki | 요구르트를 넣고 교반하는 둥근 나무 단지.
+मदानी madani | 교반 막대.
+नेति neti | 막대에 감아 앞뒤로 당기는 끈.
+नौनी nauni | 갓 만든 버터. 산스크리트어 navanita에서 왔다.
+मोही mohi | 버터밀크. 버터를 건져 내고 남은 것.
+घिउ ghiu | 기. 내 병에는 घ्यू라고 적혀 있다. 산스크리트어 ghrita에서 왔다.
+:::
+
+### 옛 문헌이 말하는 것 {#h-ayur}
+
+아유르베다에서는 기를 그리타라고 부른다. 고전 문헌 가운데 하나인 차라카 상히타는 기, 식물성 기름, 동물 지방, 골수의 네 가지 기름을 꼽으면서 기를 맨 앞에 둔다. 함께 끓인 것의 성질은 받아들이면서도 자기 성질은 잃지 않는다는 이유에서다.[^6] 이 책에서 먹고 마시는 것을 다루는 장은 교반과 같은 길을 같은 순서로 걷는다. 커드가 먼저 나오고, 다음이 버터밀크, 그다음이 버터, 마지막이 기다. 그리고 기를 사람이 먹는 모든 것 가운데 가장 기름진 것이라고 부른다.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} 그리타. 리그베다의 한 찬가는 신들이 그것을 소 안에서 세 겹으로 숨겨진 채 찾아냈다고 노래한다. 옛 주석가는 그 셋을 우유, 커드, 버터로 읽었다.[^8]
+:::
+
+제의 문헌에는 이를 다루는 규칙이 있었다. 녹인 버터는 신들의 몫, 기는 사람의 몫, 갓 만든 버터는 아이들의 몫이었다. 그리고 기는 소에서 나온 것이어야 했다.[^9]
+
+### 거대한 교반 {#h-myth}
 
 ![화환을 두른 소, 작은 사당에서.](images/village/shrine.jpg "등에 붉은 천을 덮고 목에 꽃 화환을 건 채색된 소 조각상. 반짝이 장식이 걸린 작은 사당 안에 있다"){.shrine}
 
-기는 예배에서도 자리를 차지한다. 베다 시대의 제의에서는 기를 신성한 불에 부었고, 옛 문헌은 불의 신 아그니를 “버터 얼굴을 한 자”라고 부른다.[^5] 기가 그렇게 중요했던 데에는 현실적인 이유도 있었다. 끓이면 물기가 거의 다 빠진다. 그래서 냉장고도 없는 더위 속에서 기는 버터보다 훨씬 오래 갔다.[^6]
+교반은 천지창조 이야기가 될 만큼 오래된 일이다. 사무드라 만탄, 곧 우유 바다 젓기 신화에서 신들과 아수라들은 우유의 바다를 휘젓는다. 큰 뱀 바수키를 양쪽에서 번갈아 당기는 모습은 요리하는 사람이 마다니의 끈을 당기는 모습과 꼭 닮았다.[^10] 크리슈나에게도 여기서 나온 이름이 있다. 나바니타초라, 힌디어로는 마칸 초르, 곧 버터 도둑이다. 어머니의 교반 단지와 이웃집 단지를 털었기 때문이다.[^11]
+
+베다 시대의 제의에서는 기를 신성한 불에 부었고, 옛 문헌은 불의 신 아그니를 “버터 얼굴을 한 자”라고 부른다.[^9] 네팔 카트만두 분지의 네와르 사람들은 1월의 마게 상크란티 축제를 기요 차쿠 산누라고 부른다. 기요는 기, 차쿠는 당밀이다. 차쿠 위에 기를 얹어 신들과 조상에게 바친다.[^12] 기가 그렇게 중요했던 데에는 현실적인 이유도 있었다. 끓이면 물기가 거의 다 빠진다. 그래서 냉장고도 없는 더위 속에서 기는 버터보다 훨씬 오래 갔다.[^1]
+
+### 오늘의 빌로나 {#h-now}
+
+빌로나는 이제 하나의 상표처럼 쓰인다. 2026년 인도에서는 이 이름을 단 기가 1킬로그램에 2,000에서 2,500루피에 팔렸다. 같은 해 어떤 레시피는 요구르트 없이 단 크림만 교반한 것에 이 말을 붙였다.[^13] 내가 빌로나라고 할 때는 옛 순서를 말한다. 굳히고, 교반하고, 그다음에 천천히 끓인다.
 
 ### 왜 천천히 해야 하는지 {#h-slow}
 
-물이 다 끓어 날아가면 유고형분이 가라앉아 갈색으로 변하기 시작한다. 대략 110에서 120 °C, 화씨로는 230에서 248 °F 사이에서 일어나는 일이고, 기의 풍미는 여기서 나온다.[^6] 처음부터 불이 너무 세면 거품이 냄비 가장자리를 넘는다. 11월 22일에 거의 그럴 뻔했다. 이 페이지 아래쪽에서 Beast 2가 세도록 지시받은 것도 바로 이 갈변이다.
+물이 다 끓어 날아가면 유고형분이 가라앉아 갈색으로 변하기 시작한다. 대략 230에서 248 °F(약 110에서 120 °C) 사이에서 일어나는 일이고, 기의 풍미는 여기서 나온다.[^1] 처음부터 불이 너무 세면 거품이 냄비 가장자리를 넘는다. 11월 22일에 거의 그럴 뻔했다. 이 페이지 아래쪽에서 Beast 2가 세도록 지시받은 것도 바로 이 갈변이다.
 :::
 ::: div.mirror "aria-label=갈변, 옛 방식과 Beast 2의 방식"
 ![옛 방식의 갈변. 장작불 위에 올린 커다란 무쇠 카다이에서.](images/village/kadhai.jpg "햇살 드는 마당. 장작불이 타는 흙 아궁이 위에 넓은 무쇠 팬이 놓여 있고, 한 여성이 긴 국자로 팬 속의 흰 액체를 젓고 있다")
 !loop[11월 22일의 같은 단계. 이번에는 Beast 2가 불을 맡았다. 조리 전체를 11초에 담았다.](images/howmade/browning-timelapse "11월 22일, Beast 2의 냄비를 위에서 내려다본 모습. 버터가 녹고, 하얗게 거품이 일었다가, 맑은 금빛이 되고, 갈색으로 변한다. 빨간 젓개가 그 위를 가로질러 돈다" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=출처
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. 시골 방식과 풍미 비교.
-- [2] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar and Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria and Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, 그리고 Charaka Samhita, Chikitsasthana 10.25, [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). 문헌의 선호와 이름에 대해서만 인용했다.
-- [5] Macdonell and Keith, Vedic Index, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita)에서 재인용, 그리고 Monier-Williams 산스크리트 사전, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). 보존성과 갈변 온도.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. 마칸과 그것으로 만드는 기의 비율, 보존성, 갈변 온도.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. 시골 방식, 지방과 수율, 풍미 비교.
+- [3] Saikia and others, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav and Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, 그리고 [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), 위키백과.
+- [6] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, 225~232절, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, H. H. Wilson 번역, 1866, [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell and Keith, Vedic Index, 그리고 Grihya Sutras, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita)에서 인용, 그리고 Monier-Williams 산스크리트어 사전, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), 타밀나두, 16세기.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 2025년 1월 14일.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 2026년 7월 30일. 힌디어 기사.
 :::
 :::
 

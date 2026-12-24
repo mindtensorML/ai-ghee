@@ -37,7 +37,7 @@ follow_text: Beast 3'ü takip et
 
 ::: div.opening
 ::: div.intro
-Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da bir yapay zekâya nasıl yapıldığını sormaya başladım. Süt mayalanmaya ne kadar bırakılır, sona yaklaşırken tencerenin sesi nasıl değişir? Her cevap üç yeni soru getirdi. Sonunda baştan beri sormak istediğim soruya geldim. Bu işi benim yerime yapabilir miydi?
+Köy ghee'siyle büyüdüm ama bir kez bile kendim yapmamıştım. 2026'da bir yapay zekâya nasıl yapıldığını sormaya başladım. Krema mayalanmaya ne kadar bırakılır, sona yaklaşırken tencerenin sesi nasıl değişir? Her cevap üç yeni soru getirdi. Sonunda baştan beri sormak istediğim soruya geldim. Bu işi benim yerime yapabilir miydi?
 
 Ağustos ile Kasım arasında bundan çıkanlar burada. Üç makine yapıldı.
 :::
@@ -85,7 +85,7 @@ Aynı parçalar, bu kez büyük plastik bir kutuda. Önce yayıkladı, sonra oca
 ## Kremayla değil, yoğurtla başlıyor {#h-old}
 :::
 :::
-![Yayık yoğurda giriyor. Henüz hiçbir şey olmadı ve yarım saat kadar pek bir şey olmayacak.](images/bilona.jpg "Koyulaşmış beyaz yoğurt dolu bir tencerede duran dört kollu ahşap yayık başlığı"){.tall-photo}
+![Yayık yoğurda giriyor. Henüz hiçbir şey olmadı ve bir süre pek bir şey olmayacak.](images/bilona.jpg "Koyulaşmış beyaz yoğurt dolu bir tencerede duran dört kollu ahşap yayık başlığı"){.tall-photo}
 ::: div.text
 Benim bildiğim ghee köylerden gelirdi. Yeniden kullanılmış kavanozlarda, onu o kadar uzun zamandır aynı şekilde yapan insanların elinden. Orada kimse buna teknik demez. Tadı da dükkândaki tenekeye hiç benzemez.
 
@@ -94,35 +94,76 @@ Benim bildiğim ghee köylerden gelirdi. Yeniden kullanılmış kavanozlarda, on
 ![Manang'da Bhratang. Bana öyle geliyor ki en iyi ghee'lerin bazıları bu dağların tadını taşıyor.](images/village/river.jpg "Çam kaplı yamaçların arasından, çıplak gri dağların altında akan açık mavi bir nehir"){.wide}
 :::
 
-Fabrika ghee'sinin çoğu kremayla başlar. Köy usulü bir iki gün önce başlar. Süt kaynatılır, soğutulur ve bir önceki partiden kalan bir kaşık yoğurtla mayalanır. Benimki iki gün tezgâhta durdu. Sonra bütün tencere yoğurt, tereyağı ayrandan ayrılana kadar ahşap bir yayıkla çalkalanır. Bilona derken kastettiğim bu çalkalama, yayık yağını bilen birine tanıdık gelecektir. Birçok evde tereyağı birkaç gün biriktirilir ve ancak ondan sonra eritilir.[^1]
+Fabrika ghee'sinin çoğu kremayla başlar. Eski usul ise yoğurtla başlar. Güney Asya'nın büyük kısmında buna curd ya da dahi denir. Tam yağlı süt mayalanır, yoğurt tereyağı ayrandan ayrılana kadar yayıkta çalkalanır ve ateşe ancak ondan sonra bir şey yaklaşır. FAO'nun hesabına göre Hindistan'daki ghee'nin aşağı yukarı onda dokuzu bu yolla yapılmış tereyağından çıkıyor. Doğrudan kremadan yapılan ghee'yi ise geleneksel bir yöntem olarak hiç saymıyor.[^1] Birçok evde tereyağı birkaç gün biriktirilir ve ancak ondan sonra eritilir.[^2]
 
-İşin en çok önem verdiğim adımı o ekşime. Onu atlarsanız elinizde durultulmuş tereyağı kalır. Güzeldir ama benim büyüdüğüm ghee o değil. Hindistan Ulusal Süt Geliştirme Kurulu ikisini yan yana koyar ve yoğurttan yapılan ghee'yi daha keskin, hafif ekşi ve fındıksı kokulu diye anlatır.[^1] Bütün bu zahmete girmemin sebebi büyük ölçüde o koku.
+Ben tek bir şeyi değiştiriyorum. Köyde süt mayalanır, ben kremayı mayalıyorum. Yoğurt koyu ve dolgun çıkıyor. Böylece her tencerede daha çok yağ oluyor ve sütten yapılan yoğurda göre daha çok tereyağı çıkıyor.[^2] Yayığa buzdolabından soğuk giriyor. Bilona derken kastettiğim de bu çalkalama, yayık yağını bilen birine tanıdık gelecektir.
 
-### Ayurveda bu konuda ne diyor {#h-ayur}
+### Yoğurt neden önemli {#h-sour}
 
-Ayurveda'da ghee'nin adı ghrita. Klasik metinlerinden biri olan Charaka Samhita dört yağ sayar (ghee, bitkisel yağ, hayvansal yağ ve ilik) ve ghee'yi ilk sıraya koyar. Gerekçesi, ghee'nin içinde pişirilen şeyin özelliğini alırken kendi niteliğini de korumasıdır.[^2] Bu geleneğin hekimleri bundan yararlanıp otları ghee içinde ağır ağır kaynattılar. Hindistan'daki Ayurveda eczaneleri ilaçlı ghee'leri bugün de aynı yöntemle yapıyor.[^3]
+İşin en çok önem verdiğim adımı o ekşime. Onu atlarsanız elinizde durultulmuş tereyağı kalır. Güzeldir ama benim büyüdüğüm ghee o değil. Hindistan Ulusal Süt Geliştirme Kurulu ikisini yan yana koyuyor. Ona göre yoğurttan yapılan ghee keskin ve fındıksıdır, ucunda hafif bir ekşilik vardır. Kremadan yapılanın tadı ise yumuşaktır.[^2]
 
-Metinler inek ghee'sini tercih eder. Yıllarca bekletilmiş ghee'yi de ayrı bir malzeme sayıp ona kendi adını verirler, purana ghrita.[^4]
+Süt bilimcileri bunun sebebini açıklayabiliyor. Yoğurdu ekşiten kültürler kendi aroma bileşenlerini üretir. Bunlardan biri tereyağı tadı veren diasetildir ve bir kısmı tencereden sağ çıkar. Olgunlaştırılmamış kremadan yapılan fabrika ghee'sinde bu yoktur.[^3] 1985'te bir laboratuvar kremayı ghee yapmadan önce 86 °F'ta 18 saat olgunlaştırdı. Tadımcılar sonucu köy ghee'siyle aynı yere koydu. Fazla ekşimeye bırakıldığında ise tadı kötüleşti.[^4]
+
+### Yayığın kelimeleri {#h-words}
+
+Nepalcede bu işin her parçasının kendi adı var ve birçoğu doğrudan Sanskritçeden geliyor.[^5]
+
+::: dl.words
+दही dahi | Yoğurt, mayalanmış süt. Sanskritçe dadhi'den.
+ठेकी theki | Yoğurdun içinde yayıklandığı yuvarlak ahşap kap.
+मदानी madani | Yayık sopası.
+नेति neti | Sopaya sarılıp ileri geri çekilen ip.
+नौनी nauni | Taze tereyağı. Sanskritçe navanita'dan.
+मोही mohi | Ayran, tereyağı alındıktan sonra geriye kalan.
+घिउ ghiu | Ghee. Benim kavanozlarımda घ्यू diye yazılıyor. Sanskritçe ghrita'dan.
+:::
+
+### Eski metinler ne diyor {#h-ayur}
+
+Ayurveda'da ghee'nin adı ghrita. Klasik metinlerinden biri olan Charaka Samhita dört yağ sayar (ghee, bitkisel yağ, hayvansal yağ ve ilik) ve ghee'yi ilk sıraya koyar. Gerekçesi, ghee'nin içinde pişirilen şeyin özelliğini alırken kendi niteliğini de korumasıdır.[^6] Yiyecek ve içecek bölümü de yayıkla aynı yolu, aynı sırayla izler. Önce yoğurt gelir, sonra ayran, sonra tereyağı, sonra da insanların yediği her şeyin en yağlısı saydığı ghee.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Rig Veda'daki bir ilahiye göre tanrılar onu inekte üç kez saklanmış buldu. Eski bir yorumcu bu üçünü süt, yoğurt ve tereyağı diye okudu.[^8]
+:::
+
+Ayin metinlerinin bu konuda kuralları vardı. Eritilmiş tereyağı tanrılar, ghee insanlar, taze tereyağı da çocuklar içindi. Ghee'nin inekten gelmesi gerekiyordu.[^9]
+
+### Büyük çalkalama {#h-myth}
 
 ![Bir sunakta çiçeklerle süslenmiş bir inek.](images/village/shrine.jpg "Sırtında kırmızı bir örtü, boynunda çiçek çelengi olan boyalı bir inek heykeli. Simli süslerle donatılmış küçük bir sunakta duruyor"){.shrine}
 
-İbadette de yeri var. Vedik ayinlerde kutsal ateşe dökülürdü ve eski metinler ateş tanrısı Agni'ye “yüzü tereyağlı” der.[^5] Bu kadar önemli olmasının bir sebebi de pratikti. Kaynatma suyun neredeyse tamamını uçurur. Sıcakta, buzdolabı yokken ghee tereyağından çok daha uzun dayanırdı.[^6]
+Çalkalama bir yaratılış hikâyesi olacak kadar eski. Samudra Manthan'da tanrılar ve asuralar süt okyanusunu çalkalar. Vasuki yılanını, bir aşçının madani'nin ipini çektiği gibi ileri geri çekerler.[^10] Krishna'nın da bununla ilgili bir adı var. Ona Navanitachora, Hintçede Makhan Chor, yani tereyağı hırsızı denir. Annesinin ve komşuların yayıklarına baskın yapardı.[^11]
+
+Vedik ayinlerde ghee kutsal ateşe dökülürdü ve eski metinler ateş tanrısı Agni'ye “yüzü tereyağlı” der.[^9] Nepal'de Katmandu vadisinin Newa halkı, ocak ayındaki Maghe Sankranti bayramına Ghyo Chaku Sannu der. Ghyo ghee, chaku da bir çeşit pekmezdir. Üstüne ghee konmuş chaku tanrılara ve atalara sunulur.[^12] Bu kadar önemli olmasının bir sebebi de pratikti. Kaynatma suyun neredeyse tamamını uçurur. Sıcakta, buzdolabı yokken ghee tereyağından çok daha uzun dayanırdı.[^1]
+
+### Bugün bilona {#h-now}
+
+Bilona artık bir etiket. 2026'da Hindistan'da bu adla satılan ghee'nin kilosu 2.000 ile 2.500 rupi arasındaydı. Aynı yıl bir tarif bu kelimeyi hiç yoğurt kullanılmadan çalkalanan tatlı krema için kullandı.[^13] Ben bilona dediğimde eski sırayı kastediyorum. Önce mayala, sonra yayıkla, sonra ağır ağır pişir.
 
 ### Neden yavaş olmalı {#h-slow}
 
-Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya başlar. Bu yaklaşık 110 ile 120 °C arasında, yani 230 ile 248 °F arasında olur ve ghee'nin lezzeti buradan gelir.[^6] Başta ısı fazla olursa köpük tırmanıp kenardan taşar. 22 Kasım'da az kalsın öyle oluyordu. Beast 2'ye saydırılan şey de bu kızarmaydı, sayfanın aşağısında anlatılıyor.
+Su kaynayıp gittikten sonra süt kuru maddeleri dibe çöker ve kızarmaya başlar. Bu yaklaşık 230 ile 248 °F arasında olur ve ghee'nin lezzeti buradan gelir.[^1] Başta ısı fazla olursa köpük tırmanıp kenardan taşar. 22 Kasım'da az kalsın öyle oluyordu. Beast 2'ye saydırılan şey de bu kızarmaydı, sayfanın aşağısında anlatılıyor.
 :::
 ::: div.mirror "aria-label=Kızarma, eski usulle ve Beast 2'nin usulüyle"
 ![Eski usul kızarma, odun ateşinin üstünde büyük bir demir kadhai içinde.](images/village/kadhai.jpg "Güneşli bir avluda bir kadın, uzun bir kepçeyle beyaz bir sıvı dolu geniş bir demir tavayı karıştırıyor. Tava çamurdan bir ocağın üstünde, altında odun ateşi yanıyor")
 !loop[Aynı adım 22 Kasım'da, ısının başında Beast 2. Bütün pişirme on bir saniyede.](images/howmade/browning-timelapse "22 Kasım'da Beast 2'nin tenceresine yukarıdan bakış. Tereyağı eriyor, beyaz köpürüyor, berraklaşıp altın rengine dönüyor ve kızarıyor. Üstünde kırmızı bir karıştırıcı dönüyor" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Kaynaklar
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Köy yöntemi ve tatların karşılaştırması.
-- [2] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya) adresinde.
-- [3] Savrikar ve Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria ve Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, ve Charaka Samhita, Chikitsasthana 10.25, [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa) adresinde. Yalnızca metinlerin tercihi ve adlandırması için kaynak gösterildi.
-- [5] Macdonell ve Keith, Vedic Index, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita) üzerinden alıntı, ve Monier-Williams Sanskritçe sözlüğü, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Saklanma süresi ve kızarma sıcaklığı.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Makkhan ve ondan yapılan ghee'nin payı, saklanma süresi ve kızarma sıcaklığı.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Köy yöntemi, yağ ve verim, tatların karşılaştırması.
+- [3] Saikia ve diğerleri, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav ve Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, ve [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya) adresinde.
+- [7] Charaka Samhita, Sutrasthana 27, 225 ile 232 arası beyitler, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya) adresinde.
+- [8] Rig Veda 4.58.4, H. H. Wilson çevirisi, 1866, [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html) adresinde.
+- [9] Macdonell ve Keith, Vedic Index, ve Grihya Sutralar, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita) üzerinden alıntı, ve Monier-Williams Sanskritçe sözlüğü, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, 16. yüzyıl.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 Ocak 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 Temmuz 2026. Hintçe.
 :::
 :::
 

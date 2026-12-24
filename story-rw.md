@@ -37,7 +37,7 @@ follow_text: Kurikira Beast 3
 
 ::: div.opening
 ::: div.intro
-Nakuze ndya ghee yo mu byaro bya Nepal, ariko nta na rimwe nari narayikoze. Muri 2026 ntangira kubaza AI uko ikorwa. Amata amara igihe kingana iki kugira ngo abe ikivuguto? Inkono yumvikana ite iyo ghee yegereje kurangira? Igisubizo cyose cyazanaga ibindi bibazo bitatu. Amaherezo mbaza icyo nari nshaka kubaza kuva mbere. Ese yashobora kuyiteka mu cyimbo cyanjye?
+Nakuze ndya ghee yo mu byaro bya Nepal, ariko nta na rimwe nari narayikoze. Muri 2026 ntangira kubaza AI uko ikorwa. Crème imara igihe kingana iki kugira ngo ibe ikivuguto? Inkono yumvikana ite iyo ghee yegereje kurangira? Igisubizo cyose cyazanaga ibindi bibazo bitatu. Amaherezo mbaza icyo nari nshaka kubaza kuva mbere. Ese yashobora kuyiteka mu cyimbo cyanjye?
 
 Ibi ni byo byavuyemo hagati ya Kanama n'Ugushyingo. Hubatswe imashini eshatu.
 :::
@@ -85,7 +85,7 @@ Ibice bimwe byimuriwe mu isanduku nini ya plastiki. Yabanje gucunda, hanyuma iyo
 ## Bitangirira ku kivuguto, si kuri crème {#h-old}
 :::
 :::
-![Igicundo kinjira mu kivuguto. Nta kintu kirabaho, kandi mu gihe kigera ku gice cy'isaha nta kinini kizabaho.](images/bilona.jpg "Umutwe w'igicundo cy'ibiti ufite amaboko ane, uri mu nkono y'ikivuguto cyera cyafashe"){.tall-photo}
+![Igicundo kinjira mu kivuguto. Nta kintu kirabaho, kandi mu gihe runaka nta kinini kizabaho.](images/bilona.jpg "Umutwe w'igicundo cy'ibiti ufite amaboko ane, uri mu nkono y'ikivuguto cyera cyafashe"){.tall-photo}
 ::: div.text
 Ghee nzi yavaga mu byaro bya Nepal, mu macupa yongeye gukoreshwa. Abayikoraga bamaze igihe kirekire cyane bayikora kimwe, ku buryo nta muntu waho ubyita ubuhanga. Uburyohe bwayo ntibusa n'ubw'iyo mu mabati yo mu maduka.
 
@@ -94,35 +94,76 @@ Ghee nzi yavaga mu byaro bya Nepal, mu macupa yongeye gukoreshwa. Abayikoraga ba
 ![Bhratang, muri Manang. Kuri jye, ghee imwe mu nziza cyane isa n'aho ifite uburyohe bw'iyi misozi.](images/village/river.jpg "Uruzi rw'ubururu bworoheje runyura hagati y'imisozi itwikiriwe n'amapinusi, munsi y'imisozi miremire y'ibara ry'ivu itagira ibimera"){.wide}
 :::
 
-Ghee nyinshi yo mu nganda itangirira kuri crème. Iyo mu cyaro itangira umunsi umwe cyangwa ibiri mbere yaho. Amata arabanza agatekwa, agahora, hanyuma agashyirwamo ikiyiko cy'ikivuguto cy'ubushize kugira ngo na yo abe ikivuguto. Uwakuriye iruhande rw'igisabo ibi arabizi. Jye nabiretse iminsi ibiri. Hanyuma ikivuguto cyose cyo mu nkono gicundwa n'igicundo cy'ibiti kugeza amavuta avuye mu macunda. Aho kuzunguza igisabo, inkono iguma hamwe, igicundo akaba ari cyo kizunguruka. Uko gucunda ni byo nita bilona. Mu ngo nyinshi amavuta abikwa iminsi myinshi, akabona gushongeshwa.[^1]
+Ghee nyinshi yo mu nganda itangirira kuri crème. Uburyo bwa kera butangirira ku kivuguto, icyo henshi muri Aziya y'Amajyepfo bita curd cyangwa dahi. Amata uko yakabaye ahinduka ikivuguto, ikivuguto kigacundwa kugeza amavuta avuye mu macunda, kandi nta kintu kigezwa ku muriro mbere y'ibyo. FAO ibara ko hafi icyenda bya cumi bya ghee yo mu Buhinde ituruka ku mavuta akozwe gutya. Ghee ikozwe muri crème ako kanya ntiyibara na busa nk'uburyo gakondo.[^1] Mu ngo nyinshi amavuta abikwa iminsi myinshi, akabona gushongeshwa.[^2]
 
-Iyo ntambwe yo guhindura amata ikivuguto ni yo mpa agaciro kurusha izindi. Uyisimbutse, ubona amavuta ashongeshejwe gusa. Ni meza, ariko si ghee nakuriyeho. Ikigo cy'u Buhinde gishinzwe amata, National Dairy Development Board, kizishyira iruhande rumwe, kikavuga ko ghee ikozwe mu kivuguto ifite uburyohe bukomeye kandi isharira gato, ifite n'impumuro isa n'iy'ubunyobwa bukaranze.[^1] Iyo mpumuro ni yo mpamvu nyamukuru ituma niyemeza uyu murimo wose.
+Jye mpinduraho ikintu kimwe. Mu cyaro bahindura amata ikivuguto, naho jye ngahindura crème ikivuguto. Ikivuguto kivamo kiba gifashe cyane kandi gifite ibinure byinshi, ku buryo buri nkono itanga amavuta menshi kurusha ikivuguto cy'amata.[^2] Kijya gucundwa gikonje kivuye muri firigo, kandi uko gucunda ni byo nita bilona.
 
-### Icyo Ayurveda ivuga kuri ghee {#h-ayur}
+### Impamvu ikivuguto ari ingenzi {#h-sour}
 
-Muri Ayurveda, ghee yitwa ghrita. Charaka Samhita, kimwe mu bitabo byayo bya kera, kivuga ubwoko bune bw'ibinure (ghee, amavuta y'ibihingwa, ibinure by'inyamaswa n'umusokoro), kigashyira ghee imbere. Impamvu gitanga ni uko yakira icyo cyose gitekewemo ariko ikagumana kamere yayo.[^2] Abavuzi bayo babyifashishije batekera ibimera buhoro muri ghee, kandi farumasi za Ayurveda zo mu Buhinde ziracyakora ghee zivanzemo ibimera muri ubwo buryo.[^3]
+Iyo ntambwe yo gusharira ni yo mpa agaciro kurusha izindi. Uyisimbutse, ubona amavuta ashongeshejwe gusa. Ni meza, ariko si ghee nakuriyeho. Ikigo cy'u Buhinde gishinzwe amata, National Dairy Development Board, kizishyira iruhande rumwe. Kivuga ko ghee ikozwe mu kivuguto ifite uburyohe bukomeye n'impumuro y'ubunyobwa bukaranze, kandi isharira gato. Ghee ikozwe muri crème yo ifite uburyohe bworoheje.[^2]
 
-Ibyo bitabo bihitamo ghee y'amata y'inka. Bifata kandi ghee imaze imyaka ibitswe nk'ikintu cyihariye, gifite izina ryacyo, purana ghrita.[^4]
+Abahanga mu by'amata bashobora gusobanura impamvu. Bagiteri zisharirisha ikivuguto zikora uburyohe n'impumuro byazo bwite. Muri byo harimo diacetyl, ari yo iryoha nk'amavuta, kandi bimwe muri byo bigera no mu nkono ntibishire. Ghee yo mu nganda ikozwe muri crème itasharijwe ntibigira.[^3] Mu 1985, laboratwari imwe yaretse crème isharira amasaha 18 kuri 86 °F mbere yo kuyikoramo ghee, maze abayisogongeye bayishyira ku rwego rumwe na ghee yo mu cyaro. Iyo yarekwaga igasharira birenze, yarushagaho kuba mbi.[^4]
+
+### Amagambo yo ku gisabo {#h-words}
+
+Mu Kinepali, buri gice cy'uyu murimo gifite ijambo ryacyo, kandi amwe muri ayo magambo akomoka mu Gisanskiri.[^5]
+
+::: dl.words
+दही dahi | Ikivuguto, amata yafashe. Rikomoka ku ijambo ry'Igisanskiri dadhi.
+ठेकी theki | Inkono y'igiti iburungushuye icundirwamo ikivuguto.
+मदानी madani | Igiti cyo gucunda.
+नेति neti | Umugozi uzingirwa ku giti cyo gucunda, ugakururwa hirya no hino.
+नौनी nauni | Amavuta mashya. Rikomoka ku Gisanskiri navanita.
+मोही mohi | Amacunda, ibisigara iyo amavuta amaze gukurwamo.
+घिउ ghiu | Ghee. Ku macupa yanjye ryandikwa घ्यू. Rikomoka ku Gisanskiri ghrita.
+:::
+
+### Icyo inyandiko za kera zivuga {#h-ayur}
+
+Muri Ayurveda, ghee yitwa ghrita. Charaka Samhita, kimwe mu bitabo byayo bya kera, kivuga ubwoko bune bw'ibinure (ghee, amavuta y'ibihingwa, ibinure by'inyamaswa n'umusokoro), kigashyira ghee imbere. Impamvu gitanga ni uko yakira icyo cyose gitekewemo ariko ikagumana kamere yayo.[^6] Igice cyacyo ku biribwa n'ibinyobwa gikurikira inzira imwe n'iyo gucunda, kandi ku murongo umwe. Ikivuguto kiza mbere, hagakurikiraho amacunda, hanyuma amavuta, hanyuma ghee. Icyo gitabo kivuga ko ghee ari yo ifite ibinure byinshi kurusha ibindi byose abantu barya.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Indirimbo imwe yo muri Rig Veda ivuga ko imana zayisanze ihishwe incuro eshatu mu nka. Umusobanuzi umwe wa kera yavuze ko ibyo bitatu ari amata, ikivuguto n'amavuta.[^8]
+:::
+
+Inyandiko z'imihango zari zifite amategeko ayerekeyeho. Amavuta ashongeshejwe yari ay'imana, ghee ikaba iy'abantu, amavuta mashya akaba ay'abana. Kandi ghee yagombaga guturuka ku nka.[^9]
+
+### Icundwa rikuru {#h-myth}
 
 ![Inka yambitswe urunigi rw'indabo, ahantu hasengerwa.](images/village/shrine.jpg "Ishusho y'inka isize amarangi, ifite igitambaro gitukura ku mugongo n'urunigi rw'indabo mu ijosi, mu kazu gato ko gusengeramo kamanitsemo imitako irabagirana"){.shrine}
 
-Ifite n'umwanya mu gusenga. Mu mihango ya Veda yasukwaga mu muriro mutagatifu, kandi inyandiko za kera zita imana y'umuriro Agni “ufite mu maso h'amavuta”.[^5] Igice kimwe cy'impamvu yari ifite agaciro kangana gutyo cyari icy'ubuzima bwa buri munsi. Guteka bikuramo hafi amazi yose, bityo ahantu hashyushye, nta firigo, ghee yamaraga igihe kirekire cyane kurusha amavuta.[^6]
+Gucunda ni ibya kera cyane, ku buryo biri no mu nkuru y'irema. Muri Samudra Manthan, imana n'aba asura bacunda inyanja y'amata. Bakurura inzoka Vasuki hirya no hino, nk'uko uteka akurura umugozi wa madani.[^10] Na Krishna afite izina rishingiye kuri ibyo. Yitwa Navanitachora, mu Gihindi Makhan Chor, umujura w'amavuta, kuko yasahuraga ibyo nyina yacundiragamo n'iby'abaturanyi.[^11]
+
+Mu mihango ya Veda ghee yasukwaga mu muriro mutagatifu, kandi inyandiko za kera zita imana y'umuriro Agni “ufite mu maso h'amavuta”.[^9] Muri Nepal, Abanewa bo mu kibaya cya Kathmandu bita umunsi mukuru wa Maghe Sankranti wo muri Mutarama Ghyo Chaku Sannu. Ghyo ni ghee, chaku ikaba umutobe w'ibisheke utetse ugafatana. Chaku isutsweho ghee iturwa imana n'abakurambere.[^12] Igice kimwe cy'impamvu yari ifite agaciro kangana gutyo cyari icy'ubuzima bwa buri munsi. Guteka bikuramo hafi amazi yose, bityo ahantu hashyushye, nta firigo, ghee yamaraga igihe kirekire cyane kurusha amavuta.[^1]
+
+### Bilona uyu munsi {#h-now}
+
+Bilona yahindutse ikirango cyo kugurisha. Muri 2026, mu Buhinde ghee igurishwa kuri iryo zina yaguraga amarupiya 2000 kugeza 2500 ku kilo. Muri uwo mwaka kandi, uburyo bumwe bwo guteka bwakoresheje iryo jambo kuri crème idasharira yacunzwe nta kivuguto na gito.[^13] Iyo mvuze bilona, mba nshaka kuvuga uko ibintu byakurikiranaga kera. Banza ugihindure ikivuguto, ukicunde, hanyuma ugiteke buhoro.
 
 ### Impamvu bigomba kugenda buhoro {#h-slow}
 
-Amazi amaze gushiramo, ibisigazwa by'amata birarohama, bigatangira guhinduka ikigina. Ibyo biba hafi ya 110 kugeza 120 °C, ni ukuvuga 230 kugeza 248 °F, kandi ni ho uburyohe bwa ghee buturuka.[^6] Ushyizeho umuriro mwinshi kare, ifuro rirazamuka rikarenga umunwa w'inkono. Ibyo byenda kuba ku wa 22 Ugushyingo. Uko guhinduka ikigina ni na byo Beast 2 yasabwe kubara, nk'uko biri hepfo kuri uru rupapuro.
+Amazi amaze gushiramo, ibisigazwa by'amata birarohama, bigatangira guhinduka ikigina. Ibyo biba hafi ya 230 kugeza 248 °F, kandi ni ho uburyohe bwa ghee buturuka.[^1] Ushyizeho umuriro mwinshi kare, ifuro rirazamuka rikarenga umunwa w'inkono. Ibyo byenda kuba ku wa 22 Ugushyingo. Uko guhinduka ikigina ni na byo Beast 2 yasabwe kubara, nk'uko biri hepfo kuri uru rupapuro.
 :::
 ::: div.mirror "aria-label=Guhindura ikigina, uko kera n'uko Beast 2 ibikora"
 ![Uko kera ghee yahindurwaga ikigina, mu isafuriya nini y'icyuma yitwa kadhai, ku muriro w'inkwi.](images/village/kadhai.jpg "Umugore avanga isafuriya nini y'icyuma irimo ibisukika byera akoresheje ikiyiko kirekire, isafuriya iteretse ku ziko ry'ibyondo, munsi hacanye inkwi, mu mbuga irimo izuba")
 !loop[Iyo ntambwe nyine ku wa 22 Ugushyingo, Beast 2 ari yo igenzura umuriro. Guteka kwayo kose, mu masegonda cumi n'umwe.](images/howmade/browning-timelapse "Ureba mu nkono ya Beast 2 ku wa 22 Ugushyingo uko amavuta ashonga, azamura ifuro ryera, akabonerana akaba nk'izahabu, hanyuma agahinduka ikigina, akuma ko kuvanga gatukura kazenguruka hejuru yayo" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Inkomoko
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Uburyo bwo mu cyaro n'igereranya ry'uburyohe.
-- [2] Charaka Samhita, Sutrasthana 13.13, kuri [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar na Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria na Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, na Charaka Samhita, Chikitsasthana 10.25, kuri [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Byatanzwe gusa ku byo inyandiko zihitamo n'amazina zikoresha.
-- [5] Macdonell na Keith, Vedic Index, nk'uko cyasubiwemo kuri [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), n'inkoranyamagambo y'Igisanskiri ya Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Igihe ibiribwa bimara bitangiritse, n'ubushyuhe bwo guhinduka ikigina.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Makkhan n'igice cya ghee ikorwamo, igihe ibiribwa bimara bitangiritse, n'ubushyuhe bwo guhinduka ikigina.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Uburyo bwo mu cyaro, ibinure n'umusaruro, n'igereranya ry'uburyohe.
+- [3] Saikia n'abandi, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav na Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, na [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, kuri [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, imirongo 225 kugeza 232, kuri [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, yahinduwe na H. H. Wilson, 1866, kuri [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell na Keith, Vedic Index, n'ibitabo bya Grihya Sutras, nk'uko byasubiwemo kuri [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), n'inkoranyamagambo y'Igisanskiri ya Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, ikinyejana cya 16.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 Mutarama 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 Nyakanga 2026. Mu Gihindi.
 :::
 :::
 

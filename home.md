@@ -3,10 +3,10 @@ output: index.html
 layout: home
 extra_stylesheet: home.css
 title: How your ghee is made · AI Ghee
-description: Cold cream in, a jar of ghee out. Beast 2, a kitchen machine, churns the cream and browns the butter. Everything else is done by hand.
+description: Cream set into yogurt, then a jar of ghee. Beast 2, a kitchen machine, churns the yogurt and browns the butter. Everything else is done by hand.
 og_type: website
 og_title: How your ghee is made
-og_description: Cold cream in, a jar of ghee out. Beast 2 churns the cream and browns the butter, and the rest is done by hand.
+og_description: It starts as yogurt set from cream. Beast 2 churns it and browns the butter, and the rest is done by hand.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-en.jpg
 og_image_alt: A pot of finished ghee, deep clear amber with a little foam at one edge
@@ -30,10 +30,10 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 
 # How your ghee is made {#h-how}
 
-{.lede} Cream in, ghee out. A kitchen machine called Beast 2 does the two long jobs, and it knows when to stop.
+{.lede} It starts as yogurt, set from cream so there is more fat in every pot. A kitchen machine called Beast 2 does the two long jobs, and it knows when to stop.
 :::
 ::: div.film role=group "aria-label=The cook in four photographs"
-!loop[Churn](images/howmade/churn-fly "The red stand mixer at full speed as the cream breaks, streaks of cream flying out from under the splash ring and spattering the mixer head" images/howmade/churn.jpg)
+!loop[Churn](images/howmade/churn-fly "The red stand mixer at full speed as the yogurt breaks, white streaks of yogurt flying out from under the splash ring and spattering the mixer head" images/howmade/churn.jpg)
 !loop[Butter](images/howmade/churn-loop "Inside the mixer bowl, yellow butter clumped round the whisk in thin buttermilk" images/howmade/butter.jpg)
 !loop[Brown](images/howmade/browning-timelapse "Looking down into the pot as the butter melts, foams white, clears to gold and browns, a red stirrer turning across it" images/howmade/brown-done.jpg)
 ![Jar](images/howmade/jar.jpg "A clip top jar of pale yellow set ghee on a wooden rail, its label printed with a QR code and the word घ्यू")
@@ -42,8 +42,8 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 
 ::: section.steps-wrap "aria-label=The five steps"
 ::: ol.steps
-- **Cream** Cold, from the fridge.
-- **Churn** Beast 2 stops the mixer by itself when the butter breaks.
+- **Yogurt** Cream, set into yogurt. More fat, more butter.
+- **Churn** Beast 2 stops the mixer by itself when the butter breaks from the buttermilk.
 - **Butter** Washed by hand.
 - **Brown** Beast 2 watches the foam and sets the heat. Then it turns the plate off.
 - **Jar** Poured by hand.
@@ -67,7 +67,7 @@ Thank you. The August and September jars were churned by Beast 1, a drill. Later
 ::: div.card
 ### It felt the butter break {#h-break}
 
-![The mixer works harder as the cream thickens. When the butter broke the line jumped, and Beast 2 cut the mixer at 23:15:16 on 21 November.](images/howmade/churn-watts.svg "Chart of mixer power from 23:08 to 23:15 on 21 November. It runs near 200 watts, rises to about 320 as the cream whips, eases back, then jumps to a peak of 562 watts, and drops to zero at 23:15:16 when Beast 2 switches the mixer off"){.draw}
+![The mixer works harder as the yogurt thickens. When the butter broke the line jumped, and Beast 2 cut the mixer at 23:15:16 on 21 November.](images/howmade/churn-watts.svg "Chart of mixer power from 23:08 to 23:15 on 21 November. It runs near 200 watts, rises to about 320 as the yogurt thickens, eases back, then jumps to a peak of 562 watts, and drops to zero at 23:15:16 when Beast 2 switches the mixer off"){.draw}
 :::
 ::: div.card
 ### It turned the heat off by itself {#h-off}

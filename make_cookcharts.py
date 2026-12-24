@@ -103,7 +103,7 @@ def churn():
             + event(sx, sy, "Mixer off", f"{t(stop['timestamp']):%H:%M:%S}"))
     label = (f"Beast 2's mixer power on 21 November 2026, read once a second. It climbs from "
              f"{float(on[0]['power_W']):.0f} watts at {t(on[0]['timestamp']):%H:%M} to a peak of "
-             f"{peak:.0f} watts as the cream turns to butter, and Beast 2 switches the mixer off at "
+             f"{peak:.0f} watts as the yogurt turns to butter, and Beast 2 switches the mixer off at "
              f"{t(stop['timestamp']):%H:%M:%S}")
     return svg(body, label), peak, stop
 

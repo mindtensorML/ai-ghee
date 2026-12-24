@@ -37,7 +37,7 @@ follow_text: Suivre Beast 3
 
 ::: div.opening
 ::: div.intro
-J'ai grandi avec le ghee des villages et je n'en avais jamais fait une seule fournée. En 2026, j'ai commencé à demander à une IA comment on s'y prend. Combien de temps faut-il laisser prendre le lait, et quel bruit fait la casserole vers la fin ? Chaque réponse amenait trois nouvelles questions. Puis j'ai posé celle que j'avais en tête depuis le début. Est-ce qu'elle pouvait faire la cuisine à ma place ?
+J'ai grandi avec le ghee des villages et je n'en avais jamais fait une seule fournée. En 2026, j'ai commencé à demander à une IA comment on s'y prend. Combien de temps faut-il laisser prendre la crème, et quel bruit fait la casserole vers la fin ? Chaque réponse amenait trois nouvelles questions. Puis j'ai posé celle que j'avais en tête depuis le début. Est-ce qu'elle pouvait faire la cuisine à ma place ?
 
 Voici ce qui en est sorti entre août et novembre. Trois machines ont été construites.
 :::
@@ -85,7 +85,7 @@ Les mêmes pièces, relogées dans un grand bac en plastique. Elle a baratté, p
 ## Ça commence par du yaourt, pas directement par de la crème {#h-old}
 :::
 :::
-![La baratte entre dans le yaourt. Il ne s'est encore rien passé, et pendant une demi-heure environ il ne se passera pas grand-chose.](images/bilona.jpg "Une tête de baratte en bois à quatre bras posée dans une casserole de yaourt blanc et ferme"){.tall-photo}
+![La baratte entre dans le yaourt. Il ne s'est encore rien passé, et pendant un moment il ne se passera pas grand-chose.](images/bilona.jpg "Une tête de baratte en bois à quatre bras posée dans une casserole de yaourt blanc et ferme"){.tall-photo}
 ::: div.text
 Le ghee que je connais venait des villages, dans des bocaux récupérés. Il était fait par des gens qui procèdent de la même façon depuis si longtemps que personne là-bas n'appelle ça une technique. Il n'a pas le goût de celui qu'on achète en boîte.
 
@@ -94,35 +94,76 @@ Le ghee que je connais venait des villages, dans des bocaux récupérés. Il ét
 ![Bhratang, dans le Manang. Pour moi, certains des meilleurs ghees semblent avoir le goût de ces montagnes.](images/village/river.jpg "Une rivière bleu pâle qui coule entre des pentes couvertes de pins, sous des montagnes grises et nues"){.wide}
 :::
 
-Le ghee industriel part le plus souvent de la crème. La méthode des villages commence un jour ou deux plus tôt. On fait bouillir le lait, on le laisse refroidir, puis on l'ensemence avec une cuillerée du yaourt de la fois précédente. En Inde, ce yaourt s'appelle dahi. Le mien, je l'ai laissé reposer deux jours sur le plan de travail. Ensuite on baratte toute la casserole de yaourt avec un batteur en bois jusqu'à ce que le beurre se sépare du babeurre, et c'est ce barattage que j'appelle bilona. Dans beaucoup de foyers, on met le beurre de côté pendant plusieurs jours avant de le faire fondre.[^1]
+Le ghee industriel part le plus souvent de la crème. La méthode ancienne part du yaourt, qu'une grande partie de l'Asie du Sud appelle curd, ou dahi. On fait prendre du lait entier, on baratte le yaourt jusqu'à ce que le beurre se sépare du babeurre, et c'est seulement après que quoi que ce soit approche du feu. Selon la FAO, environ neuf dixièmes du ghee indien partent d'un beurre fait de cette façon. Elle ne compte même pas le ghee tiré directement de la crème parmi les méthodes traditionnelles.[^1] Dans beaucoup de foyers, on met le beurre de côté pendant plusieurs jours avant de le faire fondre.[^2]
 
-Cette acidification est l'étape à laquelle je tiens le plus. Si on la saute, on obtient du beurre clarifié, qui est très bon, mais ce n'est pas le ghee avec lequel j'ai grandi. L'office laitier national de l'Inde, le National Dairy Development Board, compare les deux. Il décrit le ghee de yaourt comme plus corsé et légèrement acidulé, avec une odeur de noisette.[^1] C'est surtout pour cette odeur que je me donne tout ce mal.
+Je change une seule chose. Au village, on fait prendre du lait. Moi, je fais prendre de la crème. Le yaourt sort épais et riche, si bien que chaque pot contient plus de matière grasse et donne plus de beurre qu'un yaourt de lait.[^2] Il part dans la baratte bien froid, tout droit sorti du réfrigérateur, et c'est ce barattage que j'appelle bilona.
 
-### Ce qu'en dit l'ayurveda {#h-ayur}
+### Pourquoi le yaourt compte {#h-sour}
 
-En ayurveda, le ghee s'appelle ghrita. La Charaka Samhita, l'un de ses textes classiques, cite quatre graisses (le ghee, l'huile, la graisse animale et la moelle) et place le ghee en tête. La raison donnée, c'est qu'il prend en lui tout ce qu'on y fait cuire sans perdre son propre caractère.[^2] Ses médecins en tiraient parti en faisant cuire lentement des plantes dans le ghee, et les pharmacies ayurvédiques en Inde préparent encore des ghees médicinaux de la même façon.[^3]
+Cette acidification est l'étape à laquelle je tiens le plus. Si on la saute, on obtient du beurre clarifié, qui est très bon, mais ce n'est pas le ghee avec lequel j'ai grandi. L'office laitier national de l'Inde, le National Dairy Development Board, compare les deux. Le ghee de yaourt, dit-il, est corsé, avec un goût de noisette et une pointe d'acidité. Le ghee de crème est doux.[^2]
 
-Les textes préfèrent le ghee de vache. Ils traitent aussi le ghee conservé pendant des années comme un ingrédient à part, qui porte son propre nom, purana ghrita.[^4]
+Les spécialistes du lait savent expliquer pourquoi. Les ferments qui font aigrir le yaourt produisent leurs propres composés aromatiques, dont le diacétyle, celui qui a le goût du beurre, et une partie résiste à la cuisson. Le ghee industriel fait avec de la crème non maturée n'en a pas.[^3] En 1985, un laboratoire a laissé maturer de la crème pendant 18 heures à 86 °F avant d'en faire du ghee, et les dégustateurs ont rangé le résultat aux côtés du ghee des villages. Quand on la laissait aigrir trop longtemps, le goût se dégradait.[^4]
+
+### Les mots de la baratte {#h-words}
+
+En népali, chaque étape et chaque objet a son propre mot, et plusieurs viennent tout droit du sanskrit.[^5]
+
+::: dl.words
+दही dahi | Le yaourt, le lait caillé. Du sanskrit dadhi.
+ठेकी theki | Le pot rond en bois dans lequel on baratte le yaourt.
+मदानी madani | Le bâton à baratter.
+नेति neti | La corde enroulée autour du bâton, qu'on tire dans un sens puis dans l'autre.
+नौनी nauni | Le beurre frais. Du sanskrit navanita.
+मोही mohi | Le babeurre, ce qui reste une fois le beurre retiré.
+घिउ ghiu | Le ghee. Mes bocaux l'écrivent घ्यू. Du sanskrit ghrita.
+:::
+
+### Ce que disent les textes anciens {#h-ayur}
+
+En ayurveda, le ghee s'appelle ghrita. La Charaka Samhita, l'un de ses textes classiques, cite quatre graisses (le ghee, l'huile, la graisse animale et la moelle) et place le ghee en tête. La raison donnée, c'est qu'il prend en lui tout ce qu'on y fait cuire sans perdre son propre caractère.[^6] Son chapitre sur les aliments et les boissons suit le même chemin que la baratte, et dans le même ordre. Le lait caillé vient d'abord, puis le babeurre, puis le beurre, puis le ghee, qu'il appelle le plus onctueux de tout ce que l'on mange.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Un hymne du Rig Veda raconte que les dieux l'ont trouvé caché trois fois dans la vache. Un commentateur ancien y a vu le lait, le lait caillé et le beurre.[^8]
+:::
+
+Les textes rituels lui fixaient des règles. Le beurre fondu revenait aux dieux, le ghee aux hommes et le beurre frais aux enfants, et le ghee devait venir d'une vache.[^9]
+
+### Le grand barattage {#h-myth}
 
 ![Une vache parée de guirlandes, dans un petit sanctuaire.](images/village/shrine.jpg "La statue peinte d'une vache, un tissu rouge sur le dos et une guirlande de fleurs au cou, dans un petit sanctuaire décoré de guirlandes brillantes"){.shrine}
 
-Il a aussi sa place dans le culte. Pendant les rites védiques, on le versait dans le feu sacré, et les textes anciens appellent le dieu du feu, Agni, « au visage de beurre ».[^5] S'il comptait autant, c'était en partie pour une raison pratique. L'ébullition chasse presque toute l'eau, si bien que dans la chaleur, sans réfrigérateur, le ghee se gardait bien plus longtemps que le beurre.[^6]
+Le barattage est assez ancien pour servir de récit de création. Dans le Samudra Manthan, les dieux et les asuras barattent l'océan de lait en tirant le serpent Vasuki d'avant en arrière, comme on tire la corde d'un madani.[^10] Krishna en tient même un surnom. On l'appelle Navanitachora, Makhan Chor en hindi, le voleur de beurre, parce qu'il pillait les barattes de sa mère et celles des voisins.[^11]
+
+Pendant les rites védiques, on versait le ghee dans le feu sacré, et les textes anciens appellent le dieu du feu, Agni, « au visage de beurre ».[^9] Au Népal, les Newa de la vallée de Katmandou donnent à la fête de janvier, Maghe Sankranti, le nom de Ghyo Chaku Sannu. Ghyo, c'est le ghee, et chaku, la mélasse. On offre aux dieux et aux ancêtres du chaku nappé de ghee.[^12] S'il comptait autant, c'était en partie pour une raison pratique. L'ébullition chasse presque toute l'eau, si bien que dans la chaleur, sans réfrigérateur, le ghee se gardait bien plus longtemps que le beurre.[^1]
+
+### Le bilona aujourd'hui {#h-now}
+
+Bilona est devenu une étiquette. En 2026, en Inde, le ghee vendu sous ce nom se payait 2 000 à 2 500 roupies le kilo, et une recette parue la même année employait le mot pour de la crème douce barattée sans le moindre yaourt.[^13] Quand je dis bilona, je parle de l'ordre ancien des choses. On fait prendre, on baratte, puis on cuit lentement.
 
 ### Pourquoi il faut aller lentement {#h-slow}
 
-Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 110 à 120 °C, soit 230 à 248 °F, et c'est de là que vient le goût du ghee.[^6] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 2 avait pour consigne de compter, plus bas sur cette page.
+Une fois l'eau évaporée, les particules de lait tombent au fond et commencent à brunir. Ça se passe vers 230 à 248 °F, et c'est de là que vient le goût du ghee.[^1] Trop de chaleur au début, et la mousse monte par-dessus le bord, ce qui a failli arriver le 22 novembre. C'est aussi ce brunissement que Beast 2 avait pour consigne de compter, plus bas sur cette page.
 :::
 ::: div.mirror "aria-label=Le brunissement, autrefois et avec Beast 2"
 ![Le brunissement à l'ancienne, dans un grand kadhai en fer sur un feu de bois.](images/village/kadhai.jpg "Une femme remue avec une longue louche un large récipient en fer rempli d'un liquide blanc, posé sur un foyer en terre au-dessus d'un feu de bois, dans une cour ensoleillée")
 !loop[La même étape le 22 novembre, avec Beast 2 aux commandes de la chaleur. Toute sa cuisson, en onze secondes.](images/howmade/browning-timelapse "Vue plongeante dans la casserole de Beast 2 le 22 novembre. Le beurre fond, mousse en blanc, devient doré et limpide puis brunit, pendant qu'un agitateur rouge tourne à la surface" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Sources
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. La méthode des villages et la comparaison des saveurs.
-- [2] Charaka Samhita, Sutrasthana 13.13, sur [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar et Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria et Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, et Charaka Samhita, Chikitsasthana 10.25, sur [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Cité uniquement pour la préférence des textes et pour le nom.
-- [5] Macdonell et Keith, Vedic Index, cité sur [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), et le dictionnaire sanskrit de Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). La conservation et la température de brunissement.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Le makkhan et la part du ghee qui en est tirée, la conservation et la température de brunissement.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. La méthode des villages, la matière grasse et le rendement, et la comparaison des saveurs.
+- [3] Saikia et coll., [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav et Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, et [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipédia.
+- [6] Charaka Samhita, Sutrasthana 13.13, sur [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, versets 225 à 232, sur [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, traduit par H. H. Wilson, 1866, sur [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell et Keith, Vedic Index, et les Grihya Sutras, cités sur [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), et le dictionnaire sanskrit de Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, XVIe siècle.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 janvier 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 juillet 2026. En hindi.
 :::
 :::
 

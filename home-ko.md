@@ -3,10 +3,10 @@ output: index-ko.html
 layout: home
 extra_stylesheet: home.css
 title: 이 기는 이렇게 만듭니다 · AI 기 만들기
-description: 차가운 크림을 넣으면 기 한 병이 나옵니다. 주방 기계 Beast 2가 크림을 교반하고 버터를 갈변시킵니다. 나머지는 모두 손으로 합니다.
+description: 크림을 요구르트로 굳히고, 그것이 기 한 병이 됩니다. 주방 기계 Beast 2가 요구르트를 교반하고 버터를 갈변시킵니다. 나머지는 모두 손으로 합니다.
 og_type: website
 og_title: 이 기는 이렇게 만듭니다
-og_description: 차가운 크림을 넣으면 기 한 병이 나옵니다. 교반과 갈변은 Beast 2가 맡고, 나머지는 손으로 합니다.
+og_description: 시작은 크림으로 굳힌 요구르트입니다. Beast 2가 그것을 교반하고 버터를 갈변시키며, 나머지는 손으로 합니다.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-ko.jpg
 og_image_alt: 완성된 기가 담긴 냄비. 깊고 맑은 호박색이고 한쪽 가장자리에 거품이 조금 남아 있다
@@ -34,10 +34,10 @@ follow_text: Beast 3 팔로우
 
 # 이 기는 이렇게 만듭니다 {#h-how}
 
-{.lede} 크림을 넣으면 기가 나옵니다. 오래 걸리는 두 가지 일은 주방 기계 Beast 2가 맡습니다. 언제 멈춰야 하는지도 스스로 압니다.
+{.lede} 시작은 요구르트입니다. 크림으로 굳혀서 냄비마다 지방이 더 많이 들어 있습니다. 오래 걸리는 두 가지 일은 주방 기계 Beast 2가 맡습니다. 언제 멈춰야 하는지도 스스로 압니다.
 :::
 ::: div.film role=group "aria-label=사진 네 장으로 보는 조리 과정"
-!loop[교반](images/howmade/churn-fly "크림이 분리되는 순간, 최고 속도로 돌아가는 빨간 스탠드 믹서. 튐 방지 링 아래로 크림이 줄줄이 튀어나와 믹서 헤드에 흩뿌려진다" images/howmade/churn.jpg)
+!loop[교반](images/howmade/churn-fly "요구르트가 분리되는 순간, 최고 속도로 돌아가는 빨간 스탠드 믹서. 튐 방지 링 아래로 흰 요구르트가 줄줄이 튀어나와 믹서 헤드에 흩뿌려진다" images/howmade/churn.jpg)
 !loop[버터](images/howmade/churn-loop "믹서 볼 안, 묽은 버터밀크 속에서 거품기에 뭉쳐 붙은 노란 버터" images/howmade/butter.jpg)
 !loop[갈변](images/howmade/browning-timelapse "냄비를 위에서 내려다본 모습. 버터가 녹고, 하얗게 거품이 일었다가, 맑은 금빛이 되고, 갈색으로 변한다. 빨간 젓개가 그 위를 가로질러 돈다" images/howmade/brown-done.jpg)
 ![병](images/howmade/jar.jpg "나무 난간 위, 연노랗게 굳은 기가 담긴 클립 뚜껑 병. 라벨에 QR 코드와 घ्यू라는 글자가 인쇄되어 있다")
@@ -46,8 +46,8 @@ follow_text: Beast 3 팔로우
 
 ::: section.steps-wrap "aria-label=다섯 단계"
 ::: ol.steps
-- **크림** 냉장고에서 꺼낸 그대로, 차갑게.
-- **교반** 버터가 분리되면 Beast 2가 스스로 믹서를 멈춥니다.
+- **요구르트** 크림을 굳혀 요구르트로. 지방이 많으니 버터도 더 많이 나옵니다.
+- **교반** 버터가 버터밀크에서 떨어져 나오면 Beast 2가 스스로 믹서를 멈춥니다.
 - **버터** 손으로 씻습니다.
 - **갈변** Beast 2가 거품을 지켜보며 화력을 정합니다. 다 되면 핫플레이트를 끕니다.
 - **병** 손으로 담습니다.
@@ -71,7 +71,7 @@ follow_text: Beast 3 팔로우
 ::: div.card
 ### 버터가 분리되는 순간을 느꼈습니다 {#h-break}
 
-![크림이 되직해질수록 믹서는 더 힘을 씁니다. 버터가 분리되자 선이 껑충 뛰었고, Beast 2는 11월 21일 23:15:16에 믹서를 껐습니다.](images/howmade/churn-watts.svg "11월 21일 23:08부터 23:15까지의 믹서 전력 그래프. 200와트 근처에서 돌다가 크림이 휘핑되면서 320쯤까지 오르고, 잠시 내려간 뒤 562와트 정점까지 뛰어오른다. 23:15:16에 Beast 2가 믹서를 끄면서 0으로 떨어진다"){.draw}
+![요구르트가 되직해질수록 믹서는 더 힘을 씁니다. 버터가 분리되자 선이 껑충 뛰었고, Beast 2는 11월 21일 23:15:16에 믹서를 껐습니다.](images/howmade/churn-watts.svg "11월 21일 23:08부터 23:15까지의 믹서 전력 그래프. 200와트 근처에서 돌다가 요구르트가 되직해지면서 320쯤까지 오르고, 잠시 내려간 뒤 562와트 정점까지 뛰어오른다. 23:15:16에 Beast 2가 믹서를 끄면서 0으로 떨어진다"){.draw}
 :::
 ::: div.card
 ### 스스로 불을 껐습니다 {#h-off}

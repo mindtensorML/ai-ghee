@@ -3,10 +3,10 @@ output: index-yue.html
 layout: home
 extra_stylesheet: home.css
 title: 你嘅印度酥油係點做出嚟 · AI 印度酥油
-description: 凍忌廉入，一瓶印度酥油出。一部叫 Beast 2 嘅廚房機負責攪忌廉，再將牛油煮到變褐。其餘全部用手做。
+description: 忌廉先發成乳酪，最後變成一瓶印度酥油。一部叫 Beast 2 嘅廚房機負責攪乳酪，再將牛油煮到變褐。其餘全部用手做。
 og_type: website
 og_title: 你嘅印度酥油係點做出嚟
-og_description: 凍忌廉入，一瓶印度酥油出。Beast 2 攪忌廉、煮牛油，其餘用手做。
+og_description: 起點係用忌廉發成嘅乳酪。Beast 2 將佢攪開、將牛油煮好，其餘用手做。
 schema_image: images/howmade/brown.jpg
 og_image: images/card-yue.jpg
 og_image_alt: 一鍋做好嘅印度酥油，深而清嘅琥珀色，一邊仲有少少泡
@@ -34,10 +34,10 @@ follow_text: 追蹤 Beast 3
 
 # 你嘅印度酥油係點做出嚟 {#h-how}
 
-{.lede} 忌廉入，酥油出。最花時間嘅兩樣工夫，由一部叫 Beast 2 嘅廚房機包辦，而且佢識得幾時要停。
+{.lede} 起點係乳酪。用忌廉發成，所以每一鍋嘅油脂都多啲。最花時間嘅兩樣工夫，由一部叫 Beast 2 嘅廚房機包辦，而且佢識得幾時要停。
 :::
 ::: div.film role=group "aria-label=四張相睇晒成個煮法"
-!loop[攪拌](images/howmade/churn-fly "忌廉油水分離嗰下，紅色座檯攪拌機開到最盡，忌廉由防濺圈底一條條飛出嚟，濺到成個機頭都係" images/howmade/churn.jpg)
+!loop[攪拌](images/howmade/churn-fly "乳酪攪到油水分離嗰下，紅色座檯攪拌機開到最盡，一條條白色乳酪由防濺圈底飛出嚟，濺到成個機頭都係" images/howmade/churn.jpg)
 !loop[牛油](images/howmade/churn-loop "攪拌碗入面，黃色牛油一嚿嚿黐住打蛋器，浸喺稀稀嘅牛油奶度" images/howmade/butter.jpg)
 !loop[變褐](images/howmade/browning-timelapse "由上面望落個鍋，牛油溶咗、起白泡、變清變金黃，再變褐，一支紅色攪拌器喺上面轉" images/howmade/brown-done.jpg)
 ![入瓶](images/howmade/jar.jpg "木欄杆上一個扣蓋瓶，裝住凝固咗嘅淺黃色酥油，標籤印住一個 QR code 同 घ्यू 呢個字")
@@ -46,8 +46,8 @@ follow_text: 追蹤 Beast 3
 
 ::: section.steps-wrap "aria-label=五個步驟"
 ::: ol.steps
-- **忌廉** 凍嘅，啱啱由雪櫃攞出嚟。
-- **攪拌** 牛油一散開，Beast 2 就自己停攪拌機。
+- **乳酪** 用忌廉發成嘅乳酪。油脂多啲，牛油都多啲。
+- **攪拌** 牛油同牛油奶一分開，Beast 2 就自己停攪拌機。
 - **牛油** 用手洗。
 - **變褐** Beast 2 睇住啲泡調火。煮好就自己熄電爐。
 - **入瓶** 用手倒。
@@ -71,7 +71,7 @@ follow_text: 追蹤 Beast 3
 ::: div.card
 ### 佢感覺到牛油散開 {#h-break}
 
-![忌廉越嚟越稠，攪拌機就越用力。牛油一散開，條線即刻扯高，Beast 2 喺 11 月 21 日 23:15:16 停咗攪拌機。](images/howmade/churn-watts.svg "11 月 21 日 23:08 至 23:15 嘅攪拌機功率圖。功率喺 200 瓦附近，忌廉打起嗰陣升到大約 320，回落少少，然後跳上 562 瓦嘅高峰，到 23:15:16 Beast 2 熄咗攪拌機，跌返零"){.draw}
+![乳酪越嚟越稠，攪拌機就越用力。牛油一散開，條線即刻扯高，Beast 2 喺 11 月 21 日 23:15:16 停咗攪拌機。](images/howmade/churn-watts.svg "11 月 21 日 23:08 至 23:15 嘅攪拌機功率圖。功率喺 200 瓦附近，乳酪越嚟越稠嗰陣升到大約 320，回落少少，然後跳上 562 瓦嘅高峰，到 23:15:16 Beast 2 熄咗攪拌機，跌返零"){.draw}
 :::
 ::: div.card
 ### 佢自己熄火 {#h-off}

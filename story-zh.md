@@ -37,7 +37,7 @@ follow_text: 关注 Beast 3
 
 ::: div.opening
 ::: div.intro
-我是吃村里的酥油长大的，却从没自己做过一锅。2026 年，我开始问 AI 该怎么做。牛奶要放多久才会凝？快好的时候锅里是什么声音？每个答案又引出三个问题。最后我问出了那个一直想问的，它能不能替我把这锅东西做了。
+我是吃村里的酥油长大的，却从没自己做过一锅。2026 年，我开始问 AI 该怎么做。奶油要放多久才会凝？快好的时候锅里是什么声音？每个答案又引出三个问题。最后我问出了那个一直想问的，它能不能替我把这锅东西做了。
 
 下面是从 8 月到 11 月这件事的结果。一共做出来三台机器。
 :::
@@ -85,7 +85,7 @@ follow_text: 关注 Beast 3
 ## 先从酸奶开始，不是直接用奶油 {#h-old}
 :::
 :::
-![搅拌头放进酸奶里。还什么都没发生，接下来大约半小时也不会有多少动静。](images/bilona.jpg "一个四臂木头搅拌头立在一锅白色的凝固酸奶里"){.tall-photo}
+![搅拌头放进酸奶里。还什么都没发生，接下来一阵子也不会有多少动静。](images/bilona.jpg "一个四臂木头搅拌头立在一锅白色的凝固酸奶里"){.tall-photo}
 ::: div.text
 我认得的酥油来自村子，装在回收的玻璃罐里。做它的人用同一种方法做了太久，久到那里没人把它叫作手艺。它和商店里铁罐装的味道不一样。
 
@@ -94,35 +94,76 @@ follow_text: 关注 Beast 3
 ![马南的 Bhratang。我总觉得，有些最好的酥油好像带着这片山的味道。](images/village/river.jpg "一条淡蓝色的河在长满松树的山坡间流过，上方是光秃秃的灰色山峰"){.wide}
 :::
 
-工厂做的酥油大多从奶油开始。村里的做法要早一两天动手。牛奶先煮开，放凉，再拌进上一批留下的一勺酸奶，让它凝住。我的在台面上搁了两天。然后整锅酸奶用木头搅拌头来回搅，一直搅到黄油和酪乳分开。我说的 bilona，指的就是这种搅法。很多人家会把黄油攒上几天，攒够了才一起熬。[^1]
+工厂做的酥油大多从奶油开始。老办法从酸奶开始，南亚很多地方管它叫 curd，或者 dahi。全脂牛奶先发成酸奶，再把酸奶一直搅到黄油和酪乳分开，这之后才上火。联合国粮农组织估计，印度大约九成的酥油，都是从这样搅出来的黄油熬成的。直接用奶油熬的酥油，它压根不算作传统做法。[^1] 很多人家会把黄油攒上几天，攒够了才一起熬。[^2]
 
-我最看重的就是发酸这一步。跳过它，得到的是澄清黄油。那东西很好，但不是我从小吃的酥油。印度国家乳业发展委员会把两者放在一起比较，说用酸奶做的酥油味道更浓，带一点酸，有坚果香。[^1] 我愿意费这些工夫，大半是为了这股香味。
+我只改了一样。村里发的是牛奶，我发的是奶油。这样发出来的酸奶又稠又醇，每一锅的油脂都更多，出的黄油也比牛奶酸奶多。[^2] 它从冰箱里拿出来，还冰着就开始搅。我说的 bilona，指的就是这一搅。
 
-### 阿育吠陀怎么说 {#h-ayur}
+### 为什么非要酸奶 {#h-sour}
 
-阿育吠陀把酥油叫作 ghrita。它的经典之一《遮罗迦本集》列了四种油脂，分别是酥油、植物油、动物脂肪和骨髓，并把酥油排在第一。理由是它能吸收和它一起熬的东西的特性，同时又不丢掉自己的特性。[^2] 那时的医者就利用这一点，把草药放进酥油里慢慢熬。印度的阿育吠陀药房至今还用同样的办法做药用酥油。[^3]
+我最看重的就是发酸这一步。跳过它，得到的是澄清黄油。那东西很好，但不是我从小吃的酥油。印度国家乳业发展委员会把两者放在一起比较。它说用酸奶做的酥油味道浓，有坚果香，还带一点微酸。用奶油做的则很温和。[^2]
 
-典籍更推崇牛的酥油。它们还把存放了多年的酥油当成一样单独的东西，给了它自己的名字，叫 purana ghrita。[^4]
+乳品科学家能讲清楚原因。让酸奶变酸的菌种会自己产生一些风味物质，其中就有双乙酰，也就是尝起来像黄油的那一种。它有一部分能熬过整锅留下来。工厂用没发酵过的奶油做酥油，就少了这一味。[^3] 1985 年，有个实验室先让奶油在 86 °F 下发酵 18 个小时，再拿来做酥油。品尝的人觉得它和村里的酥油不相上下。发酸过了头，味道反而变差。[^4]
+
+### 搅拌时用的词 {#h-words}
+
+在尼泊尔语里，这件事的每一样东西都有自己的名字，好几个直接从梵语传下来。[^5]
+
+::: dl.words
+दही dahi | 酸奶，凝好的乳。来自梵语 dadhi。
+ठेकी theki | 搅酸奶用的圆木桶。
+मदानी madani | 搅拌棒。
+नेति neti | 缠在搅拌棒上、来回拉动的绳子。
+नौनी nauni | 新鲜黄油。来自梵语 navanita。
+मोही mohi | 酪乳，捞走黄油后剩下的部分。
+घिउ ghiu | 酥油。我的罐子上写作 घ्यू。来自梵语 ghrita。
+:::
+
+### 古代典籍怎么说 {#h-ayur}
+
+阿育吠陀把酥油叫作 ghrita。它的经典之一《遮罗迦本集》列了四种油脂，分别是酥油、植物油、动物脂肪和骨髓，并把酥油排在第一。理由是它能吸收和它一起熬的东西的特性，同时又不丢掉自己的特性。[^6] 书里讲饮食的那一章，走的正是搅拌的路，连顺序都一样。先是酸奶，然后是酪乳，再是黄油，最后是酥油。书里说，酥油是人吃的所有东西里最油润的。[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita。《梨俱吠陀》里有一首颂诗说，众神发现它分成三份，藏在牛的身上。一位古代注释家把这三份解作奶、酸奶和黄油。[^8]
+:::
+
+祭祀的典籍给它立了规矩。熔化的黄油献给神，酥油给人吃，新鲜黄油给孩子，而且酥油必须来自母牛。[^9]
+
+### 搅拌乳海 {#h-myth}
 
 ![神龛里一头戴着花环的牛。](images/village/shrine.jpg "一尊彩绘的牛像，背上搭着红布，脖子上挂着花环，供在一个挂满亮闪闪彩带的小神龛里"){.shrine}
 
-它在祭祀里也有位置。吠陀时代的祭礼把酥油倒进圣火，古代文献称火神阿耆尼为“以酥油为面”的神。[^5] 它这么受看重，一部分原因很实际。熬的时候几乎所有水分都被赶走，所以在炎热的天气里，没有冰箱，酥油也能比黄油放得久得多。[^6]
+搅拌古老到成了创世神话。在“乳海翻腾”（Samudra Manthan）的故事里，天神和阿修罗一起搅动乳海，拽着蛇王婆苏吉来回拉，就像搅酸奶的人拉动 madani 上的绳子。[^10] 黑天也因此得了一个名字。他叫 Navanitachora，印地语叫 Makhan Chor，意思是偷黄油的贼，因为他偷过母亲搅好的黄油，也偷过邻居家的。[^11]
+
+吠陀时代的祭礼把酥油倒进圣火，古代文献称火神阿耆尼为“以酥油为面”的神。[^9] 在尼泊尔，加德满都谷地的尼瓦尔人把一月的 Maghe Sankranti 节叫作 Ghyo Chaku Sannu。Ghyo 是酥油，chaku 是糖蜜，人们把浇上酥油的 chaku 供给神灵和祖先。[^12] 它这么受看重，一部分原因很实际。熬的时候几乎所有水分都被赶走，所以在炎热的天气里，没有冰箱，酥油也能比黄油放得久得多。[^1]
+
+### 今天的 bilona {#h-now}
+
+Bilona 已经成了一个标签。2026 年，在印度打着这个名号卖的酥油，每公斤要 2,000 到 2,500 卢比。同一年还有一份食谱，把一点酸奶都不加、直接搅甜奶油的做法也叫作 bilona。[^13] 我说 bilona，指的是老的先后顺序。先发酵，再搅拌，最后慢慢熬。
 
 ### 为什么必须慢 {#h-slow}
 
-水分熬干以后，乳固体沉下去，开始变褐。这发生在大约 110 到 120 °C，也就是 230 到 248 °F，酥油的风味就是从这里来的。[^6] 一开始火太大，泡沫会漫过锅沿，11 月 22 日就差点这样。Beast 2 被要求计算的，也正是这种变褐，后面会讲到。
+水分熬干以后，乳固体沉下去，开始变褐。这发生在大约 230 到 248 °F，酥油的风味就是从这里来的。[^1] 一开始火太大，泡沫会漫过锅沿，11 月 22 日就差点这样。Beast 2 被要求计算的，也正是这种变褐，后面会讲到。
 :::
 ::: div.mirror "aria-label=变褐，老办法和 Beast 2 的办法"
 ![老办法变褐。一口大铁锅 kadhai，底下烧着柴火。](images/village/kadhai.jpg "阳光充足的院子里，一个女人用长柄勺搅着一口宽铁锅里的白色液体，锅架在泥灶上，底下烧着柴火")
 !loop[同一步，11 月 22 日，由 Beast 2 掌火。它熬的一整锅，压缩成十一秒。](images/howmade/browning-timelapse "11 月 22 日，从上往下看 Beast 2 的锅，黄油化开，冒出白沫，再清成金色，然后变褐，一个红色搅拌器在锅面上转着" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=参考资料
-- [1] 印度国家乳业发展委员会 National Dairy Development Board，[Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf)，Technews 99，2020。村里的做法和两种风味的比较。
-- [2] 《遮罗迦本集》Charaka Samhita，Sutrasthana 13.13，见 [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya)。
-- [3] Savrikar 和 Ravishankar，[Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/)，Afr J Tradit Complement Altern Med 7(3)，2010。
-- [4] Kataria 和 Singh，[J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/)，2024，以及《遮罗迦本集》Chikitsasthana 10.25，见 [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa)。这里只用来说明典籍的偏好和命名。
-- [5] Macdonell 和 Keith 的 Vedic Index，引自 [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita)，以及 Monier-Williams 梵英词典的 [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1) 词条。
-- [6] 联合国粮农组织 FAO，[The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm)。关于保存期和变褐的温度。
+- [1] 联合国粮农组织 FAO，[The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm)，1990。关于 makkhan 和用它熬成的酥油所占的比例，以及保存期和变褐的温度。
+- [2] 印度国家乳业发展委员会 National Dairy Development Board，[Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf)，Technews 99，2020。村里的做法，油脂和出油量，以及两种风味的比较。
+- [3] Saikia 等，[Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272)，Indian J Dairy Sci 79(1)，2026。
+- [4] Yadav 和 Srinivasan，[Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851)，J Dairy Res 52(4)，1985。
+- [5] Turner，[A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi)，1931，以及维基百科词条 [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal)。
+- [6] 《遮罗迦本集》Charaka Samhita，Sutrasthana 13.13，见 [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya)。
+- [7] 《遮罗迦本集》Charaka Samhita，Sutrasthana 27，第 225 到 232 颂，见 [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya)。
+- [8] 《梨俱吠陀》Rig Veda 4.58.4，H. H. Wilson 英译，1866，见 [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html)。
+- [9] Macdonell 和 Keith 的 Vedic Index，以及 Grihya Sutras（家祭经），引自 [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita)，以及 Monier-Williams 梵英词典的 [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1) 词条。
+- [10] 印度国家乳业发展委员会 National Dairy Development Board，[Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk)。
+- [11] 洛杉矶郡艺术博物馆 Los Angeles County Museum of Art，[Krishna, the Butter Thief](https://collections.lacma.org/object/29819)，泰米尔纳德邦，16 世纪。
+- [12] Amrit R Shakya，[Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony)，Kathmandu Post，2025 年 1 月 14 日。
+- [13] Aaj Tak，[How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30)，2026 年 7 月 30 日。印地语。
 :::
 :::
 

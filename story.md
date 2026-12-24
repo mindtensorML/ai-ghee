@@ -33,7 +33,7 @@ contact_text: Questions, corrections, or you've built one of these yourself.
 
 ::: div.opening
 ::: div.intro
-I grew up on village ghee and had never made a batch of it. In 2026 I started asking an AI how. How long do you leave the milk to set, and what does the pot sound like near the end? Every answer led to three more questions, until I asked the one I'd meant all along, which was whether it could do the cooking for me.
+I grew up on village ghee and had never made a batch of it. In 2026 I started asking an AI how. How long do you leave the cream to set, and what does the pot sound like near the end? Every answer led to three more questions, until I asked the one I'd meant all along, which was whether it could do the cooking for me.
 
 This is what came of that between August and November. Three machines got built.
 :::
@@ -78,10 +78,10 @@ The same parts rehoused in a big plastic tub. It churned, then ran the stove.
 ::: header.plate
 ![A village in the hills of Nepal. Land this green is what feeds the cows.](images/village/terraces.jpg "Stone houses with tin roofs on a green hillside, rice terraces stepping down below them"){.wide}
 ::: div.plate-title
-## It starts with curd, not straight cream {#h-old}
+## It starts with yogurt, not straight cream {#h-old}
 :::
 :::
-![The churn goes into the curd. Nothing has happened yet, and for about half an hour not much will.](images/bilona.jpg "A four armed wooden churn head resting in a pot of white set curd"){.tall-photo}
+![The churn goes into the yogurt. Nothing has happened yet, and for a while not much will.](images/bilona.jpg "A four armed wooden churn head resting in a pot of white set yogurt"){.tall-photo}
 ::: div.text
 The ghee I know came from villages, in reused jars, made by people who have done it the same way for so long that nobody there calls it a technique. It doesn't taste like the tin from the shop.
 
@@ -90,35 +90,76 @@ The ghee I know came from villages, in reused jars, made by people who have done
 ![Bhratang, in Manang. To me some of the best ghee seems to carry the taste of these mountains.](images/village/river.jpg "A pale blue river running between pine covered slopes under bare grey mountains"){.wide}
 :::
 
-Most factory ghee begins with cream. The village way begins a day or two earlier. Milk is boiled, cooled and set with a spoonful of the last batch of curd (yogurt, if you didn't grow up with the word). I let mine sit out for two days. Then the whole pot of curd is churned with a wooden beater until the butter lets go of the buttermilk, and that churning is what I mean by bilona. In a lot of homes the butter is saved up over several days and only then melted down.[^1]
+Most factory ghee begins with cream. The old way begins with yogurt, which much of South Asia calls curd, or dahi. Whole milk is set, the yogurt is churned until the butter lets go of the buttermilk, and only then does anything go near the fire. The FAO reckons about nine tenths of India's ghee starts as butter made this way. It doesn't count ghee made straight from cream as a traditional method at all.[^1] In a lot of homes the butter is saved up over several days and only then melted down.[^2]
 
-That souring is the step I care about most. Skip it and you get clarified butter, which is lovely, but it isn't the ghee I grew up on. India's National Dairy Development Board sets the two side by side and calls ghee from curd stronger and a little sour, with a nutty smell.[^1] The smell is most of the reason I bother.
+I change one thing. The village sets milk, and I set cream. The yogurt comes out thick and rich, so every pot holds more fat and gives more butter than milk yogurt would.[^2] It goes into the churn cold from the fridge, and that churning is what I mean by bilona.
 
-### What Ayurveda says about it {#h-ayur}
+### Why the yogurt matters {#h-sour}
 
-Ayurveda's word for ghee is ghrita. The Charaka Samhita, one of its classical texts, lists four fats (ghee, oil, animal fat and marrow) and puts ghee first, on the grounds that it takes on whatever is cooked into it and keeps its own character.[^2] Its physicians made use of that by boiling herbs slowly into ghee, and Ayurvedic pharmacies in India still make medicated ghees the same way.[^3]
+That souring is the step I care about most. Skip it and you get clarified butter, which is lovely, but it isn't the ghee I grew up on. India's National Dairy Development Board sets the two side by side. Ghee from curd, it says, is strong and nutty with a slight sour edge. Ghee from cream is mild.[^2]
 
-The texts prefer cow's ghee. They also treat ghee that has been kept for years as its own ingredient, with its own name, purana ghrita.[^4]
+Dairy scientists can say why. The cultures that sour the yogurt make flavour compounds of their own, diacetyl among them, the one that tastes of butter, and some of that survives the pot. Factory ghee from unripened cream lacks it.[^3] Back in 1985 one lab let cream ripen for 18 hours at 86 °F before making ghee from it, and tasters put the result alongside village ghee. Left to sour too far, it got worse.[^4]
+
+### Words from the churn {#h-words}
+
+In Nepali every part of this has its own word, and several come straight down from Sanskrit.[^5]
+
+::: dl.words
+दही dahi | Yogurt, set curd. From the Sanskrit dadhi.
+ठेकी theki | The round wooden pot the yogurt is churned in.
+मदानी madani | The churning stick.
+नेति neti | The cord wound round the stick and pulled to and fro.
+नौनी nauni | Fresh butter. From the Sanskrit navanita.
+मोही mohi | Buttermilk, what is left when the butter is lifted out.
+घिउ ghiu | Ghee. My jars spell it घ्यू. From the Sanskrit ghrita.
+:::
+
+### What the old texts say {#h-ayur}
+
+Ayurveda's word for ghee is ghrita. The Charaka Samhita, one of its classical texts, lists four fats (ghee, oil, animal fat and marrow) and puts ghee first, on the grounds that it takes on whatever is cooked into it and keeps its own character.[^6] Its chapter on food and drink walks the same road as the churn, and in the same order. Curd comes first, then buttermilk, then butter, then ghee, which it calls the most unctuous of everything people eat.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. A hymn in the Rig Veda says the gods found it hidden three times over in the cow. An old commentator read the three as milk, curd and butter.[^8]
+:::
+
+The ritual texts had rules for it. Melted butter was for the gods, ghee for people and fresh butter for children, and the ghee was to come from a cow.[^9]
+
+### The great churning {#h-myth}
 
 ![A garlanded cow at a shrine.](images/village/shrine.jpg "A painted statue of a cow with a red cloth over its back and a flower garland round its neck, in a small shrine hung with tinsel"){.shrine}
 
-It has a place in worship too. In the Vedic rites it was poured into the sacred fire, and the old texts call the fire god Agni “butter faced”.[^5] Part of the reason it mattered so much was practical. Boiling drives off nearly all the water, so in the heat, with no fridge, ghee kept far longer than butter.[^6]
+Churning is old enough to be a creation story. In the Samudra Manthan the gods and the asuras churn the ocean of milk, pulling the serpent Vasuki back and forth the way a cook pulls the cord on a madani.[^10] Krishna has a name for it too. He is Navanitachora, Makhan Chor in Hindi, the butter thief, because he raided his mother's churns and the neighbours'.[^11]
+
+In the Vedic rites ghee was poured into the sacred fire, and the old texts call the fire god Agni “butter faced”.[^9] In Nepal the Newa of the Kathmandu valley call the January festival of Maghe Sankranti Ghyo Chaku Sannu. Ghyo is ghee and chaku is molasses, and chaku topped with ghee is offered to the gods and the ancestors.[^12] Part of the reason it mattered so much was practical. Boiling drives off nearly all the water, so in the heat, with no fridge, ghee kept far longer than butter.[^1]
+
+### Bilona now {#h-now}
+
+Bilona has become a label. In 2026 ghee sold under the name went for 2,000 to 2,500 rupees a kilo in India, and one recipe that year used the word for sweet cream churned with no yogurt at all.[^13] When I say bilona I mean the old order of things. Set it, churn it, then cook it slowly.
 
 ### Why it has to be slow {#h-slow}
 
-Once the water has boiled off, the milk solids sink and start to brown. That happens at roughly 110 to 120 °C, or 230 to 248 °F, and it's where the flavour of ghee comes from.[^6] Too much heat early on and the foam climbs over the rim, which nearly happened on 22 November. The browning is also what Beast 2 was told to count, further down this page.
+Once the water has boiled off, the milk solids sink and start to brown. That happens at roughly 230 to 248 °F, and it's where the flavour of ghee comes from.[^1] Too much heat early on and the foam climbs over the rim, which nearly happened on 22 November. The browning is also what Beast 2 was told to count, further down this page.
 :::
 ::: div.mirror "aria-label=Browning, the old way and Beast 2's way"
 ![Browning done the old way, in a big iron kadhai over a wood fire.](images/village/kadhai.jpg "A woman stirs a wide iron pan of white liquid with a long ladle, the pan set on a mud stove with a wood fire burning underneath, in a sunny yard")
 !loop[The same step on 22 November, with Beast 2 at the heat. Its whole cook, in eleven seconds.](images/howmade/browning-timelapse "Looking down into Beast 2's pot on 22 November as the butter melts, foams white, clears to gold and browns, a red stirrer turning across it" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Sources
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. The village method and the comparison of flavours.
-- [2] Charaka Samhita, Sutrasthana 13.13, at [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar and Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria and Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, and Charaka Samhita, Chikitsasthana 10.25, at [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Cited for the texts' preference and naming only.
-- [5] Macdonell and Keith, Vedic Index, quoted at [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), and the Monier-Williams Sanskrit dictionary, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Keeping quality and the browning temperature.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Makkhan and the share of ghee made from it, keeping quality and the browning temperature.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. The village method, fat and yield, and the comparison of flavours.
+- [3] Saikia and others, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav and Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, and [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, at [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, verses 225 to 232, at [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, translated by H. H. Wilson, 1866, at [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell and Keith, Vedic Index, and the Grihya Sutras, quoted at [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), and the Monier-Williams Sanskrit dictionary, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, 16th century.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 January 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 July 2026. In Hindi.
 :::
 :::
 

@@ -37,7 +37,7 @@ follow_text: Sundan ang Beast 3
 
 ::: div.opening
 ::: div.intro
-Lumaki ako sa ghee ng nayon, pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay sinimulan kong itanong sa isang AI kung paano. Gaano katagal iiwan ang gatas para mamuo, at ano ang tunog ng kaldero kapag malapit na itong matapos? Bawat sagot ay nagbukas ng tatlo pang tanong. Hanggang sa naitanong ko rin ang talagang gusto kong itanong mula pa sa simula. Kaya ba nitong magluto para sa akin?
+Lumaki ako sa ghee ng nayon, pero ni minsan ay hindi ako nakagawa nito. Noong 2026 ay sinimulan kong itanong sa isang AI kung paano. Gaano katagal iiwan ang krema para mamuo, at ano ang tunog ng kaldero kapag malapit na itong matapos? Bawat sagot ay nagbukas ng tatlo pang tanong. Hanggang sa naitanong ko rin ang talagang gusto kong itanong mula pa sa simula. Kaya ba nitong magluto para sa akin?
 
 Ito ang kinalabasan niyon mula Agosto hanggang Nobyembre. Tatlong makina ang nabuo.
 :::
@@ -85,7 +85,7 @@ Parehong mga piyesa, inilipat sa isang malaking plastik na kahon. Nagbati muna i
 ## Nagsisimula sa yogurt, hindi sa diretsong krema {#h-old}
 :::
 :::
-![Pumasok na ang pambati sa yogurt. Wala pang nangyayari, at sa mga kalahating oras ay halos wala pang mangyayari.](images/bilona.jpg "Isang kahoy na ulo ng pambating may apat na braso, nakapatong sa kalderong may puti at namuong yogurt"){.tall-photo}
+![Pumasok na ang pambati sa yogurt. Wala pang nangyayari, at matagal-tagal pa bago may mangyari.](images/bilona.jpg "Isang kahoy na ulo ng pambating may apat na braso, nakapatong sa kalderong may puti at namuong yogurt"){.tall-photo}
 ::: div.text
 Ang ghee na kilala ko ay galing sa mga nayon. Nakalagay ito sa mga garapong ginamit na muli, gawa ng mga taong ganoon na ang paraan sa napakatagal na panahon kaya wala nang tumatawag dito roon na teknik. Iba ang lasa nito sa de-latang binibili sa tindahan.
 
@@ -94,35 +94,76 @@ Ang ghee na kilala ko ay galing sa mga nayon. Nakalagay ito sa mga garapong gina
 ![Bhratang, sa Manang. Para sa akin, parang dala ng ilan sa pinakamasasarap na ghee ang lasa ng mga bundok na ito.](images/village/river.jpg "Isang maputlang asul na ilog na dumadaloy sa pagitan ng mga dalisdis na puno ng pino, sa ilalim ng mga hubad at abuhing bundok"){.wide}
 :::
 
-Karamihan ng ghee na gawa sa pabrika ay nagsisimula sa krema. Ang paraan sa nayon ay nagsisimula isa o dalawang araw bago pa niyan. Pinakukuluan ang gatas, pinalalamig, at pinamumuo gamit ang isang kutsarang yogurt mula sa nakaraang batch. Dahi ang tawag dito sa India at Nepal. Dalawang araw kong iniwan sa labas ang akin. Pagkatapos ay binabati ang buong kaldero ng yogurt gamit ang kahoy na pambati hanggang humiwalay ang mantekilya sa buttermilk, at ang pagbating iyon ang tinutukoy ko kapag sinabi kong bilona. Sa maraming bahay, iniipon muna ang mantekilya nang ilang araw bago ito tunawin nang minsanan.[^1]
+Karamihan ng ghee na gawa sa pabrika ay nagsisimula sa krema. Ang lumang paraan ay nagsisimula sa yogurt, na sa malaking bahagi ng Timog Asya ay tinatawag na curd, o dahi. Pinamumuo ang buong gatas, binabati ang yogurt hanggang humiwalay ang mantekilya sa buttermilk, at saka pa lang may ilalapit sa apoy. Ayon sa tantiya ng FAO, mga siyam sa bawat sampung bahagi ng ghee ng India ay nagsisimula bilang mantekilyang ginawa sa ganitong paraan. Hindi nga nito itinuturing na tradisyonal na paraan ang ghee na diretsong ginawa mula sa krema.[^1] Sa maraming bahay, iniipon muna ang mantekilya nang ilang araw bago ito tunawin nang minsanan.[^2]
 
-Ang pag-asim na iyon ang hakbang na pinakamahalaga sa akin. Laktawan mo ito at tinunaw na mantekilya lang ang makukuha mo, ang tinatawag na clarified butter. Masarap iyon, pero hindi iyon ang ghee na kinalakhan ko. Pinagtabi ng National Dairy Development Board ng India ang dalawa, at sinabi nitong mas matapang at bahagyang maasim ang ghee na mula sa yogurt, at may amoy na parang mani.[^1] Ang amoy na iyon ang halos buong dahilan kung bakit ako nag-aabala.
+Isang bagay lang ang binago ko. Gatas ang pinamumuo sa nayon, at krema naman ang sa akin. Malapot at malinamnam ang lumalabas na yogurt, kaya mas marami ang taba sa bawat kaldero at mas maraming mantekilya ang naibibigay nito kaysa sa yogurt na mula sa gatas.[^2] Pumapasok ito sa pambati nang malamig pa mula sa ref, at ang pagbating iyon ang tinutukoy ko kapag sinabi kong bilona.
 
-### Ang sinasabi ng Ayurveda tungkol dito {#h-ayur}
+### Kung bakit mahalaga ang yogurt {#h-sour}
 
-Ghrita ang tawag ng Ayurveda sa ghee. Ang Charaka Samhita, isa sa mga klasikong teksto nito, ay naglilista ng apat na taba (ghee, langis, taba ng hayop at utak ng buto) at inuuna ang ghee. Ang dahilan nito ay tinatanggap ng ghee ang anumang iluto rito nang hindi nawawala ang sarili nitong katangian.[^2] Sinamantala iyon ng mga manggagamot nito sa pamamagitan ng dahan-dahang pagpapakulo ng mga halamang-gamot sa ghee, at ganoon pa rin gumawa ng ghee na may halamang-gamot ang mga botika ng Ayurveda sa India hanggang ngayon.[^3]
+Ang pag-asim na iyon ang hakbang na pinakamahalaga sa akin. Laktawan mo ito at tinunaw na mantekilya lang ang makukuha mo, ang tinatawag na clarified butter. Masarap iyon, pero hindi iyon ang ghee na kinalakhan ko. Pinagtabi ng National Dairy Development Board ng India ang dalawa. Ayon dito, matapang ang ghee na mula sa yogurt, may linamnam na parang mani at bahagyang asim. Banayad naman ang ghee na mula sa krema.[^2]
 
-Mas gusto ng mga teksto ang ghee mula sa baka. Itinuturing din nilang hiwalay na sangkap ang ghee na itinago nang maraming taon, at may sarili pa itong pangalan, purana ghrita.[^4]
+Kaya itong ipaliwanag ng mga siyentipiko ng gatas. Ang mga kulturang nagpapaasim sa yogurt ay gumagawa ng sarili nilang mga sangkap ng lasa. Kasama rito ang diacetyl, ang may lasang mantekilya, at may bahagi nitong nananatili kahit maluto na sa kaldero. Wala nito ang ghee ng pabrika na gawa sa kremang hindi pinaasim.[^3] Noong 1985, pinaasim ng isang laboratoryo ang krema nang 18 oras sa 86 °F (30 °C) bago ito gawing ghee, at para sa mga tumikim ay kapantay na nito ang ghee ng nayon. Nang pinasobra ang pag-asim, pumangit ang lasa.[^4]
+
+### Mga salita mula sa pambati {#h-words}
+
+Sa Nepali, may sariling salita ang bawat bahagi nito, at ilan sa mga iyon ay tuwirang nagmula sa Sanskrit.[^5]
+
+::: dl.words
+दही dahi | Yogurt, namuong gatas. Mula sa Sanskrit na dadhi.
+ठेकी theki | Ang bilog na sisidlang kahoy kung saan binabati ang yogurt.
+मदानी madani | Ang patpat na pambati.
+नेति neti | Ang lubid na nakapulupot sa patpat at hinihila nang pabalik-balik.
+नौनी nauni | Sariwang mantekilya. Mula sa Sanskrit na navanita.
+मोही mohi | Buttermilk, ang natitira kapag naiahon na ang mantekilya.
+घिउ ghiu | Ghee. घ्यू ang baybay nito sa mga garapon ko. Mula sa Sanskrit na ghrita.
+:::
+
+### Ang sinasabi ng mga lumang teksto {#h-ayur}
+
+Ghrita ang tawag ng Ayurveda sa ghee. Ang Charaka Samhita, isa sa mga klasikong teksto nito, ay naglilista ng apat na taba (ghee, langis, taba ng hayop at utak ng buto) at inuuna ang ghee. Ang dahilan nito ay tinatanggap ng ghee ang anumang iluto rito nang hindi nawawala ang sarili nitong katangian.[^6] Ang kabanata nito tungkol sa pagkain at inumin ay dumaraan sa parehong landas ng pambati, at sa parehong pagkakasunod. Nauuna ang yogurt, saka ang buttermilk, saka ang mantekilya, at huli ang ghee, na tinatawag nitong pinakamalangis sa lahat ng kinakain ng tao.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Ayon sa isang himno sa Rig Veda, natagpuan ito ng mga diyos na nakatago sa baka, nang tatlong ulit. Binasa ng isang sinaunang komentarista ang tatlo bilang gatas, yogurt at mantekilya.[^8]
+:::
+
+May mga tuntunin para rito ang mga tekstong pang-ritwal. Ang tinunaw na mantekilya ay para sa mga diyos, ang ghee ay para sa tao at ang sariwang mantekilya ay para sa mga bata, at dapat galing sa baka ang ghee.[^9]
+
+### Ang dakilang pagbati {#h-myth}
 
 ![Isang bakang may kuwintas na bulaklak sa isang dambana.](images/village/shrine.jpg "Isang pinintahang estatwa ng baka na may pulang tela sa likod at kuwintas na bulaklak sa leeg, sa isang maliit na dambanang sinabitan ng makikinang na palamuti"){.shrine}
 
-May lugar din ito sa pagsamba. Sa mga ritwal na Vedic ay ibinubuhos ito sa banal na apoy, at tinatawag ng mga lumang teksto ang diyos ng apoy na si Agni na “may mukhang mantekilya”.[^5] Praktikal din ang isang bahagi ng dahilan kung bakit ito naging napakahalaga. Halos lahat ng tubig ay naaalis sa pagpapakulo, kaya sa init at walang ref ay mas matagal na hindi nasisira ang ghee kaysa sa mantekilya.[^6]
+Sa sobrang tanda ng pagbati, naging kuwento na ito ng paglikha. Sa Samudra Manthan, binabati ng mga diyos at ng mga asura ang karagatan ng gatas. Hinihila nila nang pabalik-balik ang ahas na si Vasuki, gaya ng paghila ng nagluluto sa lubid ng madani.[^10] Pati si Krishna ay may pangalang galing dito. Siya si Navanitachora, Makhan Chor sa Hindi, ang magnanakaw ng mantekilya, dahil pinagnanakawan niya ang mga pambatian ng kanyang ina at ng mga kapitbahay.[^11]
+
+Sa mga ritwal na Vedic, ibinubuhos ang ghee sa banal na apoy, at tinatawag ng mga lumang teksto ang diyos ng apoy na si Agni na “may mukhang mantekilya”.[^9] Sa Nepal, tinatawag ng mga Newa ng lambak ng Kathmandu na Ghyo Chaku Sannu ang pista ng Maghe Sankranti tuwing Enero. Ghee ang ghyo at pulot ng tubo ang chaku, at iniaalay sa mga diyos at sa mga ninuno ang chaku na may ghee sa ibabaw.[^12] Praktikal din ang isang bahagi ng dahilan kung bakit ito naging napakahalaga. Halos lahat ng tubig ay naaalis sa pagpapakulo, kaya sa init at walang ref ay mas matagal na hindi nasisira ang ghee kaysa sa mantekilya.[^1]
+
+### Ang bilona ngayon {#h-now}
+
+Naging pantatak na lang sa etiketa ang bilona. Noong 2026, 2,000 hanggang 2,500 rupee kada kilo ang presyo sa India ng ghee na ibinebenta sa ganitong pangalan, at may isang recipe nang taon ding iyon na ginamit ang salita para sa matamis na kremang binati nang walang kahit anong yogurt.[^13] Kapag sinabi kong bilona, ang tinutukoy ko ay ang lumang pagkakasunod-sunod. Pamuuin, batihin, saka lutuin nang dahan-dahan.
 
 ### Kung bakit kailangang dahan-dahan {#h-slow}
 
-Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging kayumanggi. Nangyayari iyon sa mga 110 hanggang 120 °C, o 230 hanggang 248 °F, at doon nanggagaling ang lasa ng ghee.[^6] Kapag sobra ang init sa simula, umaakyat ang bula hanggang lumampas sa labi ng kaldero, at muntik na itong mangyari noong 22 Nobyembre. Ang pagkakayumangging ito rin ang ipinabilang sa Beast 2, na makikita sa ibaba ng pahinang ito.
+Kapag naubos na ang tubig, lumulubog ang latak ng gatas at nagsisimulang maging kayumanggi. Nangyayari iyon sa mga 230 hanggang 248 °F (110 hanggang 120 °C), at doon nanggagaling ang lasa ng ghee.[^1] Kapag sobra ang init sa simula, umaakyat ang bula hanggang lumampas sa labi ng kaldero, at muntik na itong mangyari noong 22 Nobyembre. Ang pagkakayumangging ito rin ang ipinabilang sa Beast 2, na makikita sa ibaba ng pahinang ito.
 :::
 ::: div.mirror "aria-label=Pagkakayumanggi, sa lumang paraan at sa paraan ng Beast 2"
 ![Pagkakayumanggi sa lumang paraan, sa isang malaking bakal na kadhai, parang kawa, sa ibabaw ng apoy ng kahoy.](images/village/kadhai.jpg "Isang babaeng naghahalo ng puting likido sa malapad na bakal na kawali gamit ang mahabang sandok. Nakapatong ang kawali sa kalang putik na may nagliliyab na kahoy sa ilalim, sa isang maaraw na bakuran")
 !loop[Ang parehong hakbang noong 22 Nobyembre, ang Beast 2 ang may hawak ng init. Ang buo nitong luto, sa labing-isang segundo.](images/howmade/browning-timelapse "Nakatanaw pababa sa kaldero ng Beast 2 noong 22 Nobyembre habang natutunaw ang mantekilya, bumubula nang puti, lumilinaw hanggang maging ginto at nagiging kayumanggi, may pulang panghalo na umiikot sa ibabaw nito" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources "aria-label=Mga sanggunian"
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Ang paraan sa nayon at ang paghahambing ng mga lasa.
-- [2] Charaka Samhita, Sutrasthana 13.13, sa [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar at Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria at Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, at Charaka Samhita, Chikitsasthana 10.25, sa [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Binanggit para lang sa kagustuhan at pagpapangalan ng mga teksto.
-- [5] Macdonell at Keith, Vedic Index, sinipi sa [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), at ang Monier-Williams Sanskrit dictionary, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Ang tagal ng pagkakatago at ang temperatura ng pagkakayumanggi.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Ang makkhan at ang bahagi ng ghee na mula rito, ang tagal ng pagkakatago at ang temperatura ng pagkakayumanggi.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Ang paraan sa nayon, ang taba at ang ani, at ang paghahambing ng mga lasa.
+- [3] Saikia at iba pa, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav at Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, at [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, sa [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, mga taludtod 225 hanggang 232, sa [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, isinalin ni H. H. Wilson, 1866, sa [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell at Keith, Vedic Index, at ang Grihya Sutras, sinipi sa [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), at ang Monier-Williams Sanskrit dictionary, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, ika-16 na siglo.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 Enero 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 Hulyo 2026. Nasa Hindi.
 :::
 :::
 

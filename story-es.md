@@ -37,7 +37,7 @@ follow_text: Seguir a Beast 3
 
 ::: div.opening
 ::: div.intro
-Crecí comiendo ghee de pueblo y nunca había hecho una tanda. En 2026 empecé a preguntarle a una IA cómo se hacía. ¿Cuánto tiempo se deja cuajar la leche? ¿Cómo suena la olla cuando le falta poco? Cada respuesta traía tres preguntas más, hasta que hice la que en el fondo quería hacer desde el principio. ¿Podía cocinarlo ella por mí?
+Crecí comiendo ghee de pueblo y nunca había hecho una tanda. En 2026 empecé a preguntarle a una IA cómo se hacía. ¿Cuánto tiempo se deja cuajar la nata? ¿Cómo suena la olla cuando le falta poco? Cada respuesta traía tres preguntas más, hasta que hice la que en el fondo quería hacer desde el principio. ¿Podía cocinarlo ella por mí?
 
 Esto es lo que salió de ahí entre agosto y noviembre. Se construyeron tres máquinas.
 :::
@@ -85,7 +85,7 @@ Las mismas piezas, mudadas a una caja de plástico grande. Primero batió y lueg
 ## Empieza con yogur, no con nata {#h-old}
 :::
 :::
-![El batidor entra en el yogur. Todavía no ha pasado nada, y durante una media hora tampoco va a pasar gran cosa.](images/bilona.jpg "Un cabezal de batidor de madera con cuatro brazos apoyado en una olla de yogur blanco y cuajado"){.tall-photo}
+![El batidor entra en el yogur. Todavía no ha pasado nada, y durante un buen rato tampoco va a pasar gran cosa.](images/bilona.jpg "Un cabezal de batidor de madera con cuatro brazos apoyado en una olla de yogur blanco y cuajado"){.tall-photo}
 ::: div.text
 El ghee que yo conozco venía de los pueblos, en botes reaprovechados, hecho por gente que lleva tanto tiempo haciéndolo igual que allí nadie lo llama técnica. No sabe como la lata del supermercado.
 
@@ -94,35 +94,76 @@ El ghee que yo conozco venía de los pueblos, en botes reaprovechados, hecho por
 ![Bhratang, en Manang. A mí me parece que parte del mejor ghee lleva el sabor de estas montañas.](images/village/river.jpg "Un río de un azul pálido entre laderas cubiertas de pinos, bajo montañas grises y peladas"){.wide}
 :::
 
-Casi todo el ghee industrial empieza con nata. La forma de los pueblos empieza uno o dos días antes. Se hierve la leche, se deja templar y se cuaja con una cucharada del yogur de la tanda anterior. El mío lo dejé fuera dos días. Después toda la olla de yogur se bate con un batidor de madera hasta que la mantequilla se separa del suero, y ese batido es lo que yo llamo bilona. En muchas casas la mantequilla se va guardando durante varios días y solo entonces se funde.[^1]
+Casi todo el ghee industrial empieza con nata. La forma antigua empieza con yogur, al que en buena parte del sur de Asia llaman curd, o dahi. Se cuaja leche entera, el yogur se bate hasta que la mantequilla se separa del suero, y solo entonces se acerca algo al fuego. La FAO calcula que unas nueve décimas partes del ghee de la India salen de mantequilla hecha así. Al ghee que se hace directamente con nata ni siquiera lo cuenta como método tradicional.[^1] En muchas casas la mantequilla se va guardando durante varios días y solo entonces se funde.[^2]
 
-Ese agriado es el paso que más me importa. Si te lo saltas, lo que sale es mantequilla clarificada. Está muy buena, pero no es el ghee con el que crecí. El National Dairy Development Board de la India compara los dos y dice que el ghee de yogur tiene un sabor más intenso y algo ácido, con olor a fruto seco.[^1] Ese olor es casi toda la razón por la que me tomo la molestia.
+Yo cambio una sola cosa. En el pueblo cuajan leche, y yo cuajo nata. El yogur sale espeso y rico, así que cada olla lleva más grasa y da más mantequilla que un yogur de leche.[^2] Entra en el batidor bien frío, recién sacado de la nevera, y ese batido es lo que yo llamo bilona.
 
-### Lo que dice el Ayurveda {#h-ayur}
+### Por qué importa el yogur {#h-sour}
 
-En el Ayurveda el ghee se llama ghrita. El Charaka Samhita, uno de sus textos clásicos, enumera cuatro grasas (ghee, aceite, grasa animal y tuétano) y pone el ghee en primer lugar, porque toma las propiedades de lo que se cocina en él sin perder su propio carácter.[^2] Sus médicos lo aprovechaban cociendo hierbas a fuego lento en ghee, y las farmacias ayurvédicas de la India todavía preparan ghees medicinales de la misma manera.[^3]
+Ese agriado es el paso que más me importa. Si te lo saltas, lo que sale es mantequilla clarificada. Está muy buena, pero no es el ghee con el que crecí. El National Dairy Development Board de la India pone los dos uno al lado del otro. El ghee de yogur, dice, es intenso y sabe a fruto seco, con un punto ácido. El ghee de nata es suave.[^2]
 
-Los textos prefieren el ghee de vaca. También tratan el ghee guardado durante años como un ingrediente aparte, con nombre propio, purana ghrita.[^4]
+Los científicos de la leche saben explicar por qué. Los fermentos que agrian el yogur producen sus propios compuestos de aroma, entre ellos el diacetilo, el que sabe a mantequilla, y parte de eso aguanta la cocción. Al ghee industrial hecho con nata sin madurar le falta.[^3] En 1985 un laboratorio dejó madurar nata 18 horas a 86 °F antes de hacer ghee con ella, y los catadores pusieron el resultado a la altura del ghee de pueblo. Cuando se agriaba demasiado, empeoraba.[^4]
+
+### Palabras del batido {#h-words}
+
+En nepalí cada parte de todo esto tiene su propia palabra, y varias vienen directamente del sánscrito.[^5]
+
+::: dl.words
+दही dahi | El yogur, la leche cuajada. Del sánscrito dadhi.
+ठेकी theki | La olla redonda de madera donde se bate el yogur.
+मदानी madani | El palo de batir.
+नेति neti | La cuerda enrollada al palo, de la que se tira hacia un lado y hacia el otro.
+नौनी nauni | La mantequilla fresca. Del sánscrito navanita.
+मोही mohi | El suero, lo que queda cuando se saca la mantequilla.
+घिउ ghiu | El ghee. En mis botes se escribe घ्यू. Del sánscrito ghrita.
+:::
+
+### Lo que dicen los textos antiguos {#h-ayur}
+
+En el Ayurveda el ghee se llama ghrita. El Charaka Samhita, uno de sus textos clásicos, enumera cuatro grasas (ghee, aceite, grasa animal y tuétano) y pone el ghee en primer lugar, porque toma lo que se cocina en él sin perder su propio carácter.[^6] Su capítulo sobre la comida y la bebida sigue el mismo camino que el batido, y en el mismo orden. Primero viene la leche cuajada, después el suero, después la mantequilla y al final el ghee, del que dice que es lo más untuoso de todo lo que se come.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Un himno del Rig Veda dice que los dioses lo encontraron escondido tres veces en la vaca. Un comentarista antiguo leyó en esas tres la leche, la leche cuajada y la mantequilla.[^8]
+:::
+
+Los textos rituales le ponían normas. La mantequilla fundida era para los dioses, el ghee para las personas y la mantequilla fresca para los niños, y el ghee tenía que ser de vaca.[^9]
+
+### El gran batido {#h-myth}
 
 ![Una vaca con guirnalda en un santuario.](images/village/shrine.jpg "La estatua pintada de una vaca con un paño rojo sobre el lomo y una guirnalda de flores al cuello, en un pequeño santuario adornado con espumillón"){.shrine}
 
-También tiene su sitio en el culto. En los ritos védicos se vertía en el fuego sagrado, y los textos antiguos llaman a Agni, el dios del fuego, «el de rostro de mantequilla».[^5] Que importara tanto tenía en parte una razón práctica. Al hervirlo se va casi toda el agua, así que con calor y sin nevera el ghee aguantaba mucho más que la mantequilla.[^6]
+Batir es tan antiguo que hasta tiene su relato de la creación. En el Samudra Manthan, los dioses y los asuras baten el océano de leche tirando de la serpiente Vasuki adelante y atrás, igual que quien cocina tira de la cuerda de un madani.[^10] Krishna también le debe un nombre. Lo llaman Navanitachora, Makhan Chor en hindi, el ladrón de mantequilla, porque asaltaba los batidores de su madre y los de los vecinos.[^11]
+
+En los ritos védicos el ghee se vertía en el fuego sagrado, y los textos antiguos llaman a Agni, el dios del fuego, «el de rostro de mantequilla».[^9] En Nepal, los newa del valle de Katmandú llaman Ghyo Chaku Sannu a la fiesta de enero de Maghe Sankranti. Ghyo es ghee y chaku es melaza, y a los dioses y a los antepasados se les ofrece chaku cubierto de ghee.[^12] Que importara tanto tenía en parte una razón práctica. Al hervirlo se va casi toda el agua, así que con calor y sin nevera el ghee aguantaba mucho más que la mantequilla.[^1]
+
+### El bilona hoy {#h-now}
+
+Bilona se ha convertido en una etiqueta. En 2026 el ghee que se vendía con ese nombre costaba en la India entre 2000 y 2500 rupias el kilo, y una receta de ese mismo año usaba la palabra para nata dulce batida sin nada de yogur.[^13] Cuando yo digo bilona me refiero al orden de siempre. Primero se cuaja, luego se bate y al final se cocina despacio.
 
 ### Por qué tiene que ir despacio {#h-slow}
 
-Cuando el agua se ha evaporado, los sólidos de la leche se van al fondo y empiezan a tostarse. Eso pasa más o menos entre 110 y 120 °C, que son de 230 a 248 °F, y de ahí sale el sabor del ghee.[^6] Con demasiado calor al principio la espuma sube y se sale por el borde, y eso casi pasó el 22 de noviembre. Ese tostado es también lo que Beast 2 tenía orden de contar, como se cuenta más abajo en esta página.
+Cuando el agua se ha evaporado, los sólidos de la leche se van al fondo y empiezan a tostarse. Eso pasa más o menos entre 230 y 248 °F, y de ahí sale el sabor del ghee.[^1] Con demasiado calor al principio la espuma sube y se sale por el borde, y eso casi pasó el 22 de noviembre. Ese tostado es también lo que Beast 2 tenía orden de contar, como se cuenta más abajo en esta página.
 :::
 ::: div.mirror "aria-label=El tostado, a la antigua y a la manera de Beast 2"
 ![El tostado a la antigua, en un gran kadhai de hierro sobre fuego de leña.](images/village/kadhai.jpg "Una mujer remueve con un cucharón largo un líquido blanco en una sartén ancha de hierro, puesta sobre un fogón de barro con fuego de leña debajo, en un patio soleado")
 !loop[El mismo paso el 22 de noviembre, con Beast 2 a cargo del calor. Toda su cocción en once segundos.](images/howmade/browning-timelapse "Vista desde arriba de la olla de Beast 2 el 22 de noviembre mientras la mantequilla se funde, hace una espuma blanca, se aclara hasta quedar dorada y se tuesta, con un removedor rojo girando por encima" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Fuentes
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. El método de los pueblos y la comparación de sabores.
-- [2] Charaka Samhita, Sutrasthana 13.13, en [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
-- [3] Savrikar y Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria y Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, y Charaka Samhita, Chikitsasthana 10.25, en [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa). Citado solo por la preferencia y el nombre que dan los textos.
-- [5] Macdonell y Keith, Vedic Index, citado en [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), y el diccionario de sánscrito de Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). La conservación y la temperatura del tostado.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. El makkhan y la parte del ghee que sale de él, la conservación y la temperatura del tostado.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. El método de los pueblos, la grasa y el rendimiento, y la comparación de sabores.
+- [3] Saikia y otros, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav y Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, y [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, en [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya).
+- [7] Charaka Samhita, Sutrasthana 27, versos 225 a 232, en [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya).
+- [8] Rig Veda 4.58.4, traducido por H. H. Wilson, 1866, en [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html).
+- [9] Macdonell y Keith, Vedic Index, y los Grihya Sutras, citados en [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita), y el diccionario de sánscrito de Monier-Williams, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, siglo XVI.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 14 de enero de 2025.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 30 de julio de 2026. En hindi.
 :::
 :::
 

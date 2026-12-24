@@ -3,10 +3,10 @@ output: index-tr.html
 layout: home
 extra_stylesheet: home.css
 title: Ghee'niz nasıl yapılıyor · Yapay Zekâ Ghee
-description: Soğuk krema girer, bir kavanoz ghee çıkar. Beast 2 adlı bir mutfak makinesi kremayı yayıklar ve tereyağını kızartır. Gerisi elle yapılır.
+description: Kremadan mayalanan yoğurt, sonunda bir kavanoz ghee. Beast 2 adlı bir mutfak makinesi yoğurdu yayıklar ve tereyağını kızartır. Gerisi elle yapılır.
 og_type: website
 og_title: Ghee'niz nasıl yapılıyor
-og_description: Soğuk krema girer, bir kavanoz ghee çıkar. Kremayı Beast 2 yayıklar, tereyağını da o kızartır. Gerisi el işi.
+og_description: Her şey kremadan mayalanan bir yoğurtla başlar. Onu Beast 2 yayıklar, tereyağını da o kızartır. Gerisi el işi.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-tr.jpg
 og_image_alt: Bitmiş ghee dolu bir tencere, koyu ve berrak kehribar rengi, bir kenarında biraz köpük
@@ -34,10 +34,10 @@ follow_text: Beast 3'ü takip et
 
 # Ghee'niz nasıl yapılıyor {#h-how}
 
-{.lede} Krema girer, ghee çıkar. Beast 2 adında bir mutfak makinesi iki uzun işi üstleniyor ve ne zaman duracağını biliyor.
+{.lede} Her şey yoğurtla başlıyor. Sütten değil kremadan mayalanıyor, böylece her tencerede daha çok yağ oluyor. Beast 2 adında bir mutfak makinesi iki uzun işi üstleniyor ve ne zaman duracağını biliyor.
 :::
 ::: div.film role=group "aria-label=Dört fotoğrafta pişirme"
-!loop[Yayık](images/howmade/churn-fly "Krema kesildiği anda tam hızda çalışan kırmızı stand mikser. Sıçrama halkasının altından krema şeritler halinde fışkırıp mikserin başına sıçrıyor" images/howmade/churn.jpg)
+!loop[Yayık](images/howmade/churn-fly "Yoğurt kesildiği anda tam hızda çalışan kırmızı stand mikser. Sıçrama halkasının altından beyaz yoğurt şeritler halinde fışkırıp mikserin başına sıçrıyor" images/howmade/churn.jpg)
 !loop[Tereyağı](images/howmade/churn-loop "Mikser kasesinin içinde, sulu ayranda çırpıcının çevresine toplanmış sarı tereyağı" images/howmade/butter.jpg)
 !loop[Kızarma](images/howmade/browning-timelapse "Tencereye yukarıdan bakış. Tereyağı eriyor, beyaz köpürüyor, berraklaşıp altın rengine dönüyor ve kızarıyor. Üstünde kırmızı bir karıştırıcı dönüyor" images/howmade/brown-done.jpg)
 ![Kavanoz](images/howmade/jar.jpg "Ahşap bir korkulukta, soluk sarı donmuş ghee dolu mandal kapaklı bir kavanoz. Etiketinde bir QR kodu ve घ्यू kelimesi var")
@@ -46,8 +46,8 @@ follow_text: Beast 3'ü takip et
 
 ::: section.steps-wrap "aria-label=Beş adım"
 ::: ol.steps
-- **Krema** Buzdolabından, soğuk.
-- **Yayık** Tereyağı kopunca Beast 2 mikseri kendisi durduruyor.
+- **Yoğurt** Kremadan mayalanır. Daha çok yağ, daha çok tereyağı.
+- **Yayık** Tereyağı ayrandan kopunca Beast 2 mikseri kendisi durduruyor.
 - **Tereyağı** Elle yıkanıyor.
 - **Kızarma** Beast 2 köpüğü izliyor ve ısıyı ayarlıyor. Sonunda ocağı da kapatıyor.
 - **Kavanoz** Elle dolduruluyor.
@@ -71,7 +71,7 @@ Teşekkürler. Ağustos ve Eylül kavanozlarını bir matkap olan Beast 1 yayık
 ::: div.card
 ### Tereyağının koptuğunu hissetti {#h-break}
 
-![Krema koyulaştıkça mikser daha çok zorlanıyor. Tereyağı koptuğu an çizgi sıçradı ve Beast 2 mikseri 21 Kasım'da 23:15:16'da durdurdu.](images/howmade/churn-watts.svg "21 Kasım'da 23:08 ile 23:15 arasında mikserin çektiği gücün grafiği. 200 vat civarında seyrediyor, krema çırpılırken 320'ye kadar çıkıyor, biraz geri çekiliyor, sonra 562 vatlık bir zirveye sıçrıyor. Beast 2 mikseri kapatınca, 23:15:16'da sıfıra iniyor"){.draw}
+![Yoğurt koyulaştıkça mikser daha çok zorlanıyor. Tereyağı koptuğu an çizgi sıçradı ve Beast 2 mikseri 21 Kasım'da 23:15:16'da durdurdu.](images/howmade/churn-watts.svg "21 Kasım'da 23:08 ile 23:15 arasında mikserin çektiği gücün grafiği. 200 vat civarında seyrediyor, yoğurt koyulaşırken 320'ye kadar çıkıyor, biraz geri çekiliyor, sonra 562 vatlık bir zirveye sıçrıyor. Beast 2 mikseri kapatınca, 23:15:16'da sıfıra iniyor"){.draw}
 :::
 ::: div.card
 ### Ocağı kendi kendine kapattı {#h-off}

@@ -3,10 +3,10 @@ output: index-rw.html
 layout: home
 extra_stylesheet: home.css
 title: Uko ghee yawe ikorwa · AI Ghee
-description: Crème ikonje irinjira, hagasohoka icupa rya ghee. Beast 2, imashini y'igikoni, icunda crème kandi igahindura amavuta ikigina. Ibindi byose bikorwa n'intoki.
+description: Crème ihindurwa ikivuguto, hanyuma hakavamo icupa rya ghee. Beast 2, imashini y'igikoni, icunda ikivuguto kandi igahindura amavuta ikigina. Ibindi byose bikorwa n'intoki.
 og_type: website
 og_title: Uko ghee yawe ikorwa
-og_description: Crème ikonje irinjira, hagasohoka icupa rya ghee. Beast 2 icunda crème kandi igahindura amavuta ikigina, ibisigaye bigakorwa n'intoki.
+og_description: Bitangira ari ikivuguto gikozwe muri crème. Beast 2 iragicunda kandi igahindura amavuta ikigina, ibisigaye bigakorwa n'intoki.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-rw.jpg
 og_image_alt: Inkono ya ghee yarangiye, umuhondo wijimye ubonerana, hasigaye ifuro rike ku ruhande rumwe
@@ -34,10 +34,10 @@ follow_text: Kurikira Beast 3
 
 # Uko ghee yawe ikorwa {#h-how}
 
-{.lede} Crème irinjira, ghee igasohoka. Imashini y'igikoni yitwa Beast 2 ikora imirimo ibiri ifata igihe kirekire, kandi izi igihe cyo guhagarara.
+{.lede} Bitangira ari ikivuguto, gikozwe muri crème kugira ngo buri nkono igire ibinure byinshi. Imashini y'igikoni yitwa Beast 2 ikora imirimo ibiri ifata igihe kirekire, kandi izi igihe cyo guhagarara.
 :::
 ::: div.film role=group "aria-label=Guteka mu mafoto ane"
-!loop[Gucunda](images/howmade/churn-fly "Mixer itukura ikora ku muvuduko wose igihe crème icika, imirongo ya crème iguruka munsi y'umupfundikizo wayo ikamisha ku mutwe wa mixer" images/howmade/churn.jpg)
+!loop[Gucunda](images/howmade/churn-fly "Mixer itukura ikora ku muvuduko wose igihe ikivuguto gicika, imirongo yera y'ikivuguto iguruka munsi y'umupfundikizo wayo ikamisha ku mutwe wa mixer" images/howmade/churn.jpg)
 !loop[Amavuta](images/howmade/churn-loop "Mu bakuri rya mixer, amavuta y'umuhondo ateraniye ku fouet mu macunda yoroshye" images/howmade/butter.jpg)
 !loop[Ikigina](images/howmade/browning-timelapse "Ureba mu nkono uko amavuta ashonga, azamura ifuro ryera, akabonerana akaba nk'izahabu, hanyuma agahinduka ikigina, akuma ko kuvanga gatukura kazenguruka hejuru yayo" images/howmade/brown-done.jpg)
 ![Icupa](images/howmade/jar.jpg "Icupa rifunga clip ririmo ghee yafashe y'umuhondo woroheje, riri ku rubaho rw'ibiti, kuri étiquette yaryo hari code ya QR n'ijambo घ्यू")
@@ -46,8 +46,8 @@ follow_text: Kurikira Beast 3
 
 ::: section.steps-wrap "aria-label=Intambwe eshanu"
 ::: ol.steps
-- **Crème** Ikonje, ivuye muri firigo.
-- **Gucunda** Beast 2 ihagarika mixer ubwayo iyo amavuta avuyemo.
+- **Ikivuguto** Crème ihinduwe ikivuguto. Ibinure byinshi, amavuta menshi.
+- **Gucunda** Beast 2 ihagarika mixer ubwayo iyo amavuta avuye mu macunda.
 - **Amavuta** Yozwa n'intoki.
 - **Ikigina** Beast 2 ireba ifuro igashyiraho umuriro. Hanyuma ikazimya réchaud.
 - **Icupa** Ghee isukwamo n'intoki.
@@ -71,7 +71,7 @@ Urakoze. Amacupa yo muri Kanama no muri Nzeri yavuye ku mavuta yacunzwe na Beast
 ::: div.card
 ### Yumvise amavuta avamo {#h-break}
 
-![Mixer ikoresha imbaraga nyinshi uko crème igenda ifata. Amavuta avuyemo umurongo urasimbuka, maze Beast 2 izimya mixer saa 23:15:16 ku wa 21 Ugushyingo.](images/howmade/churn-watts.svg "Igishushanyo cy'ingufu za mixer kuva saa 23:08 kugeza 23:15 ku wa 21 Ugushyingo. Iguma hafi ya watts 200, ikazamuka igera hafi kuri 320 uko crème ifata, igasubira hasi gato, hanyuma igasimbuka ikagera ku isonga rya watts 562, ikagwa kuri zeru saa 23:15:16 ubwo Beast 2 izimya mixer"){.draw}
+![Mixer ikoresha imbaraga nyinshi uko ikivuguto kigenda kirushaho gufata. Amavuta avuyemo umurongo urasimbuka, maze Beast 2 izimya mixer saa 23:15:16 ku wa 21 Ugushyingo.](images/howmade/churn-watts.svg "Igishushanyo cy'ingufu za mixer kuva saa 23:08 kugeza 23:15 ku wa 21 Ugushyingo. Iguma hafi ya watts 200, ikazamuka igera hafi kuri 320 uko ikivuguto kirushaho gufata, igasubira hasi gato, hanyuma igasimbuka ikagera ku isonga rya watts 562, ikagwa kuri zeru saa 23:15:16 ubwo Beast 2 izimya mixer"){.draw}
 :::
 ::: div.card
 ### Yazimije umuriro ubwayo {#h-off}

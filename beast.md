@@ -104,7 +104,7 @@ Stirring | A clip-on stirrer from a kitchen shop
 
 The watchdog went in before anything else. With the plate's own knob at full, a program that crashed could leave the heat on. So the burner program keeps a heartbeat file fresh, and a second program on the same Pi forces the relay off and stops the burner if that heartbeat goes stale for 10 seconds. In testing it cut the relay within eleven seconds every time. If the Pi itself restarts, a line in its boot settings holds the relay pin low from the first instant, so the plate stays off until something asks for it.
 
-The churn stop works from watts. It waits for the power to climb and level off, then stops the mixer. Checked afterwards against four batches I had stopped by ear, it landed between 2 and 11 seconds from my stop, 4.8 seconds out on average.
+The churn stop works from watts. The mixer pulls harder as the yogurt thickens, so the stop waits for the power to climb and level off, then cuts the mixer. Checked afterwards against four batches I had stopped by ear, it landed between 2 and 11 seconds from my stop, 4.8 seconds out on average.
 
 The ghee stop keeps a running count of browning, worked out from time and temperature together, and switches the plate off at 7.5. The count is in minutes at 248 °F, so a cooler minute counts for less, and 7.5 is where my best batches ended. On 22 November, with the rig moved into Beast 2's tub, it did that by itself at 11:48:28.
 

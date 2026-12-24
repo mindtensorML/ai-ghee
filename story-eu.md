@@ -37,7 +37,7 @@ follow_text: Jarraitu Beast 3
 
 ::: div.opening
 ::: div.intro
-Herriko gheearekin hazi nintzen, eta ez nuen inoiz sorta bat bera ere egin. 2026an adimen artifizial bati nola egiten den galdetzen hasi nintzen. Zenbat denbora utzi behar da esnea gatzatzen? Eta zer soinu egiten du lapikoak bukaera aldera? Erantzun bakoitzak beste hiru galdera ekartzen zituen. Azkenean hasieratik buruan nuena galdetu nion, ea berak egin ote zezakeen sukaldaritza nire ordez.
+Herriko gheearekin hazi nintzen, eta ez nuen inoiz sorta bat bera ere egin. 2026an adimen artifizial bati nola egiten den galdetzen hasi nintzen. Zenbat denbora utzi behar da esnegaina gatzatzen? Eta zer soinu egiten du lapikoak bukaera aldera? Erantzun bakoitzak beste hiru galdera ekartzen zituen. Azkenean hasieratik buruan nuena galdetu nion, ea berak egin ote zezakeen sukaldaritza nire ordez.
 
 Hau da abuztutik azarora bitartean horretatik atera zena. Hiru makina eraiki ziren.
 :::
@@ -85,7 +85,7 @@ Pieza berak, plastikozko kutxa handi batean berriro muntatuta. Lehenik irabiatu 
 ## Jogurtarekin hasten da, ez esnegain hutsarekin {#h-old}
 :::
 :::
-![Irabiagailua jogurtean sartzen da. Oraindik ez da ezer gertatu, eta ordu erdi inguruz ez da gauza handirik gertatuko.](images/bilona.jpg "Lau besoko egurrezko irabiagailu-burua, jogurt zuri gatzatuz betetako lapiko batean"){.tall-photo}
+![Irabiagailua jogurtean sartzen da. Oraindik ez da ezer gertatu, eta denbora batez ez da gauza handirik gertatuko.](images/bilona.jpg "Lau besoko egurrezko irabiagailu-burua, jogurt zuri gatzatuz betetako lapiko batean"){.tall-photo}
 ::: div.text
 Nik ezagutzen dudan gheea herrietatik etortzen zen, berrerabilitako potoetan. Hain aspaldidanik modu berean egiten duen jendeak egiten du, non han inork ez dion teknika deitzen. Ez du dendako latako gheearen zaporerik.
 
@@ -94,35 +94,76 @@ Nik ezagutzen dudan gheea herrietatik etortzen zen, berrerabilitako potoetan. Ha
 ![Bhratang, Manangen. Niri iruditzen zait gheerik onenetako batzuek mendi hauen zaporea dutela.](images/village/river.jpg "Ibai urdin zurbil bat pinuz estalitako mendi-hegalen artean, mendi gris soilen azpian"){.wide}
 :::
 
-Fabrikako ghee gehiena esnegainetik abiatzen da. Herriko bidea egun bat edo bi lehenago hasten da. Esnea irakin, hoztu eta aurreko sortako jogurtaren koilarakada batekin gatzatzen da. Nirea bi egunez utzi nuen kanpoan. Gero jogurt-lapiko osoa egurrezko irabiagailu batekin irabiatzen da, gurinak gazurra askatu arte, eta irabiatze horri deitzen diot nik bilona. Etxe askotan gurina hainbat egunez gordetzen da, eta orduan bakarrik urtzen da.[^1]
+Fabrikako ghee gehiena esnegainetik abiatzen da. Antzinako bidea jogurtetik abiatzen da, eta Hego Asiako leku askotan dahi deitzen diote jogurt horri. Esne osoa gatzatzen da, jogurta irabiatzen da gurinak gazura askatu arte, eta orduan bakarrik hurbiltzen da ezer sutara. FAOren kalkuluz, Indiako gheearen hamarretik bederatzi inguru horrela egindako gurinetik abiatzen da. Esnegainetik zuzenean egindako gheea ez du metodo tradizionaltzat hartzen.[^1] Etxe askotan gurina hainbat egunez gordetzen da, eta orduan bakarrik urtzen da.[^2]
 
-Garraztze hori da gehien axola zaidan pausoa. Saltatzen baduzu gurin argitua lortzen duzu. Oso ona da, baina ez da txikitatik jan dudan gheea. Indiako Esnekien Garapenerako Kontseilu Nazionalak biak alderatzen ditu, eta jogurtetik egindako gheea indartsuagoa eta apur bat garratza dela dio, hur usainarekin.[^1] Usain horregatik hartzen dut lan hau, gehienbat.
+Gauza bat aldatzen dut. Herrian esnea gatzatzen dute, eta nik esnegaina. Jogurta lodi eta mamitsu ateratzen da. Horregatik lapiko bakoitzak gantz gehiago du, eta esne-jogurtak baino gurin gehiago ematen du.[^2] Hozkailutik hotz-hotzean sartzen da irabiagailura, eta irabiatze horri deitzen diot nik bilona.
 
-### Ayurvedak zer dioen {#h-ayur}
+### Zergatik axola duen jogurtak {#h-sour}
 
-Ayurvedak ghrita deitzen dio gheeari. Charaka Samhitak, bere testu klasikoetako batek, lau gantz aipatzen ditu (ghee, olioa, animalia-gantza eta muina) eta gheea jartzen du lehenengo. Arrazoia da barruan egosten zaion guztia bereganatzen duela eta bere izaera gordetzen duela.[^2] Haren medikuek hori baliatu zuten, belarrak gheetan poliki egosiz, eta Indiako farmazia ayurvedikoek gaur egun ere modu berean egiten dituzte belarrekin egindako gheeak.[^3]
+Garraztze hori da gehien axola zaidan pausoa. Saltatzen baduzu gurin argitua lortzen duzu. Oso ona da, baina ez da txikitatik jan dudan gheea. Indiako Esnekien Garapenerako Kontseilu Nazionalak biak alderatzen ditu. Haren arabera, jogurtetik egindako gheea indartsua eta hur-zaporekoa da, ukitu garratz arin batekin. Esnegainetik egindakoa leuna da.[^2]
 
-Testuek behi-gheea nahiago dute. Urteetan gordetako gheea ere osagai berezitzat dute, bere izenarekin, purana ghrita.[^4]
+Esnekien zientzialariek badakite zergatik. Jogurta garraztzen duten hartzidura-kulturek beren zapore-konposatuak sortzen dituzte. Horien artean dago diazetiloa, gurin-zaporea duena, eta horren zati batek lapikoan irauten du. Heldu gabeko esnegainez egindako fabrikako gheeak ez du.[^3] 1985ean laborategi batek esnegaina 18 orduz utzi zuen heltzen 86 °F-an, eta gero gheea egin zuen harekin. Dastatzaileek herriko gheearen parean jarri zuten emaitza. Gehiegi garraztera utzita, okerrera egin zuen.[^4]
+
+### Irabiatzearen hitzak {#h-words}
+
+Nepaleraz zati bakoitzak bere hitza du, eta horietako batzuk sanskritotik zuzenean datoz.[^5]
+
+::: dl.words
+दही dahi | Jogurta, esne gatzatua. Sanskritozko dadhi hitzetik.
+ठेकी theki | Jogurta irabiatzeko egurrezko ontzi biribila.
+मदानी madani | Irabiatzeko makila.
+नेति neti | Makilari bilduta dagoen soka, batera eta bestera tiratzen dena.
+नौनी nauni | Gurin freskoa. Sanskritozko navanita hitzetik.
+मोही mohi | Gazura, gurina atera ondoren geratzen dena.
+घिउ ghiu | Ghee. Nire potoetan घ्यू idazten da. Sanskritozko ghrita hitzetik.
+:::
+
+### Testu zaharrek zer dioten {#h-ayur}
+
+Ayurvedak ghrita deitzen dio gheeari. Charaka Samhitak, bere testu klasikoetako batek, lau gantz aipatzen ditu (ghee, olioa, animalia-gantza eta muina) eta gheea jartzen du lehenengo. Arrazoia da barruan egosten zaion guztia bereganatzen duela eta bere izaera gordetzen duela.[^6] Jan-edanei buruzko kapituluak irabiagailuaren bide bera egiten du, ordena berean. Lehenik jogurta dator, gero gazura, gero gurina eta azkenik gheea. Jendeak jaten duen guztiaren artean koipetsuena dela dio.[^7]
+
+::: div.ghrita
+{.num} घृत
+
+{.what} Ghrita. Rig Vedako ereserki batek dio jainkoek behiaren barruan aurkitu zutela, hiru aldiz ezkutatuta. Iruzkingile zahar batek esnea, jogurta eta gurina ikusi zituen hiru horietan.[^8]
+:::
+
+Erritu-testuek arauak zituzten horretarako. Gurin urtua jainkoentzat zen, gheea gizakientzat eta gurin freskoa haurrentzat. Gheeak, gainera, behiarena izan behar zuen.[^9]
+
+### Irabiatze handia {#h-myth}
 
 ![Lore-girlandaz apaindutako behi bat santutegi batean.](images/village/shrine.jpg "Behi baten estatua margotua, bizkarrean oihal gorri bat eta lepoan lore-girlanda bat, oropelez apaindutako santutegi txiki batean"){.shrine}
 
-Gurtzan ere badu lekua. Erritu vedikoetan su sakratura isurtzen zen, eta testu zaharrek “gurin-aurpegidun” deitzen diote Agni su-jainkoari.[^5] Hainbeste garrantzi izatearen arrazoiaren zati bat praktikoa zen. Irakiteak ur ia guztia kentzen du, eta horregatik, beroan eta hozkailurik gabe, gheeak gurinak baino askoz gehiago irauten zuen.[^6]
+Irabiatzea sorkuntza-kondaira bat izateko bezain zaharra da. Samudra Manthanen jainkoek eta asurek esne-ozeanoa irabiatzen dute. Vasuki sugea batera eta bestera tiratzen dute, sukaldari batek madaniaren soka tiratzen duen bezala.[^10] Krishnak ere badu horri lotutako izen bat. Navanitachora da, hindiz Makhan Chor, gurin-lapurra, amaren eta auzokoen irabiagailuak arpilatzen zituelako.[^11]
+
+Erritu vedikoetan gheea su sakratura isurtzen zen, eta testu zaharrek “gurin-aurpegidun” deitzen diote Agni su-jainkoari.[^9] Nepalen, Katmandu haraneko newarrek Ghyo Chaku Sannu deitzen diote urtarrileko Maghe Sankranti jaiari. Ghyo gheea da eta chaku melaza. Gheez estalitako chakua jainkoei eta arbasoei eskaintzen zaie.[^12] Hainbeste garrantzi izatearen arrazoiaren zati bat praktikoa zen. Irakiteak ur ia guztia kentzen du, eta horregatik, beroan eta hozkailurik gabe, gheeak gurinak baino askoz gehiago irauten zuen.[^1]
+
+### Bilona gaur {#h-now}
+
+Bilona etiketa bihurtu da. 2026an izen horrekin saltzen zen gheeak 2.000 eta 2.500 errupia artean balio zuen kiloko Indian. Urte bereko errezeta batek esnegain gozo irabiatuari ere deitu zion horrela, jogurtik batere gabe.[^13] Nik bilona esaten dudanean, antzinako ordena esan nahi dut. Gatzatu, irabiatu, eta gero poliki egosi.
 
 ### Zergatik behar duen poliki {#h-slow}
 
-Ura irakinda joan ondoren, esne-solidoak hondoratu eta marroitzen hasten dira. Hori 110 eta 120 °C artean gertatzen da gutxi gorabehera, edo 230 eta 248 °F artean, eta hortik dator gheearen zaporea.[^6] Hasieran bero gehiegi emanez gero aparra ertzeraino igotzen da, eta azaroaren 22an ia gainezka egin zuen. Marroitze hori bera da Beast 2-ri zenbatzeko agindu zitzaiona, orri honetan beherago.
+Ura irakinda joan ondoren, esne-solidoak hondoratu eta marroitzen hasten dira. Hori 230 eta 248 °F artean gertatzen da gutxi gorabehera, eta hortik dator gheearen zaporea.[^1] Hasieran bero gehiegi emanez gero aparra ertzeraino igotzen da, eta azaroaren 22an ia gainezka egin zuen. Marroitze hori bera da Beast 2-ri zenbatzeko agindu zitzaiona, orri honetan beherago.
 :::
 ::: div.mirror "aria-label=Marroitzea, antzinako eran eta Beast 2-ren eran"
 ![Marroitzea antzinako eran, burdinazko kadhai handi batean, egur-suaren gainean.](images/village/kadhai.jpg "Emakume bat likido zuriz betetako burdinazko zartagin zabal bat eragiten ari da burruntzali luze batekin. Zartagina lokatzezko sutegi baten gainean dago, azpian egur-sua dariola, patio eguzkitsu batean")
 !loop[Urrats bera azaroaren 22an, Beast 2 suaren kargu zegoela. Haren egosketa osoa, hamaika segundotan.](images/howmade/browning-timelapse "Beast 2-ren lapikoaren barrura goitik begira, azaroaren 22an. Gurina urtu egiten da, apar zuria egiten du, urre kolorera argitzen da eta marroitzen da, eragingailu gorri bat gainetik biraka" images/howmade/brown-done.jpg)
 :::
 ::: ol.sources aria-label=Iturriak
-- [1] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Herriko metodoa eta zaporeen alderaketa.
-- [2] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya) gunean.
-- [3] Savrikar eta Ravishankar, [Bhaishajya Kalpanaa, the Ayurvedic pharmaceutics](https://pmc.ncbi.nlm.nih.gov/articles/PMC3025621/), Afr J Tradit Complement Altern Med 7(3), 2010.
-- [4] Kataria eta Singh, [J Ayurveda Integr Med 15(1)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10789628/), 2024, eta Charaka Samhita, Chikitsasthana 10.25, [carakasamhitaonline.com](https://carakasamhitaonline.com/index.php/Apasmara_Chikitsa) gunean. Testuen hobespena eta izendapena bakarrik jasotzeko aipatua.
-- [5] Macdonell eta Keith, Vedic Index, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita) gunean aipatua, eta Monier-Williamsen sanskrito hiztegia, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
-- [6] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm). Iraupena eta marroitze-tenperatura.
+- [1] FAO, [The technology of traditional milk products in developing countries](https://www.fao.org/4/T0251E/T0251E04.htm), 1990. Makkhana eta hartatik egiten den gheearen zatia, iraupena eta marroitze-tenperatura.
+- [2] National Dairy Development Board, [Technology of ghee manufacturing](https://www.dairyknowledge.in/sites/default/files/99._technews_99_technology_of_ghee_manufacturing_.pdf), Technews 99, 2020. Herriko metodoa, gantza eta errendimendua, eta zaporeen alderaketa.
+- [3] Saikia eta beste batzuk, [Flavour profile of desi cow's milk ghee](https://epubs.icar.org.in/index.php/IJDS/article/download/170104/65868/525272), Indian J Dairy Sci 79(1), 2026.
+- [4] Yadav eta Srinivasan, [Effect of ripening cream on the flavour of ghee](https://www.cambridge.org/core/journals/journal-of-dairy-research/article/effect-of-ripening-cream-with-streptococcus-lactis-subsp-diacetilactis-on-the-flavour-of-ghee-clarified-butterfat/68B02426FE66C096556924423AFEA851), J Dairy Res 52(4), 1985.
+- [5] Turner, [A comparative and etymological dictionary of the Nepali language](https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=dahi), 1931, eta [Butter churning in Nepal](https://en.wikipedia.org/wiki/Butter_churning_in_Nepal), Wikipedia.
+- [6] Charaka Samhita, Sutrasthana 13.13, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Sneha_Adhyaya) gunean.
+- [7] Charaka Samhita, Sutrasthana 27, 225etik 232ra bitarteko bertsoak, [carakasamhitaonline.com](https://www.carakasamhitaonline.com/index.php/Annapanavidhi_Adhyaya) gunean.
+- [8] Rig Veda 4.58.4, H. H. Wilsonek itzulia, 1866, [wisdomlib.org](https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc832855.html) gunean.
+- [9] Macdonell eta Keith, Vedic Index, eta Grihya Sutrak, [wisdomlib.org](https://www.wisdomlib.org/definition/ghrita) gunean aipatuak, eta Monier-Williamsen sanskrito hiztegia, [ghṛta](https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Gfta&filter=roman&noLit=off&transLit=slp1).
+- [10] National Dairy Development Board, [Samudra Manthan, the milk ocean treasures](https://www.nddb.coop/ccnddb/ocean-milk).
+- [11] Los Angeles County Museum of Art, [Krishna, the Butter Thief](https://collections.lacma.org/object/29819), Tamil Nadu, XVI. mendea.
+- [12] Amrit R Shakya, [Maghe Sankranti, a celebration of harmony](https://kathmandupost.com/art-culture/2025/01/14/maghe-sankranti-a-celebration-of-harmony), Kathmandu Post, 2025eko urtarrilaren 14a.
+- [13] Aaj Tak, [How to make bilona ghee at home from malai](https://www.aajtak.in/lifestyle/kitchen/story/how-to-make-pure-bilona-ghee-at-home-from-malai-easy-trick-2500-rupees-ghee-homemade-bilona-desi-ghee-recipe-tvist-dskc-2610883-2026-07-30), 2026ko uztailaren 30a. Hindiz.
 :::
 :::
 

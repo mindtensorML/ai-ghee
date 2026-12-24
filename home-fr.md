@@ -3,10 +3,10 @@ output: index-fr.html
 layout: home
 extra_stylesheet: home.css
 title: Comment est fait votre ghee · Ghee IA
-description: De la crème froide au départ, un bocal de ghee à l'arrivée. Beast 2, une machine de cuisine, baratte la crème et fait brunir le beurre. Tout le reste se fait à la main.
+description: De la crème qu'on fait prendre en yaourt, puis un bocal de ghee. Beast 2, une machine de cuisine, baratte le yaourt et fait brunir le beurre. Tout le reste se fait à la main.
 og_type: website
 og_title: Comment est fait votre ghee
-og_description: De la crème froide au départ, un bocal de ghee à l'arrivée. Beast 2 baratte la crème et fait brunir le beurre, et le reste se fait à la main.
+og_description: Tout commence par un yaourt fait avec de la crème. Beast 2 le baratte et fait brunir le beurre, et le reste se fait à la main.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-fr.jpg
 og_image_alt: La première machine à ghee, une perceuse serrée sur une planche en bois à côté d'une boîte d'électronique, avec les mots Fait par l'IA Ghee
@@ -34,10 +34,10 @@ follow_text: Suivre Beast 3
 
 # Comment est fait votre ghee {#h-how}
 
-{.lede} De la crème au départ, du ghee à l'arrivée. Une machine de cuisine baptisée Beast 2 se charge des deux longues étapes, et elle sait quand s'arrêter.
+{.lede} Tout commence par un yaourt, fait avec de la crème pour que chaque pot soit plus riche en matière grasse. Une machine de cuisine baptisée Beast 2 se charge des deux longues étapes, et elle sait quand s'arrêter.
 :::
 ::: div.film role=group "aria-label=La cuisson en quatre photos"
-!loop[Barattage](images/howmade/churn-fly "Le robot pâtissier rouge à pleine vitesse au moment où la crème tranche. Des traînées de crème jaillissent sous l'anneau anti-éclaboussures et aspergent la tête du robot" images/howmade/churn.jpg)
+!loop[Barattage](images/howmade/churn-fly "Le robot pâtissier rouge à pleine vitesse au moment où le yaourt tranche. Des traînées blanches de yaourt jaillissent sous l'anneau anti-éclaboussures et aspergent la tête du robot" images/howmade/churn.jpg)
 !loop[Beurre](images/howmade/churn-loop "Dans le bol du robot, du beurre jaune aggloméré autour du fouet, dans un babeurre léger" images/howmade/butter.jpg)
 !loop[Brunissement](images/howmade/browning-timelapse "Vue plongeante dans la casserole. Le beurre fond, mousse en blanc, devient doré et limpide puis brunit, pendant qu'un agitateur rouge tourne à la surface" images/howmade/brown-done.jpg)
 ![Bocal](images/howmade/jar.jpg "Un bocal à clip rempli de ghee figé jaune pâle sur une rambarde en bois, avec une étiquette imprimée d'un QR code et du mot घ्यू")
@@ -46,8 +46,8 @@ follow_text: Suivre Beast 3
 
 ::: section.steps-wrap "aria-label=Les cinq étapes"
 ::: ol.steps
-- **Crème** Bien froide, sortie du réfrigérateur.
-- **Barattage** Beast 2 arrête le robot toute seule quand le beurre lâche.
+- **Yaourt** De la crème qu'on laisse prendre en yaourt. Plus de matière grasse, donc plus de beurre.
+- **Barattage** Beast 2 arrête le robot toute seule quand le beurre se sépare du babeurre.
 - **Beurre** Lavé à la main.
 - **Brunissement** Beast 2 surveille la mousse et règle la chaleur. Puis elle coupe la plaque.
 - **Bocal** Mis en bocal à la main.
@@ -71,7 +71,7 @@ Merci. Les bocaux d'août et de septembre ont été barattés par Beast 1, une p
 ::: div.card
 ### Elle a senti le beurre lâcher {#h-break}
 
-![Le robot force davantage à mesure que la crème épaissit. Quand le beurre a lâché, la courbe a bondi, et Beast 2 a coupé le robot à 23:15:16 le 21 novembre.](images/howmade/churn-watts.svg "Graphique de la puissance du robot de 23:08 à 23:15 le 21 novembre. Elle tourne autour de 200 watts, monte à environ 320 pendant que la crème se fouette, redescend un peu, puis bondit jusqu'à un pic de 562 watts et tombe à zéro à 23:15:16, quand Beast 2 coupe le robot"){.draw}
+![Le robot force davantage à mesure que le yaourt épaissit. Quand le beurre a lâché, la courbe a bondi, et Beast 2 a coupé le robot à 23:15:16 le 21 novembre.](images/howmade/churn-watts.svg "Graphique de la puissance du robot de 23:08 à 23:15 le 21 novembre. Elle tourne autour de 200 watts, monte à environ 320 pendant que le yaourt épaissit, redescend un peu, puis bondit jusqu'à un pic de 562 watts et tombe à zéro à 23:15:16, quand Beast 2 coupe le robot"){.draw}
 :::
 ::: div.card
 ### Elle a coupé la chaleur toute seule {#h-off}

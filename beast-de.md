@@ -107,7 +107,7 @@ Rühren | Ein Clip-on-Rührer aus einem Küchenladen
 
 Der Watchdog kam als Allererstes hinein. Steht der eigene Drehknopf der Platte auf voll, könnte ein abgestürztes Programm die Hitze anlassen. Deshalb hält das Brennerprogramm eine Herzschlag-Datei frisch. Ein zweites Programm auf demselben Pi schaltet das Relais ab und stoppt den Brenner, sobald dieser Herzschlag 10 Sekunden lang ausbleibt. Im Test hat es das Relais jedes Mal innerhalb von elf Sekunden getrennt. Startet der Pi selbst neu, hält eine Zeile in seinen Starteinstellungen den Relais-Pin vom ersten Augenblick an auf Low. Die Platte bleibt also aus, bis etwas sie anfordert.
 
-Der Stopp beim Buttern arbeitet mit Watt. Er wartet, bis die Leistung steigt und sich einpendelt, und hält dann die Küchenmaschine an. Ich habe das hinterher mit vier Chargen verglichen, die ich nach Gehör gestoppt hatte. Er lag zwischen 2 und 11 Sekunden neben meinem Stopp, im Schnitt 4,8 Sekunden.
+Der Stopp beim Buttern arbeitet mit Watt. Je dicker der Joghurt wird, desto mehr Kraft braucht die Küchenmaschine. Also wartet der Stopp, bis die Leistung steigt und sich einpendelt, und schaltet dann die Küchenmaschine ab. Ich habe das hinterher mit vier Chargen verglichen, die ich nach Gehör gestoppt hatte. Er lag zwischen 2 und 11 Sekunden neben meinem Stopp, im Schnitt 4,8 Sekunden.
 
 Der Stopp für das Ghee führt laufend Buch über das Bräunen, berechnet aus Zeit und Temperatur zusammen, und schaltet die Platte bei 7,5 ab. Gezählt wird in Minuten bei 248 °F, also 120 °C. Eine kühlere Minute zählt deshalb weniger, und bei 7,5 endeten meine besten Chargen. Am 22. November, als der Aufbau schon in der Box von Beast 2 stand, tat er das um 11:48:28 Uhr von selbst.
 

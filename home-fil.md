@@ -3,10 +3,10 @@ output: index-fil.html
 layout: home
 extra_stylesheet: home.css
 title: Paano ginagawa ang ghee mo · Ghee ng AI
-description: Malamig na krema ang pasok, isang garapon ng ghee ang labas. Ang Beast 2, isang makina sa kusina, ang nagbabati ng krema at nagpapakayumanggi ng mantekilya. Kamay ang gumagawa ng lahat ng iba pa.
+description: Krema na pinamuo para maging yogurt, saka isang garapon ng ghee. Ang Beast 2, isang makina sa kusina, ang nagbabati ng yogurt at nagpapakayumanggi ng mantekilya. Kamay ang gumagawa ng lahat ng iba pa.
 og_type: website
 og_title: Paano ginagawa ang ghee mo
-og_description: Malamig na krema ang pasok, isang garapon ng ghee ang labas. Binabati ng Beast 2 ang krema at pinakakayumanggi ang mantekilya, at kamay ang gumagawa ng iba pa.
+og_description: Nagsisimula ito bilang yogurt na pinamuo mula sa krema. Binabati ito ng Beast 2 at pinakakayumanggi ang mantekilya, at kamay ang gumagawa ng iba pa.
 schema_image: images/howmade/brown.jpg
 og_image: images/card-fil.jpg
 og_image_alt: Isang kalderong tapos nang ghee, malalim at malinaw na ambar na may kaunting bula sa isang gilid
@@ -34,10 +34,10 @@ follow_text: Sundan ang Beast 3
 
 # Paano ginagawa ang ghee mo {#h-how}
 
-{.lede} Krema ang pasok, ghee ang labas. Isang makina sa kusina na tinatawag na Beast 2 ang gumagawa ng dalawang mahahabang trabaho, at alam nito kung kailan titigil.
+{.lede} Nagsisimula ito bilang yogurt na pinamuo mula sa krema, kaya mas marami ang taba sa bawat kaldero. Isang makina sa kusina na tinatawag na Beast 2 ang gumagawa ng dalawang mahahabang trabaho, at alam nito kung kailan titigil.
 :::
 ::: div.film role=group "aria-label=Ang luto sa apat na larawan"
-!loop[Pagbati](images/howmade/churn-fly "Ang pulang stand mixer sa pinakamabilis na takbo habang naghihiwalay ang krema. Tumatalsik ang krema mula sa ilalim ng splash ring at tumatama sa ulo ng mixer" images/howmade/churn.jpg)
+!loop[Pagbati](images/howmade/churn-fly "Ang pulang stand mixer sa pinakamabilis na takbo habang naghihiwalay ang yogurt. Tumatalsik ang mapuputing guhit ng yogurt mula sa ilalim ng splash ring at tumatama sa ulo ng mixer" images/howmade/churn.jpg)
 !loop[Mantekilya](images/howmade/churn-loop "Sa loob ng mangkok ng mixer, dilaw na mantekilyang nagkumpol sa palibot ng whisk sa manipis na buttermilk" images/howmade/butter.jpg)
 !loop[Kayumanggi](images/howmade/browning-timelapse "Nakatanaw pababa sa kaldero habang natutunaw ang mantekilya, bumubula nang puti, lumilinaw hanggang maging ginto at nagiging kayumanggi, may pulang panghalo na umiikot sa ibabaw nito" images/howmade/brown-done.jpg)
 ![Garapon](images/howmade/jar.jpg "Isang de-klip na garapon ng maputlang dilaw at namuong ghee sa kahoy na barandilya, may QR code sa etiketa at ang salitang घ्यू")
@@ -46,8 +46,8 @@ follow_text: Sundan ang Beast 3
 
 ::: section.steps-wrap "aria-label=Ang limang hakbang"
 ::: ol.steps
-- **Krema** Malamig, galing sa ref.
-- **Pagbati** Ang Beast 2 mismo ang pumapatay sa mixer kapag humiwalay na ang mantekilya.
+- **Yogurt** Krema na pinamuo para maging yogurt. Mas maraming taba, mas maraming mantekilya.
+- **Pagbati** Ang Beast 2 mismo ang pumapatay sa mixer kapag humiwalay na ang mantekilya sa buttermilk.
 - **Mantekilya** Hinuhugasan ng kamay.
 - **Kayumanggi** Binabantayan ng Beast 2 ang bula at ito ang nagtatakda ng init. Pagkatapos ay pinapatay nito ang plate.
 - **Garapon** Ibinubuhos ng kamay.
@@ -71,7 +71,7 @@ Salamat. Ang mga garapon noong Agosto at Setyembre ay binati ng Beast 1, isang d
 ::: div.card
 ### Naramdaman nito ang paghiwalay ng mantekilya {#h-break}
 
-![Lumalakas ang hila ng mixer habang lumalapot ang krema. Nang humiwalay ang mantekilya ay tumalon ang linya, at pinatay ng Beast 2 ang mixer nang 23:15:16 noong 21 Nobyembre.](images/howmade/churn-watts.svg "Chart ng lakas ng mixer mula 23:08 hanggang 23:15 noong 21 Nobyembre. Nasa mga 200 watts ito, umaakyat hanggang mga 320 habang binabati ang krema, humuhupa, saka tumatalon sa pinakamataas na 562 watts, at bumabagsak sa zero nang 23:15:16 nang patayin ng Beast 2 ang mixer"){.draw}
+![Lumalakas ang hila ng mixer habang lumalapot ang yogurt. Nang humiwalay ang mantekilya ay tumalon ang linya, at pinatay ng Beast 2 ang mixer nang 23:15:16 noong 21 Nobyembre.](images/howmade/churn-watts.svg "Chart ng lakas ng mixer mula 23:08 hanggang 23:15 noong 21 Nobyembre. Nasa mga 200 watts ito, umaakyat hanggang mga 320 habang lumalapot ang yogurt, humuhupa, saka tumatalon sa pinakamataas na 562 watts, at bumabagsak sa zero nang 23:15:16 nang patayin ng Beast 2 ang mixer"){.draw}
 :::
 ::: div.card
 ### Ito mismo ang pumatay sa init {#h-off}
